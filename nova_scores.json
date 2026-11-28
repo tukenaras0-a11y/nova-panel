@@ -1,5 +1,5 @@
 {
-  "updated_at": "29.11.2026 00:54",
+  "updated_at": "29.11.2026 00:55",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -294,29 +294,6 @@
       "matches": [
         {
           "league": "La Liga",
-          "home": "Real Madrid",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/86.png",
-          "away": "Alavés",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/96.png",
-          "score": "1 - 2",
-          "detail": "CANLI 90'+5'",
-          "venue": "Santiago Bernabéu",
-          "events": [
-            "22' Toni Martínez (Goal)",
-            "45'+1'  (Yellow Card)",
-            "61' Ángel Pérez (Goal)",
-            "69' Kylian Mbappé (Goal)",
-            "74' Antonio Sivera (Yellow Card)",
-            "74' Ibrahima Konaté (Yellow Card)",
-            "74' Jude Bellingham (Yellow Card)",
-            "75' Selu Diallo (Yellow Card)",
-            "78' Jonny (Yellow Card)",
-            "88' Jude Bellingham (Red Card)"
-          ],
-          "live": true
-        },
-        {
-          "league": "La Liga",
           "home": "Betis",
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/244.png",
           "away": "Rayo",
@@ -380,6 +357,29 @@
             "85' Alejandro Grimaldo (Yellow Card)",
             "90' Marcos Llorente (Yellow Card)",
             "90'+3' Ezequiel Ponce (Yellow Card)"
+          ],
+          "live": false
+        },
+        {
+          "league": "La Liga",
+          "home": "Real Madrid",
+          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/86.png",
+          "away": "Alavés",
+          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/96.png",
+          "score": "1 - 2",
+          "detail": "FT",
+          "venue": "Santiago Bernabéu",
+          "events": [
+            "22' Toni Martínez (Goal)",
+            "45'+1'  (Yellow Card)",
+            "61' Ángel Pérez (Goal)",
+            "69' Kylian Mbappé (Goal)",
+            "74' Antonio Sivera (Yellow Card)",
+            "74' Ibrahima Konaté (Yellow Card)",
+            "74' Jude Bellingham (Yellow Card)",
+            "75' Selu Diallo (Yellow Card)",
+            "78' Jonny (Yellow Card)",
+            "88' Jude Bellingham (Red Card)"
           ],
           "live": false
         }
