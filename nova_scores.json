@@ -1,5 +1,5 @@
 {
-  "updated_at": "29.11.2026 18:18",
+  "updated_at": "29.11.2026 18:19",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -240,7 +240,7 @@
           "away": "Newcastle",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/361.png",
           "score": "0 - 1",
-          "detail": "CANLI 54'",
+          "detail": "CANLI 55'",
           "venue": "American Express Stadium",
           "events": [
             "8' Harvey Barnes (Penalty - Scored)",
@@ -256,7 +256,7 @@
           "away": "Hull",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/306.png",
           "score": "0 - 2",
-          "detail": "CANLI 54'",
+          "detail": "CANLI 55'",
           "venue": "Selhurst Park",
           "events": [
             "33' Brooke Norton-Cuffy (Yellow Card)",
@@ -272,7 +272,7 @@
           "away": "Bournemouth",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/349.png",
           "score": "1 - 1",
-          "detail": "CANLI 52'",
+          "detail": "CANLI 53'",
           "venue": "Craven Cottage",
           "events": [
             "21' Marcus Tavernier (Goal)",
@@ -341,7 +341,7 @@
           "away": "Barcelona",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/83.png",
           "score": "0 - 0",
-          "detail": "CANLI 2'",
+          "detail": "CANLI 3'",
           "venue": "Riazor",
           "events": [],
           "live": true
@@ -403,7 +403,7 @@
           "away": "Napoli",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/114.png",
           "score": "0 - 0",
-          "detail": "CANLI 63'",
+          "detail": "CANLI 64'",
           "venue": "Mapei Stadium",
           "events": [
             "35' Jay Idzes (Yellow Card)",
