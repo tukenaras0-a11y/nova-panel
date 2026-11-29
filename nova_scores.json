@@ -1,5 +1,5 @@
 {
-  "updated_at": "29.11.2026 17:20",
+  "updated_at": "29.11.2026 17:21",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -252,7 +252,7 @@
           "away": "Hull",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/306.png",
           "score": "0 - 0",
-          "detail": "CANLI 15'",
+          "detail": "CANLI 16'",
           "venue": "Selhurst Park",
           "events": [],
           "live": true
@@ -264,7 +264,7 @@
           "away": "Bournemouth",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/349.png",
           "score": "0 - 0",
-          "detail": "CANLI 15'",
+          "detail": "CANLI 16'",
           "venue": "Craven Cottage",
           "events": [],
           "live": true
@@ -325,7 +325,7 @@
           "away": "Osasuna",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/97.png",
           "score": "0 - 0",
-          "detail": "CANLI 63'",
+          "detail": "CANLI 64'",
           "venue": "Mestalla Stadium",
           "events": [
             "12' Guido Rodríguez (Yellow Card)",
@@ -383,7 +383,7 @@
           "away": "Napoli",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/114.png",
           "score": "0 - 0",
-          "detail": "CANLI 20'",
+          "detail": "CANLI 21'",
           "venue": "Mapei Stadium",
           "events": [],
           "live": true
