@@ -1,5 +1,5 @@
 {
-  "updated_at": "29.11.2026 16:10",
+  "updated_at": "29.11.2026 16:11",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -232,7 +232,7 @@
           "away": "Liverpool",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/364.png",
           "score": "1 - 1",
-          "detail": "CANLI 52'",
+          "detail": "CANLI 53'",
           "venue": "Hill Dickinson Stadium",
           "events": [
             "5' Dominik Szoboszlai (Goal)",
@@ -312,7 +312,7 @@
           "away": "Osasuna",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/97.png",
           "score": "0 - 0",
-          "detail": "CANLI 9'",
+          "detail": "CANLI 10'",
           "venue": "Mestalla Stadium",
           "events": [],
           "live": true
