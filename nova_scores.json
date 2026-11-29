@@ -1,5 +1,5 @@
 {
-  "updated_at": "29.11.2026 20:23",
+  "updated_at": "29.11.2026 20:24",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -11,7 +11,7 @@
           "away": "Erzurum",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/19267.png",
           "score": "2 - 0",
-          "detail": "CANLI 59'",
+          "detail": "CANLI 60'",
           "venue": "Şükrü Saracoğlu Stadium",
           "events": [
             "53' Oguz Aydin (Goal)",
@@ -449,7 +449,7 @@
           "away": "Monza",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/4007.png",
           "score": "1 - 0",
-          "detail": "CANLI 23'",
+          "detail": "CANLI 24'",
           "venue": "Olimpico",
           "events": [
             "12' Donyell Malen (Goal)"
@@ -513,7 +513,7 @@
           "away": "Augsburg",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/3841.png",
           "score": "0 - 4",
-          "detail": "CANLI 45'+8'",
+          "detail": "CANLI 45'+9'",
           "venue": "PreZero Arena",
           "events": [
             "12' Yannik Keitel (Goal - Header)",
