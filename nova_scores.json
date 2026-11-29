@@ -1,5 +1,5 @@
 {
-  "updated_at": "29.11.2026 14:21",
+  "updated_at": "29.11.2026 14:22",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -16,7 +16,8 @@
           "events": [
             "16' Daniel Agyei (Penalty - Scored)",
             "25' Gonçalo Santos Sousa (Yellow Card)",
-            "45'+2' Mohammed Diomande (Yellow Card)"
+            "45'+2' Mohammed Diomande (Yellow Card)",
+            "45'+5'  (Yellow Card)"
           ],
           "live": true
         },
