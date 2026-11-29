@@ -1,5 +1,5 @@
 {
-  "updated_at": "29.11.2026 17:10",
+  "updated_at": "29.11.2026 17:11",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -250,7 +250,7 @@
           "away": "Hull",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/306.png",
           "score": "0 - 0",
-          "detail": "CANLI 5'",
+          "detail": "CANLI 6'",
           "venue": "Selhurst Park",
           "events": [],
           "live": true
@@ -274,7 +274,7 @@
           "away": "Spurs",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/367.png",
           "score": "0 - 0",
-          "detail": "CANLI 5'",
+          "detail": "CANLI 6'",
           "venue": "Stadium of Light",
           "events": [],
           "live": true
@@ -378,7 +378,7 @@
           "away": "Napoli",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/114.png",
           "score": "0 - 0",
-          "detail": "CANLI 10'",
+          "detail": "CANLI 11'",
           "venue": "Mapei Stadium",
           "events": [],
           "live": true
