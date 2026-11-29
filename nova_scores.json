@@ -1,5 +1,5 @@
 {
-  "updated_at": "29.11.2026 17:05",
+  "updated_at": "29.11.2026 17:06",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -233,6 +233,30 @@
       "matches": [
         {
           "league": "Premier Lig",
+          "home": "Brighton",
+          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/331.png",
+          "away": "Newcastle",
+          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/361.png",
+          "score": "0 - 0",
+          "detail": "CANLI 1'",
+          "venue": "American Express Stadium",
+          "events": [],
+          "live": true
+        },
+        {
+          "league": "Premier Lig",
+          "home": "Sunderland",
+          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/366.png",
+          "away": "Spurs",
+          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/367.png",
+          "score": "0 - 0",
+          "detail": "CANLI 1'",
+          "venue": "Stadium of Light",
+          "events": [],
+          "live": true
+        },
+        {
+          "league": "Premier Lig",
           "home": "Everton",
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/368.png",
           "away": "Liverpool",
@@ -247,18 +271,6 @@
             "78' Vitaliy Mykolenko (Yellow Card)",
             "88' Trey Nyoni (Yellow Card)"
           ],
-          "live": false
-        },
-        {
-          "league": "Premier Lig",
-          "home": "Brighton",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/331.png",
-          "away": "Newcastle",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/361.png",
-          "score": "VS",
-          "detail": "Scheduled",
-          "venue": "American Express Stadium",
-          "events": [],
           "live": false
         },
         {
@@ -282,18 +294,6 @@
           "score": "VS",
           "detail": "Scheduled",
           "venue": "Craven Cottage",
-          "events": [],
-          "live": false
-        },
-        {
-          "league": "Premier Lig",
-          "home": "Sunderland",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/366.png",
-          "away": "Spurs",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/367.png",
-          "score": "VS",
-          "detail": "Scheduled",
-          "venue": "Stadium of Light",
           "events": [],
           "live": false
         },
@@ -378,7 +378,7 @@
           "away": "Napoli",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/114.png",
           "score": "0 - 0",
-          "detail": "CANLI 5'",
+          "detail": "CANLI 6'",
           "venue": "Mapei Stadium",
           "events": [],
           "live": true
