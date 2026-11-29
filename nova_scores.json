@@ -1,5 +1,5 @@
 {
-  "updated_at": "29.11.2026 16:01",
+  "updated_at": "29.11.2026 16:02",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -11,7 +11,7 @@
           "away": "Istanbul BB",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/7914.png",
           "score": "0 - 0",
-          "detail": "CANLI 1'",
+          "detail": "CANLI 2'",
           "venue": "Esenyurt Necmi Kadioglu Stadi",
           "events": [],
           "live": true
@@ -311,11 +311,11 @@
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/94.png",
           "away": "Osasuna",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/97.png",
-          "score": "VS",
-          "detail": "Scheduled",
+          "score": "0 - 0",
+          "detail": "CANLI 1'",
           "venue": "Mestalla Stadium",
           "events": [],
-          "live": false
+          "live": true
         },
         {
           "league": "La Liga",
@@ -365,7 +365,7 @@
           "away": "Fiorentina",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/109.png",
           "score": "1 - 0",
-          "detail": "CANLI 71'",
+          "detail": "CANLI 72'",
           "venue": "Stadio Friuli",
           "events": [
             "8' Sandi Lovric (Goal)",
