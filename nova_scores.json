@@ -1,5 +1,5 @@
 {
-  "updated_at": "29.11.2026 17:01",
+  "updated_at": "29.11.2026 17:02",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -378,7 +378,7 @@
           "away": "Napoli",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/114.png",
           "score": "0 - 0",
-          "detail": "CANLI 1'",
+          "detail": "CANLI 2'",
           "venue": "Mapei Stadium",
           "events": [],
           "live": true
