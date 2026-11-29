@@ -1,5 +1,5 @@
 {
-  "updated_at": "29.11.2026 18:59",
+  "updated_at": "29.11.2026 19:00",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -235,34 +235,12 @@
       "matches": [
         {
           "league": "Premier Lig",
-          "home": "Brighton",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/331.png",
-          "away": "Newcastle",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/361.png",
-          "score": "0 - 1",
-          "detail": "CANLI 90'+5'",
-          "venue": "American Express Stadium",
-          "events": [
-            "8' Harvey Barnes (Penalty - Scored)",
-            "25' Lewis Miley (Yellow Card)",
-            "45'+2' Olivier Boscagli (Yellow Card)",
-            "57' Anthony Elanga (Yellow Card)",
-            "58'  (Yellow Card)",
-            "60' Pascal Struijk (Yellow Card)",
-            "60' Jacob Ramsey (Yellow Card)",
-            "68' Yoane Wissa (Yellow Card)",
-            "90'+1' Charalambos Kostoulas (Yellow Card)"
-          ],
-          "live": true
-        },
-        {
-          "league": "Premier Lig",
           "home": "C Palace",
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/384.png",
           "away": "Hull",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/306.png",
-          "score": "1 - 3",
-          "detail": "CANLI 90'+5'",
+          "score": "2 - 3",
+          "detail": "CANLI 90'+6'",
           "venue": "Selhurst Park",
           "events": [
             "33' Brooke Norton-Cuffy (Yellow Card)",
@@ -273,7 +251,8 @@
             "80' Regan Slater (Goal)",
             "90' Jørgen Strand Larsen (Goal)",
             "90'+1' John Egan (Yellow Card)",
-            "90'+2' Anan Khalaili (Yellow Card)"
+            "90'+2' Anan Khalaili (Yellow Card)",
+            "90'+5' Adam Wharton (Goal)"
           ],
           "live": true
         },
@@ -284,7 +263,7 @@
           "away": "Bournemouth",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/349.png",
           "score": "1 - 2",
-          "detail": "CANLI 90'+3'",
+          "detail": "CANLI 90'+4'",
           "venue": "Craven Cottage",
           "events": [
             "21' Marcus Tavernier (Goal)",
@@ -306,7 +285,7 @@
           "away": "Spurs",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/367.png",
           "score": "0 - 2",
-          "detail": "CANLI 90'+5'",
+          "detail": "CANLI 90'+6'",
           "venue": "Stadium of Light",
           "events": [
             "12' Thomas Meunier (Red Card)",
@@ -339,6 +318,28 @@
         },
         {
           "league": "Premier Lig",
+          "home": "Brighton",
+          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/331.png",
+          "away": "Newcastle",
+          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/361.png",
+          "score": "0 - 1",
+          "detail": "FT",
+          "venue": "American Express Stadium",
+          "events": [
+            "8' Harvey Barnes (Penalty - Scored)",
+            "25' Lewis Miley (Yellow Card)",
+            "45'+2' Olivier Boscagli (Yellow Card)",
+            "57' Anthony Elanga (Yellow Card)",
+            "58'  (Yellow Card)",
+            "60' Pascal Struijk (Yellow Card)",
+            "60' Jacob Ramsey (Yellow Card)",
+            "68' Yoane Wissa (Yellow Card)",
+            "90'+1' Charalambos Kostoulas (Yellow Card)"
+          ],
+          "live": false
+        },
+        {
+          "league": "Premier Lig",
           "home": "Arsenal",
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/359.png",
           "away": "Man City",
@@ -361,7 +362,7 @@
           "away": "Barcelona",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/83.png",
           "score": "1 - 2",
-          "detail": "CANLI 42'",
+          "detail": "CANLI 44'",
           "venue": "Riazor",
           "events": [
             "2' Lamine Yamal (Goal)",
@@ -492,7 +493,7 @@
           "away": "RB Leipzig",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/11420.png",
           "score": "2 - 1",
-          "detail": "CANLI 69'",
+          "detail": "CANLI 70'",
           "venue": "Europa-Park Stadion",
           "events": [
             "11' Igor Matanovic (Goal - Header)",
