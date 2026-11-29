@@ -1,5 +1,5 @@
 {
-  "updated_at": "29.11.2026 17:53",
+  "updated_at": "29.11.2026 17:54",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -240,11 +240,12 @@
           "away": "Newcastle",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/361.png",
           "score": "0 - 1",
-          "detail": "CANLI 45'+3'",
+          "detail": "CANLI 45'+4'",
           "venue": "American Express Stadium",
           "events": [
             "8' Harvey Barnes (Penalty - Scored)",
-            "25' Lewis Miley (Yellow Card)"
+            "25' Lewis Miley (Yellow Card)",
+            "45'+2' Olivier Boscagli (Yellow Card)"
           ],
           "live": true
         },
@@ -270,7 +271,7 @@
           "away": "Bournemouth",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/349.png",
           "score": "1 - 1",
-          "detail": "CANLI 45'+3'",
+          "detail": "CANLI 45'+4'",
           "venue": "Craven Cottage",
           "events": [
             "21' Marcus Tavernier (Goal)",
@@ -288,7 +289,7 @@
           "away": "Spurs",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/367.png",
           "score": "0 - 1",
-          "detail": "CANLI 45'+3'",
+          "detail": "CANLI 45'+4'",
           "venue": "Stadium of Light",
           "events": [
             "12' Thomas Meunier (Red Card)",
@@ -339,7 +340,7 @@
           "away": "Osasuna",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/97.png",
           "score": "1 - 1",
-          "detail": "CANLI 90'+5'",
+          "detail": "CANLI 90'+7'",
           "venue": "Mestalla Stadium",
           "events": [
             "12' Guido Rodríguez (Yellow Card)",
@@ -461,10 +462,11 @@
           "away": "RB Leipzig",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/11420.png",
           "score": "1 - 0",
-          "detail": "CANLI 23'",
+          "detail": "CANLI 24'",
           "venue": "Europa-Park Stadion",
           "events": [
-            "11' Igor Matanovic (Goal - Header)"
+            "11' Igor Matanovic (Goal - Header)",
+            "23' Neil El Aynaoui (Yellow Card)"
           ],
           "live": true
         },
