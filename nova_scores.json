@@ -1,5 +1,5 @@
 {
-  "updated_at": "29.11.2026 22:59",
+  "updated_at": "29.11.2026 23:00",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -467,7 +467,7 @@
           "away": "Juventus",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/111.png",
           "score": "0 - 0",
-          "detail": "CANLI 12'",
+          "detail": "CANLI 14'",
           "venue": "Giuseppe Sinigaglia",
           "events": [
             "5' Randal Kolo Muani (Red Card)",
@@ -539,14 +539,15 @@
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/124.png",
           "away": "Leverkusen",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/131.png",
-          "score": "1 - 0",
-          "detail": "CANLI 68'",
+          "score": "1 - 1",
+          "detail": "CANLI 70'",
           "venue": "Signal Iduna Park",
           "events": [
             "8' Felix Nmecha (Goal)",
             "9' Aleix García (Yellow Card)",
             "12' Waldemar Anton (Yellow Card)",
-            "45'+4' Felix Nmecha (Yellow Card)"
+            "45'+4' Felix Nmecha (Yellow Card)",
+            "69' Patrik Schick (Goal - Header)"
           ],
           "live": true
         },
