@@ -1,5 +1,5 @@
 {
-  "updated_at": "29.11.2026 20:36",
+  "updated_at": "29.11.2026 20:37",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -11,7 +11,7 @@
           "away": "Erzurum",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/19267.png",
           "score": "2 - 0",
-          "detail": "CANLI 72'",
+          "detail": "CANLI 73'",
           "venue": "Şükrü Saracoğlu Stadium",
           "events": [
             "53' Oguz Aydin (Goal)",
@@ -376,7 +376,7 @@
           "away": "Villarreal",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/102.png",
           "score": "0 - 1",
-          "detail": "CANLI 4'",
+          "detail": "CANLI 5'",
           "venue": "Balaidos",
           "events": [
             "3' Georges Mikautadze (Penalty - Scored)"
@@ -450,12 +450,13 @@
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/104.png",
           "away": "Monza",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/4007.png",
-          "score": "2 - 0",
-          "detail": "CANLI 36'",
+          "score": "3 - 0",
+          "detail": "CANLI 37'",
           "venue": "Olimpico",
           "events": [
             "12' Donyell Malen (Goal)",
-            "24' Matìas Soulè (Goal)"
+            "24' Matìas Soulè (Goal)",
+            "36' Matìas Soulè (Goal)"
           ],
           "live": true
         },
