@@ -1,5 +1,5 @@
 {
-  "updated_at": "29.11.2026 19:23",
+  "updated_at": "29.11.2026 19:24",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -11,7 +11,7 @@
           "away": "Erzurum",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/19267.png",
           "score": "0 - 0",
-          "detail": "CANLI 21'",
+          "detail": "CANLI 22'",
           "venue": "Şükrü Saracoğlu Stadium",
           "events": [],
           "live": true
@@ -494,7 +494,7 @@
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/126.png",
           "away": "RB Leipzig",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/11420.png",
-          "score": "2 - 1",
+          "score": "2 - 2",
           "detail": "CANLI 90'+4'",
           "venue": "Europa-Park Stadion",
           "events": [
