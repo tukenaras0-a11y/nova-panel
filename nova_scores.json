@@ -1,5 +1,5 @@
 {
-  "updated_at": "29.11.2026 18:12",
+  "updated_at": "29.11.2026 18:13",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -240,7 +240,7 @@
           "away": "Newcastle",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/361.png",
           "score": "0 - 1",
-          "detail": "CANLI 48'",
+          "detail": "CANLI 49'",
           "venue": "American Express Stadium",
           "events": [
             "8' Harvey Barnes (Penalty - Scored)",
@@ -256,7 +256,7 @@
           "away": "Hull",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/306.png",
           "score": "0 - 1",
-          "detail": "CANLI 48'",
+          "detail": "CANLI 49'",
           "venue": "Selhurst Park",
           "events": [
             "33' Brooke Norton-Cuffy (Yellow Card)",
@@ -271,7 +271,7 @@
           "away": "Bournemouth",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/349.png",
           "score": "1 - 1",
-          "detail": "CANLI 46'",
+          "detail": "CANLI 47'",
           "venue": "Craven Cottage",
           "events": [
             "21' Marcus Tavernier (Goal)",
@@ -402,7 +402,7 @@
           "away": "Napoli",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/114.png",
           "score": "0 - 0",
-          "detail": "CANLI 57'",
+          "detail": "CANLI 58'",
           "venue": "Mapei Stadium",
           "events": [
             "35' Jay Idzes (Yellow Card)"
@@ -461,13 +461,14 @@
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/126.png",
           "away": "RB Leipzig",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/11420.png",
-          "score": "1 - 0",
-          "detail": "CANLI 42'",
+          "score": "2 - 0",
+          "detail": "CANLI 43'",
           "venue": "Europa-Park Stadion",
           "events": [
             "11' Igor Matanovic (Goal - Header)",
             "23' Neil El Aynaoui (Yellow Card)",
-            "38' Ezechiel Banzuzi (Yellow Card)"
+            "38' Ezechiel Banzuzi (Yellow Card)",
+            "43' Maximilian Eggestein (Penalty - Scored)"
           ],
           "live": true
         },
