@@ -1,5 +1,5 @@
 {
-  "updated_at": "29.11.2026 21:27",
+  "updated_at": "29.11.2026 21:28",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -240,31 +240,6 @@
       "matches": [
         {
           "league": "Premier Lig",
-          "home": "Arsenal",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/359.png",
-          "away": "Man City",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/382.png",
-          "score": "2 - 2",
-          "detail": "CANLI 90'+8'",
-          "venue": "Emirates Stadium",
-          "events": [
-            "12' Riccardo Calafiori (Yellow Card)",
-            "13' Mikel Merino (Yellow Card)",
-            "14'  (Yellow Card)",
-            "23' Enzo Fernández (Yellow Card)",
-            "34' Erling Haaland (Goal)",
-            "39' Iliman Ndiaye (Yellow Card)",
-            "40' Kai Havertz (Goal - Header)",
-            "45'+2' Bruno Guimarães (Yellow Card)",
-            "48' Enzo Fernández (Goal)",
-            "83' Jurriën Timber (Goal)",
-            "89' Gianluigi Donnarumma (Yellow Card)",
-            "90' Jurriën Timber (Yellow Card)"
-          ],
-          "live": true
-        },
-        {
-          "league": "Premier Lig",
           "home": "Everton",
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/368.png",
           "away": "Liverpool",
@@ -369,6 +344,32 @@
             "70' James Maddison (Goal)"
           ],
           "live": false
+        },
+        {
+          "league": "Premier Lig",
+          "home": "Arsenal",
+          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/359.png",
+          "away": "Man City",
+          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/382.png",
+          "score": "2 - 2",
+          "detail": "FT",
+          "venue": "Emirates Stadium",
+          "events": [
+            "12' Riccardo Calafiori (Yellow Card)",
+            "13' Mikel Merino (Yellow Card)",
+            "14'  (Yellow Card)",
+            "23' Enzo Fernández (Yellow Card)",
+            "34' Erling Haaland (Goal)",
+            "39' Iliman Ndiaye (Yellow Card)",
+            "40' Kai Havertz (Goal - Header)",
+            "45'+2' Bruno Guimarães (Yellow Card)",
+            "48' Enzo Fernández (Goal)",
+            "83' Jurriën Timber (Goal)",
+            "89' Gianluigi Donnarumma (Yellow Card)",
+            "90' Jurriën Timber (Yellow Card)",
+            "90'+6' Marc Guéhi (Yellow Card)"
+          ],
+          "live": false
         }
       ]
     },
@@ -460,12 +461,13 @@
           "away": "Monza",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/4007.png",
           "score": "3 - 0",
-          "detail": "CANLI 66'",
+          "detail": "CANLI 67'",
           "venue": "Olimpico",
           "events": [
             "12' Donyell Malen (Goal)",
             "24' Matìas Soulè (Goal)",
-            "36' Matìas Soulè (Goal)"
+            "36' Matìas Soulè (Goal)",
+            "66' Andrea Carboni (Yellow Card)"
           ],
           "live": true
         },
@@ -526,7 +528,7 @@
           "away": "Augsburg",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/3841.png",
           "score": "0 - 4",
-          "detail": "CANLI 90'",
+          "detail": "CANLI 90'+1'",
           "venue": "PreZero Arena",
           "events": [
             "12' Yannik Keitel (Goal - Header)",
