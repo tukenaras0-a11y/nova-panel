@@ -1,5 +1,5 @@
 {
-  "updated_at": "29.11.2026 16:09",
+  "updated_at": "29.11.2026 16:10",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -11,7 +11,7 @@
           "away": "Istanbul BB",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/7914.png",
           "score": "0 - 0",
-          "detail": "CANLI 9'",
+          "detail": "CANLI 11'",
           "venue": "Esenyurt Necmi Kadioglu Stadi",
           "events": [],
           "live": true
@@ -232,7 +232,7 @@
           "away": "Liverpool",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/364.png",
           "score": "1 - 1",
-          "detail": "CANLI 51'",
+          "detail": "CANLI 52'",
           "venue": "Hill Dickinson Stadium",
           "events": [
             "5' Dominik Szoboszlai (Goal)",
@@ -312,7 +312,7 @@
           "away": "Osasuna",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/97.png",
           "score": "0 - 0",
-          "detail": "CANLI 8'",
+          "detail": "CANLI 9'",
           "venue": "Mestalla Stadium",
           "events": [],
           "live": true
@@ -365,7 +365,7 @@
           "away": "Fiorentina",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/109.png",
           "score": "1 - 0",
-          "detail": "CANLI 79'",
+          "detail": "CANLI 81'",
           "venue": "Stadio Friuli",
           "events": [
             "8' Sandi Lovric (Goal)",
