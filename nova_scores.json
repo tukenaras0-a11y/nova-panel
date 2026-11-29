@@ -1,5 +1,5 @@
 {
-  "updated_at": "29.11.2026 19:17",
+  "updated_at": "29.11.2026 19:18",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -11,7 +11,7 @@
           "away": "Erzurum",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/19267.png",
           "score": "0 - 0",
-          "detail": "CANLI 15'",
+          "detail": "CANLI 16'",
           "venue": "Şükrü Saracoğlu Stadium",
           "events": [],
           "live": true
@@ -495,7 +495,7 @@
           "away": "RB Leipzig",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/11420.png",
           "score": "2 - 1",
-          "detail": "CANLI 87'",
+          "detail": "CANLI 88'",
           "venue": "Europa-Park Stadion",
           "events": [
             "11' Igor Matanovic (Goal - Header)",
