@@ -1,5 +1,5 @@
 {
-  "updated_at": "29.11.2026 20:14",
+  "updated_at": "29.11.2026 20:15",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -11,7 +11,7 @@
           "away": "Erzurum",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/19267.png",
           "score": "0 - 0",
-          "detail": "CANLI 50'",
+          "detail": "CANLI 51'",
           "venue": "Şükrü Saracoğlu Stadium",
           "events": [],
           "live": true
@@ -240,7 +240,7 @@
           "away": "Man City",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/382.png",
           "score": "1 - 1",
-          "detail": "CANLI 44'",
+          "detail": "CANLI 45'",
           "venue": "Emirates Stadium",
           "events": [
             "12' Riccardo Calafiori (Yellow Card)",
@@ -445,7 +445,7 @@
           "away": "Monza",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/4007.png",
           "score": "1 - 0",
-          "detail": "CANLI 14'",
+          "detail": "CANLI 15'",
           "venue": "Olimpico",
           "events": [
             "12' Donyell Malen (Goal)"
@@ -509,7 +509,7 @@
           "away": "Augsburg",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/3841.png",
           "score": "0 - 3",
-          "detail": "CANLI 44'",
+          "detail": "CANLI 45'+1'",
           "venue": "PreZero Arena",
           "events": [
             "12' Yannik Keitel (Goal - Header)",
