@@ -1,5 +1,5 @@
 {
-  "updated_at": "29.11.2026 20:06",
+  "updated_at": "29.11.2026 20:07",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -240,7 +240,7 @@
           "away": "Man City",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/382.png",
           "score": "0 - 1",
-          "detail": "CANLI 36'",
+          "detail": "CANLI 37'",
           "venue": "Emirates Stadium",
           "events": [
             "12' Riccardo Calafiori (Yellow Card)",
@@ -370,7 +370,7 @@
           "away": "Barcelona",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/83.png",
           "score": "1 - 4",
-          "detail": "CANLI 89'",
+          "detail": "CANLI 90'",
           "venue": "Riazor",
           "events": [
             "2' Lamine Yamal (Goal)",
@@ -441,7 +441,7 @@
           "away": "Monza",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/4007.png",
           "score": "0 - 0",
-          "detail": "CANLI 6'",
+          "detail": "CANLI 7'",
           "venue": "Olimpico",
           "events": [],
           "live": true
@@ -503,7 +503,7 @@
           "away": "Augsburg",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/3841.png",
           "score": "0 - 3",
-          "detail": "CANLI 36'",
+          "detail": "CANLI 37'",
           "venue": "PreZero Arena",
           "events": [
             "12' Yannik Keitel (Goal - Header)",
