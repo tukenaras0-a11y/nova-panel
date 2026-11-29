@@ -1,5 +1,5 @@
 {
-  "updated_at": "29.11.2026 21:13",
+  "updated_at": "29.11.2026 21:14",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -244,8 +244,8 @@
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/359.png",
           "away": "Man City",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/382.png",
-          "score": "1 - 2",
-          "detail": "CANLI 84'",
+          "score": "2 - 2",
+          "detail": "CANLI 85'",
           "venue": "Emirates Stadium",
           "events": [
             "12' Riccardo Calafiori (Yellow Card)",
@@ -256,7 +256,8 @@
             "39' Iliman Ndiaye (Yellow Card)",
             "40' Kai Havertz (Goal - Header)",
             "45'+2' Bruno Guimarães (Yellow Card)",
-            "48' Enzo Fernández (Goal)"
+            "48' Enzo Fernández (Goal)",
+            "83' Jurriën Timber (Goal)"
           ],
           "live": true
         },
@@ -379,7 +380,7 @@
           "away": "Villarreal",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/102.png",
           "score": "1 - 1",
-          "detail": "CANLI 42'",
+          "detail": "CANLI 43'",
           "venue": "Balaidos",
           "events": [
             "3' Georges Mikautadze (Penalty - Scored)",
@@ -457,7 +458,7 @@
           "away": "Monza",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/4007.png",
           "score": "3 - 0",
-          "detail": "CANLI 52'",
+          "detail": "CANLI 53'",
           "venue": "Olimpico",
           "events": [
             "12' Donyell Malen (Goal)",
@@ -523,7 +524,7 @@
           "away": "Augsburg",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/3841.png",
           "score": "0 - 4",
-          "detail": "CANLI 76'",
+          "detail": "CANLI 78'",
           "venue": "PreZero Arena",
           "events": [
             "12' Yannik Keitel (Goal - Header)",
