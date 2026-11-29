@@ -1,5 +1,5 @@
 {
-  "updated_at": "30.11.2026 00:11",
+  "updated_at": "30.11.2026 00:12",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -382,14 +382,15 @@
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/89.png",
           "away": "Sevilla",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/243.png",
-          "score": "0 - 2",
-          "detail": "CANLI 49'",
+          "score": "1 - 2",
+          "detail": "CANLI 50'",
           "venue": "Reale Arena",
           "events": [
             "2' Felix Correia (Goal)",
             "37' Rubén Vargas (Goal - Header)",
             "44' Enrique Salas (Yellow Card)",
-            "46' Jon Aramburu (Yellow Card)"
+            "46' Jon Aramburu (Yellow Card)",
+            "49' Luka Sucic (Goal - Volley)"
           ],
           "live": true
         },
@@ -472,7 +473,7 @@
           "away": "Juventus",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/111.png",
           "score": "2 - 0",
-          "detail": "CANLI 67'",
+          "detail": "CANLI 68'",
           "venue": "Giuseppe Sinigaglia",
           "events": [
             "5' Randal Kolo Muani (Red Card)",
