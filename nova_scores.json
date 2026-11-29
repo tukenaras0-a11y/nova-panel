@@ -1,5 +1,5 @@
 {
-  "updated_at": "29.11.2026 11:09",
+  "updated_at": "29.11.2026 11:10",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -347,59 +347,50 @@
       "matches": [
         {
           "league": "Serie A",
-          "home": "Frosinone",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/4057.png",
-          "away": "Parma",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/115.png",
-          "score": "3 - 0",
-          "detail": "FT",
-          "venue": "Stadio Benito Stirpe",
-          "events": [
-            "28' Enrico Del Prato (Yellow Card)",
-            "33' Ilario Monterisi (Yellow Card)",
-            "41' Hans Nicolussi Caviglia (Yellow Card)",
-            "55' Tomas Bobcek (Goal)",
-            "61' Tomas Bobcek (Goal)",
-            "71' Nesta Elphege (Yellow Card)",
-            "79' Tomas Bobcek (Goal)"
-          ],
+          "home": "Udinese",
+          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/118.png",
+          "away": "Fiorentina",
+          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/109.png",
+          "score": "VS",
+          "detail": "Scheduled",
+          "venue": "Stadio Friuli",
+          "events": [],
           "live": false
         },
         {
           "league": "Serie A",
-          "home": "Torino",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/239.png",
-          "away": "Lazio",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/112.png",
-          "score": "1 - 2",
-          "detail": "FT",
-          "venue": "Stadio Olimpico Grande Torino",
-          "events": [
-            "42' Oliver Provstgaard (Goal - Header)",
-            "44' Gustav Isaksen (Goal)",
-            "62' Ché Adams (Goal - Header)",
-            "87' Saúl Coco (Yellow Card)"
-          ],
+          "home": "Sassuolo",
+          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/3997.png",
+          "away": "Napoli",
+          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/114.png",
+          "score": "VS",
+          "detail": "Scheduled",
+          "venue": "Mapei Stadium",
+          "events": [],
           "live": false
         },
         {
           "league": "Serie A",
-          "home": "Inter Milan",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/110.png",
-          "away": "Genoa",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/3263.png",
-          "score": "4 - 0",
-          "detail": "FT",
-          "venue": "San Siro",
-          "events": [
-            "17' Nicolò Barella (Yellow Card)",
-            "28' Carlos Augusto (Yellow Card)",
-            "29' Lautaro Martínez (Goal)",
-            "40' Marcus Thuram (Goal)",
-            "45'+3' Petar Sucic (Penalty - Scored)",
-            "54' Marcus Thuram (Goal)",
-            "73' Alessandro Marcandalli (Yellow Card)"
-          ],
+          "home": "AS Roma",
+          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/104.png",
+          "away": "Monza",
+          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/4007.png",
+          "score": "VS",
+          "detail": "Scheduled",
+          "venue": "Olimpico",
+          "events": [],
+          "live": false
+        },
+        {
+          "league": "Serie A",
+          "home": "Como",
+          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/2572.png",
+          "away": "Juventus",
+          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/111.png",
+          "score": "VS",
+          "detail": "Scheduled",
+          "venue": "Giuseppe Sinigaglia",
+          "events": [],
           "live": false
         }
       ]
@@ -409,104 +400,38 @@
       "matches": [
         {
           "league": "Bundesliga",
-          "home": "Cologne",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/122.png",
-          "away": "Elversberg",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/10388.png",
-          "score": "5 - 0",
-          "detail": "FT",
-          "venue": "RheinEnergieStadion",
-          "events": [
-            "8' Marius Bulter (Goal - Header)",
-            "16' Said El Mala (Goal)",
-            "39' Marius Bulter (Goal - Header)",
-            "63' Marius Bulter (Goal)",
-            "64' Linton Maina (Yellow Card)",
-            "68' Said El Mala (Goal)",
-            "68' Maximilian Rohr (Yellow Card)"
-          ],
+          "home": "Freiburg",
+          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/126.png",
+          "away": "RB Leipzig",
+          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/11420.png",
+          "score": "VS",
+          "detail": "Scheduled",
+          "venue": "Europa-Park Stadion",
+          "events": [],
           "live": false
         },
         {
           "league": "Bundesliga",
-          "home": "Hamburg",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/127.png",
-          "away": "Bayern",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/132.png",
-          "score": "0 - 0",
-          "detail": "FT",
-          "venue": "Volksparkstadion",
-          "events": [
-            "44' Joshua Kimmich (Red Card)",
-            "45' David Møller Wolfe (Yellow Card)",
-            "55' Zakaria El Ouahdi (Yellow Card)",
-            "77' Bakery Jatta (Yellow Card)"
-          ],
+          "home": "Hoffenheim",
+          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/7911.png",
+          "away": "Augsburg",
+          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/3841.png",
+          "score": "VS",
+          "detail": "Scheduled",
+          "venue": "PreZero Arena",
+          "events": [],
           "live": false
         },
         {
           "league": "Bundesliga",
-          "home": "Mainz",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/2950.png",
-          "away": "Union Berlin",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/598.png",
-          "score": "2 - 1",
-          "detail": "FT",
-          "venue": "MEWA ARENA",
-          "events": [
-            "37' Janik Haberer (Goal - Header)",
-            "39' Anthony Caci (Yellow Card)",
-            "45' Ransford-Yeboah Königsdörffer (Yellow Card)",
-            "65' Frederik Ronnow (Yellow Card)",
-            "85' Phillip Tietz (Goal - Header)",
-            "90'+2' Anthony Caci (Goal - Volley)"
-          ],
-          "live": false
-        },
-        {
-          "league": "Bundesliga",
-          "home": "Paderborn",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/3307.png",
-          "away": "Schalke",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/133.png",
-          "score": "8 - 1",
-          "detail": "FT",
-          "venue": "Home Deluxe Arena",
-          "events": [
-            "21' Jano Horst (Goal)",
-            "39' Stefano Marino (Goal)",
-            "45'+4' Stefano Marino (Goal)",
-            "45'+4' Loris Karius (Yellow Card)",
-            "55' Steffen Tigges (Goal)",
-            "57' Stefano Marino (Goal)",
-            "59' Adil Aouchiche (Goal)",
-            "73' Deniz Zeitler (Goal)",
-            "85' Mert Can Ayhan (Yellow Card)",
-            "85' Gabriel Vidovic (Penalty - Scored)",
-            "90'+5' Felix Götze (Goal)"
-          ],
-          "live": false
-        },
-        {
-          "league": "Bundesliga",
-          "home": "Stuttgart",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/134.png",
-          "away": "Frankfurt",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/125.png",
-          "score": "2 - 2",
-          "detail": "FT",
-          "venue": "MHPArena",
-          "events": [
-            "42' Grischa Prömel (Goal)",
-            "45' Luca Jaquez (Yellow Card)",
-            "45'+2' Ansgar Knauff (Goal)",
-            "49' Atakan Karazor (Yellow Card)",
-            "53' Luca Jaquez (Goal - Header)",
-            "62' Younes Ebnoutalib (Goal)",
-            "64' Robin Koch (Yellow Card)",
-            "87' Jeff Chabot (Yellow Card)",
-            "90'+1' Maximilian Mittelstädt (Yellow Card)"
-          ],
+          "home": "Dortmund",
+          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/124.png",
+          "away": "Leverkusen",
+          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/131.png",
+          "score": "VS",
+          "detail": "Scheduled",
+          "venue": "Signal Iduna Park",
+          "events": [],
           "live": false
         }
       ]
