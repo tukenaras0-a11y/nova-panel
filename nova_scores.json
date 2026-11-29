@@ -1,5 +1,5 @@
 {
-  "updated_at": "29.11.2026 20:16",
+  "updated_at": "29.11.2026 20:17",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -10,10 +10,12 @@
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/436.png",
           "away": "Erzurum",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/19267.png",
-          "score": "0 - 0",
-          "detail": "CANLI 52'",
+          "score": "1 - 0",
+          "detail": "CANLI 53'",
           "venue": "Şükrü Saracoğlu Stadium",
-          "events": [],
+          "events": [
+            "53' Oguz Aydin (Goal)"
+          ],
           "live": true
         },
         {
@@ -240,7 +242,7 @@
           "away": "Man City",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/382.png",
           "score": "1 - 1",
-          "detail": "CANLI 45'+1'",
+          "detail": "CANLI 45'+2'",
           "venue": "Emirates Stadium",
           "events": [
             "12' Riccardo Calafiori (Yellow Card)",
@@ -445,7 +447,7 @@
           "away": "Monza",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/4007.png",
           "score": "1 - 0",
-          "detail": "CANLI 16'",
+          "detail": "CANLI 17'",
           "venue": "Olimpico",
           "events": [
             "12' Donyell Malen (Goal)"
