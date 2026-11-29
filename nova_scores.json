@@ -1,5 +1,5 @@
 {
-  "updated_at": "29.11.2026 18:37",
+  "updated_at": "29.11.2026 18:38",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -240,7 +240,7 @@
           "away": "Newcastle",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/361.png",
           "score": "0 - 1",
-          "detail": "CANLI 73'",
+          "detail": "CANLI 74'",
           "venue": "American Express Stadium",
           "events": [
             "8' Harvey Barnes (Penalty - Scored)",
@@ -261,7 +261,7 @@
           "away": "Hull",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/306.png",
           "score": "0 - 2",
-          "detail": "CANLI 73'",
+          "detail": "CANLI 74'",
           "venue": "Selhurst Park",
           "events": [
             "33' Brooke Norton-Cuffy (Yellow Card)",
@@ -279,7 +279,7 @@
           "away": "Bournemouth",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/349.png",
           "score": "1 - 2",
-          "detail": "CANLI 71'",
+          "detail": "CANLI 72'",
           "venue": "Craven Cottage",
           "events": [
             "21' Marcus Tavernier (Goal)",
@@ -300,7 +300,7 @@
           "away": "Spurs",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/367.png",
           "score": "0 - 2",
-          "detail": "CANLI 73'",
+          "detail": "CANLI 74'",
           "venue": "Stadium of Light",
           "events": [
             "12' Thomas Meunier (Red Card)",
@@ -354,14 +354,15 @@
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/90.png",
           "away": "Barcelona",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/83.png",
-          "score": "1 - 1",
-          "detail": "CANLI 21'",
+          "score": "1 - 2",
+          "detail": "CANLI 22'",
           "venue": "Riazor",
           "events": [
             "2' Lamine Yamal (Goal)",
             "5' João Cancelo (Yellow Card)",
             "8'  (Yellow Card)",
-            "9' Pierre-Emerick Aubameyang (Goal)"
+            "9' Pierre-Emerick Aubameyang (Goal)",
+            "20' Dani Olmo (Goal - Header)"
           ],
           "live": true
         },
@@ -422,7 +423,7 @@
           "away": "Napoli",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/114.png",
           "score": "0 - 0",
-          "detail": "CANLI 81'",
+          "detail": "CANLI 83'",
           "venue": "Mapei Stadium",
           "events": [
             "35' Jay Idzes (Yellow Card)",
@@ -484,7 +485,7 @@
           "away": "RB Leipzig",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/11420.png",
           "score": "2 - 0",
-          "detail": "CANLI 47'",
+          "detail": "CANLI 48'",
           "venue": "Europa-Park Stadion",
           "events": [
             "11' Igor Matanovic (Goal - Header)",
