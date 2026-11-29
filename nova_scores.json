@@ -1,5 +1,5 @@
 {
-  "updated_at": "29.11.2026 17:08",
+  "updated_at": "29.11.2026 17:09",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -11,7 +11,7 @@
           "away": "Istanbul BB",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/7914.png",
           "score": "1 - 3",
-          "detail": "CANLI 51'",
+          "detail": "CANLI 52'",
           "venue": "Esenyurt Necmi Kadioglu Stadi",
           "events": [
             "16' Bertug Yildirim (Goal)",
@@ -250,7 +250,7 @@
           "away": "Hull",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/306.png",
           "score": "0 - 0",
-          "detail": "CANLI 3'",
+          "detail": "CANLI 4'",
           "venue": "Selhurst Park",
           "events": [],
           "live": true
@@ -274,7 +274,7 @@
           "away": "Spurs",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/367.png",
           "score": "0 - 0",
-          "detail": "CANLI 3'",
+          "detail": "CANLI 4'",
           "venue": "Stadium of Light",
           "events": [],
           "live": true
@@ -321,7 +321,7 @@
           "away": "Osasuna",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/97.png",
           "score": "0 - 0",
-          "detail": "CANLI 51'",
+          "detail": "CANLI 52'",
           "venue": "Mestalla Stadium",
           "events": [
             "12' Guido Rodríguez (Yellow Card)",
@@ -378,7 +378,7 @@
           "away": "Napoli",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/114.png",
           "score": "0 - 0",
-          "detail": "CANLI 8'",
+          "detail": "CANLI 9'",
           "venue": "Mapei Stadium",
           "events": [],
           "live": true
