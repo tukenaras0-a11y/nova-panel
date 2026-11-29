@@ -1,5 +1,5 @@
 {
-  "updated_at": "29.11.2026 16:15",
+  "updated_at": "29.11.2026 16:16",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -13,7 +13,9 @@
           "score": "0 - 0",
           "detail": "CANLI 16'",
           "venue": "Esenyurt Necmi Kadioglu Stadi",
-          "events": [],
+          "events": [
+            "16' Bertug Yildirim (Goal)"
+          ],
           "live": true
         },
         {
@@ -232,7 +234,7 @@
           "away": "Liverpool",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/364.png",
           "score": "1 - 1",
-          "detail": "CANLI 57'",
+          "detail": "CANLI 58'",
           "venue": "Hill Dickinson Stadium",
           "events": [
             "5' Dominik Szoboszlai (Goal)",
@@ -312,7 +314,7 @@
           "away": "Osasuna",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/97.png",
           "score": "0 - 0",
-          "detail": "CANLI 14'",
+          "detail": "CANLI 15'",
           "venue": "Mestalla Stadium",
           "events": [
             "12' Guido Rodríguez (Yellow Card)"
