@@ -1,5 +1,5 @@
 {
-  "updated_at": "29.11.2026 15:19",
+  "updated_at": "29.11.2026 15:20",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -11,7 +11,7 @@
           "away": "Kocaelispor",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/995.png",
           "score": "0 - 1",
-          "detail": "CANLI 87'",
+          "detail": "CANLI 89'",
           "venue": "Çorum Sehir Stadyumu",
           "events": [
             "16' Daniel Agyei (Penalty - Scored)",
@@ -230,7 +230,7 @@
           "away": "Liverpool",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/364.png",
           "score": "0 - 1",
-          "detail": "CANLI 18'",
+          "detail": "CANLI 20'",
           "venue": "Hill Dickinson Stadium",
           "events": [
             "5' Dominik Szoboszlai (Goal)"
@@ -362,7 +362,7 @@
           "away": "Fiorentina",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/109.png",
           "score": "1 - 0",
-          "detail": "CANLI 45'+3'",
+          "detail": "CANLI 45'+4'",
           "venue": "Stadio Friuli",
           "events": [
             "8' Sandi Lovric (Goal)"
