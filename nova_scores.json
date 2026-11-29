@@ -1,5 +1,5 @@
 {
-  "updated_at": "29.11.2026 16:24",
+  "updated_at": "29.11.2026 16:25",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -10,11 +10,12 @@
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/20729.png",
           "away": "Istanbul BB",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/7914.png",
-          "score": "0 - 1",
-          "detail": "CANLI 24'",
+          "score": "0 - 2",
+          "detail": "CANLI 25'",
           "venue": "Esenyurt Necmi Kadioglu Stadi",
           "events": [
-            "16' Bertug Yildirim (Goal)"
+            "16' Bertug Yildirim (Goal)",
+            "25' Andreas Skov Olsen (Goal)"
           ],
           "live": true
         },
@@ -234,7 +235,7 @@
           "away": "Liverpool",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/364.png",
           "score": "1 - 1",
-          "detail": "CANLI 66'",
+          "detail": "CANLI 67'",
           "venue": "Hill Dickinson Stadium",
           "events": [
             "5' Dominik Szoboszlai (Goal)",
@@ -314,7 +315,7 @@
           "away": "Osasuna",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/97.png",
           "score": "0 - 0",
-          "detail": "CANLI 23'",
+          "detail": "CANLI 24'",
           "venue": "Mestalla Stadium",
           "events": [
             "12' Guido Rodríguez (Yellow Card)"
@@ -369,7 +370,7 @@
           "away": "Fiorentina",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/109.png",
           "score": "1 - 0",
-          "detail": "CANLI 90'+4'",
+          "detail": "CANLI 90'+5'",
           "venue": "Stadio Friuli",
           "events": [
             "8' Sandi Lovric (Goal)",
