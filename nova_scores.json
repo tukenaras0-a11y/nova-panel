@@ -1,5 +1,5 @@
 {
-  "updated_at": "29.11.2026 18:28",
+  "updated_at": "29.11.2026 18:29",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -240,7 +240,7 @@
           "away": "Newcastle",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/361.png",
           "score": "0 - 1",
-          "detail": "CANLI 64'",
+          "detail": "CANLI 65'",
           "venue": "American Express Stadium",
           "events": [
             "8' Harvey Barnes (Penalty - Scored)",
@@ -260,7 +260,7 @@
           "away": "Hull",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/306.png",
           "score": "0 - 2",
-          "detail": "CANLI 64'",
+          "detail": "CANLI 65'",
           "venue": "Selhurst Park",
           "events": [
             "33' Brooke Norton-Cuffy (Yellow Card)",
@@ -277,7 +277,7 @@
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/370.png",
           "away": "Bournemouth",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/349.png",
-          "score": "1 - 1",
+          "score": "1 - 2",
           "detail": "CANLI 63'",
           "venue": "Craven Cottage",
           "events": [
@@ -286,7 +286,8 @@
             "31' Tyler Adams (Yellow Card)",
             "38' Shea Charles (Yellow Card)",
             "41' Ryan Sessegnon (Yellow Card)",
-            "52' Junior Kroupi (Yellow Card)"
+            "52' Junior Kroupi (Yellow Card)",
+            "62' Justin Kluivert (Goal)"
           ],
           "live": true
         },
@@ -297,7 +298,7 @@
           "away": "Spurs",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/367.png",
           "score": "0 - 1",
-          "detail": "CANLI 64'",
+          "detail": "CANLI 65'",
           "venue": "Stadium of Light",
           "events": [
             "12' Thomas Meunier (Red Card)",
@@ -349,11 +350,12 @@
           "away": "Barcelona",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/83.png",
           "score": "1 - 1",
-          "detail": "CANLI 12'",
+          "detail": "CANLI 13'",
           "venue": "Riazor",
           "events": [
             "2' Lamine Yamal (Goal)",
             "5' João Cancelo (Yellow Card)",
+            "8'  (Yellow Card)",
             "9' Pierre-Emerick Aubameyang (Goal)"
           ],
           "live": true
@@ -415,7 +417,7 @@
           "away": "Napoli",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/114.png",
           "score": "0 - 0",
-          "detail": "CANLI 73'",
+          "detail": "CANLI 74'",
           "venue": "Mapei Stadium",
           "events": [
             "35' Jay Idzes (Yellow Card)",
