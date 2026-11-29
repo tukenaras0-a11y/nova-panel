@@ -1,5 +1,5 @@
 {
-  "updated_at": "29.11.2026 20:41",
+  "updated_at": "29.11.2026 20:42",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -11,7 +11,7 @@
           "away": "Erzurum",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/19267.png",
           "score": "2 - 0",
-          "detail": "CANLI 77'",
+          "detail": "CANLI 79'",
           "venue": "Şükrü Saracoğlu Stadium",
           "events": [
             "53' Oguz Aydin (Goal)",
@@ -243,7 +243,7 @@
           "away": "Man City",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/382.png",
           "score": "1 - 2",
-          "detail": "CANLI 51'",
+          "detail": "CANLI 52'",
           "venue": "Emirates Stadium",
           "events": [
             "12' Riccardo Calafiori (Yellow Card)",
@@ -377,7 +377,7 @@
           "away": "Villarreal",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/102.png",
           "score": "0 - 1",
-          "detail": "CANLI 9'",
+          "detail": "CANLI 10'",
           "venue": "Balaidos",
           "events": [
             "3' Georges Mikautadze (Penalty - Scored)"
@@ -452,7 +452,7 @@
           "away": "Monza",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/4007.png",
           "score": "3 - 0",
-          "detail": "CANLI 41'",
+          "detail": "CANLI 42'",
           "venue": "Olimpico",
           "events": [
             "12' Donyell Malen (Goal)",
