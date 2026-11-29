@@ -1,5 +1,5 @@
 {
-  "updated_at": "29.11.2026 15:46",
+  "updated_at": "29.11.2026 15:47",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -232,7 +232,7 @@
           "away": "Liverpool",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/364.png",
           "score": "1 - 1",
-          "detail": "CANLI 45'",
+          "detail": "CANLI 45'+1'",
           "venue": "Hill Dickinson Stadium",
           "events": [
             "5' Dominik Szoboszlai (Goal)",
@@ -365,7 +365,7 @@
           "away": "Fiorentina",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/109.png",
           "score": "1 - 0",
-          "detail": "CANLI 56'",
+          "detail": "CANLI 57'",
           "venue": "Stadio Friuli",
           "events": [
             "8' Sandi Lovric (Goal)"
