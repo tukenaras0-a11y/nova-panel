@@ -1,26 +1,9 @@
 {
-  "updated_at": "29.11.2026 20:57",
+  "updated_at": "29.11.2026 20:58",
   "leagues": [
     {
       "name": "Süper Lig",
       "matches": [
-        {
-          "league": "Süper Lig",
-          "home": "Fenerbahce",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/436.png",
-          "away": "Erzurum",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/19267.png",
-          "score": "3 - 0",
-          "detail": "CANLI 90'+3'",
-          "venue": "Şükrü Saracoğlu Stadium",
-          "events": [
-            "53' Oguz Aydin (Goal)",
-            "57' Milan Skriniar (Goal)",
-            "85' Guram Giorbelidze (Yellow Card)",
-            "88' Mason Greenwood (Goal)"
-          ],
-          "live": true
-        },
         {
           "league": "Süper Lig",
           "home": "Çorum FK",
@@ -58,6 +41,23 @@
             "41' Jakub Kaluzinski (Yellow Card)",
             "69' Umut Bozok (Goal)",
             "84' Edin Visca (Goal)"
+          ],
+          "live": false
+        },
+        {
+          "league": "Süper Lig",
+          "home": "Fenerbahce",
+          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/436.png",
+          "away": "Erzurum",
+          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/19267.png",
+          "score": "3 - 0",
+          "detail": "FT",
+          "venue": "Şükrü Saracoğlu Stadium",
+          "events": [
+            "53' Oguz Aydin (Goal)",
+            "57' Milan Skriniar (Goal)",
+            "85' Guram Giorbelidze (Yellow Card)",
+            "88' Mason Greenwood (Goal)"
           ],
           "live": false
         }
@@ -245,7 +245,7 @@
           "away": "Man City",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/382.png",
           "score": "1 - 2",
-          "detail": "CANLI 68'",
+          "detail": "CANLI 69'",
           "venue": "Emirates Stadium",
           "events": [
             "12' Riccardo Calafiori (Yellow Card)",
@@ -379,7 +379,7 @@
           "away": "Villarreal",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/102.png",
           "score": "0 - 1",
-          "detail": "CANLI 26'",
+          "detail": "CANLI 27'",
           "venue": "Balaidos",
           "events": [
             "3' Georges Mikautadze (Penalty - Scored)",
@@ -521,7 +521,7 @@
           "away": "Augsburg",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/3841.png",
           "score": "0 - 4",
-          "detail": "CANLI 60'",
+          "detail": "CANLI 61'",
           "venue": "PreZero Arena",
           "events": [
             "12' Yannik Keitel (Goal - Header)",
