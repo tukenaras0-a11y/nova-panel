@@ -1,5 +1,5 @@
 {
-  "updated_at": "29.11.2026 20:52",
+  "updated_at": "29.11.2026 20:53",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -11,7 +11,7 @@
           "away": "Erzurum",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/19267.png",
           "score": "3 - 0",
-          "detail": "CANLI 88'",
+          "detail": "CANLI 89'",
           "venue": "Şükrü Saracoğlu Stadium",
           "events": [
             "53' Oguz Aydin (Goal)",
@@ -245,7 +245,7 @@
           "away": "Man City",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/382.png",
           "score": "1 - 2",
-          "detail": "CANLI 63'",
+          "detail": "CANLI 64'",
           "venue": "Emirates Stadium",
           "events": [
             "12' Riccardo Calafiori (Yellow Card)",
@@ -379,7 +379,7 @@
           "away": "Villarreal",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/102.png",
           "score": "0 - 1",
-          "detail": "CANLI 21'",
+          "detail": "CANLI 22'",
           "venue": "Balaidos",
           "events": [
             "3' Georges Mikautadze (Penalty - Scored)",
