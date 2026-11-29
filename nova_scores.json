@@ -1,5 +1,5 @@
 {
-  "updated_at": "29.11.2026 16:52",
+  "updated_at": "29.11.2026 16:53",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -238,7 +238,7 @@
           "away": "Liverpool",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/364.png",
           "score": "1 - 1",
-          "detail": "CANLI 90'+4'",
+          "detail": "FT",
           "venue": "Hill Dickinson Stadium",
           "events": [
             "5' Dominik Szoboszlai (Goal)",
@@ -247,7 +247,7 @@
             "78' Vitaliy Mykolenko (Yellow Card)",
             "88' Trey Nyoni (Yellow Card)"
           ],
-          "live": true
+          "live": false
         },
         {
           "league": "Premier Lig",
