@@ -1,5 +1,5 @@
 {
-  "updated_at": "29.11.2026 21:01",
+  "updated_at": "29.11.2026 21:02",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -245,7 +245,7 @@
           "away": "Man City",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/382.png",
           "score": "1 - 2",
-          "detail": "CANLI 72'",
+          "detail": "CANLI 73'",
           "venue": "Emirates Stadium",
           "events": [
             "12' Riccardo Calafiori (Yellow Card)",
@@ -378,12 +378,13 @@
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/85.png",
           "away": "Villarreal",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/102.png",
-          "score": "0 - 1",
-          "detail": "CANLI 30'",
+          "score": "1 - 1",
+          "detail": "CANLI 31'",
           "venue": "Balaidos",
           "events": [
             "3' Georges Mikautadze (Penalty - Scored)",
-            "10' Santi Comesaña (Yellow Card)"
+            "10' Santi Comesaña (Yellow Card)",
+            "30' Ferran Jutglà (Goal)"
           ],
           "live": true
         },
@@ -521,7 +522,7 @@
           "away": "Augsburg",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/3841.png",
           "score": "0 - 4",
-          "detail": "CANLI 64'",
+          "detail": "CANLI 65'",
           "venue": "PreZero Arena",
           "events": [
             "12' Yannik Keitel (Goal - Header)",
