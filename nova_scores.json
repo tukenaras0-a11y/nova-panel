@@ -1,5 +1,5 @@
 {
-  "updated_at": "29.11.2026 19:03",
+  "updated_at": "29.11.2026 19:04",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -11,7 +11,7 @@
           "away": "Erzurum",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/19267.png",
           "score": "0 - 0",
-          "detail": "CANLI 1'",
+          "detail": "CANLI 2'",
           "venue": "Şükrü Saracoğlu Stadium",
           "events": [],
           "live": true
@@ -235,30 +235,6 @@
       "matches": [
         {
           "league": "Premier Lig",
-          "home": "Fulham",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/370.png",
-          "away": "Bournemouth",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/349.png",
-          "score": "1 - 2",
-          "detail": "CANLI 90'+7'",
-          "venue": "Craven Cottage",
-          "events": [
-            "21' Marcus Tavernier (Goal)",
-            "28' Rodrigo Muniz (Penalty - Scored)",
-            "31' Tyler Adams (Yellow Card)",
-            "38' Shea Charles (Yellow Card)",
-            "41' Ryan Sessegnon (Yellow Card)",
-            "52' Junior Kroupi (Yellow Card)",
-            "62' Justin Kluivert (Goal)",
-            "66' Adrien Truffert (Yellow Card)",
-            "80' Justin Kluivert (Yellow Card)",
-            "90'+6' Justin Kluivert (Red Card)",
-            "90'+6'  (Red Card)"
-          ],
-          "live": true
-        },
-        {
-          "league": "Premier Lig",
           "home": "Everton",
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/368.png",
           "away": "Liverpool",
@@ -322,6 +298,30 @@
         },
         {
           "league": "Premier Lig",
+          "home": "Fulham",
+          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/370.png",
+          "away": "Bournemouth",
+          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/349.png",
+          "score": "1 - 2",
+          "detail": "FT",
+          "venue": "Craven Cottage",
+          "events": [
+            "21' Marcus Tavernier (Goal)",
+            "28' Rodrigo Muniz (Penalty - Scored)",
+            "31' Tyler Adams (Yellow Card)",
+            "38' Shea Charles (Yellow Card)",
+            "41' Ryan Sessegnon (Yellow Card)",
+            "52' Junior Kroupi (Yellow Card)",
+            "62' Justin Kluivert (Goal)",
+            "66' Adrien Truffert (Yellow Card)",
+            "80' Justin Kluivert (Yellow Card)",
+            "90'+6' Justin Kluivert (Red Card)",
+            "90'+6'  (Yellow Card)"
+          ],
+          "live": false
+        },
+        {
+          "league": "Premier Lig",
           "home": "Sunderland",
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/366.png",
           "away": "Spurs",
@@ -364,7 +364,7 @@
           "away": "Barcelona",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/83.png",
           "score": "1 - 2",
-          "detail": "CANLI 45'+2'",
+          "detail": "CANLI 45'+3'",
           "venue": "Riazor",
           "events": [
             "2' Lamine Yamal (Goal)",
@@ -495,7 +495,7 @@
           "away": "RB Leipzig",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/11420.png",
           "score": "2 - 1",
-          "detail": "CANLI 73'",
+          "detail": "CANLI 74'",
           "venue": "Europa-Park Stadion",
           "events": [
             "11' Igor Matanovic (Goal - Header)",
