@@ -1,5 +1,5 @@
 {
-  "updated_at": "29.11.2026 19:49",
+  "updated_at": "29.11.2026 19:50",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -11,7 +11,7 @@
           "away": "Erzurum",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/19267.png",
           "score": "0 - 0",
-          "detail": "CANLI 45'+2'",
+          "detail": "CANLI 45'+3'",
           "venue": "Şükrü Saracoğlu Stadium",
           "events": [],
           "live": true
@@ -240,7 +240,7 @@
           "away": "Man City",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/382.png",
           "score": "0 - 0",
-          "detail": "CANLI 19'",
+          "detail": "CANLI 20'",
           "venue": "Emirates Stadium",
           "events": [
             "12' Riccardo Calafiori (Yellow Card)",
@@ -368,7 +368,7 @@
           "away": "Barcelona",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/83.png",
           "score": "1 - 3",
-          "detail": "CANLI 72'",
+          "detail": "CANLI 73'",
           "venue": "Riazor",
           "events": [
             "2' Lamine Yamal (Goal)",
@@ -500,10 +500,12 @@
           "away": "Augsburg",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/3841.png",
           "score": "0 - 1",
-          "detail": "CANLI 19'",
+          "detail": "CANLI 20'",
           "venue": "PreZero Arena",
           "events": [
-            "12' Yannik Keitel (Goal - Header)"
+            "12' Yannik Keitel (Goal - Header)",
+            "18' Juma Bah (Yellow Card)",
+            "20' Mats Rots (Red Card)"
           ],
           "live": true
         },
