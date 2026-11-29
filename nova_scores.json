@@ -1,5 +1,5 @@
 {
-  "updated_at": "29.11.2026 18:52",
+  "updated_at": "29.11.2026 18:53",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -240,7 +240,7 @@
           "away": "Newcastle",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/361.png",
           "score": "0 - 1",
-          "detail": "CANLI 88'",
+          "detail": "CANLI 89'",
           "venue": "American Express Stadium",
           "events": [
             "8' Harvey Barnes (Penalty - Scored)",
@@ -261,7 +261,7 @@
           "away": "Hull",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/306.png",
           "score": "0 - 3",
-          "detail": "CANLI 88'",
+          "detail": "CANLI 89'",
           "venue": "Selhurst Park",
           "events": [
             "33' Brooke Norton-Cuffy (Yellow Card)",
@@ -280,7 +280,7 @@
           "away": "Bournemouth",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/349.png",
           "score": "1 - 2",
-          "detail": "CANLI 86'",
+          "detail": "CANLI 87'",
           "venue": "Craven Cottage",
           "events": [
             "21' Marcus Tavernier (Goal)",
@@ -302,7 +302,7 @@
           "away": "Spurs",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/367.png",
           "score": "0 - 2",
-          "detail": "CANLI 88'",
+          "detail": "CANLI 89'",
           "venue": "Stadium of Light",
           "events": [
             "12' Thomas Meunier (Red Card)",
@@ -357,7 +357,7 @@
           "away": "Barcelona",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/83.png",
           "score": "1 - 2",
-          "detail": "CANLI 36'",
+          "detail": "CANLI 37'",
           "venue": "Riazor",
           "events": [
             "2' Lamine Yamal (Goal)",
@@ -421,22 +421,6 @@
       "matches": [
         {
           "league": "Serie A",
-          "home": "Sassuolo",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/3997.png",
-          "away": "Napoli",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/114.png",
-          "score": "0 - 0",
-          "detail": "CANLI 90'+6'",
-          "venue": "Mapei Stadium",
-          "events": [
-            "35' Jay Idzes (Yellow Card)",
-            "57' Nemanja Matic (Yellow Card)",
-            "80' David Neres (Yellow Card)"
-          ],
-          "live": true
-        },
-        {
-          "league": "Serie A",
           "home": "Udinese",
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/118.png",
           "away": "Fiorentina",
@@ -449,6 +433,22 @@
             "60' Luca Ranieri (Yellow Card)",
             "90'+3' Jurgen Ekkelenkamp (Yellow Card)",
             "90'+4' Cher Ndour (Yellow Card)"
+          ],
+          "live": false
+        },
+        {
+          "league": "Serie A",
+          "home": "Sassuolo",
+          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/3997.png",
+          "away": "Napoli",
+          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/114.png",
+          "score": "0 - 0",
+          "detail": "FT",
+          "venue": "Mapei Stadium",
+          "events": [
+            "35' Jay Idzes (Yellow Card)",
+            "57' Nemanja Matic (Yellow Card)",
+            "80' David Neres (Yellow Card)"
           ],
           "live": false
         },
@@ -488,7 +488,7 @@
           "away": "RB Leipzig",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/11420.png",
           "score": "2 - 1",
-          "detail": "CANLI 62'",
+          "detail": "CANLI 63'",
           "venue": "Europa-Park Stadion",
           "events": [
             "11' Igor Matanovic (Goal - Header)",
