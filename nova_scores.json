@@ -1,5 +1,5 @@
 {
-  "updated_at": "29.11.2026 17:30",
+  "updated_at": "29.11.2026 17:31",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -242,7 +242,8 @@
           "detail": "CANLI 26'",
           "venue": "American Express Stadium",
           "events": [
-            "8' Harvey Barnes (Penalty - Scored)"
+            "8' Harvey Barnes (Penalty - Scored)",
+            "25' Lewis Miley (Yellow Card)"
           ],
           "live": true
         },
@@ -253,7 +254,7 @@
           "away": "Hull",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/306.png",
           "score": "0 - 0",
-          "detail": "CANLI 25'",
+          "detail": "CANLI 26'",
           "venue": "Selhurst Park",
           "events": [],
           "live": true
@@ -265,7 +266,7 @@
           "away": "Bournemouth",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/349.png",
           "score": "0 - 1",
-          "detail": "CANLI 25'",
+          "detail": "CANLI 26'",
           "venue": "Craven Cottage",
           "events": [
             "21' Marcus Tavernier (Goal)"
@@ -329,7 +330,7 @@
           "away": "Osasuna",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/97.png",
           "score": "0 - 1",
-          "detail": "CANLI 73'",
+          "detail": "CANLI 74'",
           "venue": "Mestalla Stadium",
           "events": [
             "12' Guido Rodríguez (Yellow Card)",
@@ -389,7 +390,7 @@
           "away": "Napoli",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/114.png",
           "score": "0 - 0",
-          "detail": "CANLI 30'",
+          "detail": "CANLI 31'",
           "venue": "Mapei Stadium",
           "events": [],
           "live": true
@@ -446,11 +447,11 @@
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/126.png",
           "away": "RB Leipzig",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/11420.png",
-          "score": "VS",
-          "detail": "Scheduled",
+          "score": "0 - 0",
+          "detail": "CANLI 1'",
           "venue": "Europa-Park Stadion",
           "events": [],
-          "live": false
+          "live": true
         },
         {
           "league": "Bundesliga",
