@@ -1,5 +1,5 @@
 {
-  "updated_at": "29.11.2026 22:21",
+  "updated_at": "29.11.2026 22:22",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -383,7 +383,7 @@
           "away": "Villarreal",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/102.png",
           "score": "1 - 2",
-          "detail": "CANLI 90'+1'",
+          "detail": "CANLI 90'+2'",
           "venue": "Balaidos",
           "events": [
             "3' Georges Mikautadze (Penalty - Scored)",
@@ -393,7 +393,8 @@
             "54' Georges Mikautadze (Goal)",
             "71' Pape Gueye (Yellow Card)",
             "76' Santiago Mouriño (Yellow Card)",
-            "84' Carlos Macià (Yellow Card)"
+            "84' Carlos Macià (Yellow Card)",
+            "90'+1' Ayoze Pérez (Yellow Card)"
           ],
           "live": true
         },
