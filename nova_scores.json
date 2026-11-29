@@ -1,5 +1,5 @@
 {
-  "updated_at": "29.11.2026 21:53",
+  "updated_at": "29.11.2026 21:54",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -383,7 +383,7 @@
           "away": "Villarreal",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/102.png",
           "score": "1 - 2",
-          "detail": "CANLI 63'",
+          "detail": "CANLI 64'",
           "venue": "Balaidos",
           "events": [
             "3' Georges Mikautadze (Penalty - Scored)",
@@ -461,15 +461,16 @@
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/104.png",
           "away": "Monza",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/4007.png",
-          "score": "3 - 0",
-          "detail": "CANLI 90'+2'",
+          "score": "4 - 0",
+          "detail": "CANLI 90'+3'",
           "venue": "Olimpico",
           "events": [
             "12' Donyell Malen (Goal)",
             "24' Matìas Soulè (Goal)",
             "36' Matìas Soulè (Goal)",
             "66' Andrea Carboni (Yellow Card)",
-            "74' Leonardo Balerdi (Yellow Card)"
+            "74' Leonardo Balerdi (Yellow Card)",
+            "90'+1' Santiago Castro (Goal)"
           ],
           "live": true
         },
@@ -530,7 +531,7 @@
           "away": "Leverkusen",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/131.png",
           "score": "1 - 0",
-          "detail": "CANLI 23'",
+          "detail": "CANLI 24'",
           "venue": "Signal Iduna Park",
           "events": [
             "8' Felix Nmecha (Goal)",
