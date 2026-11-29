@@ -1,5 +1,5 @@
 {
-  "updated_at": "29.11.2026 18:05",
+  "updated_at": "29.11.2026 18:06",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -402,7 +402,7 @@
           "away": "Napoli",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/114.png",
           "score": "0 - 0",
-          "detail": "CANLI 50'",
+          "detail": "CANLI 51'",
           "venue": "Mapei Stadium",
           "events": [
             "35' Jay Idzes (Yellow Card)"
@@ -462,7 +462,7 @@
           "away": "RB Leipzig",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/11420.png",
           "score": "1 - 0",
-          "detail": "CANLI 35'",
+          "detail": "CANLI 36'",
           "venue": "Europa-Park Stadion",
           "events": [
             "11' Igor Matanovic (Goal - Header)",
