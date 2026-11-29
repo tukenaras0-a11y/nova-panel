@@ -1,5 +1,5 @@
 {
-  "updated_at": "29.11.2026 19:30",
+  "updated_at": "29.11.2026 19:31",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -11,7 +11,7 @@
           "away": "Erzurum",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/19267.png",
           "score": "0 - 0",
-          "detail": "CANLI 28'",
+          "detail": "CANLI 29'",
           "venue": "Şükrü Saracoğlu Stadium",
           "events": [],
           "live": true
@@ -235,6 +235,18 @@
       "matches": [
         {
           "league": "Premier Lig",
+          "home": "Arsenal",
+          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/359.png",
+          "away": "Man City",
+          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/382.png",
+          "score": "0 - 0",
+          "detail": "CANLI 1'",
+          "venue": "Emirates Stadium",
+          "events": [],
+          "live": true
+        },
+        {
+          "league": "Premier Lig",
           "home": "Everton",
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/368.png",
           "away": "Liverpool",
@@ -339,18 +351,6 @@
             "70' James Maddison (Goal)"
           ],
           "live": false
-        },
-        {
-          "league": "Premier Lig",
-          "home": "Arsenal",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/359.png",
-          "away": "Man City",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/382.png",
-          "score": "VS",
-          "detail": "Scheduled",
-          "venue": "Emirates Stadium",
-          "events": [],
-          "live": false
         }
       ]
     },
@@ -364,7 +364,7 @@
           "away": "Barcelona",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/83.png",
           "score": "1 - 3",
-          "detail": "CANLI 53'",
+          "detail": "CANLI 54'",
           "venue": "Riazor",
           "events": [
             "2' Lamine Yamal (Goal)",
@@ -491,6 +491,18 @@
       "matches": [
         {
           "league": "Bundesliga",
+          "home": "Hoffenheim",
+          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/7911.png",
+          "away": "Augsburg",
+          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/3841.png",
+          "score": "0 - 0",
+          "detail": "CANLI 1'",
+          "venue": "PreZero Arena",
+          "events": [],
+          "live": true
+        },
+        {
+          "league": "Bundesliga",
           "home": "Freiburg",
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/126.png",
           "away": "RB Leipzig",
@@ -507,18 +519,6 @@
             "61' Brajan Gruda (Yellow Card)",
             "90'+3' Christoph Baumgartner (Goal - Volley)"
           ],
-          "live": false
-        },
-        {
-          "league": "Bundesliga",
-          "home": "Hoffenheim",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/7911.png",
-          "away": "Augsburg",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/3841.png",
-          "score": "VS",
-          "detail": "Scheduled",
-          "venue": "PreZero Arena",
-          "events": [],
           "live": false
         },
         {
