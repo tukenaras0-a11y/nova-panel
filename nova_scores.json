@@ -1,5 +1,5 @@
 {
-  "updated_at": "29.11.2026 18:15",
+  "updated_at": "29.11.2026 18:16",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -240,7 +240,7 @@
           "away": "Newcastle",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/361.png",
           "score": "0 - 1",
-          "detail": "CANLI 51'",
+          "detail": "CANLI 52'",
           "venue": "American Express Stadium",
           "events": [
             "8' Harvey Barnes (Penalty - Scored)",
@@ -256,7 +256,7 @@
           "away": "Hull",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/306.png",
           "score": "0 - 2",
-          "detail": "CANLI 51'",
+          "detail": "CANLI 52'",
           "venue": "Selhurst Park",
           "events": [
             "33' Brooke Norton-Cuffy (Yellow Card)",
@@ -272,7 +272,7 @@
           "away": "Bournemouth",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/349.png",
           "score": "1 - 1",
-          "detail": "CANLI 49'",
+          "detail": "CANLI 50'",
           "venue": "Craven Cottage",
           "events": [
             "21' Marcus Tavernier (Goal)",
@@ -290,7 +290,7 @@
           "away": "Spurs",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/367.png",
           "score": "0 - 1",
-          "detail": "CANLI 51'",
+          "detail": "CANLI 52'",
           "venue": "Stadium of Light",
           "events": [
             "12' Thomas Meunier (Red Card)",
@@ -403,7 +403,7 @@
           "away": "Napoli",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/114.png",
           "score": "0 - 0",
-          "detail": "CANLI 60'",
+          "detail": "CANLI 61'",
           "venue": "Mapei Stadium",
           "events": [
             "35' Jay Idzes (Yellow Card)",
@@ -464,7 +464,7 @@
           "away": "RB Leipzig",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/11420.png",
           "score": "2 - 0",
-          "detail": "CANLI 45'",
+          "detail": "CANLI 45'+1'",
           "venue": "Europa-Park Stadion",
           "events": [
             "11' Igor Matanovic (Goal - Header)",
