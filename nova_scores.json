@@ -1,5 +1,5 @@
 {
-  "updated_at": "29.11.2026 20:09",
+  "updated_at": "29.11.2026 20:10",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -11,7 +11,7 @@
           "away": "Erzurum",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/19267.png",
           "score": "0 - 0",
-          "detail": "CANLI 45'+4'",
+          "detail": "CANLI 46'",
           "venue": "Şükrü Saracoğlu Stadium",
           "events": [],
           "live": true
@@ -240,14 +240,15 @@
           "away": "Man City",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/382.png",
           "score": "0 - 1",
-          "detail": "CANLI 39'",
+          "detail": "CANLI 40'",
           "venue": "Emirates Stadium",
           "events": [
             "12' Riccardo Calafiori (Yellow Card)",
             "13' Mikel Merino (Yellow Card)",
             "14'  (Yellow Card)",
             "23' Enzo Fernández (Yellow Card)",
-            "34' Erling Haaland (Goal)"
+            "34' Erling Haaland (Goal)",
+            "39' Iliman Ndiaye (Yellow Card)"
           ],
           "live": true
         },
@@ -369,8 +370,8 @@
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/90.png",
           "away": "Barcelona",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/83.png",
-          "score": "1 - 4",
-          "detail": "CANLI 90'+2'",
+          "score": "1 - 5",
+          "detail": "CANLI 90'+3'",
           "venue": "Riazor",
           "events": [
             "2' Lamine Yamal (Goal)",
@@ -380,7 +381,8 @@
             "20' Dani Olmo (Goal - Header)",
             "23' Giacomo Quagliata (Yellow Card)",
             "50' Raphinha (Goal - Header)",
-            "83' Raphinha (Goal - Volley)"
+            "83' Raphinha (Goal)",
+            "90'+1' Raphinha (Goal)"
           ],
           "live": true
         },
@@ -441,7 +443,7 @@
           "away": "Monza",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/4007.png",
           "score": "0 - 0",
-          "detail": "CANLI 9'",
+          "detail": "CANLI 10'",
           "venue": "Olimpico",
           "events": [],
           "live": true
@@ -503,7 +505,7 @@
           "away": "Augsburg",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/3841.png",
           "score": "0 - 3",
-          "detail": "CANLI 39'",
+          "detail": "CANLI 40'",
           "venue": "PreZero Arena",
           "events": [
             "12' Yannik Keitel (Goal - Header)",
