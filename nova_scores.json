@@ -1,5 +1,5 @@
 {
-  "updated_at": "29.11.2026 17:00",
+  "updated_at": "29.11.2026 17:01",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -373,6 +373,18 @@
       "matches": [
         {
           "league": "Serie A",
+          "home": "Sassuolo",
+          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/3997.png",
+          "away": "Napoli",
+          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/114.png",
+          "score": "0 - 0",
+          "detail": "CANLI 1'",
+          "venue": "Mapei Stadium",
+          "events": [],
+          "live": true
+        },
+        {
+          "league": "Serie A",
           "home": "Udinese",
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/118.png",
           "away": "Fiorentina",
@@ -386,18 +398,6 @@
             "90'+3' Jurgen Ekkelenkamp (Yellow Card)",
             "90'+4' Cher Ndour (Yellow Card)"
           ],
-          "live": false
-        },
-        {
-          "league": "Serie A",
-          "home": "Sassuolo",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/3997.png",
-          "away": "Napoli",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/114.png",
-          "score": "VS",
-          "detail": "Scheduled",
-          "venue": "Mapei Stadium",
-          "events": [],
           "live": false
         },
         {
