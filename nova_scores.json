@@ -1,5 +1,5 @@
 {
-  "updated_at": "29.11.2026 20:51",
+  "updated_at": "29.11.2026 20:52",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -10,13 +10,14 @@
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/436.png",
           "away": "Erzurum",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/19267.png",
-          "score": "2 - 0",
-          "detail": "CANLI 87'",
+          "score": "3 - 0",
+          "detail": "CANLI 88'",
           "venue": "Şükrü Saracoğlu Stadium",
           "events": [
             "53' Oguz Aydin (Goal)",
             "57' Milan Skriniar (Goal)",
-            "85' Guram Giorbelidze (Yellow Card)"
+            "85' Guram Giorbelidze (Yellow Card)",
+            "88' Mason Greenwood (Goal)"
           ],
           "live": true
         },
@@ -244,7 +245,7 @@
           "away": "Man City",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/382.png",
           "score": "1 - 2",
-          "detail": "CANLI 62'",
+          "detail": "CANLI 63'",
           "venue": "Emirates Stadium",
           "events": [
             "12' Riccardo Calafiori (Yellow Card)",
@@ -378,7 +379,7 @@
           "away": "Villarreal",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/102.png",
           "score": "0 - 1",
-          "detail": "CANLI 20'",
+          "detail": "CANLI 21'",
           "venue": "Balaidos",
           "events": [
             "3' Georges Mikautadze (Penalty - Scored)",
@@ -520,7 +521,7 @@
           "away": "Augsburg",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/3841.png",
           "score": "0 - 4",
-          "detail": "CANLI 54'",
+          "detail": "CANLI 56'",
           "venue": "PreZero Arena",
           "events": [
             "12' Yannik Keitel (Goal - Header)",
