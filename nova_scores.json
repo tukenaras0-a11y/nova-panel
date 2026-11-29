@@ -1,5 +1,5 @@
 {
-  "updated_at": "29.11.2026 19:28",
+  "updated_at": "29.11.2026 19:29",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -11,7 +11,7 @@
           "away": "Erzurum",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/19267.png",
           "score": "0 - 0",
-          "detail": "CANLI 26'",
+          "detail": "CANLI 27'",
           "venue": "Şükrü Saracoğlu Stadium",
           "events": [],
           "live": true
@@ -363,8 +363,8 @@
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/90.png",
           "away": "Barcelona",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/83.png",
-          "score": "1 - 2",
-          "detail": "CANLI 51'",
+          "score": "1 - 3",
+          "detail": "CANLI 52'",
           "venue": "Riazor",
           "events": [
             "2' Lamine Yamal (Goal)",
