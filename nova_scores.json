@@ -1,5 +1,5 @@
 {
-  "updated_at": "29.11.2026 21:31",
+  "updated_at": "29.11.2026 21:32",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -461,7 +461,7 @@
           "away": "Monza",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/4007.png",
           "score": "3 - 0",
-          "detail": "CANLI 70'",
+          "detail": "CANLI 71'",
           "venue": "Olimpico",
           "events": [
             "12' Donyell Malen (Goal)",
@@ -528,7 +528,7 @@
           "away": "Leverkusen",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/131.png",
           "score": "0 - 0",
-          "detail": "CANLI 1'",
+          "detail": "CANLI 2'",
           "venue": "Signal Iduna Park",
           "events": [],
           "live": true
