@@ -1,5 +1,5 @@
 {
-  "updated_at": "29.11.2026 14:31",
+  "updated_at": "29.11.2026 14:32",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -358,11 +358,11 @@
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/118.png",
           "away": "Fiorentina",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/109.png",
-          "score": "VS",
-          "detail": "Scheduled",
+          "score": "0 - 0",
+          "detail": "CANLI 1'",
           "venue": "Stadio Friuli",
           "events": [],
-          "live": false
+          "live": true
         },
         {
           "league": "Serie A",
