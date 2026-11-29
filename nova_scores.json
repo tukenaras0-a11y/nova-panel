@@ -1,5 +1,5 @@
 {
-  "updated_at": "29.11.2026 18:45",
+  "updated_at": "29.11.2026 18:46",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -260,15 +260,16 @@
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/384.png",
           "away": "Hull",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/306.png",
-          "score": "0 - 2",
-          "detail": "CANLI 81'",
+          "score": "0 - 3",
+          "detail": "CANLI 82'",
           "venue": "Selhurst Park",
           "events": [
             "33' Brooke Norton-Cuffy (Yellow Card)",
             "38' Oliver McBurnie (Goal - Header)",
             "48' Sorba Thomas (Goal)",
             "61' Nobel Mendy (Yellow Card)",
-            "63' Sorba Thomas (Yellow Card)"
+            "63' Sorba Thomas (Yellow Card)",
+            "80' Regan Slater (Goal)"
           ],
           "live": true
         },
@@ -279,7 +280,7 @@
           "away": "Bournemouth",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/349.png",
           "score": "1 - 2",
-          "detail": "CANLI 79'",
+          "detail": "CANLI 80'",
           "venue": "Craven Cottage",
           "events": [
             "21' Marcus Tavernier (Goal)",
@@ -300,7 +301,7 @@
           "away": "Spurs",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/367.png",
           "score": "0 - 2",
-          "detail": "CANLI 81'",
+          "detail": "CANLI 82'",
           "venue": "Stadium of Light",
           "events": [
             "12' Thomas Meunier (Red Card)",
@@ -355,7 +356,7 @@
           "away": "Barcelona",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/83.png",
           "score": "1 - 2",
-          "detail": "CANLI 29'",
+          "detail": "CANLI 30'",
           "venue": "Riazor",
           "events": [
             "2' Lamine Yamal (Goal)",
@@ -486,7 +487,7 @@
           "away": "RB Leipzig",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/11420.png",
           "score": "2 - 1",
-          "detail": "CANLI 55'",
+          "detail": "CANLI 56'",
           "venue": "Europa-Park Stadion",
           "events": [
             "11' Igor Matanovic (Goal - Header)",
