@@ -1,5 +1,5 @@
 {
-  "updated_at": "29.11.2026 14:36",
+  "updated_at": "29.11.2026 14:37",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -359,7 +359,7 @@
           "away": "Fiorentina",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/109.png",
           "score": "0 - 0",
-          "detail": "CANLI 5'",
+          "detail": "CANLI 6'",
           "venue": "Stadio Friuli",
           "events": [],
           "live": true
