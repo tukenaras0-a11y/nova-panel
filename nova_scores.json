@@ -1,5 +1,5 @@
 {
-  "updated_at": "29.11.2026 21:29",
+  "updated_at": "29.11.2026 21:30",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -461,7 +461,7 @@
           "away": "Monza",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/4007.png",
           "score": "3 - 0",
-          "detail": "CANLI 68'",
+          "detail": "CANLI 69'",
           "venue": "Olimpico",
           "events": [
             "12' Donyell Malen (Goal)",
@@ -523,6 +523,18 @@
       "matches": [
         {
           "league": "Bundesliga",
+          "home": "Dortmund",
+          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/124.png",
+          "away": "Leverkusen",
+          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/131.png",
+          "score": "0 - 0",
+          "detail": "CANLI 1'",
+          "venue": "Signal Iduna Park",
+          "events": [],
+          "live": true
+        },
+        {
+          "league": "Bundesliga",
           "home": "Freiburg",
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/126.png",
           "away": "RB Leipzig",
@@ -559,18 +571,6 @@
             "45'+7' Juma Bah (Goal - Header)",
             "56' Hennes Behrens (Yellow Card)"
           ],
-          "live": false
-        },
-        {
-          "league": "Bundesliga",
-          "home": "Dortmund",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/124.png",
-          "away": "Leverkusen",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/131.png",
-          "score": "VS",
-          "detail": "Scheduled",
-          "venue": "Signal Iduna Park",
-          "events": [],
           "live": false
         }
       ]
