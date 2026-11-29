@@ -1,43 +1,50 @@
 {
-  "updated_at": "29.11.2026 11:13",
+  "updated_at": "29.11.2026 11:14",
   "leagues": [
     {
       "name": "Süper Lig",
       "matches": [
         {
           "league": "Süper Lig",
-          "home": "Çorum FK",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/132334.png",
-          "away": "Kocaelispor",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/995.png",
-          "score": "VS",
-          "detail": "Scheduled",
-          "venue": "Çorum Sehir Stadyumu",
-          "events": [],
+          "home": "Samsunspor",
+          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/11429.png",
+          "away": "Genclerbirli",
+          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/996.png",
+          "score": "3 - 1",
+          "detail": "FT",
+          "venue": "Samsun 19 Mayis Stadium",
+          "events": [
+            "7' Mohamed Bayo (Goal)",
+            "13' Elliot Watt (Yellow Card)",
+            "26' Tanguy Coulibaly (Goal)",
+            "30' Cheikh Niasse (Yellow Card)",
+            "34' Irfan Can Egribayat (Yellow Card)",
+            "36' Strahinja Erakovic (Yellow Card)",
+            "39' Tanguy Coulibaly (Goal)",
+            "43' Ogulcan Ülgün (Yellow Card)",
+            "43' Bilal Biyazit (Yellow Card)",
+            "58' Pedro Mendes (Goal)",
+            "88' Adama Traoré (Yellow Card)"
+          ],
           "live": false
         },
         {
           "league": "Süper Lig",
-          "home": "Eyupspor",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/20729.png",
-          "away": "Istanbul BB",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/7914.png",
-          "score": "VS",
-          "detail": "Scheduled",
-          "venue": "Esenyurt Necmi Kadioglu Stadi",
-          "events": [],
-          "live": false
-        },
-        {
-          "league": "Süper Lig",
-          "home": "Fenerbahce",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/436.png",
-          "away": "Erzurum",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/19267.png",
-          "score": "VS",
-          "detail": "Scheduled",
-          "venue": "Şükrü Saracoğlu Stadium",
-          "events": [],
+          "home": "Gaziantep",
+          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/20070.png",
+          "away": "Amed SFK",
+          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/132335.png",
+          "score": "1 - 2",
+          "detail": "FT",
+          "venue": "Gaziantep Stadium",
+          "events": [
+            "46' Gift Orban (Goal)",
+            "48' Gift Orban (Yellow Card)",
+            "50' Gift Orban (Goal)",
+            "72' Rayan Lutin (Yellow Card)",
+            "76' Ulrich Meleke (Yellow Card)",
+            "90'+3' Serdar Dursun (Goal)"
+          ],
           "live": false
         }
       ]
