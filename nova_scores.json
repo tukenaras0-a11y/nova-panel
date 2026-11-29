@@ -1,5 +1,5 @@
 {
-  "updated_at": "29.11.2026 20:17",
+  "updated_at": "29.11.2026 20:18",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -11,7 +11,7 @@
           "away": "Erzurum",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/19267.png",
           "score": "1 - 0",
-          "detail": "CANLI 53'",
+          "detail": "CANLI 54'",
           "venue": "Şükrü Saracoğlu Stadium",
           "events": [
             "53' Oguz Aydin (Goal)"
@@ -242,7 +242,7 @@
           "away": "Man City",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/382.png",
           "score": "1 - 1",
-          "detail": "CANLI 45'+2'",
+          "detail": "CANLI 45'+3'",
           "venue": "Emirates Stadium",
           "events": [
             "12' Riccardo Calafiori (Yellow Card)",
@@ -251,7 +251,8 @@
             "23' Enzo Fernández (Yellow Card)",
             "34' Erling Haaland (Goal)",
             "39' Iliman Ndiaye (Yellow Card)",
-            "40' Kai Havertz (Goal - Header)"
+            "40' Kai Havertz (Goal - Header)",
+            "45'+2' Bruno Guimarães (Yellow Card)"
           ],
           "live": true
         },
@@ -447,7 +448,7 @@
           "away": "Monza",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/4007.png",
           "score": "1 - 0",
-          "detail": "CANLI 17'",
+          "detail": "CANLI 18'",
           "venue": "Olimpico",
           "events": [
             "12' Donyell Malen (Goal)"
@@ -511,7 +512,7 @@
           "away": "Augsburg",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/3841.png",
           "score": "0 - 3",
-          "detail": "CANLI 45'+2'",
+          "detail": "CANLI 45'+3'",
           "venue": "PreZero Arena",
           "events": [
             "12' Yannik Keitel (Goal - Header)",
