@@ -1,5 +1,5 @@
 {
-  "updated_at": "29.11.2026 16:25",
+  "updated_at": "29.11.2026 16:26",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -11,7 +11,7 @@
           "away": "Istanbul BB",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/7914.png",
           "score": "0 - 2",
-          "detail": "CANLI 25'",
+          "detail": "CANLI 26'",
           "venue": "Esenyurt Necmi Kadioglu Stadi",
           "events": [
             "16' Bertug Yildirim (Goal)",
@@ -235,7 +235,7 @@
           "away": "Liverpool",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/364.png",
           "score": "1 - 1",
-          "detail": "CANLI 67'",
+          "detail": "CANLI 68'",
           "venue": "Hill Dickinson Stadium",
           "events": [
             "5' Dominik Szoboszlai (Goal)",
@@ -315,7 +315,7 @@
           "away": "Osasuna",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/97.png",
           "score": "0 - 0",
-          "detail": "CANLI 24'",
+          "detail": "CANLI 25'",
           "venue": "Mestalla Stadium",
           "events": [
             "12' Guido Rodríguez (Yellow Card)"
@@ -370,14 +370,15 @@
           "away": "Fiorentina",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/109.png",
           "score": "1 - 0",
-          "detail": "CANLI 90'+5'",
+          "detail": "FT",
           "venue": "Stadio Friuli",
           "events": [
             "8' Sandi Lovric (Goal)",
             "60' Luca Ranieri (Yellow Card)",
-            "90'+3' Jurgen Ekkelenkamp (Yellow Card)"
+            "90'+3' Jurgen Ekkelenkamp (Yellow Card)",
+            "90'+4' Cher Ndour (Yellow Card)"
           ],
-          "live": true
+          "live": false
         },
         {
           "league": "Serie A",
