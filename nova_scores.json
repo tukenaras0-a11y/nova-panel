@@ -1,5 +1,5 @@
 {
-  "updated_at": "29.11.2026 17:15",
+  "updated_at": "29.11.2026 17:16",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -252,7 +252,7 @@
           "away": "Hull",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/306.png",
           "score": "0 - 0",
-          "detail": "CANLI 10'",
+          "detail": "CANLI 11'",
           "venue": "Selhurst Park",
           "events": [],
           "live": true
@@ -278,7 +278,9 @@
           "score": "0 - 0",
           "detail": "CANLI 11'",
           "venue": "Stadium of Light",
-          "events": [],
+          "events": [
+            "10' Thomas Meunier (Yellow Card)"
+          ],
           "live": true
         },
         {
@@ -323,7 +325,7 @@
           "away": "Osasuna",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/97.png",
           "score": "0 - 0",
-          "detail": "CANLI 58'",
+          "detail": "CANLI 59'",
           "venue": "Mestalla Stadium",
           "events": [
             "12' Guido Rodríguez (Yellow Card)",
@@ -380,7 +382,7 @@
           "away": "Napoli",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/114.png",
           "score": "0 - 0",
-          "detail": "CANLI 15'",
+          "detail": "CANLI 16'",
           "venue": "Mapei Stadium",
           "events": [],
           "live": true
