@@ -1,5 +1,5 @@
 {
-  "updated_at": "29.11.2026 17:40",
+  "updated_at": "29.11.2026 17:41",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -10,8 +10,8 @@
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/20729.png",
           "away": "Istanbul BB",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/7914.png",
-          "score": "1 - 4",
-          "detail": "CANLI 83'",
+          "score": "1 - 5",
+          "detail": "CANLI 84'",
           "venue": "Esenyurt Necmi Kadioglu Stadi",
           "events": [
             "16' Bertug Yildirim (Goal)",
@@ -19,7 +19,8 @@
             "32' Onur Bulut (Goal)",
             "38' Yusuf Barasi (Goal)",
             "41' Jakub Kaluzinski (Yellow Card)",
-            "69' Umut Bozok (Goal)"
+            "69' Umut Bozok (Goal)",
+            "84' Edin Visca (Goal)"
           ],
           "live": true
         },
@@ -239,7 +240,7 @@
           "away": "Newcastle",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/361.png",
           "score": "0 - 1",
-          "detail": "CANLI 35'",
+          "detail": "CANLI 36'",
           "venue": "American Express Stadium",
           "events": [
             "8' Harvey Barnes (Penalty - Scored)",
@@ -254,7 +255,7 @@
           "away": "Hull",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/306.png",
           "score": "0 - 0",
-          "detail": "CANLI 35'",
+          "detail": "CANLI 36'",
           "venue": "Selhurst Park",
           "events": [
             "33' Brooke Norton-Cuffy (Yellow Card)"
@@ -268,7 +269,7 @@
           "away": "Bournemouth",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/349.png",
           "score": "1 - 1",
-          "detail": "CANLI 35'",
+          "detail": "CANLI 36'",
           "venue": "Craven Cottage",
           "events": [
             "21' Marcus Tavernier (Goal)",
@@ -288,7 +289,8 @@
           "venue": "Stadium of Light",
           "events": [
             "12' Thomas Meunier (Red Card)",
-            "23' Micky van de Ven (Yellow Card)"
+            "23' Micky van de Ven (Yellow Card)",
+            "35' James Maddison (Goal)"
           ],
           "live": true
         },
@@ -334,7 +336,7 @@
           "away": "Osasuna",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/97.png",
           "score": "1 - 1",
-          "detail": "CANLI 83'",
+          "detail": "CANLI 84'",
           "venue": "Mestalla Stadium",
           "events": [
             "12' Guido Rodríguez (Yellow Card)",
@@ -396,7 +398,7 @@
           "away": "Napoli",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/114.png",
           "score": "0 - 0",
-          "detail": "CANLI 40'",
+          "detail": "CANLI 41'",
           "venue": "Mapei Stadium",
           "events": [
             "35' Jay Idzes (Yellow Card)"
@@ -456,9 +458,11 @@
           "away": "RB Leipzig",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/11420.png",
           "score": "0 - 0",
-          "detail": "CANLI 10'",
+          "detail": "CANLI 11'",
           "venue": "Europa-Park Stadion",
-          "events": [],
+          "events": [
+            "11' Igor Matanovic (Goal - Header)"
+          ],
           "live": true
         },
         {
