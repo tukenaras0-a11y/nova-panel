@@ -1,5 +1,5 @@
 {
-  "updated_at": "29.11.2026 21:55",
+  "updated_at": "29.11.2026 21:56",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -383,7 +383,7 @@
           "away": "Villarreal",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/102.png",
           "score": "1 - 2",
-          "detail": "CANLI 65'",
+          "detail": "CANLI 66'",
           "venue": "Balaidos",
           "events": [
             "3' Georges Mikautadze (Penalty - Scored)",
@@ -457,25 +457,6 @@
       "matches": [
         {
           "league": "Serie A",
-          "home": "AS Roma",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/104.png",
-          "away": "Monza",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/4007.png",
-          "score": "4 - 0",
-          "detail": "CANLI 90'+4'",
-          "venue": "Olimpico",
-          "events": [
-            "12' Donyell Malen (Goal)",
-            "24' Matìas Soulè (Goal)",
-            "36' Matìas Soulè (Goal)",
-            "66' Andrea Carboni (Yellow Card)",
-            "74' Leonardo Balerdi (Yellow Card)",
-            "90'+1' Santiago Castro (Goal)"
-          ],
-          "live": true
-        },
-        {
-          "league": "Serie A",
           "home": "Udinese",
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/118.png",
           "away": "Fiorentina",
@@ -509,6 +490,26 @@
         },
         {
           "league": "Serie A",
+          "home": "AS Roma",
+          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/104.png",
+          "away": "Monza",
+          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/4007.png",
+          "score": "4 - 0",
+          "detail": "FT",
+          "venue": "Olimpico",
+          "events": [
+            "12' Donyell Malen (Goal)",
+            "24' Matìas Soulè (Goal)",
+            "36' Matìas Soulè (Goal)",
+            "66' Andrea Carboni (Yellow Card)",
+            "74' Leonardo Balerdi (Yellow Card)",
+            "90'+1' Santiago Castro (Goal)",
+            "90'+4' Niccolò Pisilli (Yellow Card)"
+          ],
+          "live": false
+        },
+        {
+          "league": "Serie A",
           "home": "Como",
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/2572.png",
           "away": "Juventus",
@@ -531,7 +532,7 @@
           "away": "Leverkusen",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/131.png",
           "score": "1 - 0",
-          "detail": "CANLI 25'",
+          "detail": "CANLI 26'",
           "venue": "Signal Iduna Park",
           "events": [
             "8' Felix Nmecha (Goal)",
