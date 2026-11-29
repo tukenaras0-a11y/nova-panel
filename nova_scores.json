@@ -1,9 +1,21 @@
 {
-  "updated_at": "29.11.2026 19:02",
+  "updated_at": "29.11.2026 19:03",
   "leagues": [
     {
       "name": "Süper Lig",
       "matches": [
+        {
+          "league": "Süper Lig",
+          "home": "Fenerbahce",
+          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/436.png",
+          "away": "Erzurum",
+          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/19267.png",
+          "score": "0 - 0",
+          "detail": "CANLI 1'",
+          "venue": "Şükrü Saracoğlu Stadium",
+          "events": [],
+          "live": true
+        },
         {
           "league": "Süper Lig",
           "home": "Çorum FK",
@@ -42,18 +54,6 @@
             "69' Umut Bozok (Goal)",
             "84' Edin Visca (Goal)"
           ],
-          "live": false
-        },
-        {
-          "league": "Süper Lig",
-          "home": "Fenerbahce",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/436.png",
-          "away": "Erzurum",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/19267.png",
-          "score": "VS",
-          "detail": "Scheduled",
-          "venue": "Şükrü Saracoğlu Stadium",
-          "events": [],
           "live": false
         }
       ]
@@ -240,7 +240,7 @@
           "away": "Bournemouth",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/349.png",
           "score": "1 - 2",
-          "detail": "CANLI 90'+6'",
+          "detail": "CANLI 90'+7'",
           "venue": "Craven Cottage",
           "events": [
             "21' Marcus Tavernier (Goal)",
@@ -251,7 +251,9 @@
             "52' Junior Kroupi (Yellow Card)",
             "62' Justin Kluivert (Goal)",
             "66' Adrien Truffert (Yellow Card)",
-            "80' Justin Kluivert (Yellow Card)"
+            "80' Justin Kluivert (Yellow Card)",
+            "90'+6' Justin Kluivert (Red Card)",
+            "90'+6'  (Red Card)"
           ],
           "live": true
         },
@@ -362,7 +364,7 @@
           "away": "Barcelona",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/83.png",
           "score": "1 - 2",
-          "detail": "CANLI 45'+1'",
+          "detail": "CANLI 45'+2'",
           "venue": "Riazor",
           "events": [
             "2' Lamine Yamal (Goal)",
@@ -493,7 +495,7 @@
           "away": "RB Leipzig",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/11420.png",
           "score": "2 - 1",
-          "detail": "CANLI 72'",
+          "detail": "CANLI 73'",
           "venue": "Europa-Park Stadion",
           "events": [
             "11' Igor Matanovic (Goal - Header)",
