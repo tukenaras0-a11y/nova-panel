@@ -1,5 +1,5 @@
 {
-  "updated_at": "29.11.2026 19:27",
+  "updated_at": "29.11.2026 19:28",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -11,7 +11,7 @@
           "away": "Erzurum",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/19267.png",
           "score": "0 - 0",
-          "detail": "CANLI 25'",
+          "detail": "CANLI 26'",
           "venue": "Şükrü Saracoğlu Stadium",
           "events": [],
           "live": true
@@ -364,7 +364,7 @@
           "away": "Barcelona",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/83.png",
           "score": "1 - 2",
-          "detail": "CANLI 49'",
+          "detail": "CANLI 51'",
           "venue": "Riazor",
           "events": [
             "2' Lamine Yamal (Goal)",
@@ -372,7 +372,8 @@
             "8'  (Yellow Card)",
             "9' Pierre-Emerick Aubameyang (Goal)",
             "20' Dani Olmo (Goal - Header)",
-            "23' Giacomo Quagliata (Yellow Card)"
+            "23' Giacomo Quagliata (Yellow Card)",
+            "50' Raphinha (Goal - Header)"
           ],
           "live": true
         },
