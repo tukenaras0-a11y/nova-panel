@@ -1,5 +1,5 @@
 {
-  "updated_at": "29.11.2026 22:03",
+  "updated_at": "29.11.2026 22:04",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -383,14 +383,15 @@
           "away": "Villarreal",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/102.png",
           "score": "1 - 2",
-          "detail": "CANLI 73'",
+          "detail": "CANLI 74'",
           "venue": "Balaidos",
           "events": [
             "3' Georges Mikautadze (Penalty - Scored)",
             "10' Santi Comesaña (Yellow Card)",
             "30' Ferran Jutglà (Goal)",
             "34' Georges Mikautadze (Yellow Card)",
-            "54' Georges Mikautadze (Goal)"
+            "54' Georges Mikautadze (Goal)",
+            "71' Pape Gueye (Yellow Card)"
           ],
           "live": true
         },
@@ -532,7 +533,7 @@
           "away": "Leverkusen",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/131.png",
           "score": "1 - 0",
-          "detail": "CANLI 33'",
+          "detail": "CANLI 34'",
           "venue": "Signal Iduna Park",
           "events": [
             "8' Felix Nmecha (Goal)",
