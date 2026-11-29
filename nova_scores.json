@@ -1,5 +1,5 @@
 {
-  "updated_at": "29.11.2026 17:12",
+  "updated_at": "29.11.2026 17:13",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -11,7 +11,7 @@
           "away": "Istanbul BB",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/7914.png",
           "score": "1 - 3",
-          "detail": "CANLI 55'",
+          "detail": "CANLI 56'",
           "venue": "Esenyurt Necmi Kadioglu Stadi",
           "events": [
             "16' Bertug Yildirim (Goal)",
@@ -250,7 +250,7 @@
           "away": "Hull",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/306.png",
           "score": "0 - 0",
-          "detail": "CANLI 7'",
+          "detail": "CANLI 8'",
           "venue": "Selhurst Park",
           "events": [],
           "live": true
@@ -378,7 +378,7 @@
           "away": "Napoli",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/114.png",
           "score": "0 - 0",
-          "detail": "CANLI 12'",
+          "detail": "CANLI 13'",
           "venue": "Mapei Stadium",
           "events": [],
           "live": true
