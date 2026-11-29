@@ -1,5 +1,5 @@
 {
-  "updated_at": "29.11.2026 21:00",
+  "updated_at": "29.11.2026 21:01",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -245,7 +245,7 @@
           "away": "Man City",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/382.png",
           "score": "1 - 2",
-          "detail": "CANLI 71'",
+          "detail": "CANLI 72'",
           "venue": "Emirates Stadium",
           "events": [
             "12' Riccardo Calafiori (Yellow Card)",
@@ -379,7 +379,7 @@
           "away": "Villarreal",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/102.png",
           "score": "0 - 1",
-          "detail": "CANLI 29'",
+          "detail": "CANLI 30'",
           "venue": "Balaidos",
           "events": [
             "3' Georges Mikautadze (Penalty - Scored)",
