@@ -1,5 +1,5 @@
 {
-  "updated_at": "29.11.2026 23:11",
+  "updated_at": "29.11.2026 23:13",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -383,7 +383,7 @@
           "away": "Sevilla",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/243.png",
           "score": "0 - 1",
-          "detail": "CANLI 7'",
+          "detail": "CANLI 9'",
           "venue": "Reale Arena",
           "events": [
             "2' Felix Correia (Goal)"
@@ -469,7 +469,7 @@
           "away": "Juventus",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/111.png",
           "score": "0 - 0",
-          "detail": "CANLI 24'",
+          "detail": "CANLI 26'",
           "venue": "Giuseppe Sinigaglia",
           "events": [
             "5' Randal Kolo Muani (Red Card)",
@@ -542,15 +542,16 @@
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/124.png",
           "away": "Leverkusen",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/131.png",
-          "score": "1 - 1",
-          "detail": "CANLI 80'",
+          "score": "1 - 2",
+          "detail": "CANLI 82'",
           "venue": "Signal Iduna Park",
           "events": [
             "8' Felix Nmecha (Goal)",
             "9' Aleix García (Yellow Card)",
             "12' Waldemar Anton (Yellow Card)",
             "45'+4' Felix Nmecha (Yellow Card)",
-            "69' Patrik Schick (Goal - Header)"
+            "69' Patrik Schick (Goal - Header)",
+            "80' Ezequiel Fernández (Goal - Header)"
           ],
           "live": true
         },
