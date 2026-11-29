@@ -1,5 +1,5 @@
 {
-  "updated_at": "29.11.2026 18:33",
+  "updated_at": "29.11.2026 18:34",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -240,7 +240,7 @@
           "away": "Newcastle",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/361.png",
           "score": "0 - 1",
-          "detail": "CANLI 69'",
+          "detail": "CANLI 70'",
           "venue": "American Express Stadium",
           "events": [
             "8' Harvey Barnes (Penalty - Scored)",
@@ -249,7 +249,8 @@
             "57' Anthony Elanga (Yellow Card)",
             "58'  (Yellow Card)",
             "60' Pascal Struijk (Yellow Card)",
-            "60' Jacob Ramsey (Yellow Card)"
+            "60' Jacob Ramsey (Yellow Card)",
+            "68' Yoane Wissa (Yellow Card)"
           ],
           "live": true
         },
@@ -260,7 +261,7 @@
           "away": "Hull",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/306.png",
           "score": "0 - 2",
-          "detail": "CANLI 69'",
+          "detail": "CANLI 70'",
           "venue": "Selhurst Park",
           "events": [
             "33' Brooke Norton-Cuffy (Yellow Card)",
@@ -278,7 +279,7 @@
           "away": "Bournemouth",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/349.png",
           "score": "1 - 2",
-          "detail": "CANLI 67'",
+          "detail": "CANLI 68'",
           "venue": "Craven Cottage",
           "events": [
             "21' Marcus Tavernier (Goal)",
@@ -287,7 +288,8 @@
             "38' Shea Charles (Yellow Card)",
             "41' Ryan Sessegnon (Yellow Card)",
             "52' Junior Kroupi (Yellow Card)",
-            "62' Justin Kluivert (Goal)"
+            "62' Justin Kluivert (Goal)",
+            "66' Adrien Truffert (Yellow Card)"
           ],
           "live": true
         },
@@ -298,7 +300,7 @@
           "away": "Spurs",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/367.png",
           "score": "0 - 1",
-          "detail": "CANLI 69'",
+          "detail": "CANLI 70'",
           "venue": "Stadium of Light",
           "events": [
             "12' Thomas Meunier (Red Card)",
@@ -352,7 +354,7 @@
           "away": "Barcelona",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/83.png",
           "score": "1 - 1",
-          "detail": "CANLI 17'",
+          "detail": "CANLI 18'",
           "venue": "Riazor",
           "events": [
             "2' Lamine Yamal (Goal)",
