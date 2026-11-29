@@ -1,5 +1,5 @@
 {
-  "updated_at": "29.11.2026 23:04",
+  "updated_at": "29.11.2026 23:05",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -378,6 +378,18 @@
       "matches": [
         {
           "league": "La Liga",
+          "home": "Real Sociedad",
+          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/89.png",
+          "away": "Sevilla",
+          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/243.png",
+          "score": "0 - 0",
+          "detail": "CANLI 1'",
+          "venue": "Reale Arena",
+          "events": [],
+          "live": true
+        },
+        {
+          "league": "La Liga",
           "home": "Valencia",
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/94.png",
           "away": "Osasuna",
@@ -442,18 +454,6 @@
             "90'+5' Marcos Alonso (Yellow Card)"
           ],
           "live": false
-        },
-        {
-          "league": "La Liga",
-          "home": "Real Sociedad",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/89.png",
-          "away": "Sevilla",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/243.png",
-          "score": "VS",
-          "detail": "Scheduled",
-          "venue": "Reale Arena",
-          "events": [],
-          "live": false
         }
       ]
     },
@@ -467,7 +467,7 @@
           "away": "Juventus",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/111.png",
           "score": "0 - 0",
-          "detail": "CANLI 17'",
+          "detail": "CANLI 18'",
           "venue": "Giuseppe Sinigaglia",
           "events": [
             "5' Randal Kolo Muani (Red Card)",
@@ -541,7 +541,7 @@
           "away": "Leverkusen",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/131.png",
           "score": "1 - 1",
-          "detail": "CANLI 73'",
+          "detail": "CANLI 75'",
           "venue": "Signal Iduna Park",
           "events": [
             "8' Felix Nmecha (Goal)",
