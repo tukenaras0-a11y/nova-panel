@@ -1,5 +1,5 @@
 {
-  "updated_at": "29.11.2026 20:58",
+  "updated_at": "29.11.2026 20:59",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -245,7 +245,7 @@
           "away": "Man City",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/382.png",
           "score": "1 - 2",
-          "detail": "CANLI 69'",
+          "detail": "CANLI 70'",
           "venue": "Emirates Stadium",
           "events": [
             "12' Riccardo Calafiori (Yellow Card)",
@@ -379,7 +379,7 @@
           "away": "Villarreal",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/102.png",
           "score": "0 - 1",
-          "detail": "CANLI 27'",
+          "detail": "CANLI 28'",
           "venue": "Balaidos",
           "events": [
             "3' Georges Mikautadze (Penalty - Scored)",
@@ -521,7 +521,7 @@
           "away": "Augsburg",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/3841.png",
           "score": "0 - 4",
-          "detail": "CANLI 61'",
+          "detail": "CANLI 62'",
           "venue": "PreZero Arena",
           "events": [
             "12' Yannik Keitel (Goal - Header)",
