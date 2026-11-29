@@ -1,5 +1,5 @@
 {
-  "updated_at": "29.11.2026 23:48",
+  "updated_at": "29.11.2026 23:49",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -383,11 +383,12 @@
           "away": "Sevilla",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/243.png",
           "score": "0 - 2",
-          "detail": "CANLI 44'",
+          "detail": "CANLI 45'+1'",
           "venue": "Reale Arena",
           "events": [
             "2' Felix Correia (Goal)",
-            "37' Rubén Vargas (Goal - Header)"
+            "37' Rubén Vargas (Goal - Header)",
+            "44' Enrique Salas (Yellow Card)"
           ],
           "live": true
         },
