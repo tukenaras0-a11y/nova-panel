@@ -1,5 +1,5 @@
 {
-  "updated_at": "29.11.2026 23:06",
+  "updated_at": "29.11.2026 23:07",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -382,10 +382,12 @@
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/89.png",
           "away": "Sevilla",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/243.png",
-          "score": "0 - 0",
-          "detail": "CANLI 2'",
+          "score": "0 - 1",
+          "detail": "CANLI 3'",
           "venue": "Reale Arena",
-          "events": [],
+          "events": [
+            "2' Felix Correia (Goal)"
+          ],
           "live": true
         },
         {
@@ -467,7 +469,7 @@
           "away": "Juventus",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/111.png",
           "score": "0 - 0",
-          "detail": "CANLI 19'",
+          "detail": "CANLI 20'",
           "venue": "Giuseppe Sinigaglia",
           "events": [
             "5' Randal Kolo Muani (Red Card)",
@@ -541,7 +543,7 @@
           "away": "Leverkusen",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/131.png",
           "score": "1 - 1",
-          "detail": "CANLI 75'",
+          "detail": "CANLI 76'",
           "venue": "Signal Iduna Park",
           "events": [
             "8' Felix Nmecha (Goal)",
