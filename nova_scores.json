@@ -1,5 +1,5 @@
 {
-  "updated_at": "29.11.2026 17:54",
+  "updated_at": "29.11.2026 17:55",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -271,7 +271,7 @@
           "away": "Bournemouth",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/349.png",
           "score": "1 - 1",
-          "detail": "CANLI 45'+4'",
+          "detail": "CANLI 45'+5'",
           "venue": "Craven Cottage",
           "events": [
             "21' Marcus Tavernier (Goal)",
@@ -340,7 +340,7 @@
           "away": "Osasuna",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/97.png",
           "score": "1 - 1",
-          "detail": "CANLI 90'+7'",
+          "detail": "FT",
           "venue": "Mestalla Stadium",
           "events": [
             "12' Guido Rodríguez (Yellow Card)",
@@ -352,7 +352,7 @@
             "74' Hugo Duro (Goal - Header)",
             "80' César Tárrega (Yellow Card)"
           ],
-          "live": true
+          "live": false
         },
         {
           "league": "La Liga",
@@ -462,7 +462,7 @@
           "away": "RB Leipzig",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/11420.png",
           "score": "1 - 0",
-          "detail": "CANLI 24'",
+          "detail": "CANLI 25'",
           "venue": "Europa-Park Stadion",
           "events": [
             "11' Igor Matanovic (Goal - Header)",
