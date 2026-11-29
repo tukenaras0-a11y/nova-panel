@@ -1,5 +1,5 @@
 {
-  "updated_at": "30.11.2026 00:12",
+  "updated_at": "30.11.2026 00:13",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -383,7 +383,7 @@
           "away": "Sevilla",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/243.png",
           "score": "1 - 2",
-          "detail": "CANLI 50'",
+          "detail": "CANLI 51'",
           "venue": "Reale Arena",
           "events": [
             "2' Felix Correia (Goal)",
@@ -473,7 +473,7 @@
           "away": "Juventus",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/111.png",
           "score": "2 - 0",
-          "detail": "CANLI 68'",
+          "detail": "CANLI 69'",
           "venue": "Giuseppe Sinigaglia",
           "events": [
             "5' Randal Kolo Muani (Red Card)",
