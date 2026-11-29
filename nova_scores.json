@@ -1,5 +1,5 @@
 {
-  "updated_at": "29.11.2026 18:27",
+  "updated_at": "29.11.2026 18:28",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -240,7 +240,7 @@
           "away": "Newcastle",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/361.png",
           "score": "0 - 1",
-          "detail": "CANLI 63'",
+          "detail": "CANLI 64'",
           "venue": "American Express Stadium",
           "events": [
             "8' Harvey Barnes (Penalty - Scored)",
@@ -260,13 +260,14 @@
           "away": "Hull",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/306.png",
           "score": "0 - 2",
-          "detail": "CANLI 63'",
+          "detail": "CANLI 64'",
           "venue": "Selhurst Park",
           "events": [
             "33' Brooke Norton-Cuffy (Yellow Card)",
             "38' Oliver McBurnie (Goal - Header)",
             "48' Sorba Thomas (Goal)",
-            "61' Nobel Mendy (Yellow Card)"
+            "61' Nobel Mendy (Yellow Card)",
+            "63' Sorba Thomas (Yellow Card)"
           ],
           "live": true
         },
@@ -277,7 +278,7 @@
           "away": "Bournemouth",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/349.png",
           "score": "1 - 1",
-          "detail": "CANLI 61'",
+          "detail": "CANLI 62'",
           "venue": "Craven Cottage",
           "events": [
             "21' Marcus Tavernier (Goal)",
@@ -296,7 +297,7 @@
           "away": "Spurs",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/367.png",
           "score": "0 - 1",
-          "detail": "CANLI 63'",
+          "detail": "CANLI 64'",
           "venue": "Stadium of Light",
           "events": [
             "12' Thomas Meunier (Red Card)",
@@ -348,7 +349,7 @@
           "away": "Barcelona",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/83.png",
           "score": "1 - 1",
-          "detail": "CANLI 11'",
+          "detail": "CANLI 12'",
           "venue": "Riazor",
           "events": [
             "2' Lamine Yamal (Goal)",
@@ -414,7 +415,7 @@
           "away": "Napoli",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/114.png",
           "score": "0 - 0",
-          "detail": "CANLI 72'",
+          "detail": "CANLI 73'",
           "venue": "Mapei Stadium",
           "events": [
             "35' Jay Idzes (Yellow Card)",
