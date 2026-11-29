@@ -1,5 +1,5 @@
 {
-  "updated_at": "29.11.2026 20:00",
+  "updated_at": "29.11.2026 20:01",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -240,7 +240,7 @@
           "away": "Man City",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/382.png",
           "score": "0 - 0",
-          "detail": "CANLI 30'",
+          "detail": "CANLI 31'",
           "venue": "Emirates Stadium",
           "events": [
             "12' Riccardo Calafiori (Yellow Card)",
@@ -368,8 +368,8 @@
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/90.png",
           "away": "Barcelona",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/83.png",
-          "score": "1 - 3",
-          "detail": "CANLI 83'",
+          "score": "1 - 4",
+          "detail": "CANLI 84'",
           "venue": "Riazor",
           "events": [
             "2' Lamine Yamal (Goal)",
@@ -378,7 +378,8 @@
             "9' Pierre-Emerick Aubameyang (Goal)",
             "20' Dani Olmo (Goal - Header)",
             "23' Giacomo Quagliata (Yellow Card)",
-            "50' Raphinha (Goal - Header)"
+            "50' Raphinha (Goal - Header)",
+            "83' Raphinha (Goal)"
           ],
           "live": true
         },
@@ -434,6 +435,18 @@
       "matches": [
         {
           "league": "Serie A",
+          "home": "AS Roma",
+          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/104.png",
+          "away": "Monza",
+          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/4007.png",
+          "score": "0 - 0",
+          "detail": "CANLI 1'",
+          "venue": "Olimpico",
+          "events": [],
+          "live": true
+        },
+        {
+          "league": "Serie A",
           "home": "Udinese",
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/118.png",
           "away": "Fiorentina",
@@ -463,18 +476,6 @@
             "57' Nemanja Matic (Yellow Card)",
             "80' David Neres (Yellow Card)"
           ],
-          "live": false
-        },
-        {
-          "league": "Serie A",
-          "home": "AS Roma",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/104.png",
-          "away": "Monza",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/4007.png",
-          "score": "VS",
-          "detail": "Scheduled",
-          "venue": "Olimpico",
-          "events": [],
           "live": false
         },
         {
