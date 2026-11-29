@@ -1,5 +1,5 @@
 {
-  "updated_at": "29.11.2026 20:11",
+  "updated_at": "29.11.2026 20:12",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -11,7 +11,7 @@
           "away": "Erzurum",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/19267.png",
           "score": "0 - 0",
-          "detail": "CANLI 47'",
+          "detail": "CANLI 48'",
           "venue": "Şükrü Saracoğlu Stadium",
           "events": [],
           "live": true
@@ -240,7 +240,7 @@
           "away": "Man City",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/382.png",
           "score": "1 - 1",
-          "detail": "CANLI 41'",
+          "detail": "CANLI 42'",
           "venue": "Emirates Stadium",
           "events": [
             "12' Riccardo Calafiori (Yellow Card)",
@@ -367,28 +367,6 @@
       "matches": [
         {
           "league": "La Liga",
-          "home": "Deportivo",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/90.png",
-          "away": "Barcelona",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/83.png",
-          "score": "1 - 5",
-          "detail": "CANLI 90'+4'",
-          "venue": "Riazor",
-          "events": [
-            "2' Lamine Yamal (Goal)",
-            "5' João Cancelo (Yellow Card)",
-            "8'  (Yellow Card)",
-            "9' Pierre-Emerick Aubameyang (Goal)",
-            "20' Dani Olmo (Goal - Header)",
-            "23' Giacomo Quagliata (Yellow Card)",
-            "50' Raphinha (Goal - Header)",
-            "83' Raphinha (Goal)",
-            "90'+1' Raphinha (Goal)"
-          ],
-          "live": true
-        },
-        {
-          "league": "La Liga",
           "home": "Valencia",
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/94.png",
           "away": "Osasuna",
@@ -405,6 +383,29 @@
             "64'  (Yellow Card)",
             "74' Hugo Duro (Goal - Header)",
             "80' César Tárrega (Yellow Card)"
+          ],
+          "live": false
+        },
+        {
+          "league": "La Liga",
+          "home": "Deportivo",
+          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/90.png",
+          "away": "Barcelona",
+          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/83.png",
+          "score": "1 - 5",
+          "detail": "FT",
+          "venue": "Riazor",
+          "events": [
+            "2' Lamine Yamal (Goal)",
+            "5' João Cancelo (Yellow Card)",
+            "8'  (Yellow Card)",
+            "9' Pierre-Emerick Aubameyang (Goal)",
+            "20' Dani Olmo (Goal - Header)",
+            "23' Giacomo Quagliata (Yellow Card)",
+            "50' Raphinha (Goal - Header)",
+            "83' Raphinha (Goal - Volley)",
+            "90'+1' Raphinha (Goal)",
+            "90'+4' Lamine Yamal (Yellow Card)"
           ],
           "live": false
         },
@@ -444,7 +445,7 @@
           "away": "Monza",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/4007.png",
           "score": "0 - 0",
-          "detail": "CANLI 11'",
+          "detail": "CANLI 12'",
           "venue": "Olimpico",
           "events": [],
           "live": true
@@ -506,7 +507,7 @@
           "away": "Augsburg",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/3841.png",
           "score": "0 - 3",
-          "detail": "CANLI 41'",
+          "detail": "CANLI 42'",
           "venue": "PreZero Arena",
           "events": [
             "12' Yannik Keitel (Goal - Header)",
