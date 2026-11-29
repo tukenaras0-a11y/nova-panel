@@ -1,5 +1,5 @@
 {
-  "updated_at": "29.11.2026 22:18",
+  "updated_at": "29.11.2026 22:19",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -383,7 +383,7 @@
           "away": "Villarreal",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/102.png",
           "score": "1 - 2",
-          "detail": "CANLI 88'",
+          "detail": "CANLI 89'",
           "venue": "Balaidos",
           "events": [
             "3' Georges Mikautadze (Penalty - Scored)",
@@ -535,12 +535,13 @@
           "away": "Leverkusen",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/131.png",
           "score": "1 - 0",
-          "detail": "CANLI 45'+3'",
+          "detail": "CANLI 45'+4'",
           "venue": "Signal Iduna Park",
           "events": [
             "8' Felix Nmecha (Goal)",
             "9' Aleix García (Yellow Card)",
-            "12' Waldemar Anton (Yellow Card)"
+            "12' Waldemar Anton (Yellow Card)",
+            "45'+4' Felix Nmecha (Yellow Card)"
           ],
           "live": true
         },
