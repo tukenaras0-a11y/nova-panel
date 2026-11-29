@@ -1,5 +1,5 @@
 {
-  "updated_at": "29.11.2026 16:47",
+  "updated_at": "29.11.2026 16:48",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -238,13 +238,14 @@
           "away": "Liverpool",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/364.png",
           "score": "1 - 1",
-          "detail": "CANLI 89'",
+          "detail": "CANLI 90'",
           "venue": "Hill Dickinson Stadium",
           "events": [
             "5' Dominik Szoboszlai (Goal)",
             "25' Jeremie Frimpong (Own Goal)",
             "70' Jack Grealish (Yellow Card)",
-            "78' Vitaliy Mykolenko (Yellow Card)"
+            "78' Vitaliy Mykolenko (Yellow Card)",
+            "88' Trey Nyoni (Yellow Card)"
           ],
           "live": true
         },
@@ -320,7 +321,7 @@
           "away": "Osasuna",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/97.png",
           "score": "0 - 0",
-          "detail": "CANLI 45'+1'",
+          "detail": "CANLI 45'+2'",
           "venue": "Mestalla Stadium",
           "events": [
             "12' Guido Rodríguez (Yellow Card)",
