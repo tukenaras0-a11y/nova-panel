@@ -1,5 +1,5 @@
 {
-  "updated_at": "29.11.2026 21:28",
+  "updated_at": "29.11.2026 21:29",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -461,7 +461,7 @@
           "away": "Monza",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/4007.png",
           "score": "3 - 0",
-          "detail": "CANLI 67'",
+          "detail": "CANLI 68'",
           "venue": "Olimpico",
           "events": [
             "12' Donyell Malen (Goal)",
@@ -523,26 +523,6 @@
       "matches": [
         {
           "league": "Bundesliga",
-          "home": "Hoffenheim",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/7911.png",
-          "away": "Augsburg",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/3841.png",
-          "score": "0 - 4",
-          "detail": "CANLI 90'+1'",
-          "venue": "PreZero Arena",
-          "events": [
-            "12' Yannik Keitel (Goal - Header)",
-            "18' Juma Bah (Yellow Card)",
-            "20' Mats Rots (Red Card)",
-            "23' Fabian Rieder (Goal - Free-kick)",
-            "34' Marius Wolf (Goal)",
-            "45'+7' Juma Bah (Goal - Header)",
-            "56' Hennes Behrens (Yellow Card)"
-          ],
-          "live": true
-        },
-        {
-          "league": "Bundesliga",
           "home": "Freiburg",
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/126.png",
           "away": "RB Leipzig",
@@ -558,6 +538,26 @@
             "53' Christopher Nkunku (Penalty - Scored)",
             "61' Brajan Gruda (Yellow Card)",
             "90'+3' Christoph Baumgartner (Goal - Volley)"
+          ],
+          "live": false
+        },
+        {
+          "league": "Bundesliga",
+          "home": "Hoffenheim",
+          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/7911.png",
+          "away": "Augsburg",
+          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/3841.png",
+          "score": "0 - 4",
+          "detail": "FT",
+          "venue": "PreZero Arena",
+          "events": [
+            "12' Yannik Keitel (Goal - Header)",
+            "18' Juma Bah (Yellow Card)",
+            "20' Mats Rots (Red Card)",
+            "23' Fabian Rieder (Goal - Free-kick)",
+            "34' Marius Wolf (Goal)",
+            "45'+7' Juma Bah (Goal - Header)",
+            "56' Hennes Behrens (Yellow Card)"
           ],
           "live": false
         },
