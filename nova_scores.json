@@ -1,5 +1,5 @@
 {
-  "updated_at": "30.11.2026 19:41",
+  "updated_at": "30.11.2026 19:42",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -11,10 +11,11 @@
           "away": "Trabzonspor",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/997.png",
           "score": "0 - 0",
-          "detail": "CANLI 39'",
+          "detail": "CANLI 40'",
           "venue": "Göztepe Gürsel Aksel Stadi",
           "events": [
-            "34' Stefan Savic (Yellow Card)"
+            "34' Stefan Savic (Yellow Card)",
+            "38' Alex Matos (Yellow Card)"
           ],
           "live": true
         },
