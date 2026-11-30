@@ -1,5 +1,5 @@
 {
-  "updated_at": "30.11.2026 23:00",
+  "updated_at": "30.11.2026 23:01",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -259,7 +259,7 @@
           "away": "Milan",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/103.png",
           "score": "0 - 1",
-          "detail": "CANLI 15'",
+          "detail": "CANLI 16'",
           "venue": "Unipol Domus",
           "events": [
             "8' Adrien Rabiot (Goal)",
