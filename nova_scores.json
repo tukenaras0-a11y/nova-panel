@@ -1,29 +1,9 @@
 {
-  "updated_at": "30.11.2026 22:57",
+  "updated_at": "30.11.2026 22:58",
   "leagues": [
     {
       "name": "Süper Lig",
       "matches": [
-        {
-          "league": "Süper Lig",
-          "home": "Besiktas",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/1895.png",
-          "away": "Galatasaray",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/432.png",
-          "score": "1 - 1",
-          "detail": "CANLI 90'+8'",
-          "venue": "Vodafone Park",
-          "events": [
-            "17' Baris Alper Yilmaz (Goal)",
-            "19' Wilfried Singo (Yellow Card)",
-            "31' Dusan Vlahovic (Goal)",
-            "41' Salih Özcan (Yellow Card)",
-            "56' Orkun Kökçü (Yellow Card)",
-            "56' Ismail Jakobs (Yellow Card)",
-            "80' Baris Alper Yilmaz (Yellow Card)"
-          ],
-          "live": true
-        },
         {
           "league": "Süper Lig",
           "home": "Goztepe",
@@ -38,6 +18,26 @@
             "38' Alex Matos (Yellow Card)",
             "47' Ernest Muçi (Goal)",
             "71' Malcom Bokele (Yellow Card)"
+          ],
+          "live": false
+        },
+        {
+          "league": "Süper Lig",
+          "home": "Besiktas",
+          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/1895.png",
+          "away": "Galatasaray",
+          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/432.png",
+          "score": "1 - 1",
+          "detail": "FT",
+          "venue": "Vodafone Park",
+          "events": [
+            "17' Baris Alper Yilmaz (Goal)",
+            "19' Wilfried Singo (Yellow Card)",
+            "31' Dusan Vlahovic (Goal)",
+            "41' Salih Özcan (Yellow Card)",
+            "56' Orkun Kökçü (Yellow Card)",
+            "56' Ismail Jakobs (Yellow Card)",
+            "80' Baris Alper Yilmaz (Yellow Card)"
           ],
           "live": false
         }
@@ -259,7 +259,7 @@
           "away": "Milan",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/103.png",
           "score": "0 - 1",
-          "detail": "CANLI 11'",
+          "detail": "CANLI 12'",
           "venue": "Unipol Domus",
           "events": [
             "8' Adrien Rabiot (Goal)"
