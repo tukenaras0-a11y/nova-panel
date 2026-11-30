@@ -1,5 +1,5 @@
 {
-  "updated_at": "30.11.2026 21:17",
+  "updated_at": "30.11.2026 21:18",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -10,10 +10,12 @@
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/1895.png",
           "away": "Galatasaray",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/432.png",
-          "score": "0 - 0",
-          "detail": "CANLI 16'",
+          "score": "0 - 1",
+          "detail": "CANLI 17'",
           "venue": "Vodafone Park",
-          "events": [],
+          "events": [
+            "17' Baris Alper Yilmaz (Goal)"
+          ],
           "live": true
         },
         {
@@ -251,7 +253,7 @@
           "away": "Atalanta",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/105.png",
           "score": "1 - 2",
-          "detail": "CANLI 45'",
+          "detail": "CANLI 45'+1'",
           "venue": "Via Del Mare",
           "events": [
             "5' Eljif Elmas (Goal)",
