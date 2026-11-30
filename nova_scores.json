@@ -1,5 +1,5 @@
 {
-  "updated_at": "01.12.2026 00:37",
+  "updated_at": "01.12.2026 00:38",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -242,12 +242,13 @@
           "away": "Getafe",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/2922.png",
           "score": "0 - 0",
-          "detail": "CANLI 78'",
+          "detail": "CANLI 79'",
           "venue": "RCDE Stadium",
           "events": [
             "11' Alejandro Santiago (Yellow Card)",
             "43' Martín Satriano (Yellow Card)",
-            "55' Andrés García (Yellow Card)"
+            "55' Andrés García (Yellow Card)",
+            "77' Orel Mangala (Yellow Card)"
           ],
           "live": true
         }
@@ -256,23 +257,6 @@
     {
       "name": "Serie A",
       "matches": [
-        {
-          "league": "Serie A",
-          "home": "Cagliari",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/2925.png",
-          "away": "Milan",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/103.png",
-          "score": "0 - 1",
-          "detail": "CANLI 90'+3'",
-          "venue": "Unipol Domus",
-          "events": [
-            "8' Adrien Rabiot (Goal)",
-            "12' Daniel Maldini (Yellow Card)",
-            "58' Diego Moreira (Yellow Card)",
-            "90'+1' Nicola Grandu (Yellow Card)"
-          ],
-          "live": true
-        },
         {
           "league": "Serie A",
           "home": "Lecce",
@@ -290,6 +274,23 @@
             "71' Danilo Veiga (Yellow Card)",
             "77' Kialonda Gaspar (Yellow Card)",
             "88' Gianluca Gaetano (Yellow Card)"
+          ],
+          "live": false
+        },
+        {
+          "league": "Serie A",
+          "home": "Cagliari",
+          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/2925.png",
+          "away": "Milan",
+          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/103.png",
+          "score": "0 - 1",
+          "detail": "FT",
+          "venue": "Unipol Domus",
+          "events": [
+            "8' Adrien Rabiot (Goal)",
+            "12' Daniel Maldini (Yellow Card)",
+            "58' Diego Moreira (Yellow Card)",
+            "90'+1' Nicola Grandu (Yellow Card)"
           ],
           "live": false
         }
