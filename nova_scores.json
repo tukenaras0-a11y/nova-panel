@@ -1,9 +1,21 @@
 {
-  "updated_at": "30.11.2026 21:01",
+  "updated_at": "30.11.2026 21:02",
   "leagues": [
     {
       "name": "Süper Lig",
       "matches": [
+        {
+          "league": "Süper Lig",
+          "home": "Besiktas",
+          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/1895.png",
+          "away": "Galatasaray",
+          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/432.png",
+          "score": "0 - 0",
+          "detail": "CANLI 1'",
+          "venue": "Vodafone Park",
+          "events": [],
+          "live": true
+        },
         {
           "league": "Süper Lig",
           "home": "Goztepe",
@@ -19,18 +31,6 @@
             "47' Ernest Muçi (Goal)",
             "71' Malcom Bokele (Yellow Card)"
           ],
-          "live": false
-        },
-        {
-          "league": "Süper Lig",
-          "home": "Besiktas",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/1895.png",
-          "away": "Galatasaray",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/432.png",
-          "score": "VS",
-          "detail": "Scheduled",
-          "venue": "Vodafone Park",
-          "events": [],
           "live": false
         }
       ]
@@ -251,7 +251,7 @@
           "away": "Atalanta",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/105.png",
           "score": "1 - 2",
-          "detail": "CANLI 28'",
+          "detail": "CANLI 30'",
           "venue": "Via Del Mare",
           "events": [
             "5' Eljif Elmas (Goal)",
