@@ -1,5 +1,5 @@
 {
-  "updated_at": "01.12.2026 00:55",
+  "updated_at": "01.12.2026 00:56",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -242,7 +242,7 @@
           "away": "Getafe",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/2922.png",
           "score": "0 - 0",
-          "detail": "CANLI 90'+6'",
+          "detail": "FT",
           "venue": "RCDE Stadium",
           "events": [
             "11' Alejandro Santiago (Yellow Card)",
@@ -251,7 +251,7 @@
             "77' Orel Mangala (Yellow Card)",
             "83' Leandro Cabrera (Yellow Card)"
           ],
-          "live": true
+          "live": false
         }
       ]
     },
