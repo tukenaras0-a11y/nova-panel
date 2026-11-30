@@ -1,5 +1,5 @@
 {
-  "updated_at": "30.11.2026 20:37",
+  "updated_at": "30.11.2026 20:38",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -11,7 +11,7 @@
           "away": "Trabzonspor",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/997.png",
           "score": "0 - 1",
-          "detail": "CANLI 74'",
+          "detail": "CANLI 75'",
           "venue": "Göztepe Gürsel Aksel Stadi",
           "events": [
             "34' Stefan Savic (Yellow Card)",
@@ -250,10 +250,12 @@
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/113.png",
           "away": "Atalanta",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/105.png",
-          "score": "0 - 0",
-          "detail": "CANLI 5'",
+          "score": "0 - 1",
+          "detail": "CANLI 6'",
           "venue": "Via Del Mare",
-          "events": [],
+          "events": [
+            "5' Eljif Elmas (Goal)"
+          ],
           "live": true
         },
         {
