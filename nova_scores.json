@@ -1,5 +1,5 @@
 {
-  "updated_at": "30.11.2026 11:07",
+  "updated_at": "30.11.2026 11:08",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -224,93 +224,14 @@
       "matches": [
         {
           "league": "La Liga",
-          "home": "Valencia",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/94.png",
-          "away": "Osasuna",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/97.png",
-          "score": "1 - 1",
-          "detail": "FT",
-          "venue": "Mestalla Stadium",
-          "events": [
-            "12' Guido Rodríguez (Yellow Card)",
-            "28' Moi Gómez (Yellow Card)",
-            "42' Luis Rioja (Yellow Card)",
-            "59' Aimar Oroz (Yellow Card)",
-            "63' Rubén García (Goal)",
-            "64'  (Yellow Card)",
-            "74' Hugo Duro (Goal - Header)",
-            "80' César Tárrega (Yellow Card)"
-          ],
-          "live": false
-        },
-        {
-          "league": "La Liga",
-          "home": "Deportivo",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/90.png",
-          "away": "Barcelona",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/83.png",
-          "score": "1 - 5",
-          "detail": "FT",
-          "venue": "Riazor",
-          "events": [
-            "2' Lamine Yamal (Goal)",
-            "5' João Cancelo (Yellow Card)",
-            "8'  (Yellow Card)",
-            "9' Pierre-Emerick Aubameyang (Goal)",
-            "20' Dani Olmo (Goal - Header)",
-            "23' Giacomo Quagliata (Yellow Card)",
-            "50' Raphinha (Goal - Header)",
-            "83' Raphinha (Goal - Volley)",
-            "90'+1' Raphinha (Goal)",
-            "90'+4' Lamine Yamal (Yellow Card)"
-          ],
-          "live": false
-        },
-        {
-          "league": "La Liga",
-          "home": "Celta Vigo",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/85.png",
-          "away": "Villarreal",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/102.png",
-          "score": "1 - 2",
-          "detail": "FT",
-          "venue": "Balaidos",
-          "events": [
-            "3' Georges Mikautadze (Penalty - Scored)",
-            "10' Santi Comesaña (Yellow Card)",
-            "30' Ferran Jutglà (Goal)",
-            "34' Georges Mikautadze (Yellow Card)",
-            "54' Georges Mikautadze (Goal)",
-            "71' Pape Gueye (Yellow Card)",
-            "76' Santiago Mouriño (Yellow Card)",
-            "84' Carlos Macià (Yellow Card)",
-            "90'+1' Ayoze Pérez (Yellow Card)",
-            "90'+5' Marcos Alonso (Yellow Card)"
-          ],
-          "live": false
-        },
-        {
-          "league": "La Liga",
-          "home": "Real Sociedad",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/89.png",
-          "away": "Sevilla",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/243.png",
-          "score": "2 - 4",
-          "detail": "FT",
-          "venue": "Reale Arena",
-          "events": [
-            "2' Felix Correia (Goal)",
-            "37' Rubén Vargas (Goal - Header)",
-            "44' Enrique Salas (Yellow Card)",
-            "46' Jon Aramburu (Yellow Card)",
-            "49' Luka Sucic (Goal)",
-            "71' Odisseas Vlachodimos (Yellow Card)",
-            "84' Youssouf Fofana (Goal)",
-            "85' Youssouf Fofana (Yellow Card)",
-            "86' Andrés Castrín (Yellow Card)",
-            "90' Daniel Díaz (Goal)",
-            "90'+6' Isaac Romero (Goal)"
-          ],
+          "home": "Espanyol",
+          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/88.png",
+          "away": "Getafe",
+          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/2922.png",
+          "score": "VS",
+          "detail": "Scheduled",
+          "venue": "RCDE Stadium",
+          "events": [],
           "live": false
         }
       ]
