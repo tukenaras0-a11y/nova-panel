@@ -1,5 +1,5 @@
 {
-  "updated_at": "30.11.2026 19:03",
+  "updated_at": "30.11.2026 19:04",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -10,11 +10,11 @@
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/789.png",
           "away": "Trabzonspor",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/997.png",
-          "score": "VS",
-          "detail": "Scheduled",
+          "score": "0 - 0",
+          "detail": "CANLI 2'",
           "venue": "Göztepe Gürsel Aksel Stadi",
           "events": [],
-          "live": false
+          "live": true
         },
         {
           "league": "Süper Lig",
