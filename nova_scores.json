@@ -1,5 +1,5 @@
 {
-  "updated_at": "30.11.2026 11:09",
+  "updated_at": "30.11.2026 11:10",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -241,74 +241,26 @@
       "matches": [
         {
           "league": "Serie A",
-          "home": "Udinese",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/118.png",
-          "away": "Fiorentina",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/109.png",
-          "score": "1 - 0",
-          "detail": "FT",
-          "venue": "Stadio Friuli",
-          "events": [
-            "8' Sandi Lovric (Goal)",
-            "60' Luca Ranieri (Yellow Card)",
-            "90'+3' Jurgen Ekkelenkamp (Yellow Card)",
-            "90'+4' Cher Ndour (Yellow Card)"
-          ],
+          "home": "Lecce",
+          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/113.png",
+          "away": "Atalanta",
+          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/105.png",
+          "score": "VS",
+          "detail": "Scheduled",
+          "venue": "Via Del Mare",
+          "events": [],
           "live": false
         },
         {
           "league": "Serie A",
-          "home": "Sassuolo",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/3997.png",
-          "away": "Napoli",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/114.png",
-          "score": "0 - 0",
-          "detail": "FT",
-          "venue": "Mapei Stadium",
-          "events": [
-            "35' Jay Idzes (Yellow Card)",
-            "57' Nemanja Matic (Yellow Card)",
-            "80' David Neres (Yellow Card)"
-          ],
-          "live": false
-        },
-        {
-          "league": "Serie A",
-          "home": "AS Roma",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/104.png",
-          "away": "Monza",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/4007.png",
-          "score": "4 - 0",
-          "detail": "FT",
-          "venue": "Olimpico",
-          "events": [
-            "12' Donyell Malen (Goal)",
-            "24' Matìas Soulè (Goal)",
-            "36' Matìas Soulè (Goal)",
-            "66' Andrea Carboni (Yellow Card)",
-            "74' Leonardo Balerdi (Yellow Card)",
-            "90'+1' Santiago Castro (Goal)",
-            "90'+4' Niccolò Pisilli (Yellow Card)"
-          ],
-          "live": false
-        },
-        {
-          "league": "Serie A",
-          "home": "Como",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/2572.png",
-          "away": "Juventus",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/111.png",
-          "score": "3 - 0",
-          "detail": "FT",
-          "venue": "Giuseppe Sinigaglia",
-          "events": [
-            "5' Randal Kolo Muani (Red Card)",
-            "5' Álex Valle (Yellow Card)",
-            "14' Lucas Da Cunha (Yellow Card)",
-            "45'+1' Nico Paz (Goal - Free-kick)",
-            "63' Tasos Douvikas (Goal)",
-            "80' Tasos Douvikas (Goal - Volley)"
-          ],
+          "home": "Cagliari",
+          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/2925.png",
+          "away": "Milan",
+          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/103.png",
+          "score": "VS",
+          "detail": "Scheduled",
+          "venue": "Unipol Domus",
+          "events": [],
           "live": false
         }
       ]
