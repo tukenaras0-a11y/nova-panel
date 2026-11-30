@@ -1,5 +1,5 @@
 {
-  "updated_at": "30.11.2026 21:54",
+  "updated_at": "30.11.2026 21:55",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -256,12 +256,13 @@
           "away": "Atalanta",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/105.png",
           "score": "1 - 2",
-          "detail": "CANLI 63'",
+          "detail": "CANLI 64'",
           "venue": "Via Del Mare",
           "events": [
             "5' Eljif Elmas (Goal)",
             "6' Nikola Krstovic (Goal)",
-            "8' Medon Berisha (Goal - Volley)"
+            "8' Medon Berisha (Goal - Volley)",
+            "62' Joel Monteiro (Yellow Card)"
           ],
           "live": true
         },
