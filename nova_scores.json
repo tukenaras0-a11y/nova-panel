@@ -1,5 +1,5 @@
 {
-  "updated_at": "30.11.2026 07:59",
+  "updated_at": "30.11.2026 08:00",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -240,135 +240,14 @@
       "matches": [
         {
           "league": "Premier Lig",
-          "home": "Everton",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/368.png",
-          "away": "Liverpool",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/364.png",
-          "score": "1 - 1",
-          "detail": "FT",
-          "venue": "Hill Dickinson Stadium",
-          "events": [
-            "5' Dominik Szoboszlai (Goal)",
-            "25' Jeremie Frimpong (Own Goal)",
-            "70' Jack Grealish (Yellow Card)",
-            "78' Vitaliy Mykolenko (Yellow Card)",
-            "88' Trey Nyoni (Yellow Card)"
-          ],
-          "live": false
-        },
-        {
-          "league": "Premier Lig",
-          "home": "Brighton",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/331.png",
-          "away": "Newcastle",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/361.png",
-          "score": "0 - 1",
-          "detail": "FT",
-          "venue": "American Express Stadium",
-          "events": [
-            "8' Harvey Barnes (Penalty - Scored)",
-            "25' Lewis Miley (Yellow Card)",
-            "45'+2' Olivier Boscagli (Yellow Card)",
-            "57' Anthony Elanga (Yellow Card)",
-            "58'  (Yellow Card)",
-            "60' Pascal Struijk (Yellow Card)",
-            "60' Jacob Ramsey (Yellow Card)",
-            "68' Yoane Wissa (Yellow Card)",
-            "90'+1' Charalambos Kostoulas (Yellow Card)"
-          ],
-          "live": false
-        },
-        {
-          "league": "Premier Lig",
-          "home": "C Palace",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/384.png",
-          "away": "Hull",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/306.png",
-          "score": "2 - 3",
-          "detail": "FT",
-          "venue": "Selhurst Park",
-          "events": [
-            "33' Brooke Norton-Cuffy (Yellow Card)",
-            "38' Oliver McBurnie (Goal - Header)",
-            "48' Sorba Thomas (Goal)",
-            "61' Nobel Mendy (Yellow Card)",
-            "63' Sorba Thomas (Yellow Card)",
-            "80' Regan Slater (Goal)",
-            "90' Jørgen Strand Larsen (Goal)",
-            "90'+1' John Egan (Yellow Card)",
-            "90'+2' Anan Khalaili (Yellow Card)",
-            "90'+5' Adam Wharton (Goal - Volley)"
-          ],
-          "live": false
-        },
-        {
-          "league": "Premier Lig",
-          "home": "Fulham",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/370.png",
-          "away": "Bournemouth",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/349.png",
-          "score": "1 - 2",
-          "detail": "FT",
-          "venue": "Craven Cottage",
-          "events": [
-            "21' Marcus Tavernier (Goal)",
-            "28' Rodrigo Muniz (Penalty - Scored)",
-            "31' Tyler Adams (Yellow Card)",
-            "38' Shea Charles (Yellow Card)",
-            "41' Ryan Sessegnon (Yellow Card)",
-            "52' Junior Kroupi (Yellow Card)",
-            "62' Justin Kluivert (Goal)",
-            "66' Adrien Truffert (Yellow Card)",
-            "80' Justin Kluivert (Yellow Card)",
-            "90'+6' Justin Kluivert (Red Card)",
-            "90'+6'  (Yellow Card)"
-          ],
-          "live": false
-        },
-        {
-          "league": "Premier Lig",
-          "home": "Sunderland",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/366.png",
-          "away": "Spurs",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/367.png",
-          "score": "0 - 2",
-          "detail": "FT",
-          "venue": "Stadium of Light",
-          "events": [
-            "12' Thomas Meunier (Red Card)",
-            "23' Micky van de Ven (Yellow Card)",
-            "35' James Maddison (Goal)",
-            "61' Rodrigo Bentancur (Yellow Card)",
-            "64' Enzo Le Fée (Yellow Card)",
-            "66' Trai Hume (Yellow Card)",
-            "70' James Maddison (Goal)"
-          ],
-          "live": false
-        },
-        {
-          "league": "Premier Lig",
-          "home": "Arsenal",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/359.png",
-          "away": "Man City",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/382.png",
-          "score": "2 - 2",
-          "detail": "FT",
-          "venue": "Emirates Stadium",
-          "events": [
-            "12' Riccardo Calafiori (Yellow Card)",
-            "13' Mikel Merino (Yellow Card)",
-            "14'  (Yellow Card)",
-            "23' Enzo Fernández (Yellow Card)",
-            "34' Erling Haaland (Goal)",
-            "39' Iliman Ndiaye (Yellow Card)",
-            "40' Kai Havertz (Goal - Header)",
-            "45'+2' Bruno Guimarães (Yellow Card)",
-            "48' Enzo Fernández (Goal)",
-            "83' Jurriën Timber (Goal)",
-            "89' Gianluigi Donnarumma (Yellow Card)",
-            "90' Jurriën Timber (Yellow Card)",
-            "90'+6' Marc Guéhi (Yellow Card)"
-          ],
+          "home": "Coventry",
+          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/388.png",
+          "away": "Ipswich",
+          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/373.png",
+          "score": "VS",
+          "detail": "Scheduled",
+          "venue": "Coventry Building Society Arena",
+          "events": [],
           "live": false
         }
       ]
