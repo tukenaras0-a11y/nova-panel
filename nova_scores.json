@@ -1,5 +1,5 @@
 {
-  "updated_at": "30.11.2026 22:46",
+  "updated_at": "30.11.2026 22:47",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -11,7 +11,7 @@
           "away": "Galatasaray",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/432.png",
           "score": "1 - 1",
-          "detail": "CANLI 87'",
+          "detail": "CANLI 88'",
           "venue": "Vodafone Park",
           "events": [
             "17' Baris Alper Yilmaz (Goal)",
@@ -254,6 +254,18 @@
       "matches": [
         {
           "league": "Serie A",
+          "home": "Cagliari",
+          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/2925.png",
+          "away": "Milan",
+          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/103.png",
+          "score": "0 - 0",
+          "detail": "CANLI 1'",
+          "venue": "Unipol Domus",
+          "events": [],
+          "live": true
+        },
+        {
+          "league": "Serie A",
           "home": "Lecce",
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/113.png",
           "away": "Atalanta",
@@ -270,18 +282,6 @@
             "77' Kialonda Gaspar (Yellow Card)",
             "88' Gianluca Gaetano (Yellow Card)"
           ],
-          "live": false
-        },
-        {
-          "league": "Serie A",
-          "home": "Cagliari",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/2925.png",
-          "away": "Milan",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/103.png",
-          "score": "VS",
-          "detail": "Scheduled",
-          "venue": "Unipol Domus",
-          "events": [],
           "live": false
         }
       ]
