@@ -1,5 +1,5 @@
 {
-  "updated_at": "30.11.2026 21:42",
+  "updated_at": "30.11.2026 21:43",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -11,12 +11,13 @@
           "away": "Galatasaray",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/432.png",
           "score": "1 - 1",
-          "detail": "CANLI 41'",
+          "detail": "CANLI 42'",
           "venue": "Vodafone Park",
           "events": [
             "17' Baris Alper Yilmaz (Goal)",
             "19' Wilfried Singo (Yellow Card)",
-            "31' Dusan Vlahovic (Goal)"
+            "31' Dusan Vlahovic (Goal)",
+            "41' Salih Özcan (Yellow Card)"
           ],
           "live": true
         },
@@ -255,7 +256,7 @@
           "away": "Atalanta",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/105.png",
           "score": "1 - 2",
-          "detail": "CANLI 51'",
+          "detail": "CANLI 52'",
           "venue": "Via Del Mare",
           "events": [
             "5' Eljif Elmas (Goal)",
