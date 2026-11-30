@@ -1,64 +1,31 @@
 {
-  "updated_at": "30.11.2026 11:02",
+  "updated_at": "30.11.2026 11:03",
   "leagues": [
     {
       "name": "Süper Lig",
       "matches": [
         {
           "league": "Süper Lig",
-          "home": "Çorum FK",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/132334.png",
-          "away": "Kocaelispor",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/995.png",
-          "score": "0 - 1",
-          "detail": "FT",
-          "venue": "Çorum Sehir Stadyumu",
-          "events": [
-            "16' Daniel Agyei (Penalty - Scored)",
-            "25' Gonçalo Santos Sousa (Yellow Card)",
-            "45'+2' Mohammed Diomande (Yellow Card)",
-            "45'+5'  (Yellow Card)",
-            "61' Çaglar Söyüncü (Yellow Card)",
-            "88' Muharrem Cinan (Yellow Card)",
-            "89' Mahamadou Susoho (Yellow Card)"
-          ],
+          "home": "Goztepe",
+          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/789.png",
+          "away": "Trabzonspor",
+          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/997.png",
+          "score": "VS",
+          "detail": "Scheduled",
+          "venue": "Göztepe Gürsel Aksel Stadi",
+          "events": [],
           "live": false
         },
         {
           "league": "Süper Lig",
-          "home": "Eyupspor",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/20729.png",
-          "away": "Istanbul BB",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/7914.png",
-          "score": "1 - 5",
-          "detail": "FT",
-          "venue": "Esenyurt Necmi Kadioglu Stadi",
-          "events": [
-            "16' Bertug Yildirim (Goal)",
-            "25' Andreas Skov Olsen (Goal)",
-            "32' Onur Bulut (Goal)",
-            "38' Yusuf Barasi (Goal)",
-            "41' Jakub Kaluzinski (Yellow Card)",
-            "69' Umut Bozok (Goal)",
-            "84' Edin Visca (Goal)"
-          ],
-          "live": false
-        },
-        {
-          "league": "Süper Lig",
-          "home": "Fenerbahce",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/436.png",
-          "away": "Erzurum",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/19267.png",
-          "score": "3 - 0",
-          "detail": "FT",
-          "venue": "Şükrü Saracoğlu Stadium",
-          "events": [
-            "53' Oguz Aydin (Goal)",
-            "57' Milan Skriniar (Goal)",
-            "85' Guram Giorbelidze (Yellow Card)",
-            "88' Mason Greenwood (Goal)"
-          ],
+          "home": "Besiktas",
+          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/1895.png",
+          "away": "Galatasaray",
+          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/432.png",
+          "score": "VS",
+          "detail": "Scheduled",
+          "venue": "Vodafone Park",
+          "events": [],
           "live": false
         }
       ]
