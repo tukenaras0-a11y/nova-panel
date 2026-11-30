@@ -1,5 +1,5 @@
 {
-  "updated_at": "30.11.2026 22:54",
+  "updated_at": "30.11.2026 22:55",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -11,7 +11,7 @@
           "away": "Galatasaray",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/432.png",
           "score": "1 - 1",
-          "detail": "CANLI 90'+5'",
+          "detail": "CANLI 90'+6'",
           "venue": "Vodafone Park",
           "events": [
             "17' Baris Alper Yilmaz (Goal)",
@@ -258,10 +258,12 @@
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/2925.png",
           "away": "Milan",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/103.png",
-          "score": "0 - 0",
-          "detail": "CANLI 8'",
+          "score": "0 - 1",
+          "detail": "CANLI 9'",
           "venue": "Unipol Domus",
-          "events": [],
+          "events": [
+            "8' Adrien Rabiot (Goal)"
+          ],
           "live": true
         },
         {
