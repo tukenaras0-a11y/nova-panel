@@ -1,5 +1,5 @@
 {
-  "updated_at": "30.11.2026 22:59",
+  "updated_at": "30.11.2026 23:00",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -259,10 +259,11 @@
           "away": "Milan",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/103.png",
           "score": "0 - 1",
-          "detail": "CANLI 13'",
+          "detail": "CANLI 15'",
           "venue": "Unipol Domus",
           "events": [
-            "8' Adrien Rabiot (Goal)"
+            "8' Adrien Rabiot (Goal)",
+            "12' Daniel Maldini (Yellow Card)"
           ],
           "live": true
         },
