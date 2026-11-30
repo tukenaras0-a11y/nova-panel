@@ -1,5 +1,5 @@
 {
-  "updated_at": "30.11.2026 23:45",
+  "updated_at": "30.11.2026 23:46",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -242,10 +242,11 @@
           "away": "Getafe",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/2922.png",
           "score": "0 - 0",
-          "detail": "CANLI 44'",
+          "detail": "CANLI 45'",
           "venue": "RCDE Stadium",
           "events": [
-            "11' Alejandro Santiago (Yellow Card)"
+            "11' Alejandro Santiago (Yellow Card)",
+            "43' Martín Satriano (Yellow Card)"
           ],
           "live": true
         }
