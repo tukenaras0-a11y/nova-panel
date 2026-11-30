@@ -1,5 +1,5 @@
 {
-  "updated_at": "01.12.2026 00:34",
+  "updated_at": "01.12.2026 00:35",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -242,7 +242,7 @@
           "away": "Getafe",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/2922.png",
           "score": "0 - 0",
-          "detail": "CANLI 75'",
+          "detail": "CANLI 76'",
           "venue": "RCDE Stadium",
           "events": [
             "11' Alejandro Santiago (Yellow Card)",
@@ -263,12 +263,13 @@
           "away": "Milan",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/103.png",
           "score": "0 - 1",
-          "detail": "CANLI 90'+1'",
+          "detail": "CANLI 90'+2'",
           "venue": "Unipol Domus",
           "events": [
             "8' Adrien Rabiot (Goal)",
             "12' Daniel Maldini (Yellow Card)",
-            "58' Diego Moreira (Yellow Card)"
+            "58' Diego Moreira (Yellow Card)",
+            "90'+1' Nicola Grandu (Yellow Card)"
           ],
           "live": true
         },
