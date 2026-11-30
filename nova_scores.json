@@ -1,5 +1,5 @@
 {
-  "updated_at": "30.11.2026 18:05",
+  "updated_at": "30.11.2026 18:06",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -204,7 +204,20 @@
     },
     {
       "name": "Premier Lig",
-      "matches": []
+      "matches": [
+        {
+          "league": "Premier Lig",
+          "home": "Coventry",
+          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/388.png",
+          "away": "Ipswich",
+          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/373.png",
+          "score": "VS",
+          "detail": "Scheduled",
+          "venue": "Coventry Building Society Arena",
+          "events": [],
+          "live": false
+        }
+      ]
     },
     {
       "name": "La Liga",
