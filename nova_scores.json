@@ -1,5 +1,5 @@
 {
-  "updated_at": "01.12.2026 08:13",
+  "updated_at": "01.12.2026 08:14",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -258,61 +258,14 @@
       "matches": [
         {
           "league": "Bundesliga",
-          "home": "Freiburg",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/126.png",
-          "away": "RB Leipzig",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/11420.png",
-          "score": "2 - 2",
-          "detail": "FT",
-          "venue": "Europa-Park Stadion",
-          "events": [
-            "11' Igor Matanovic (Goal - Header)",
-            "23' Neil El Aynaoui (Yellow Card)",
-            "38' Ezechiel Banzuzi (Yellow Card)",
-            "43' Maximilian Eggestein (Penalty - Scored)",
-            "53' Christopher Nkunku (Penalty - Scored)",
-            "61' Brajan Gruda (Yellow Card)",
-            "90'+3' Christoph Baumgartner (Goal - Volley)"
-          ],
-          "live": false
-        },
-        {
-          "league": "Bundesliga",
-          "home": "Hoffenheim",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/7911.png",
-          "away": "Augsburg",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/3841.png",
-          "score": "0 - 4",
-          "detail": "FT",
-          "venue": "PreZero Arena",
-          "events": [
-            "12' Yannik Keitel (Goal - Header)",
-            "18' Juma Bah (Yellow Card)",
-            "20' Mats Rots (Red Card)",
-            "23' Fabian Rieder (Goal - Free-kick)",
-            "34' Marius Wolf (Goal)",
-            "45'+7' Juma Bah (Goal - Header)",
-            "56' Hennes Behrens (Yellow Card)"
-          ],
-          "live": false
-        },
-        {
-          "league": "Bundesliga",
-          "home": "Dortmund",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/124.png",
-          "away": "Leverkusen",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/131.png",
-          "score": "1 - 2",
-          "detail": "FT",
-          "venue": "Signal Iduna Park",
-          "events": [
-            "8' Felix Nmecha (Goal)",
-            "9' Aleix García (Yellow Card)",
-            "12' Waldemar Anton (Yellow Card)",
-            "45'+4' Felix Nmecha (Yellow Card)",
-            "69' Patrik Schick (Goal - Header)",
-            "80' Ezequiel Fernández (Goal - Header)"
-          ],
+          "home": "Bayern",
+          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/132.png",
+          "away": "Paderborn",
+          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/3307.png",
+          "score": "VS",
+          "detail": "Scheduled",
+          "venue": "Allianz Arena",
+          "events": [],
           "live": false
         }
       ]
