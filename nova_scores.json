@@ -1,5 +1,5 @@
 {
-  "updated_at": "02.12.2026 00:47",
+  "updated_at": "02.12.2026 00:48",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -199,13 +199,14 @@
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/388.png",
           "away": "Ipswich",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/373.png",
-          "score": "1 - 0",
-          "detail": "CANLI 88'",
+          "score": "2 - 0",
+          "detail": "CANLI 89'",
           "venue": "Coventry Building Society Arena",
           "events": [
             "42' Brandon Thomas-Asante (Goal)",
             "57' Fatawu Issahaku (Yellow Card)",
-            "78' Jack Clarke (Yellow Card)"
+            "78' Jack Clarke (Yellow Card)",
+            "88' Brandon Thomas-Asante (Goal)"
           ],
           "live": true
         }
