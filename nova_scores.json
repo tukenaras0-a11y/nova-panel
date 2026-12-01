@@ -1,5 +1,5 @@
 {
-  "updated_at": "01.12.2026 08:11",
+  "updated_at": "01.12.2026 08:12",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -241,39 +241,14 @@
       "matches": [
         {
           "league": "Serie A",
-          "home": "Lecce",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/113.png",
-          "away": "Atalanta",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/105.png",
-          "score": "1 - 2",
-          "detail": "FT",
-          "venue": "Via Del Mare",
-          "events": [
-            "5' Eljif Elmas (Goal)",
-            "6' Nikola Krstovic (Goal)",
-            "8' Medon Berisha (Goal - Volley)",
-            "62' Joel Monteiro (Yellow Card)",
-            "71' Danilo Veiga (Yellow Card)",
-            "77' Kialonda Gaspar (Yellow Card)",
-            "88' Gianluca Gaetano (Yellow Card)"
-          ],
-          "live": false
-        },
-        {
-          "league": "Serie A",
-          "home": "Cagliari",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/2925.png",
-          "away": "Milan",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/103.png",
-          "score": "0 - 1",
-          "detail": "FT",
-          "venue": "Unipol Domus",
-          "events": [
-            "8' Adrien Rabiot (Goal)",
-            "12' Daniel Maldini (Yellow Card)",
-            "58' Diego Moreira (Yellow Card)",
-            "90'+1' Nicola Grandu (Yellow Card)"
-          ],
+          "home": "Bologna",
+          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/107.png",
+          "away": "AS Roma",
+          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/104.png",
+          "score": "VS",
+          "detail": "Scheduled",
+          "venue": "Renato Dall'Ara",
+          "events": [],
           "live": false
         }
       ]
