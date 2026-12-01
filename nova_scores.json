@@ -1,5 +1,5 @@
 {
-  "updated_at": "01.12.2026 23:30",
+  "updated_at": "01.12.2026 23:31",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -200,7 +200,7 @@
           "away": "Ipswich",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/373.png",
           "score": "0 - 0",
-          "detail": "CANLI 30'",
+          "detail": "CANLI 31'",
           "venue": "Coventry Building Society Arena",
           "events": [],
           "live": true
