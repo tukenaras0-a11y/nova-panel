@@ -1,5 +1,5 @@
 {
-  "updated_at": "01.12.2026 08:03",
+  "updated_at": "01.12.2026 08:04",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -260,14 +260,39 @@
       "matches": [
         {
           "league": "Serie A",
-          "home": "Bologna",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/107.png",
-          "away": "AS Roma",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/104.png",
-          "score": "VS",
-          "detail": "Scheduled",
-          "venue": "Renato Dall'Ara",
-          "events": [],
+          "home": "Lecce",
+          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/113.png",
+          "away": "Atalanta",
+          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/105.png",
+          "score": "1 - 2",
+          "detail": "FT",
+          "venue": "Via Del Mare",
+          "events": [
+            "5' Eljif Elmas (Goal)",
+            "6' Nikola Krstovic (Goal)",
+            "8' Medon Berisha (Goal - Volley)",
+            "62' Joel Monteiro (Yellow Card)",
+            "71' Danilo Veiga (Yellow Card)",
+            "77' Kialonda Gaspar (Yellow Card)",
+            "88' Gianluca Gaetano (Yellow Card)"
+          ],
+          "live": false
+        },
+        {
+          "league": "Serie A",
+          "home": "Cagliari",
+          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/2925.png",
+          "away": "Milan",
+          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/103.png",
+          "score": "0 - 1",
+          "detail": "FT",
+          "venue": "Unipol Domus",
+          "events": [
+            "8' Adrien Rabiot (Goal)",
+            "12' Daniel Maldini (Yellow Card)",
+            "58' Diego Moreira (Yellow Card)",
+            "90'+1' Nicola Grandu (Yellow Card)"
+          ],
           "live": false
         }
       ]
@@ -277,14 +302,61 @@
       "matches": [
         {
           "league": "Bundesliga",
-          "home": "Bayern",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/132.png",
-          "away": "Paderborn",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/3307.png",
-          "score": "VS",
-          "detail": "Scheduled",
-          "venue": "Allianz Arena",
-          "events": [],
+          "home": "Freiburg",
+          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/126.png",
+          "away": "RB Leipzig",
+          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/11420.png",
+          "score": "2 - 2",
+          "detail": "FT",
+          "venue": "Europa-Park Stadion",
+          "events": [
+            "11' Igor Matanovic (Goal - Header)",
+            "23' Neil El Aynaoui (Yellow Card)",
+            "38' Ezechiel Banzuzi (Yellow Card)",
+            "43' Maximilian Eggestein (Penalty - Scored)",
+            "53' Christopher Nkunku (Penalty - Scored)",
+            "61' Brajan Gruda (Yellow Card)",
+            "90'+3' Christoph Baumgartner (Goal - Volley)"
+          ],
+          "live": false
+        },
+        {
+          "league": "Bundesliga",
+          "home": "Hoffenheim",
+          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/7911.png",
+          "away": "Augsburg",
+          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/3841.png",
+          "score": "0 - 4",
+          "detail": "FT",
+          "venue": "PreZero Arena",
+          "events": [
+            "12' Yannik Keitel (Goal - Header)",
+            "18' Juma Bah (Yellow Card)",
+            "20' Mats Rots (Red Card)",
+            "23' Fabian Rieder (Goal - Free-kick)",
+            "34' Marius Wolf (Goal)",
+            "45'+7' Juma Bah (Goal - Header)",
+            "56' Hennes Behrens (Yellow Card)"
+          ],
+          "live": false
+        },
+        {
+          "league": "Bundesliga",
+          "home": "Dortmund",
+          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/124.png",
+          "away": "Leverkusen",
+          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/131.png",
+          "score": "1 - 2",
+          "detail": "FT",
+          "venue": "Signal Iduna Park",
+          "events": [
+            "8' Felix Nmecha (Goal)",
+            "9' Aleix García (Yellow Card)",
+            "12' Waldemar Anton (Yellow Card)",
+            "45'+4' Felix Nmecha (Yellow Card)",
+            "69' Patrik Schick (Goal - Header)",
+            "80' Ezequiel Fernández (Goal - Header)"
+          ],
           "live": false
         }
       ]
