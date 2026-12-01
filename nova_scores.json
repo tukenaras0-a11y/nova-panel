@@ -1,44 +1,19 @@
 {
-  "updated_at": "01.12.2026 08:06",
+  "updated_at": "01.12.2026 08:07",
   "leagues": [
     {
       "name": "Süper Lig",
       "matches": [
         {
           "league": "Süper Lig",
-          "home": "Goztepe",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/789.png",
-          "away": "Trabzonspor",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/997.png",
-          "score": "0 - 1",
-          "detail": "FT",
-          "venue": "Göztepe Gürsel Aksel Stadi",
-          "events": [
-            "34' Stefan Savic (Yellow Card)",
-            "38' Alex Matos (Yellow Card)",
-            "47' Ernest Muçi (Goal)",
-            "71' Malcom Bokele (Yellow Card)"
-          ],
-          "live": false
-        },
-        {
-          "league": "Süper Lig",
-          "home": "Besiktas",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/1895.png",
-          "away": "Galatasaray",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/432.png",
-          "score": "1 - 1",
-          "detail": "FT",
-          "venue": "Vodafone Park",
-          "events": [
-            "17' Baris Alper Yilmaz (Goal)",
-            "19' Wilfried Singo (Yellow Card)",
-            "31' Dusan Vlahovic (Goal)",
-            "41' Salih Özcan (Yellow Card)",
-            "56' Orkun Kökçü (Yellow Card)",
-            "56' Ismail Jakobs (Yellow Card)",
-            "80' Baris Alper Yilmaz (Yellow Card)"
-          ],
+          "home": "Galatasaray",
+          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/432.png",
+          "away": "Caykur Rizespor",
+          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/7656.png",
+          "score": "VS",
+          "detail": "Scheduled",
+          "venue": "RAMS Park",
+          "events": [],
           "live": false
         }
       ]
