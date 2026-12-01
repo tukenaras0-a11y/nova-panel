@@ -1,5 +1,5 @@
 {
-  "updated_at": "02.12.2026 00:17",
+  "updated_at": "02.12.2026 00:18",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -200,10 +200,11 @@
           "away": "Ipswich",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/373.png",
           "score": "1 - 0",
-          "detail": "CANLI 58'",
+          "detail": "CANLI 59'",
           "venue": "Coventry Building Society Arena",
           "events": [
-            "42' Brandon Thomas-Asante (Goal)"
+            "42' Brandon Thomas-Asante (Goal)",
+            "57' Fatawu Issahaku (Yellow Card)"
           ],
           "live": true
         }
