@@ -1,5 +1,5 @@
 {
-  "updated_at": "01.12.2026 23:43",
+  "updated_at": "01.12.2026 23:44",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -199,10 +199,12 @@
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/388.png",
           "away": "Ipswich",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/373.png",
-          "score": "0 - 0",
-          "detail": "CANLI 42'",
+          "score": "1 - 0",
+          "detail": "CANLI 43'",
           "venue": "Coventry Building Society Arena",
-          "events": [],
+          "events": [
+            "42' Brandon Thomas-Asante (Goal)"
+          ],
           "live": true
         }
       ]
