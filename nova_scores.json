@@ -1,5 +1,5 @@
 {
-  "updated_at": "02.12.2026 23:25",
+  "updated_at": "02.12.2026 23:26",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -155,13 +155,14 @@
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/306.png",
           "away": "Nottm Forest",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/393.png",
-          "score": "0 - 1",
-          "detail": "CANLI 45'+10'",
+          "score": "1 - 1",
+          "detail": "CANLI 45'+11'",
           "venue": "The MKM Stadium",
           "events": [
-            "43' Ryan Yates (Goal - Volley)",
+            "43' Ryan Yates (Goal)",
             "45'+3' Nobel Mendy (Yellow Card)",
-            "45'+10' Liam Delap (Yellow Card)"
+            "45'+10' Liam Delap (Yellow Card)",
+            "45'+10' Oliver McBurnie (Penalty - Scored)"
           ],
           "live": true
         },
@@ -204,7 +205,7 @@
           "away": "Brighton",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/331.png",
           "score": "0 - 0",
-          "detail": "CANLI 10'",
+          "detail": "CANLI 11'",
           "venue": "Vitality Stadium",
           "events": [],
           "live": true
@@ -216,7 +217,7 @@
           "away": "Everton",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/368.png",
           "score": "0 - 1",
-          "detail": "CANLI 10'",
+          "detail": "CANLI 11'",
           "venue": "Villa Park",
           "events": [
             "7' Jake O'Brien (Goal - Header)"
@@ -230,7 +231,7 @@
           "away": "Arsenal",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/359.png",
           "score": "0 - 0",
-          "detail": "CANLI 10'",
+          "detail": "CANLI 11'",
           "venue": "Gtech Community Stadium",
           "events": [],
           "live": true
@@ -242,7 +243,7 @@
           "away": "Man Utd",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/360.png",
           "score": "0 - 0",
-          "detail": "CANLI 10'",
+          "detail": "CANLI 11'",
           "venue": "St. James' Park",
           "events": [],
           "live": true
