@@ -1,5 +1,5 @@
 {
-  "updated_at": "03.12.2026 00:25",
+  "updated_at": "03.12.2026 00:26",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -136,33 +136,12 @@
       "matches": [
         {
           "league": "Premier Lig",
-          "home": "Chelsea",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/363.png",
-          "away": "C Palace",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/384.png",
-          "score": "2 - 1",
-          "detail": "CANLI 90'+8'",
-          "venue": "Stamford Bridge",
-          "events": [
-            "28' Adam Wharton (Yellow Card)",
-            "43' Chris Richards (Yellow Card)",
-            "49' Jean-Philippe Mateta (Goal)",
-            "68' Moisés Caicedo (Yellow Card)",
-            "86' Ben Chilwell (Yellow Card)",
-            "90' Jørgen Strand Larsen (Yellow Card)",
-            "90'+4' Levi Colwill (Goal)",
-            "90'+6' Estêvão (Goal)"
-          ],
-          "live": true
-        },
-        {
-          "league": "Premier Lig",
           "home": "Hull",
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/306.png",
           "away": "Nottm Forest",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/393.png",
           "score": "1 - 1",
-          "detail": "CANLI 89'",
+          "detail": "CANLI 90'",
           "venue": "The MKM Stadium",
           "events": [
             "43' Ryan Yates (Goal)",
@@ -181,7 +160,7 @@
           "away": "Sunderland",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/366.png",
           "score": "2 - 1",
-          "detail": "CANLI 90'+6'",
+          "detail": "CANLI 90'+7'",
           "venue": "Anfield",
           "events": [
             "9' Florian Wirtz (Goal)",
@@ -199,7 +178,7 @@
           "away": "Brighton",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/331.png",
           "score": "0 - 0",
-          "detail": "CANLI 54'",
+          "detail": "CANLI 55'",
           "venue": "Vitality Stadium",
           "events": [
             "31' Luka Vuskovic (Yellow Card)",
@@ -214,7 +193,7 @@
           "away": "Everton",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/368.png",
           "score": "0 - 1",
-          "detail": "CANLI 51'",
+          "detail": "CANLI 52'",
           "venue": "Villa Park",
           "events": [
             "7' Jake O'Brien (Goal - Header)",
@@ -229,7 +208,7 @@
           "away": "Arsenal",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/359.png",
           "score": "0 - 1",
-          "detail": "CANLI 53'",
+          "detail": "CANLI 54'",
           "venue": "Gtech Community Stadium",
           "events": [
             "13' Bruno Guimarães (Yellow Card)",
@@ -245,7 +224,7 @@
           "away": "Man Utd",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/360.png",
           "score": "1 - 0",
-          "detail": "CANLI 53'",
+          "detail": "CANLI 54'",
           "venue": "St. James' Park",
           "events": [
             "30' Harvey Barnes (Goal)",
@@ -254,6 +233,27 @@
             "47' Matthijs de Ligt (Yellow Card)"
           ],
           "live": true
+        },
+        {
+          "league": "Premier Lig",
+          "home": "Chelsea",
+          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/363.png",
+          "away": "C Palace",
+          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/384.png",
+          "score": "2 - 1",
+          "detail": "FT",
+          "venue": "Stamford Bridge",
+          "events": [
+            "28' Adam Wharton (Yellow Card)",
+            "43' Chris Richards (Yellow Card)",
+            "49' Jean-Philippe Mateta (Goal)",
+            "68' Moisés Caicedo (Yellow Card)",
+            "86' Ben Chilwell (Yellow Card)",
+            "90' Jørgen Strand Larsen (Yellow Card)",
+            "90'+4' Levi Colwill (Goal)",
+            "90'+6' Estêvão (Goal)"
+          ],
+          "live": false
         },
         {
           "league": "Premier Lig",
