@@ -1,5 +1,5 @@
 {
-  "updated_at": "02.12.2026 23:06",
+  "updated_at": "02.12.2026 23:07",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -141,7 +141,7 @@
           "away": "C Palace",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/384.png",
           "score": "0 - 0",
-          "detail": "CANLI 36'",
+          "detail": "CANLI 38'",
           "venue": "Stamford Bridge",
           "events": [
             "28' Adam Wharton (Yellow Card)"
@@ -155,7 +155,7 @@
           "away": "Nottm Forest",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/393.png",
           "score": "0 - 0",
-          "detail": "CANLI 36'",
+          "detail": "CANLI 37'",
           "venue": "The MKM Stadium",
           "events": [],
           "live": true
