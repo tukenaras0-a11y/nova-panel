@@ -1,5 +1,5 @@
 {
-  "updated_at": "03.12.2026 00:42",
+  "updated_at": "03.12.2026 00:43",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -141,7 +141,7 @@
           "away": "Brighton",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/331.png",
           "score": "0 - 0",
-          "detail": "CANLI 71'",
+          "detail": "CANLI 72'",
           "venue": "Vitality Stadium",
           "events": [
             "31' Luka Vuskovic (Yellow Card)",
@@ -156,7 +156,7 @@
           "away": "Everton",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/368.png",
           "score": "1 - 1",
-          "detail": "CANLI 67'",
+          "detail": "CANLI 69'",
           "venue": "Villa Park",
           "events": [
             "7' Jake O'Brien (Goal - Header)",
@@ -173,7 +173,7 @@
           "away": "Arsenal",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/359.png",
           "score": "0 - 1",
-          "detail": "CANLI 69'",
+          "detail": "CANLI 70'",
           "venue": "Gtech Community Stadium",
           "events": [
             "13' Bruno Guimarães (Yellow Card)",
@@ -189,7 +189,7 @@
           "away": "Man Utd",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/360.png",
           "score": "1 - 0",
-          "detail": "CANLI 70'",
+          "detail": "CANLI 71'",
           "venue": "St. James' Park",
           "events": [
             "30' Harvey Barnes (Goal)",
@@ -286,13 +286,13 @@
           "away": "Atlético",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/1068.png",
           "score": "2 - 0",
-          "detail": "CANLI 51'",
+          "detail": "CANLI 52'",
           "venue": "Spotify Camp Nou",
           "events": [
             "27' Raphinha (Penalty - Scored)",
             "32' Lamine Yamal (Yellow Card)",
             "48' Gerard Martín (Yellow Card)",
-            "51' Lamine Yamal (Goal)"
+            "50' Lamine Yamal (Goal)"
           ],
           "live": true
         },
