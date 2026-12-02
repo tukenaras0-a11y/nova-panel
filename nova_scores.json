@@ -1,5 +1,5 @@
 {
-  "updated_at": "03.12.2026 00:23",
+  "updated_at": "03.12.2026 00:24",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -140,8 +140,8 @@
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/363.png",
           "away": "C Palace",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/384.png",
-          "score": "1 - 1",
-          "detail": "CANLI 90'+6'",
+          "score": "2 - 1",
+          "detail": "CANLI 90'+7'",
           "venue": "Stamford Bridge",
           "events": [
             "28' Adam Wharton (Yellow Card)",
@@ -150,7 +150,8 @@
             "68' Moisés Caicedo (Yellow Card)",
             "86' Ben Chilwell (Yellow Card)",
             "90' Jørgen Strand Larsen (Yellow Card)",
-            "90'+4' Levi Colwill (Goal)"
+            "90'+4' Levi Colwill (Goal)",
+            "90'+6' Estêvão (Goal)"
           ],
           "live": true
         },
@@ -180,7 +181,7 @@
           "away": "Sunderland",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/366.png",
           "score": "1 - 1",
-          "detail": "CANLI 90'+4'",
+          "detail": "CANLI 90'+5'",
           "venue": "Anfield",
           "events": [
             "9' Florian Wirtz (Goal)",
@@ -197,7 +198,7 @@
           "away": "Brighton",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/331.png",
           "score": "0 - 0",
-          "detail": "CANLI 52'",
+          "detail": "CANLI 53'",
           "venue": "Vitality Stadium",
           "events": [
             "31' Luka Vuskovic (Yellow Card)",
@@ -212,7 +213,7 @@
           "away": "Everton",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/368.png",
           "score": "0 - 1",
-          "detail": "CANLI 49'",
+          "detail": "CANLI 50'",
           "venue": "Villa Park",
           "events": [
             "7' Jake O'Brien (Goal - Header)",
@@ -243,7 +244,7 @@
           "away": "Man Utd",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/360.png",
           "score": "1 - 0",
-          "detail": "CANLI 51'",
+          "detail": "CANLI 52'",
           "venue": "St. James' Park",
           "events": [
             "30' Harvey Barnes (Goal)",
