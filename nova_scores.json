@@ -1,5 +1,5 @@
 {
-  "updated_at": "02.12.2026 22:52",
+  "updated_at": "02.12.2026 22:53",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -141,7 +141,7 @@
           "away": "C Palace",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/384.png",
           "score": "0 - 0",
-          "detail": "CANLI 22'",
+          "detail": "CANLI 23'",
           "venue": "Stamford Bridge",
           "events": [],
           "live": true
@@ -153,7 +153,7 @@
           "away": "Nottm Forest",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/393.png",
           "score": "0 - 0",
-          "detail": "CANLI 22'",
+          "detail": "CANLI 23'",
           "venue": "The MKM Stadium",
           "events": [],
           "live": true
@@ -165,7 +165,7 @@
           "away": "Sunderland",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/366.png",
           "score": "1 - 0",
-          "detail": "CANLI 22'",
+          "detail": "CANLI 23'",
           "venue": "Anfield",
           "events": [
             "9' Florian Wirtz (Goal)",
@@ -245,7 +245,7 @@
           "away": "Real Madrid",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/86.png",
           "score": "0 - 4",
-          "detail": "CANLI 90'+3'",
+          "detail": "FT",
           "venue": "Reale Arena",
           "events": [
             "36' Héctor Fort (Yellow Card)",
@@ -254,9 +254,10 @@
             "65' Antonio Rüdiger (Goal - Header)",
             "68' Jon Martín (Yellow Card)",
             "71' Arda Güler (Goal - Free-kick)",
-            "76' Vinícius Júnior (Goal)"
+            "76' Vinícius Júnior (Goal)",
+            "90'+3' Aurélien Tchouaméni (Yellow Card)"
           ],
-          "live": true
+          "live": false
         },
         {
           "league": "La Liga",
