@@ -1,5 +1,5 @@
 {
-  "updated_at": "03.12.2026 01:04",
+  "updated_at": "03.12.2026 01:05",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -136,28 +136,12 @@
       "matches": [
         {
           "league": "Premier Lig",
-          "home": "Bournemouth",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/349.png",
-          "away": "Brighton",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/331.png",
-          "score": "0 - 0",
-          "detail": "CANLI 90'+3'",
-          "venue": "Vitality Stadium",
-          "events": [
-            "31' Luka Vuskovic (Yellow Card)",
-            "51' Maxim De Cuyper (Yellow Card)",
-            "90'+2' Adrien Truffert (Yellow Card)"
-          ],
-          "live": true
-        },
-        {
-          "league": "Premier Lig",
           "home": "Aston Villa",
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/362.png",
           "away": "Everton",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/368.png",
           "score": "2 - 1",
-          "detail": "CANLI 89'",
+          "detail": "CANLI 90'+1'",
           "venue": "Villa Park",
           "events": [
             "7' Jake O'Brien (Goal - Header)",
@@ -165,7 +149,8 @@
             "60' João Gomes (Goal)",
             "63' Emiliano Buendía (Yellow Card)",
             "69' James Garner (Yellow Card)",
-            "75' Brian Madjo (Goal)"
+            "75' Brian Madjo (Goal)",
+            "88' Brennan Johnson (Yellow Card)"
           ],
           "live": true
         },
@@ -176,13 +161,14 @@
           "away": "Arsenal",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/359.png",
           "score": "1 - 1",
-          "detail": "CANLI 90'+2'",
+          "detail": "CANLI 90'+3'",
           "venue": "Gtech Community Stadium",
           "events": [
             "13' Bruno Guimarães (Yellow Card)",
             "29' Eberechi Eze (Goal)",
             "45'+1' William Saliba (Yellow Card)",
-            "88' Dango Ouattara (Goal)"
+            "88' Dango Ouattara (Goal)",
+            "90'+1' Fábio Carvalho (Yellow Card)"
           ],
           "live": true
         },
@@ -193,7 +179,7 @@
           "away": "Man Utd",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/360.png",
           "score": "2 - 1",
-          "detail": "CANLI 90'+2'",
+          "detail": "CANLI 90'+3'",
           "venue": "St. James' Park",
           "events": [
             "30' Harvey Barnes (Goal)",
@@ -280,6 +266,22 @@
             "40' Erling Haaland (Goal)"
           ],
           "live": false
+        },
+        {
+          "league": "Premier Lig",
+          "home": "Bournemouth",
+          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/349.png",
+          "away": "Brighton",
+          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/331.png",
+          "score": "0 - 0",
+          "detail": "FT",
+          "venue": "Vitality Stadium",
+          "events": [
+            "31' Luka Vuskovic (Yellow Card)",
+            "51' Maxim De Cuyper (Yellow Card)",
+            "90'+2' Adrien Truffert (Yellow Card)"
+          ],
+          "live": false
         }
       ]
     },
@@ -293,7 +295,7 @@
           "away": "Atlético",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/1068.png",
           "score": "2 - 0",
-          "detail": "CANLI 73'",
+          "detail": "CANLI 74'",
           "venue": "Spotify Camp Nou",
           "events": [
             "27' Raphinha (Penalty - Scored)",
