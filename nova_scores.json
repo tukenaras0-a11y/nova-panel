@@ -1,5 +1,5 @@
 {
-  "updated_at": "02.12.2026 22:51",
+  "updated_at": "02.12.2026 22:52",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -141,7 +141,7 @@
           "away": "C Palace",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/384.png",
           "score": "0 - 0",
-          "detail": "CANLI 21'",
+          "detail": "CANLI 22'",
           "venue": "Stamford Bridge",
           "events": [],
           "live": true
@@ -153,7 +153,7 @@
           "away": "Nottm Forest",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/393.png",
           "score": "0 - 0",
-          "detail": "CANLI 21'",
+          "detail": "CANLI 22'",
           "venue": "The MKM Stadium",
           "events": [],
           "live": true
@@ -165,7 +165,7 @@
           "away": "Sunderland",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/366.png",
           "score": "1 - 0",
-          "detail": "CANLI 21'",
+          "detail": "CANLI 22'",
           "venue": "Anfield",
           "events": [
             "9' Florian Wirtz (Goal)",
@@ -180,7 +180,7 @@
           "away": "Leeds",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/357.png",
           "score": "0 - 0",
-          "detail": "CANLI 21'",
+          "detail": "CANLI 22'",
           "venue": "Etihad Stadium",
           "events": [],
           "live": true
@@ -245,7 +245,7 @@
           "away": "Real Madrid",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/86.png",
           "score": "0 - 4",
-          "detail": "CANLI 90'+2'",
+          "detail": "CANLI 90'+3'",
           "venue": "Reale Arena",
           "events": [
             "36' Héctor Fort (Yellow Card)",
