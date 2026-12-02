@@ -1,5 +1,5 @@
 {
-  "updated_at": "03.12.2026 01:10",
+  "updated_at": "03.12.2026 01:11",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -136,28 +136,6 @@
       "matches": [
         {
           "league": "Premier Lig",
-          "home": "Aston Villa",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/362.png",
-          "away": "Everton",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/368.png",
-          "score": "2 - 1",
-          "detail": "CANLI 90'+6'",
-          "venue": "Villa Park",
-          "events": [
-            "7' Jake O'Brien (Goal - Header)",
-            "38' João Gomes (Yellow Card)",
-            "60' João Gomes (Goal)",
-            "63' Emiliano Buendía (Yellow Card)",
-            "69' James Garner (Yellow Card)",
-            "75' Brian Madjo (Goal)",
-            "88' Brennan Johnson (Yellow Card)",
-            "90'  (Yellow Card)",
-            "90'+2' Pau Torres (Yellow Card)"
-          ],
-          "live": true
-        },
-        {
-          "league": "Premier Lig",
           "home": "Chelsea",
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/363.png",
           "away": "C Palace",
@@ -247,6 +225,30 @@
         },
         {
           "league": "Premier Lig",
+          "home": "Aston Villa",
+          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/362.png",
+          "away": "Everton",
+          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/368.png",
+          "score": "2 - 1",
+          "detail": "FT",
+          "venue": "Villa Park",
+          "events": [
+            "7' Jake O'Brien (Goal - Header)",
+            "38' João Gomes (Yellow Card)",
+            "60' João Gomes (Goal)",
+            "63' Emiliano Buendía (Yellow Card)",
+            "69' James Garner (Yellow Card)",
+            "75' Brian Madjo (Goal)",
+            "88' Brennan Johnson (Yellow Card)",
+            "90'  (Yellow Card)",
+            "90'+2' Pau Torres (Yellow Card)",
+            "90'+5' Kiernan Dewsbury-Hall (Yellow Card)",
+            "90'+6' Jack Grealish (Yellow Card)"
+          ],
+          "live": false
+        },
+        {
+          "league": "Premier Lig",
           "home": "Brentford",
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/337.png",
           "away": "Arsenal",
@@ -297,7 +299,7 @@
           "away": "Atlético",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/1068.png",
           "score": "2 - 0",
-          "detail": "CANLI 79'",
+          "detail": "CANLI 80'",
           "venue": "Spotify Camp Nou",
           "events": [
             "27' Raphinha (Penalty - Scored)",
