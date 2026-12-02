@@ -1,5 +1,5 @@
 {
-  "updated_at": "02.12.2026 23:30",
+  "updated_at": "02.12.2026 23:31",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -205,7 +205,7 @@
           "away": "Brighton",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/331.png",
           "score": "0 - 0",
-          "detail": "CANLI 15'",
+          "detail": "CANLI 16'",
           "venue": "Vitality Stadium",
           "events": [],
           "live": true
@@ -231,7 +231,7 @@
           "away": "Arsenal",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/359.png",
           "score": "0 - 0",
-          "detail": "CANLI 15'",
+          "detail": "CANLI 16'",
           "venue": "Gtech Community Stadium",
           "events": [
             "13' Bruno Guimarães (Yellow Card)"
