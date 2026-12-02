@@ -1,5 +1,5 @@
 {
-  "updated_at": "02.12.2026 23:24",
+  "updated_at": "02.12.2026 23:25",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -156,11 +156,12 @@
           "away": "Nottm Forest",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/393.png",
           "score": "0 - 1",
-          "detail": "CANLI 45'+9'",
+          "detail": "CANLI 45'+10'",
           "venue": "The MKM Stadium",
           "events": [
             "43' Ryan Yates (Goal - Volley)",
-            "45'+3' Nobel Mendy (Yellow Card)"
+            "45'+3' Nobel Mendy (Yellow Card)",
+            "45'+10' Liam Delap (Yellow Card)"
           ],
           "live": true
         },
@@ -203,7 +204,7 @@
           "away": "Brighton",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/331.png",
           "score": "0 - 0",
-          "detail": "CANLI 9'",
+          "detail": "CANLI 10'",
           "venue": "Vitality Stadium",
           "events": [],
           "live": true
@@ -215,7 +216,7 @@
           "away": "Everton",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/368.png",
           "score": "0 - 1",
-          "detail": "CANLI 9'",
+          "detail": "CANLI 10'",
           "venue": "Villa Park",
           "events": [
             "7' Jake O'Brien (Goal - Header)"
@@ -229,7 +230,7 @@
           "away": "Arsenal",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/359.png",
           "score": "0 - 0",
-          "detail": "CANLI 9'",
+          "detail": "CANLI 10'",
           "venue": "Gtech Community Stadium",
           "events": [],
           "live": true
@@ -241,7 +242,7 @@
           "away": "Man Utd",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/360.png",
           "score": "0 - 0",
-          "detail": "CANLI 9'",
+          "detail": "CANLI 10'",
           "venue": "St. James' Park",
           "events": [],
           "live": true
