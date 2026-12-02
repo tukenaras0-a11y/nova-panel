@@ -1,5 +1,5 @@
 {
-  "updated_at": "02.12.2026 23:54",
+  "updated_at": "02.12.2026 23:55",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -141,7 +141,7 @@
           "away": "C Palace",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/384.png",
           "score": "0 - 1",
-          "detail": "CANLI 67'",
+          "detail": "CANLI 68'",
           "venue": "Stamford Bridge",
           "events": [
             "28' Adam Wharton (Yellow Card)",
@@ -157,7 +157,7 @@
           "away": "Nottm Forest",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/393.png",
           "score": "1 - 1",
-          "detail": "CANLI 57'",
+          "detail": "CANLI 59'",
           "venue": "The MKM Stadium",
           "events": [
             "43' Ryan Yates (Goal)",
@@ -175,7 +175,7 @@
           "away": "Sunderland",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/366.png",
           "score": "1 - 1",
-          "detail": "CANLI 66'",
+          "detail": "CANLI 67'",
           "venue": "Anfield",
           "events": [
             "9' Florian Wirtz (Goal)",
@@ -192,7 +192,7 @@
           "away": "Leeds",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/357.png",
           "score": "2 - 0",
-          "detail": "CANLI 66'",
+          "detail": "CANLI 67'",
           "venue": "Etihad Stadium",
           "events": [
             "28' Enzo Fernández (Goal)",
@@ -207,7 +207,7 @@
           "away": "Brighton",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/331.png",
           "score": "0 - 0",
-          "detail": "CANLI 39'",
+          "detail": "CANLI 41'",
           "venue": "Vitality Stadium",
           "events": [
             "31' Luka Vuskovic (Yellow Card)"
@@ -221,10 +221,11 @@
           "away": "Everton",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/368.png",
           "score": "0 - 1",
-          "detail": "CANLI 39'",
+          "detail": "CANLI 40'",
           "venue": "Villa Park",
           "events": [
-            "7' Jake O'Brien (Goal - Header)"
+            "7' Jake O'Brien (Goal - Header)",
+            "38' João Gomes (Yellow Card)"
           ],
           "live": true
         },
@@ -235,7 +236,7 @@
           "away": "Arsenal",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/359.png",
           "score": "0 - 1",
-          "detail": "CANLI 39'",
+          "detail": "CANLI 40'",
           "venue": "Gtech Community Stadium",
           "events": [
             "13' Bruno Guimarães (Yellow Card)",
@@ -250,11 +251,12 @@
           "away": "Man Utd",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/360.png",
           "score": "1 - 0",
-          "detail": "CANLI 40'",
+          "detail": "CANLI 41'",
           "venue": "St. James' Park",
           "events": [
             "30' Harvey Barnes (Goal)",
-            "37' William Osula (Yellow Card)"
+            "37' William Osula (Yellow Card)",
+            "40' Jacob Ramsey (Yellow Card)"
           ],
           "live": true
         }
@@ -270,7 +272,7 @@
           "away": "Atlético",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/1068.png",
           "score": "0 - 0",
-          "detail": "CANLI 22'",
+          "detail": "CANLI 23'",
           "venue": "Spotify Camp Nou",
           "events": [],
           "live": true
