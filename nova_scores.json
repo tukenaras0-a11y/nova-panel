@@ -1,5 +1,5 @@
 {
-  "updated_at": "03.12.2026 00:27",
+  "updated_at": "03.12.2026 00:28",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -141,7 +141,7 @@
           "away": "Nottm Forest",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/393.png",
           "score": "1 - 1",
-          "detail": "CANLI 90'",
+          "detail": "CANLI 90'+1'",
           "venue": "The MKM Stadium",
           "events": [
             "43' Ryan Yates (Goal)",
@@ -155,30 +155,12 @@
         },
         {
           "league": "Premier Lig",
-          "home": "Liverpool",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/364.png",
-          "away": "Sunderland",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/366.png",
-          "score": "2 - 1",
-          "detail": "CANLI 90'+8'",
-          "venue": "Anfield",
-          "events": [
-            "9' Florian Wirtz (Goal)",
-            "21' Trey Nyoni (Yellow Card)",
-            "33' Wilson Isidor (Goal)",
-            "45' Noah Sadiki (Yellow Card)",
-            "90'+5' Bradley Barcola (Goal)"
-          ],
-          "live": true
-        },
-        {
-          "league": "Premier Lig",
           "home": "Bournemouth",
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/349.png",
           "away": "Brighton",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/331.png",
           "score": "0 - 0",
-          "detail": "CANLI 56'",
+          "detail": "CANLI 57'",
           "venue": "Vitality Stadium",
           "events": [
             "31' Luka Vuskovic (Yellow Card)",
@@ -193,7 +175,7 @@
           "away": "Everton",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/368.png",
           "score": "0 - 1",
-          "detail": "CANLI 53'",
+          "detail": "CANLI 54'",
           "venue": "Villa Park",
           "events": [
             "7' Jake O'Brien (Goal - Header)",
@@ -224,7 +206,7 @@
           "away": "Man Utd",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/360.png",
           "score": "1 - 0",
-          "detail": "CANLI 55'",
+          "detail": "CANLI 56'",
           "venue": "St. James' Park",
           "events": [
             "30' Harvey Barnes (Goal)",
@@ -252,6 +234,24 @@
             "90' Jørgen Strand Larsen (Yellow Card)",
             "90'+4' Levi Colwill (Goal)",
             "90'+6' Estêvão (Goal)"
+          ],
+          "live": false
+        },
+        {
+          "league": "Premier Lig",
+          "home": "Liverpool",
+          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/364.png",
+          "away": "Sunderland",
+          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/366.png",
+          "score": "2 - 1",
+          "detail": "FT",
+          "venue": "Anfield",
+          "events": [
+            "9' Florian Wirtz (Goal)",
+            "21' Trey Nyoni (Yellow Card)",
+            "33' Wilson Isidor (Goal)",
+            "45' Noah Sadiki (Yellow Card)",
+            "90'+5' Bradley Barcola (Goal)"
           ],
           "live": false
         },
