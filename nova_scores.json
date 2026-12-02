@@ -1,5 +1,5 @@
 {
-  "updated_at": "03.12.2026 01:06",
+  "updated_at": "03.12.2026 01:07",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -141,7 +141,7 @@
           "away": "Everton",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/368.png",
           "score": "2 - 1",
-          "detail": "CANLI 90'+1'",
+          "detail": "CANLI 90'+2'",
           "venue": "Villa Park",
           "events": [
             "7' Jake O'Brien (Goal - Header)",
@@ -150,7 +150,8 @@
             "63' Emiliano Buendía (Yellow Card)",
             "69' James Garner (Yellow Card)",
             "75' Brian Madjo (Goal)",
-            "88' Brennan Johnson (Yellow Card)"
+            "88' Brennan Johnson (Yellow Card)",
+            "90'  (Yellow Card)"
           ],
           "live": true
         },
@@ -161,7 +162,7 @@
           "away": "Arsenal",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/359.png",
           "score": "1 - 1",
-          "detail": "CANLI 90'+4'",
+          "detail": "CANLI 90'+5'",
           "venue": "Gtech Community Stadium",
           "events": [
             "13' Bruno Guimarães (Yellow Card)",
@@ -179,7 +180,7 @@
           "away": "Man Utd",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/360.png",
           "score": "2 - 1",
-          "detail": "CANLI 90'+4'",
+          "detail": "CANLI 90'+5'",
           "venue": "St. James' Park",
           "events": [
             "30' Harvey Barnes (Goal)",
@@ -295,7 +296,7 @@
           "away": "Atlético",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/1068.png",
           "score": "2 - 0",
-          "detail": "CANLI 75'",
+          "detail": "CANLI 76'",
           "venue": "Spotify Camp Nou",
           "events": [
             "27' Raphinha (Penalty - Scored)",
