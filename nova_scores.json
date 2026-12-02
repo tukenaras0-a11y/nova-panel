@@ -1,5 +1,5 @@
 {
-  "updated_at": "02.12.2026 23:12",
+  "updated_at": "02.12.2026 23:13",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -155,7 +155,7 @@
           "away": "Nottm Forest",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/393.png",
           "score": "0 - 0",
-          "detail": "CANLI 42'",
+          "detail": "CANLI 43'",
           "venue": "The MKM Stadium",
           "events": [],
           "live": true
@@ -167,7 +167,7 @@
           "away": "Sunderland",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/366.png",
           "score": "1 - 1",
-          "detail": "CANLI 42'",
+          "detail": "CANLI 43'",
           "venue": "Anfield",
           "events": [
             "9' Florian Wirtz (Goal)",
