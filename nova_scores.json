@@ -1,5 +1,5 @@
 {
-  "updated_at": "03.12.2026 00:10",
+  "updated_at": "03.12.2026 00:11",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -158,7 +158,7 @@
           "away": "Nottm Forest",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/393.png",
           "score": "1 - 1",
-          "detail": "CANLI 74'",
+          "detail": "CANLI 75'",
           "venue": "The MKM Stadium",
           "events": [
             "43' Ryan Yates (Goal)",
@@ -275,7 +275,7 @@
           "away": "Atlético",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/1068.png",
           "score": "1 - 0",
-          "detail": "CANLI 38'",
+          "detail": "CANLI 39'",
           "venue": "Spotify Camp Nou",
           "events": [
             "27' Raphinha (Penalty - Scored)",
