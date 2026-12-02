@@ -1,5 +1,5 @@
 {
-  "updated_at": "03.12.2026 01:27",
+  "updated_at": "03.12.2026 01:28",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -294,27 +294,6 @@
       "matches": [
         {
           "league": "La Liga",
-          "home": "Barcelona",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/83.png",
-          "away": "Atlético",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/1068.png",
-          "score": "2 - 1",
-          "detail": "CANLI 90'+6'",
-          "venue": "Spotify Camp Nou",
-          "events": [
-            "27' Raphinha (Penalty - Scored)",
-            "32' Lamine Yamal (Yellow Card)",
-            "48' Gerard Martín (Yellow Card)",
-            "50' Lamine Yamal (Goal)",
-            "88' Jonathan David (Goal)",
-            "90' Arnau Ortiz (Yellow Card)",
-            "90' Pau Cubarsí (Yellow Card)",
-            "90'+2'  (Yellow Card)"
-          ],
-          "live": true
-        },
-        {
-          "league": "La Liga",
           "home": "Real Sociedad",
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/89.png",
           "away": "Real Madrid",
@@ -331,6 +310,27 @@
             "71' Arda Güler (Goal - Free-kick)",
             "76' Vinícius Júnior (Goal)",
             "90'+3' Aurélien Tchouaméni (Yellow Card)"
+          ],
+          "live": false
+        },
+        {
+          "league": "La Liga",
+          "home": "Barcelona",
+          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/83.png",
+          "away": "Atlético",
+          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/1068.png",
+          "score": "2 - 1",
+          "detail": "FT",
+          "venue": "Spotify Camp Nou",
+          "events": [
+            "27' Raphinha (Penalty - Scored)",
+            "32' Lamine Yamal (Yellow Card)",
+            "48' Gerard Martín (Yellow Card)",
+            "50' Lamine Yamal (Goal)",
+            "88' Jonathan David (Goal)",
+            "90' Arnau Ortiz (Yellow Card)",
+            "90' Pau Cubarsí (Yellow Card)",
+            "90'+2'  (Yellow Card)"
           ],
           "live": false
         }
