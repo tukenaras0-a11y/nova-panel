@@ -1,5 +1,5 @@
 {
-  "updated_at": "03.12.2026 00:21",
+  "updated_at": "03.12.2026 00:22",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -141,7 +141,7 @@
           "away": "C Palace",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/384.png",
           "score": "0 - 1",
-          "detail": "CANLI 90'+4'",
+          "detail": "CANLI 90'+5'",
           "venue": "Stamford Bridge",
           "events": [
             "28' Adam Wharton (Yellow Card)",
@@ -160,7 +160,7 @@
           "away": "Nottm Forest",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/393.png",
           "score": "1 - 1",
-          "detail": "CANLI 85'",
+          "detail": "CANLI 86'",
           "venue": "The MKM Stadium",
           "events": [
             "43' Ryan Yates (Goal)",
@@ -179,7 +179,7 @@
           "away": "Sunderland",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/366.png",
           "score": "1 - 1",
-          "detail": "CANLI 90'+2'",
+          "detail": "CANLI 90'+3'",
           "venue": "Anfield",
           "events": [
             "9' Florian Wirtz (Goal)",
@@ -191,27 +191,12 @@
         },
         {
           "league": "Premier Lig",
-          "home": "Man City",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/382.png",
-          "away": "Leeds",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/357.png",
-          "score": "2 - 0",
-          "detail": "CANLI 90'+3'",
-          "venue": "Etihad Stadium",
-          "events": [
-            "28' Enzo Fernández (Goal)",
-            "40' Erling Haaland (Goal)"
-          ],
-          "live": true
-        },
-        {
-          "league": "Premier Lig",
           "home": "Bournemouth",
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/349.png",
           "away": "Brighton",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/331.png",
           "score": "0 - 0",
-          "detail": "CANLI 50'",
+          "detail": "CANLI 51'",
           "venue": "Vitality Stadium",
           "events": [
             "31' Luka Vuskovic (Yellow Card)"
@@ -225,7 +210,7 @@
           "away": "Everton",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/368.png",
           "score": "0 - 1",
-          "detail": "CANLI 47'",
+          "detail": "CANLI 48'",
           "venue": "Villa Park",
           "events": [
             "7' Jake O'Brien (Goal - Header)",
@@ -240,7 +225,7 @@
           "away": "Arsenal",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/359.png",
           "score": "0 - 1",
-          "detail": "CANLI 49'",
+          "detail": "CANLI 50'",
           "venue": "Gtech Community Stadium",
           "events": [
             "13' Bruno Guimarães (Yellow Card)",
@@ -256,7 +241,7 @@
           "away": "Man Utd",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/360.png",
           "score": "1 - 0",
-          "detail": "CANLI 49'",
+          "detail": "CANLI 50'",
           "venue": "St. James' Park",
           "events": [
             "30' Harvey Barnes (Goal)",
@@ -265,6 +250,21 @@
             "47' Matthijs de Ligt (Yellow Card)"
           ],
           "live": true
+        },
+        {
+          "league": "Premier Lig",
+          "home": "Man City",
+          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/382.png",
+          "away": "Leeds",
+          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/357.png",
+          "score": "2 - 0",
+          "detail": "FT",
+          "venue": "Etihad Stadium",
+          "events": [
+            "28' Enzo Fernández (Goal)",
+            "40' Erling Haaland (Goal)"
+          ],
+          "live": false
         }
       ]
     },
