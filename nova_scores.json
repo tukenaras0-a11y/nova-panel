@@ -1,5 +1,5 @@
 {
-  "updated_at": "03.12.2026 00:57",
+  "updated_at": "03.12.2026 00:58",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -141,7 +141,7 @@
           "away": "Brighton",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/331.png",
           "score": "0 - 0",
-          "detail": "CANLI 86'",
+          "detail": "CANLI 87'",
           "venue": "Vitality Stadium",
           "events": [
             "31' Luka Vuskovic (Yellow Card)",
@@ -156,7 +156,7 @@
           "away": "Everton",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/368.png",
           "score": "2 - 1",
-          "detail": "CANLI 82'",
+          "detail": "CANLI 83'",
           "venue": "Villa Park",
           "events": [
             "7' Jake O'Brien (Goal - Header)",
@@ -175,7 +175,7 @@
           "away": "Arsenal",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/359.png",
           "score": "0 - 1",
-          "detail": "CANLI 84'",
+          "detail": "CANLI 85'",
           "venue": "Gtech Community Stadium",
           "events": [
             "13' Bruno Guimarães (Yellow Card)",
@@ -190,8 +190,8 @@
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/361.png",
           "away": "Man Utd",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/360.png",
-          "score": "1 - 0",
-          "detail": "CANLI 85'",
+          "score": "2 - 0",
+          "detail": "CANLI 86'",
           "venue": "St. James' Park",
           "events": [
             "30' Harvey Barnes (Goal)",
@@ -200,7 +200,8 @@
             "47' Matthijs de Ligt (Yellow Card)",
             "55' Lewis Hall (Yellow Card)",
             "63' Bruno Fernandes (Yellow Card)",
-            "82' Andrey Santos (Yellow Card)"
+            "82' Andrey Santos (Yellow Card)",
+            "85' Harvey Barnes (Goal)"
           ],
           "live": true
         },
@@ -289,7 +290,7 @@
           "away": "Atlético",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/1068.png",
           "score": "2 - 0",
-          "detail": "CANLI 66'",
+          "detail": "CANLI 67'",
           "venue": "Spotify Camp Nou",
           "events": [
             "27' Raphinha (Penalty - Scored)",
