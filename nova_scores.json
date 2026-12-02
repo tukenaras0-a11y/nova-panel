@@ -1,5 +1,5 @@
 {
-  "updated_at": "02.12.2026 23:13",
+  "updated_at": "02.12.2026 23:14",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -141,10 +141,11 @@
           "away": "C Palace",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/384.png",
           "score": "0 - 0",
-          "detail": "CANLI 43'",
+          "detail": "CANLI 44'",
           "venue": "Stamford Bridge",
           "events": [
-            "28' Adam Wharton (Yellow Card)"
+            "28' Adam Wharton (Yellow Card)",
+            "43' Chris Richards (Yellow Card)"
           ],
           "live": true
         },
@@ -154,10 +155,12 @@
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/306.png",
           "away": "Nottm Forest",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/393.png",
-          "score": "0 - 0",
-          "detail": "CANLI 43'",
+          "score": "0 - 1",
+          "detail": "CANLI 44'",
           "venue": "The MKM Stadium",
-          "events": [],
+          "events": [
+            "43' Ryan Yates (Goal)"
+          ],
           "live": true
         },
         {
@@ -167,7 +170,7 @@
           "away": "Sunderland",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/366.png",
           "score": "1 - 1",
-          "detail": "CANLI 43'",
+          "detail": "CANLI 44'",
           "venue": "Anfield",
           "events": [
             "9' Florian Wirtz (Goal)",
@@ -183,7 +186,7 @@
           "away": "Leeds",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/357.png",
           "score": "2 - 0",
-          "detail": "CANLI 42'",
+          "detail": "CANLI 43'",
           "venue": "Etihad Stadium",
           "events": [
             "28' Enzo Fernández (Goal)",
