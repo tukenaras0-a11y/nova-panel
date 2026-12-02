@@ -1,5 +1,5 @@
 {
-  "updated_at": "02.12.2026 22:29",
+  "updated_at": "02.12.2026 22:30",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -140,11 +140,23 @@
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/363.png",
           "away": "C Palace",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/384.png",
-          "score": "VS",
-          "detail": "Scheduled",
+          "score": "0 - 0",
+          "detail": "CANLI 1'",
           "venue": "Stamford Bridge",
           "events": [],
-          "live": false
+          "live": true
+        },
+        {
+          "league": "Premier Lig",
+          "home": "Liverpool",
+          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/364.png",
+          "away": "Sunderland",
+          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/366.png",
+          "score": "0 - 0",
+          "detail": "CANLI 1'",
+          "venue": "Anfield",
+          "events": [],
+          "live": true
         },
         {
           "league": "Premier Lig",
@@ -155,18 +167,6 @@
           "score": "VS",
           "detail": "Scheduled",
           "venue": "The MKM Stadium",
-          "events": [],
-          "live": false
-        },
-        {
-          "league": "Premier Lig",
-          "home": "Liverpool",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/364.png",
-          "away": "Sunderland",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/366.png",
-          "score": "VS",
-          "detail": "Scheduled",
-          "venue": "Anfield",
           "events": [],
           "live": false
         },
@@ -241,15 +241,16 @@
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/89.png",
           "away": "Real Madrid",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/86.png",
-          "score": "0 - 2",
-          "detail": "CANLI 71'",
+          "score": "0 - 3",
+          "detail": "CANLI 72'",
           "venue": "Reale Arena",
           "events": [
             "36' Héctor Fort (Yellow Card)",
             "51' Eduardo Camavinga (Goal)",
             "59' Igor Zubeldia (Yellow Card)",
             "65' Antonio Rüdiger (Goal - Header)",
-            "68' Jon Martín (Yellow Card)"
+            "68' Jon Martín (Yellow Card)",
+            "71' Arda Güler (Goal - Free-kick)"
           ],
           "live": true
         },
