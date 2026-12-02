@@ -1,5 +1,5 @@
 {
-  "updated_at": "02.12.2026 22:23",
+  "updated_at": "02.12.2026 22:24",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -241,13 +241,14 @@
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/89.png",
           "away": "Real Madrid",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/86.png",
-          "score": "0 - 1",
-          "detail": "CANLI 64'",
+          "score": "0 - 2",
+          "detail": "CANLI 66'",
           "venue": "Reale Arena",
           "events": [
             "36' Héctor Fort (Yellow Card)",
             "51' Eduardo Camavinga (Goal)",
-            "59' Igor Zubeldia (Yellow Card)"
+            "59' Igor Zubeldia (Yellow Card)",
+            "65' Antonio Rüdiger (Goal - Header)"
           ],
           "live": true
         },
