@@ -1,5 +1,5 @@
 {
-  "updated_at": "03.12.2026 00:08",
+  "updated_at": "03.12.2026 00:09",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -141,7 +141,7 @@
           "away": "C Palace",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/384.png",
           "score": "0 - 1",
-          "detail": "CANLI 81'",
+          "detail": "CANLI 83'",
           "venue": "Stamford Bridge",
           "events": [
             "28' Adam Wharton (Yellow Card)",
@@ -158,7 +158,7 @@
           "away": "Nottm Forest",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/393.png",
           "score": "1 - 1",
-          "detail": "CANLI 71'",
+          "detail": "CANLI 72'",
           "venue": "The MKM Stadium",
           "events": [
             "43' Ryan Yates (Goal)",
@@ -177,7 +177,7 @@
           "away": "Sunderland",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/366.png",
           "score": "1 - 1",
-          "detail": "CANLI 79'",
+          "detail": "CANLI 81'",
           "venue": "Anfield",
           "events": [
             "9' Florian Wirtz (Goal)",
@@ -194,7 +194,7 @@
           "away": "Leeds",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/357.png",
           "score": "2 - 0",
-          "detail": "CANLI 80'",
+          "detail": "CANLI 82'",
           "venue": "Etihad Stadium",
           "events": [
             "28' Enzo Fernández (Goal)",
@@ -275,7 +275,7 @@
           "away": "Atlético",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/1068.png",
           "score": "1 - 0",
-          "detail": "CANLI 36'",
+          "detail": "CANLI 37'",
           "venue": "Spotify Camp Nou",
           "events": [
             "27' Raphinha (Penalty - Scored)",
