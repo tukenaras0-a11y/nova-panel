@@ -1,5 +1,5 @@
 {
-  "updated_at": "02.12.2026 23:15",
+  "updated_at": "02.12.2026 23:16",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -156,7 +156,7 @@
           "away": "Nottm Forest",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/393.png",
           "score": "0 - 1",
-          "detail": "CANLI 45'",
+          "detail": "CANLI 45'+1'",
           "venue": "The MKM Stadium",
           "events": [
             "43' Ryan Yates (Goal - Volley)"
@@ -175,7 +175,8 @@
           "events": [
             "9' Florian Wirtz (Goal)",
             "21' Trey Nyoni (Yellow Card)",
-            "33' Wilson Isidor (Goal)"
+            "33' Wilson Isidor (Goal)",
+            "45' Noah Sadiki (Yellow Card)"
           ],
           "live": true
         },
@@ -200,11 +201,11 @@
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/349.png",
           "away": "Brighton",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/331.png",
-          "score": "VS",
-          "detail": "Scheduled",
+          "score": "0 - 0",
+          "detail": "CANLI 1'",
           "venue": "Vitality Stadium",
           "events": [],
-          "live": false
+          "live": true
         },
         {
           "league": "Premier Lig",
@@ -212,11 +213,11 @@
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/362.png",
           "away": "Everton",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/368.png",
-          "score": "VS",
-          "detail": "Scheduled",
+          "score": "0 - 0",
+          "detail": "CANLI 1'",
           "venue": "Villa Park",
           "events": [],
-          "live": false
+          "live": true
         },
         {
           "league": "Premier Lig",
@@ -224,11 +225,11 @@
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/337.png",
           "away": "Arsenal",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/359.png",
-          "score": "VS",
-          "detail": "Scheduled",
+          "score": "0 - 0",
+          "detail": "CANLI 1'",
           "venue": "Gtech Community Stadium",
           "events": [],
-          "live": false
+          "live": true
         },
         {
           "league": "Premier Lig",
@@ -236,11 +237,11 @@
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/361.png",
           "away": "Man Utd",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/360.png",
-          "score": "VS",
-          "detail": "Scheduled",
+          "score": "0 - 0",
+          "detail": "CANLI 1'",
           "venue": "St. James' Park",
           "events": [],
-          "live": false
+          "live": true
         }
       ]
     },
