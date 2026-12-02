@@ -1,5 +1,5 @@
 {
-  "updated_at": "02.12.2026 23:55",
+  "updated_at": "02.12.2026 23:56",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -141,12 +141,13 @@
           "away": "C Palace",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/384.png",
           "score": "0 - 1",
-          "detail": "CANLI 68'",
+          "detail": "CANLI 69'",
           "venue": "Stamford Bridge",
           "events": [
             "28' Adam Wharton (Yellow Card)",
             "43' Chris Richards (Yellow Card)",
-            "49' Jean-Philippe Mateta (Goal)"
+            "49' Jean-Philippe Mateta (Goal)",
+            "68' Moisés Caicedo (Yellow Card)"
           ],
           "live": true
         },
@@ -175,7 +176,7 @@
           "away": "Sunderland",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/366.png",
           "score": "1 - 1",
-          "detail": "CANLI 67'",
+          "detail": "CANLI 68'",
           "venue": "Anfield",
           "events": [
             "9' Florian Wirtz (Goal)",
@@ -192,7 +193,7 @@
           "away": "Leeds",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/357.png",
           "score": "2 - 0",
-          "detail": "CANLI 67'",
+          "detail": "CANLI 68'",
           "venue": "Etihad Stadium",
           "events": [
             "28' Enzo Fernández (Goal)",
@@ -221,7 +222,7 @@
           "away": "Everton",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/368.png",
           "score": "0 - 1",
-          "detail": "CANLI 40'",
+          "detail": "CANLI 41'",
           "venue": "Villa Park",
           "events": [
             "7' Jake O'Brien (Goal - Header)",
@@ -236,7 +237,7 @@
           "away": "Arsenal",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/359.png",
           "score": "0 - 1",
-          "detail": "CANLI 40'",
+          "detail": "CANLI 41'",
           "venue": "Gtech Community Stadium",
           "events": [
             "13' Bruno Guimarães (Yellow Card)",
@@ -272,7 +273,7 @@
           "away": "Atlético",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/1068.png",
           "score": "0 - 0",
-          "detail": "CANLI 23'",
+          "detail": "CANLI 24'",
           "venue": "Spotify Camp Nou",
           "events": [],
           "live": true
