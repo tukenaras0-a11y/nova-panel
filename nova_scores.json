@@ -1,5 +1,5 @@
 {
-  "updated_at": "03.12.2026 00:50",
+  "updated_at": "03.12.2026 00:51",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -141,7 +141,7 @@
           "away": "Brighton",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/331.png",
           "score": "0 - 0",
-          "detail": "CANLI 79'",
+          "detail": "CANLI 80'",
           "venue": "Vitality Stadium",
           "events": [
             "31' Luka Vuskovic (Yellow Card)",
@@ -163,7 +163,8 @@
             "38' João Gomes (Yellow Card)",
             "60' João Gomes (Goal)",
             "63' Emiliano Buendía (Yellow Card)",
-            "69' James Garner (Yellow Card)"
+            "69' James Garner (Yellow Card)",
+            "75' Brian Madjo (Goal)"
           ],
           "live": true
         },
@@ -190,7 +191,7 @@
           "away": "Man Utd",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/360.png",
           "score": "1 - 0",
-          "detail": "CANLI 78'",
+          "detail": "CANLI 79'",
           "venue": "St. James' Park",
           "events": [
             "30' Harvey Barnes (Goal)",
@@ -287,7 +288,7 @@
           "away": "Atlético",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/1068.png",
           "score": "2 - 0",
-          "detail": "CANLI 59'",
+          "detail": "CANLI 60'",
           "venue": "Spotify Camp Nou",
           "events": [
             "27' Raphinha (Penalty - Scored)",
