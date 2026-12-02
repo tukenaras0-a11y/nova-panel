@@ -1,5 +1,5 @@
 {
-  "updated_at": "02.12.2026 23:45",
+  "updated_at": "02.12.2026 23:46",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -157,13 +157,14 @@
           "away": "Nottm Forest",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/393.png",
           "score": "1 - 1",
-          "detail": "CANLI 49'",
+          "detail": "CANLI 50'",
           "venue": "The MKM Stadium",
           "events": [
             "43' Ryan Yates (Goal)",
             "45'+3' Nobel Mendy (Yellow Card)",
             "45'+10' Liam Delap (Yellow Card)",
-            "45'+10' Oliver McBurnie (Penalty - Scored)"
+            "45'+10' Oliver McBurnie (Penalty - Scored)",
+            "48' Matt Crooks (Yellow Card)"
           ],
           "live": true
         },
@@ -174,7 +175,7 @@
           "away": "Sunderland",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/366.png",
           "score": "1 - 1",
-          "detail": "CANLI 57'",
+          "detail": "CANLI 58'",
           "venue": "Anfield",
           "events": [
             "9' Florian Wirtz (Goal)",
@@ -218,7 +219,7 @@
           "away": "Everton",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/368.png",
           "score": "0 - 1",
-          "detail": "CANLI 30'",
+          "detail": "CANLI 31'",
           "venue": "Villa Park",
           "events": [
             "7' Jake O'Brien (Goal - Header)"
@@ -246,10 +247,12 @@
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/361.png",
           "away": "Man Utd",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/360.png",
-          "score": "0 - 0",
-          "detail": "CANLI 31'",
+          "score": "1 - 0",
+          "detail": "CANLI 32'",
           "venue": "St. James' Park",
-          "events": [],
+          "events": [
+            "30' Harvey Barnes (Goal)"
+          ],
           "live": true
         }
       ]
@@ -264,7 +267,7 @@
           "away": "Atlético",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/1068.png",
           "score": "0 - 0",
-          "detail": "CANLI 13'",
+          "detail": "CANLI 14'",
           "venue": "Spotify Camp Nou",
           "events": [],
           "live": true
