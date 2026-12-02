@@ -1,5 +1,5 @@
 {
-  "updated_at": "03.12.2026 00:32",
+  "updated_at": "03.12.2026 00:33",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -136,31 +136,12 @@
       "matches": [
         {
           "league": "Premier Lig",
-          "home": "Hull",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/306.png",
-          "away": "Nottm Forest",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/393.png",
-          "score": "1 - 1",
-          "detail": "CANLI 90'+5'",
-          "venue": "The MKM Stadium",
-          "events": [
-            "43' Ryan Yates (Goal)",
-            "45'+3' Nobel Mendy (Yellow Card)",
-            "45'+10' Liam Delap (Yellow Card)",
-            "45'+10' Oliver McBurnie (Penalty - Scored)",
-            "48' Matt Crooks (Yellow Card)",
-            "62' Oliver McBurnie (Yellow Card)"
-          ],
-          "live": true
-        },
-        {
-          "league": "Premier Lig",
           "home": "Bournemouth",
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/349.png",
           "away": "Brighton",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/331.png",
           "score": "0 - 0",
-          "detail": "CANLI 61'",
+          "detail": "CANLI 62'",
           "venue": "Vitality Stadium",
           "events": [
             "31' Luka Vuskovic (Yellow Card)",
@@ -175,7 +156,7 @@
           "away": "Everton",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/368.png",
           "score": "0 - 1",
-          "detail": "CANLI 57'",
+          "detail": "CANLI 59'",
           "venue": "Villa Park",
           "events": [
             "7' Jake O'Brien (Goal - Header)",
@@ -206,7 +187,7 @@
           "away": "Man Utd",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/360.png",
           "score": "1 - 0",
-          "detail": "CANLI 60'",
+          "detail": "CANLI 61'",
           "venue": "St. James' Park",
           "events": [
             "30' Harvey Barnes (Goal)",
@@ -235,6 +216,25 @@
             "90' Jørgen Strand Larsen (Yellow Card)",
             "90'+4' Levi Colwill (Goal)",
             "90'+6' Estêvão (Goal)"
+          ],
+          "live": false
+        },
+        {
+          "league": "Premier Lig",
+          "home": "Hull",
+          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/306.png",
+          "away": "Nottm Forest",
+          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/393.png",
+          "score": "1 - 1",
+          "detail": "FT",
+          "venue": "The MKM Stadium",
+          "events": [
+            "43' Ryan Yates (Goal)",
+            "45'+3' Nobel Mendy (Yellow Card)",
+            "45'+10' Liam Delap (Yellow Card)",
+            "45'+10' Oliver McBurnie (Penalty - Scored)",
+            "48' Matt Crooks (Yellow Card)",
+            "62' Oliver McBurnie (Yellow Card)"
           ],
           "live": false
         },
