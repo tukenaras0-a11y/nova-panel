@@ -1,5 +1,5 @@
 {
-  "updated_at": "02.12.2026 21:22",
+  "updated_at": "02.12.2026 21:23",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -242,7 +242,7 @@
           "away": "Real Madrid",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/86.png",
           "score": "0 - 0",
-          "detail": "CANLI 20'",
+          "detail": "CANLI 22'",
           "venue": "Reale Arena",
           "events": [],
           "live": true
