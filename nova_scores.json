@@ -1,5 +1,5 @@
 {
-  "updated_at": "02.12.2026 22:30",
+  "updated_at": "02.12.2026 22:31",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -148,6 +148,18 @@
         },
         {
           "league": "Premier Lig",
+          "home": "Hull",
+          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/306.png",
+          "away": "Nottm Forest",
+          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/393.png",
+          "score": "0 - 0",
+          "detail": "CANLI 1'",
+          "venue": "The MKM Stadium",
+          "events": [],
+          "live": true
+        },
+        {
+          "league": "Premier Lig",
           "home": "Liverpool",
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/364.png",
           "away": "Sunderland",
@@ -157,18 +169,6 @@
           "venue": "Anfield",
           "events": [],
           "live": true
-        },
-        {
-          "league": "Premier Lig",
-          "home": "Hull",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/306.png",
-          "away": "Nottm Forest",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/393.png",
-          "score": "VS",
-          "detail": "Scheduled",
-          "venue": "The MKM Stadium",
-          "events": [],
-          "live": false
         },
         {
           "league": "Premier Lig",
