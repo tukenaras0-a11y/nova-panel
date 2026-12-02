@@ -1,5 +1,5 @@
 {
-  "updated_at": "02.12.2026 23:22",
+  "updated_at": "02.12.2026 23:23",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -156,7 +156,7 @@
           "away": "Nottm Forest",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/393.png",
           "score": "0 - 1",
-          "detail": "CANLI 45'+7'",
+          "detail": "CANLI 45'+8'",
           "venue": "The MKM Stadium",
           "events": [
             "43' Ryan Yates (Goal - Volley)",
@@ -203,7 +203,7 @@
           "away": "Brighton",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/331.png",
           "score": "0 - 0",
-          "detail": "CANLI 7'",
+          "detail": "CANLI 8'",
           "venue": "Vitality Stadium",
           "events": [],
           "live": true
@@ -214,10 +214,12 @@
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/362.png",
           "away": "Everton",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/368.png",
-          "score": "0 - 0",
-          "detail": "CANLI 7'",
+          "score": "0 - 1",
+          "detail": "CANLI 8'",
           "venue": "Villa Park",
-          "events": [],
+          "events": [
+            "7' Jake O'Brien (Goal - Header)"
+          ],
           "live": true
         },
         {
@@ -227,7 +229,7 @@
           "away": "Arsenal",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/359.png",
           "score": "0 - 0",
-          "detail": "CANLI 7'",
+          "detail": "CANLI 8'",
           "venue": "Gtech Community Stadium",
           "events": [],
           "live": true
@@ -239,7 +241,7 @@
           "away": "Man Utd",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/360.png",
           "score": "0 - 0",
-          "detail": "CANLI 7'",
+          "detail": "CANLI 8'",
           "venue": "St. James' Park",
           "events": [],
           "live": true
