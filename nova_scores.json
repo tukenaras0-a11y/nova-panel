@@ -1,5 +1,5 @@
 {
-  "updated_at": "02.12.2026 23:28",
+  "updated_at": "02.12.2026 23:29",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -205,7 +205,7 @@
           "away": "Brighton",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/331.png",
           "score": "0 - 0",
-          "detail": "CANLI 13'",
+          "detail": "CANLI 14'",
           "venue": "Vitality Stadium",
           "events": [],
           "live": true
@@ -217,7 +217,7 @@
           "away": "Everton",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/368.png",
           "score": "0 - 1",
-          "detail": "CANLI 13'",
+          "detail": "CANLI 14'",
           "venue": "Villa Park",
           "events": [
             "7' Jake O'Brien (Goal - Header)"
@@ -231,9 +231,11 @@
           "away": "Arsenal",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/359.png",
           "score": "0 - 0",
-          "detail": "CANLI 13'",
+          "detail": "CANLI 14'",
           "venue": "Gtech Community Stadium",
-          "events": [],
+          "events": [
+            "13' Bruno Guimarães (Yellow Card)"
+          ],
           "live": true
         },
         {
@@ -243,7 +245,7 @@
           "away": "Man Utd",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/360.png",
           "score": "0 - 0",
-          "detail": "CANLI 13'",
+          "detail": "CANLI 14'",
           "venue": "St. James' Park",
           "events": [],
           "live": true
