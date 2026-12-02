@@ -1,5 +1,5 @@
 {
-  "updated_at": "02.12.2026 23:11",
+  "updated_at": "02.12.2026 23:12",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -141,7 +141,7 @@
           "away": "C Palace",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/384.png",
           "score": "0 - 0",
-          "detail": "CANLI 41'",
+          "detail": "CANLI 43'",
           "venue": "Stamford Bridge",
           "events": [
             "28' Adam Wharton (Yellow Card)"
@@ -155,7 +155,7 @@
           "away": "Nottm Forest",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/393.png",
           "score": "0 - 0",
-          "detail": "CANLI 41'",
+          "detail": "CANLI 42'",
           "venue": "The MKM Stadium",
           "events": [],
           "live": true
@@ -167,7 +167,7 @@
           "away": "Sunderland",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/366.png",
           "score": "1 - 1",
-          "detail": "CANLI 41'",
+          "detail": "CANLI 42'",
           "venue": "Anfield",
           "events": [
             "9' Florian Wirtz (Goal)",
@@ -182,11 +182,12 @@
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/382.png",
           "away": "Leeds",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/357.png",
-          "score": "1 - 0",
-          "detail": "CANLI 40'",
+          "score": "2 - 0",
+          "detail": "CANLI 42'",
           "venue": "Etihad Stadium",
           "events": [
-            "28' Enzo Fernández (Goal)"
+            "28' Enzo Fernández (Goal)",
+            "40' Erling Haaland (Goal)"
           ],
           "live": true
         },
