@@ -1,5 +1,5 @@
 {
-  "updated_at": "03.12.2026 01:18",
+  "updated_at": "03.12.2026 01:19",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -298,14 +298,15 @@
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/83.png",
           "away": "Atlético",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/1068.png",
-          "score": "2 - 0",
-          "detail": "CANLI 87'",
+          "score": "2 - 1",
+          "detail": "CANLI 88'",
           "venue": "Spotify Camp Nou",
           "events": [
             "27' Raphinha (Penalty - Scored)",
             "32' Lamine Yamal (Yellow Card)",
             "48' Gerard Martín (Yellow Card)",
-            "50' Lamine Yamal (Goal)"
+            "50' Lamine Yamal (Goal)",
+            "88' Jonathan David (Goal)"
           ],
           "live": true
         },
