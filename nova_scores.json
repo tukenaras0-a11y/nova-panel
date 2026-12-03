@@ -1,5 +1,5 @@
 {
-  "updated_at": "03.12.2026 08:07",
+  "updated_at": "03.12.2026 08:08",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -294,44 +294,14 @@
       "matches": [
         {
           "league": "La Liga",
-          "home": "Real Sociedad",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/89.png",
-          "away": "Real Madrid",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/86.png",
-          "score": "0 - 4",
-          "detail": "FT",
-          "venue": "Reale Arena",
-          "events": [
-            "36' Héctor Fort (Yellow Card)",
-            "51' Eduardo Camavinga (Goal)",
-            "59' Igor Zubeldia (Yellow Card)",
-            "65' Antonio Rüdiger (Goal - Header)",
-            "68' Jon Martín (Yellow Card)",
-            "71' Arda Güler (Goal - Free-kick)",
-            "76' Vinícius Júnior (Goal)",
-            "90'+3' Aurélien Tchouaméni (Yellow Card)"
-          ],
-          "live": false
-        },
-        {
-          "league": "La Liga",
-          "home": "Barcelona",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/83.png",
-          "away": "Atlético",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/1068.png",
-          "score": "2 - 1",
-          "detail": "FT",
-          "venue": "Spotify Camp Nou",
-          "events": [
-            "27' Raphinha (Penalty - Scored)",
-            "32' Lamine Yamal (Yellow Card)",
-            "48' Gerard Martín (Yellow Card)",
-            "50' Lamine Yamal (Goal)",
-            "88' Jonathan David (Goal)",
-            "90' Arnau Ortiz (Yellow Card)",
-            "90' Pau Cubarsí (Yellow Card)",
-            "90'+2'  (Yellow Card)"
-          ],
+          "home": "Alavés",
+          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/96.png",
+          "away": "Espanyol",
+          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/88.png",
+          "score": "VS",
+          "detail": "Scheduled",
+          "venue": "Mendizorrotza",
+          "events": [],
           "live": false
         }
       ]
