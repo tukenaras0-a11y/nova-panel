@@ -1,5 +1,5 @@
 {
-  "updated_at": "03.12.2026 11:03",
+  "updated_at": "03.12.2026 11:04",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -136,155 +136,14 @@
       "matches": [
         {
           "league": "Premier Lig",
-          "home": "Chelsea",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/363.png",
-          "away": "C Palace",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/384.png",
-          "score": "2 - 1",
-          "detail": "FT",
-          "venue": "Stamford Bridge",
-          "events": [
-            "28' Adam Wharton (Yellow Card)",
-            "43' Chris Richards (Yellow Card)",
-            "49' Jean-Philippe Mateta (Goal)",
-            "68' Moisés Caicedo (Yellow Card)",
-            "86' Ben Chilwell (Yellow Card)",
-            "90' Jørgen Strand Larsen (Yellow Card)",
-            "90'+4' Levi Colwill (Goal)",
-            "90'+6' Estêvão (Goal)"
-          ],
-          "live": false
-        },
-        {
-          "league": "Premier Lig",
-          "home": "Hull",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/306.png",
-          "away": "Nottm Forest",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/393.png",
-          "score": "1 - 1",
-          "detail": "FT",
-          "venue": "The MKM Stadium",
-          "events": [
-            "43' Ryan Yates (Goal)",
-            "45'+3' Nobel Mendy (Yellow Card)",
-            "45'+10' Liam Delap (Yellow Card)",
-            "45'+10' Oliver McBurnie (Penalty - Scored)",
-            "48' Matt Crooks (Yellow Card)",
-            "62' Oliver McBurnie (Yellow Card)"
-          ],
-          "live": false
-        },
-        {
-          "league": "Premier Lig",
-          "home": "Liverpool",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/364.png",
-          "away": "Sunderland",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/366.png",
-          "score": "2 - 1",
-          "detail": "FT",
-          "venue": "Anfield",
-          "events": [
-            "9' Florian Wirtz (Goal)",
-            "21' Trey Nyoni (Yellow Card)",
-            "33' Wilson Isidor (Goal)",
-            "45' Noah Sadiki (Yellow Card)",
-            "90'+5' Bradley Barcola (Goal)"
-          ],
-          "live": false
-        },
-        {
-          "league": "Premier Lig",
-          "home": "Man City",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/382.png",
-          "away": "Leeds",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/357.png",
-          "score": "2 - 0",
-          "detail": "FT",
-          "venue": "Etihad Stadium",
-          "events": [
-            "28' Enzo Fernández (Goal)",
-            "40' Erling Haaland (Goal)"
-          ],
-          "live": false
-        },
-        {
-          "league": "Premier Lig",
-          "home": "Bournemouth",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/349.png",
-          "away": "Brighton",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/331.png",
-          "score": "0 - 0",
-          "detail": "FT",
-          "venue": "Vitality Stadium",
-          "events": [
-            "31' Luka Vuskovic (Yellow Card)",
-            "51' Maxim De Cuyper (Yellow Card)",
-            "90'+2' Adrien Truffert (Yellow Card)"
-          ],
-          "live": false
-        },
-        {
-          "league": "Premier Lig",
-          "home": "Aston Villa",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/362.png",
-          "away": "Everton",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/368.png",
-          "score": "2 - 1",
-          "detail": "FT",
-          "venue": "Villa Park",
-          "events": [
-            "7' Jake O'Brien (Goal - Header)",
-            "38' João Gomes (Yellow Card)",
-            "60' João Gomes (Goal)",
-            "63' Emiliano Buendía (Yellow Card)",
-            "69' James Garner (Yellow Card)",
-            "75' Brian Madjo (Goal)",
-            "88' Brennan Johnson (Yellow Card)",
-            "90'  (Yellow Card)",
-            "90'+2' Pau Torres (Yellow Card)",
-            "90'+5' Kiernan Dewsbury-Hall (Yellow Card)",
-            "90'+6' Jack Grealish (Yellow Card)"
-          ],
-          "live": false
-        },
-        {
-          "league": "Premier Lig",
-          "home": "Brentford",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/337.png",
-          "away": "Arsenal",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/359.png",
-          "score": "1 - 1",
-          "detail": "FT",
-          "venue": "Gtech Community Stadium",
-          "events": [
-            "13' Bruno Guimarães (Yellow Card)",
-            "29' Eberechi Eze (Goal)",
-            "45'+1' William Saliba (Yellow Card)",
-            "88' Dango Ouattara (Goal)",
-            "90'+1' Fábio Carvalho (Yellow Card)"
-          ],
-          "live": false
-        },
-        {
-          "league": "Premier Lig",
-          "home": "Newcastle",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/361.png",
-          "away": "Man Utd",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/360.png",
-          "score": "2 - 1",
-          "detail": "FT",
-          "venue": "St. James' Park",
-          "events": [
-            "30' Harvey Barnes (Goal)",
-            "37' William Osula (Yellow Card)",
-            "40' Jacob Ramsey (Yellow Card)",
-            "47' Matthijs de Ligt (Yellow Card)",
-            "55' Lewis Hall (Yellow Card)",
-            "63' Bruno Fernandes (Yellow Card)",
-            "82' Andrey Santos (Yellow Card)",
-            "85' Harvey Barnes (Goal)",
-            "88' Luke Shaw (Goal - Header)"
-          ],
+          "home": "Spurs",
+          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/367.png",
+          "away": "Fulham",
+          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/370.png",
+          "score": "VS",
+          "detail": "Scheduled",
+          "venue": "Tottenham Hotspur Stadium",
+          "events": [],
           "live": false
         }
       ]
