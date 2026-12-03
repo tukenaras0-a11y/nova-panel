@@ -1,5 +1,5 @@
 {
-  "updated_at": "03.12.2026 23:09",
+  "updated_at": "03.12.2026 23:10",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -141,7 +141,7 @@
           "away": "Fulham",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/370.png",
           "score": "0 - 0",
-          "detail": "CANLI 9'",
+          "detail": "CANLI 10'",
           "venue": "Tottenham Hotspur Stadium",
           "events": [],
           "live": true
