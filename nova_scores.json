@@ -1,5 +1,5 @@
 {
-  "updated_at": "03.12.2026 23:32",
+  "updated_at": "03.12.2026 23:33",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -141,11 +141,12 @@
           "away": "Fulham",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/370.png",
           "score": "0 - 1",
-          "detail": "CANLI 32'",
+          "detail": "CANLI 33'",
           "venue": "Tottenham Hotspur Stadium",
           "events": [
             "10' Jan Paul van Hecke (Yellow Card)",
-            "21' Rodrigo Muniz (Goal)"
+            "21' Rodrigo Muniz (Goal)",
+            "32' David Affengruber (Yellow Card)"
           ],
           "live": true
         }
