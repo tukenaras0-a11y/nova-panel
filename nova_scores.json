@@ -1,5 +1,5 @@
 {
-  "updated_at": "04.12.2026 00:19",
+  "updated_at": "04.12.2026 00:20",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -140,8 +140,8 @@
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/367.png",
           "away": "Fulham",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/370.png",
-          "score": "0 - 1",
-          "detail": "CANLI 61'",
+          "score": "1 - 1",
+          "detail": "CANLI 62'",
           "venue": "Tottenham Hotspur Stadium",
           "events": [
             "10' Jan Paul van Hecke (Yellow Card)",
