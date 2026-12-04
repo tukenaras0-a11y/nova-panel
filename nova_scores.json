@@ -1,5 +1,5 @@
 {
-  "updated_at": "04.12.2026 22:30",
+  "updated_at": "04.12.2026 22:31",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -272,11 +272,11 @@
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/132.png",
           "away": "Paderborn",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/3307.png",
-          "score": "VS",
-          "detail": "Scheduled",
+          "score": "0 - 0",
+          "detail": "CANLI 1'",
           "venue": "Allianz Arena",
           "events": [],
-          "live": false
+          "live": true
         }
       ]
     }
