@@ -1,5 +1,5 @@
 {
-  "updated_at": "04.12.2026 23:59",
+  "updated_at": "05.12.2026 00:00",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -259,12 +259,13 @@
           "away": "AS Roma",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/104.png",
           "score": "1 - 0",
-          "detail": "CANLI 56'",
+          "detail": "CANLI 58'",
           "venue": "Renato Dall'Ara",
           "events": [
             "44' Tommaso Pobega (Goal)",
             "47' Leonardo Balerdi (Yellow Card)",
-            "50' Marten de Roon (Yellow Card)"
+            "50' Marten de Roon (Yellow Card)",
+            "57'  (Yellow Card)"
           ],
           "live": true
         }
@@ -280,7 +281,7 @@
           "away": "Paderborn",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/3307.png",
           "score": "1 - 0",
-          "detail": "CANLI 70'",
+          "detail": "CANLI 71'",
           "venue": "Allianz Arena",
           "events": [
             "11' Michael Olise (Goal)"
