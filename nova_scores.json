@@ -1,5 +1,5 @@
 {
-  "updated_at": "05.12.2026 00:31",
+  "updated_at": "05.12.2026 00:32",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -239,7 +239,7 @@
           "away": "Espanyol",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/88.png",
           "score": "1 - 1",
-          "detail": "CANLI 67'",
+          "detail": "CANLI 68'",
           "venue": "Mendizorrotza",
           "events": [
             "11' Lucas Boyé (Penalty - Scored)",
@@ -259,7 +259,7 @@
           "away": "AS Roma",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/104.png",
           "score": "1 - 0",
-          "detail": "CANLI 89'",
+          "detail": "CANLI 90'",
           "venue": "Renato Dall'Ara",
           "events": [
             "44' Tommaso Pobega (Goal)",
