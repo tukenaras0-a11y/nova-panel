@@ -1,5 +1,5 @@
 {
-  "updated_at": "04.12.2026 23:30",
+  "updated_at": "04.12.2026 23:31",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -258,7 +258,7 @@
           "away": "AS Roma",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/104.png",
           "score": "1 - 0",
-          "detail": "CANLI 45'",
+          "detail": "CANLI 45'+1'",
           "venue": "Renato Dall'Ara",
           "events": [
             "44' Tommaso Pobega (Goal)"
