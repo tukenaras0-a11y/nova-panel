@@ -1,5 +1,5 @@
 {
-  "updated_at": "05.12.2026 00:14",
+  "updated_at": "05.12.2026 00:15",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -239,7 +239,7 @@
           "away": "Espanyol",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/88.png",
           "score": "1 - 1",
-          "detail": "CANLI 50'",
+          "detail": "CANLI 51'",
           "venue": "Mendizorrotza",
           "events": [
             "11' Lucas Boyé (Penalty - Scored)",
@@ -259,7 +259,7 @@
           "away": "AS Roma",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/104.png",
           "score": "1 - 0",
-          "detail": "CANLI 72'",
+          "detail": "CANLI 73'",
           "venue": "Renato Dall'Ara",
           "events": [
             "44' Tommaso Pobega (Goal)",
@@ -282,11 +282,12 @@
           "away": "Paderborn",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/3307.png",
           "score": "1 - 0",
-          "detail": "CANLI 85'",
+          "detail": "CANLI 86'",
           "venue": "Allianz Arena",
           "events": [
             "11' Michael Olise (Goal)",
-            "76' Mattes Hansen (Yellow Card)"
+            "76' Mattes Hansen (Yellow Card)",
+            "85' Michael Olise (Yellow Card)"
           ],
           "live": true
         }
