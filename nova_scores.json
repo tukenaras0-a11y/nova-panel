@@ -1,5 +1,5 @@
 {
-  "updated_at": "04.12.2026 23:48",
+  "updated_at": "04.12.2026 23:49",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -239,12 +239,11 @@
           "away": "Espanyol",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/88.png",
           "score": "1 - 1",
-          "detail": "CANLI 45'+3'",
+          "detail": "CANLI 45'+4'",
           "venue": "Mendizorrotza",
           "events": [
             "11' Lucas Boyé (Penalty - Scored)",
-            "43' Clemens Riedel (Goal - Header)",
-            "45' Roberto Fernández (Goal - Header)"
+            "43' Clemens Riedel (Goal - Header)"
           ],
           "live": true
         }
@@ -260,7 +259,7 @@
           "away": "AS Roma",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/104.png",
           "score": "1 - 0",
-          "detail": "CANLI 46'",
+          "detail": "CANLI 47'",
           "venue": "Renato Dall'Ara",
           "events": [
             "44' Tommaso Pobega (Goal)"
@@ -279,7 +278,7 @@
           "away": "Paderborn",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/3307.png",
           "score": "1 - 0",
-          "detail": "CANLI 59'",
+          "detail": "CANLI 60'",
           "venue": "Allianz Arena",
           "events": [
             "11' Michael Olise (Goal)"
