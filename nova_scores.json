@@ -1,5 +1,5 @@
 {
-  "updated_at": "04.12.2026 23:46",
+  "updated_at": "04.12.2026 23:47",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -238,12 +238,13 @@
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/96.png",
           "away": "Espanyol",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/88.png",
-          "score": "1 - 1",
-          "detail": "CANLI 45'+1'",
+          "score": "1 - 2",
+          "detail": "CANLI 45'+2'",
           "venue": "Mendizorrotza",
           "events": [
             "11' Lucas Boyé (Penalty - Scored)",
-            "43' Clemens Riedel (Goal - Header)"
+            "43' Clemens Riedel (Goal - Header)",
+            "45' Roberto Fernández (Goal - Header)"
           ],
           "live": true
         }
@@ -278,7 +279,7 @@
           "away": "Paderborn",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/3307.png",
           "score": "1 - 0",
-          "detail": "CANLI 57'",
+          "detail": "CANLI 58'",
           "venue": "Allianz Arena",
           "events": [
             "11' Michael Olise (Goal)"
