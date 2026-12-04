@@ -1,5 +1,5 @@
 {
-  "updated_at": "05.12.2026 00:46",
+  "updated_at": "05.12.2026 00:47",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -239,13 +239,14 @@
           "away": "Espanyol",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/88.png",
           "score": "1 - 2",
-          "detail": "CANLI 82'",
+          "detail": "CANLI 83'",
           "venue": "Mendizorrotza",
           "events": [
             "11' Lucas Boyé (Penalty - Scored)",
             "43' Clemens Riedel (Goal - Header)",
             "69' Ángel Pérez (Yellow Card)",
-            "76' Roberto Fernández (Goal)"
+            "76' Roberto Fernández (Goal)",
+            "81' Ander Guevara (Yellow Card)"
           ],
           "live": true
         }
