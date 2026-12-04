@@ -1,5 +1,5 @@
 {
-  "updated_at": "05.12.2026 00:05",
+  "updated_at": "05.12.2026 00:06",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -282,10 +282,11 @@
           "away": "Paderborn",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/3307.png",
           "score": "1 - 0",
-          "detail": "CANLI 76'",
+          "detail": "CANLI 77'",
           "venue": "Allianz Arena",
           "events": [
-            "11' Michael Olise (Goal)"
+            "11' Michael Olise (Goal)",
+            "76' Mattes Hansen (Yellow Card)"
           ],
           "live": true
         }
