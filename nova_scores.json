@@ -1,5 +1,5 @@
 {
-  "updated_at": "04.12.2026 08:04",
+  "updated_at": "04.12.2026 08:05",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -136,20 +136,86 @@
       "matches": [
         {
           "league": "Premier Lig",
-          "home": "Spurs",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/367.png",
-          "away": "Fulham",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/370.png",
-          "score": "1 - 1",
-          "detail": "FT",
-          "venue": "Tottenham Hotspur Stadium",
-          "events": [
-            "10' Jan Paul van Hecke (Yellow Card)",
-            "21' Rodrigo Muniz (Goal)",
-            "32' David Affengruber (Yellow Card)",
-            "60' Lucas Bergvall (Goal)",
-            "90'+3' Bernd Leno (Yellow Card)"
-          ],
+          "home": "Chelsea",
+          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/363.png",
+          "away": "Liverpool",
+          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/364.png",
+          "score": "VS",
+          "detail": "Scheduled",
+          "venue": "Stamford Bridge",
+          "events": [],
+          "live": false
+        },
+        {
+          "league": "Premier Lig",
+          "home": "Bournemouth",
+          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/349.png",
+          "away": "Hull",
+          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/306.png",
+          "score": "VS",
+          "detail": "Scheduled",
+          "venue": "Vitality Stadium",
+          "events": [],
+          "live": false
+        },
+        {
+          "league": "Premier Lig",
+          "home": "Aston Villa",
+          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/362.png",
+          "away": "C Palace",
+          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/384.png",
+          "score": "VS",
+          "detail": "Scheduled",
+          "venue": "Villa Park",
+          "events": [],
+          "live": false
+        },
+        {
+          "league": "Premier Lig",
+          "home": "Leeds",
+          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/357.png",
+          "away": "Ipswich",
+          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/373.png",
+          "score": "VS",
+          "detail": "Scheduled",
+          "venue": "Elland Road",
+          "events": [],
+          "live": false
+        },
+        {
+          "league": "Premier Lig",
+          "home": "Man Utd",
+          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/360.png",
+          "away": "Coventry",
+          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/388.png",
+          "score": "VS",
+          "detail": "Scheduled",
+          "venue": "Old Trafford",
+          "events": [],
+          "live": false
+        },
+        {
+          "league": "Premier Lig",
+          "home": "Nottm Forest",
+          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/393.png",
+          "away": "Brighton",
+          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/331.png",
+          "score": "VS",
+          "detail": "Scheduled",
+          "venue": "The City Ground",
+          "events": [],
+          "live": false
+        },
+        {
+          "league": "Premier Lig",
+          "home": "Brentford",
+          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/337.png",
+          "away": "Man City",
+          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/382.png",
+          "score": "VS",
+          "detail": "Scheduled",
+          "venue": "Gtech Community Stadium",
+          "events": [],
           "live": false
         }
       ]
