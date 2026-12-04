@@ -1,5 +1,5 @@
 {
-  "updated_at": "04.12.2026 23:57",
+  "updated_at": "04.12.2026 23:58",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -259,7 +259,7 @@
           "away": "AS Roma",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/104.png",
           "score": "1 - 0",
-          "detail": "CANLI 54'",
+          "detail": "CANLI 56'",
           "venue": "Renato Dall'Ara",
           "events": [
             "44' Tommaso Pobega (Goal)",
@@ -280,7 +280,7 @@
           "away": "Paderborn",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/3307.png",
           "score": "1 - 0",
-          "detail": "CANLI 68'",
+          "detail": "CANLI 69'",
           "venue": "Allianz Arena",
           "events": [
             "11' Michael Olise (Goal)"
