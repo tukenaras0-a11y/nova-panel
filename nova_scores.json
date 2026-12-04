@@ -1,275 +1,29 @@
 {
-  "updated_at": "04.12.2026 13:08",
+  "updated_at": "04.12.2026 13:09",
   "leagues": [
     {
       "name": "Süper Lig",
-      "matches": [
-        {
-          "league": "Süper Lig",
-          "home": "Galatasaray",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/432.png",
-          "away": "Caykur Rizespor",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/7656.png",
-          "score": "VS",
-          "detail": "Scheduled",
-          "venue": "RAMS Park",
-          "events": [],
-          "live": false
-        }
-      ]
+      "matches": []
     },
     {
       "name": "Şampiyonlar Ligi",
-      "matches": [
-        {
-          "league": "Şampiyonlar Ligi",
-          "home": "Viking FK",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/510.png",
-          "away": "Feyenoord",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/142.png",
-          "score": "VS",
-          "detail": "Scheduled",
-          "venue": "Viking Stadion",
-          "events": [],
-          "live": false
-        },
-        {
-          "league": "Şampiyonlar Ligi",
-          "home": "Villarreal",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/102.png",
-          "away": "Sabah",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/21922.png",
-          "score": "VS",
-          "detail": "Scheduled",
-          "venue": "Estadio de la Cerámica",
-          "events": [],
-          "live": false
-        },
-        {
-          "league": "Şampiyonlar Ligi",
-          "home": "AEK Athens",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/887.png",
-          "away": "Galatasaray",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/432.png",
-          "score": "VS",
-          "detail": "Scheduled",
-          "venue": "OPAP Arena",
-          "events": [],
-          "live": false
-        },
-        {
-          "league": "Şampiyonlar Ligi",
-          "home": "AS Roma",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/104.png",
-          "away": "Sporting",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/2250.png",
-          "score": "VS",
-          "detail": "Scheduled",
-          "venue": "Olimpico",
-          "events": [],
-          "live": false
-        },
-        {
-          "league": "Şampiyonlar Ligi",
-          "home": "Aston Villa",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/362.png",
-          "away": "PSG",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/160.png",
-          "score": "VS",
-          "detail": "Scheduled",
-          "venue": "Villa Park",
-          "events": [],
-          "live": false
-        },
-        {
-          "league": "Şampiyonlar Ligi",
-          "home": "Barcelona",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/83.png",
-          "away": "Man City",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/382.png",
-          "score": "VS",
-          "detail": "Scheduled",
-          "venue": "Spotify Camp Nou",
-          "events": [],
-          "live": false
-        },
-        {
-          "league": "Şampiyonlar Ligi",
-          "home": "Bayern",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/132.png",
-          "away": "Slavia Prague",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/494.png",
-          "score": "VS",
-          "detail": "Scheduled",
-          "venue": "Allianz Arena",
-          "events": [],
-          "live": false
-        },
-        {
-          "league": "Şampiyonlar Ligi",
-          "home": "Man Utd",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/360.png",
-          "away": "RB Leipzig",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/11420.png",
-          "score": "VS",
-          "detail": "Scheduled",
-          "venue": "Old Trafford",
-          "events": [],
-          "live": false
-        },
-        {
-          "league": "Şampiyonlar Ligi",
-          "home": "Napoli",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/114.png",
-          "away": "Club Brugge",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/570.png",
-          "score": "VS",
-          "detail": "Scheduled",
-          "venue": "Stadio Diego Armando Maradona",
-          "events": [],
-          "live": false
-        }
-      ]
+      "matches": []
     },
     {
       "name": "Premier Lig",
-      "matches": [
-        {
-          "league": "Premier Lig",
-          "home": "Chelsea",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/363.png",
-          "away": "Liverpool",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/364.png",
-          "score": "VS",
-          "detail": "Scheduled",
-          "venue": "Stamford Bridge",
-          "events": [],
-          "live": false
-        },
-        {
-          "league": "Premier Lig",
-          "home": "Bournemouth",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/349.png",
-          "away": "Hull",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/306.png",
-          "score": "VS",
-          "detail": "Scheduled",
-          "venue": "Vitality Stadium",
-          "events": [],
-          "live": false
-        },
-        {
-          "league": "Premier Lig",
-          "home": "Aston Villa",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/362.png",
-          "away": "C Palace",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/384.png",
-          "score": "VS",
-          "detail": "Scheduled",
-          "venue": "Villa Park",
-          "events": [],
-          "live": false
-        },
-        {
-          "league": "Premier Lig",
-          "home": "Leeds",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/357.png",
-          "away": "Ipswich",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/373.png",
-          "score": "VS",
-          "detail": "Scheduled",
-          "venue": "Elland Road",
-          "events": [],
-          "live": false
-        },
-        {
-          "league": "Premier Lig",
-          "home": "Man Utd",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/360.png",
-          "away": "Coventry",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/388.png",
-          "score": "VS",
-          "detail": "Scheduled",
-          "venue": "Old Trafford",
-          "events": [],
-          "live": false
-        },
-        {
-          "league": "Premier Lig",
-          "home": "Nottm Forest",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/393.png",
-          "away": "Brighton",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/331.png",
-          "score": "VS",
-          "detail": "Scheduled",
-          "venue": "The City Ground",
-          "events": [],
-          "live": false
-        },
-        {
-          "league": "Premier Lig",
-          "home": "Brentford",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/337.png",
-          "away": "Man City",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/382.png",
-          "score": "VS",
-          "detail": "Scheduled",
-          "venue": "Gtech Community Stadium",
-          "events": [],
-          "live": false
-        }
-      ]
+      "matches": []
     },
     {
       "name": "La Liga",
-      "matches": [
-        {
-          "league": "La Liga",
-          "home": "Alavés",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/96.png",
-          "away": "Espanyol",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/88.png",
-          "score": "VS",
-          "detail": "Scheduled",
-          "venue": "Mendizorrotza",
-          "events": [],
-          "live": false
-        }
-      ]
+      "matches": []
     },
     {
       "name": "Serie A",
-      "matches": [
-        {
-          "league": "Serie A",
-          "home": "Bologna",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/107.png",
-          "away": "AS Roma",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/104.png",
-          "score": "VS",
-          "detail": "Scheduled",
-          "venue": "Renato Dall'Ara",
-          "events": [],
-          "live": false
-        }
-      ]
+      "matches": []
     },
     {
       "name": "Bundesliga",
-      "matches": [
-        {
-          "league": "Bundesliga",
-          "home": "Bayern",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/132.png",
-          "away": "Paderborn",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/3307.png",
-          "score": "VS",
-          "detail": "Scheduled",
-          "venue": "Allianz Arena",
-          "events": [],
-          "live": false
-        }
-      ]
+      "matches": []
     }
   ]
 }
