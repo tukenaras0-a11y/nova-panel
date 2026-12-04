@@ -1,5 +1,5 @@
 {
-  "updated_at": "05.12.2026 00:33",
+  "updated_at": "05.12.2026 00:34",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -239,7 +239,7 @@
           "away": "Espanyol",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/88.png",
           "score": "1 - 1",
-          "detail": "CANLI 69'",
+          "detail": "CANLI 70'",
           "venue": "Mendizorrotza",
           "events": [
             "11' Lucas Boyé (Penalty - Scored)",
@@ -259,7 +259,7 @@
           "away": "AS Roma",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/104.png",
           "score": "1 - 0",
-          "detail": "CANLI 90'+1'",
+          "detail": "CANLI 90'+2'",
           "venue": "Renato Dall'Ara",
           "events": [
             "44' Tommaso Pobega (Goal)",
@@ -267,7 +267,8 @@
             "50' Marten de Roon (Yellow Card)",
             "57'  (Yellow Card)",
             "61' Tommaso Pobega (Yellow Card)",
-            "73' Gianluca Mancini (Yellow Card)"
+            "73' Gianluca Mancini (Yellow Card)",
+            "90' Donyell Malen (Yellow Card)"
           ],
           "live": true
         }
