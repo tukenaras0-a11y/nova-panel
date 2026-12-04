@@ -1,5 +1,5 @@
 {
-  "updated_at": "05.12.2026 01:02",
+  "updated_at": "05.12.2026 01:03",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -239,7 +239,7 @@
           "away": "Espanyol",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/88.png",
           "score": "3 - 2",
-          "detail": "CANLI 90'+8'",
+          "detail": "CANLI 90'+9'",
           "venue": "Mendizorrotza",
           "events": [
             "11' Lucas Boyé (Penalty - Scored)",
@@ -249,9 +249,9 @@
             "81' Ander Guevara (Yellow Card)",
             "90'+1' Quilindschy Hartman (Yellow Card)",
             "90'+3' Omar El Hilali (Red Card)",
-            "90'+4' Toni Martínez (Penalty - Scored)",
             "90'+3' Edu Expósito (Yellow Card)",
-            "90'+5' Miguel Rodríguez (Yellow Card)",
+            "90'+3' Miguel Rodríguez (Yellow Card)",
+            "90'+4' Toni Martínez (Penalty - Scored)",
             "90'+7' Toni Martínez (Goal)"
           ],
           "live": true
