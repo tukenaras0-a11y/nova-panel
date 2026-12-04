@@ -1,5 +1,5 @@
 {
-  "updated_at": "05.12.2026 00:39",
+  "updated_at": "05.12.2026 00:40",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -239,7 +239,7 @@
           "away": "Espanyol",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/88.png",
           "score": "1 - 1",
-          "detail": "CANLI 75'",
+          "detail": "CANLI 77'",
           "venue": "Mendizorrotza",
           "events": [
             "11' Lucas Boyé (Penalty - Scored)",
@@ -270,7 +270,7 @@
             "61' Tommaso Pobega (Yellow Card)",
             "73' Gianluca Mancini (Yellow Card)",
             "90' Donyell Malen (Yellow Card)",
-            "90'+4' Matìas Soulè (Yellow Card)"
+            "90'+2' Matìas Soulè (Yellow Card)"
           ],
           "live": false
         }
