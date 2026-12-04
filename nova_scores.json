@@ -1,5 +1,5 @@
 {
-  "updated_at": "04.12.2026 20:05",
+  "updated_at": "04.12.2026 20:06",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -11,7 +11,7 @@
           "away": "Caykur Rizespor",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/7656.png",
           "score": "0 - 0",
-          "detail": "CANLI 5'",
+          "detail": "CANLI 6'",
           "venue": "RAMS Park",
           "events": [],
           "live": true
