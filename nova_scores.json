@@ -1,5 +1,5 @@
 {
-  "updated_at": "04.12.2026 21:25",
+  "updated_at": "04.12.2026 21:26",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -11,13 +11,14 @@
           "away": "Caykur Rizespor",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/7656.png",
           "score": "2 - 1",
-          "detail": "CANLI 65'",
+          "detail": "CANLI 66'",
           "venue": "RAMS Park",
           "events": [
             "10' Baris Alper Yilmaz (Goal)",
             "27' Baris Alper Yilmaz (Penalty - Scored)",
             "58' Qazim Laçi (Yellow Card)",
-            "63' Emrecan Bulut (Goal)"
+            "63' Emrecan Bulut (Goal)",
+            "65' Deniz Gül (Goal)"
           ],
           "live": true
         }
