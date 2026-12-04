@@ -1,5 +1,5 @@
 {
-  "updated_at": "04.12.2026 21:56",
+  "updated_at": "04.12.2026 21:57",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -11,7 +11,7 @@
           "away": "Caykur Rizespor",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/7656.png",
           "score": "3 - 2",
-          "detail": "CANLI 90'+6'",
+          "detail": "FT",
           "venue": "RAMS Park",
           "events": [
             "10' Baris Alper Yilmaz (Goal)",
@@ -23,7 +23,7 @@
             "87' Mario Lemina (Yellow Card)",
             "90'+1' Davinson Sánchez (Yellow Card)"
           ],
-          "live": true
+          "live": false
         }
       ]
     },
