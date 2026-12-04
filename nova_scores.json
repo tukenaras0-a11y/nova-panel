@@ -1,5 +1,5 @@
 {
-  "updated_at": "04.12.2026 22:41",
+  "updated_at": "04.12.2026 22:42",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -272,10 +272,12 @@
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/132.png",
           "away": "Paderborn",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/3307.png",
-          "score": "0 - 0",
-          "detail": "CANLI 11'",
+          "score": "1 - 0",
+          "detail": "CANLI 13'",
           "venue": "Allianz Arena",
-          "events": [],
+          "events": [
+            "11' Michael Olise (Goal)"
+          ],
           "live": true
         }
       ]
