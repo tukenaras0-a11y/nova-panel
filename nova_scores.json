@@ -1,5 +1,5 @@
 {
-  "updated_at": "04.12.2026 22:46",
+  "updated_at": "04.12.2026 22:47",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -255,11 +255,11 @@
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/107.png",
           "away": "AS Roma",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/104.png",
-          "score": "VS",
-          "detail": "Scheduled",
+          "score": "0 - 0",
+          "detail": "CANLI 2'",
           "venue": "Renato Dall'Ara",
           "events": [],
-          "live": false
+          "live": true
         }
       ]
     },
@@ -273,7 +273,7 @@
           "away": "Paderborn",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/3307.png",
           "score": "1 - 0",
-          "detail": "CANLI 16'",
+          "detail": "CANLI 17'",
           "venue": "Allianz Arena",
           "events": [
             "11' Michael Olise (Goal)"
