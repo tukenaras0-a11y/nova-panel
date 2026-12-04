@@ -1,5 +1,5 @@
 {
-  "updated_at": "04.12.2026 23:45",
+  "updated_at": "04.12.2026 23:46",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -239,7 +239,7 @@
           "away": "Espanyol",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/88.png",
           "score": "1 - 1",
-          "detail": "CANLI 45'",
+          "detail": "CANLI 45'+1'",
           "venue": "Mendizorrotza",
           "events": [
             "11' Lucas Boyé (Penalty - Scored)",
@@ -278,7 +278,7 @@
           "away": "Paderborn",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/3307.png",
           "score": "1 - 0",
-          "detail": "CANLI 56'",
+          "detail": "CANLI 57'",
           "venue": "Allianz Arena",
           "events": [
             "11' Michael Olise (Goal)"
