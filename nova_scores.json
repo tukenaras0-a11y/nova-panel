@@ -1,5 +1,5 @@
 {
-  "updated_at": "05.12.2026 16:30",
+  "updated_at": "05.12.2026 16:31",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -15,7 +15,9 @@
           "venue": "Diyarbakir Stadyumu",
           "events": [
             "1' Ianis Hagi (Goal)",
-            "23' Fatih Aksoy (Yellow Card)"
+            "23' Fatih Aksoy (Yellow Card)",
+            "30' Nuno Lima (Yellow Card)",
+            "31' Dia Saba (Yellow Card)"
           ],
           "live": true
         },
