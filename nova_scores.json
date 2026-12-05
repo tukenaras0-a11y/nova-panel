@@ -1,5 +1,5 @@
 {
-  "updated_at": "05.12.2026 22:21",
+  "updated_at": "05.12.2026 22:22",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -189,22 +189,6 @@
       "matches": [
         {
           "league": "Premier Lig",
-          "home": "Nottm Forest",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/393.png",
-          "away": "Brighton",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/331.png",
-          "score": "0 - 0",
-          "detail": "CANLI 90'+4'",
-          "venue": "The City Ground",
-          "events": [
-            "81' Chema Andrés (Yellow Card)",
-            "90'+2' Jaouen Hadjam (Yellow Card)",
-            "90'+2' Ousmane Diomande (Yellow Card)"
-          ],
-          "live": true
-        },
-        {
-          "league": "Premier Lig",
           "home": "Chelsea",
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/363.png",
           "away": "Liverpool",
@@ -310,6 +294,22 @@
             "78'  (Yellow Card)",
             "90'+2' Gustavo Hamer (Yellow Card)",
             "90'+5' Patrick Dorgu (Yellow Card)"
+          ],
+          "live": false
+        },
+        {
+          "league": "Premier Lig",
+          "home": "Nottm Forest",
+          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/393.png",
+          "away": "Brighton",
+          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/331.png",
+          "score": "0 - 0",
+          "detail": "FT",
+          "venue": "The City Ground",
+          "events": [
+            "81' Chema Andrés (Yellow Card)",
+            "90'+2' Jaouen Hadjam (Yellow Card)",
+            "90'+2' Ousmane Diomande (Yellow Card)"
           ],
           "live": false
         },
@@ -466,7 +466,7 @@
           "away": "Bremen",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/137.png",
           "score": "2 - 1",
-          "detail": "CANLI 90'",
+          "detail": "CANLI 90'+1'",
           "venue": "Deutsche Bank Park",
           "events": [
             "11' Olivier Deman (Yellow Card)",
