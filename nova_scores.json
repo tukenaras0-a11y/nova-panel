@@ -1,5 +1,5 @@
 {
-  "updated_at": "05.12.2026 19:54",
+  "updated_at": "05.12.2026 19:55",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -187,7 +187,7 @@
           "away": "Hull",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/306.png",
           "score": "0 - 2",
-          "detail": "CANLI 90'+5'",
+          "detail": "CANLI 90'+7'",
           "venue": "Vitality Stadium",
           "events": [
             "11' Lucas Gourna-Douath (Yellow Card)",
@@ -204,8 +204,8 @@
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/362.png",
           "away": "C Palace",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/384.png",
-          "score": "2 - 3",
-          "detail": "CANLI 90'+5'",
+          "score": "3 - 3",
+          "detail": "CANLI 90'+7'",
           "venue": "Villa Park",
           "events": [
             "13' Jean-Philippe Mateta (Goal)",
@@ -218,7 +218,8 @@
             "79' Alysson (Goal)",
             "84' Brian Madjo (Goal - Header)",
             "90' Anan Khalaili (Yellow Card)",
-            "90'+4' Ian Maatsen (Yellow Card)"
+            "90'+4' Ian Maatsen (Yellow Card)",
+            "90'+5' Ibrahim Mbaye (Goal)"
           ],
           "live": true
         },
@@ -229,7 +230,7 @@
           "away": "Coventry",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/388.png",
           "score": "2 - 0",
-          "detail": "CANLI 17'",
+          "detail": "CANLI 18'",
           "venue": "Old Trafford",
           "events": [
             "8' Matheus Cunha (Goal)",
@@ -319,7 +320,7 @@
           "away": "Levante",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/1538.png",
           "score": "2 - 1",
-          "detail": "CANLI 80'",
+          "detail": "CANLI 81'",
           "venue": "Estadio de Vallecas",
           "events": [
             "24' Jorge de Frutos (Goal)",
