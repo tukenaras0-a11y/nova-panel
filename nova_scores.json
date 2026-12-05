@@ -1,5 +1,5 @@
 {
-  "updated_at": "06.12.2026 00:54",
+  "updated_at": "06.12.2026 00:55",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -199,7 +199,8 @@
           "events": [
             "45' Erling Haaland (Penalty - Scored)",
             "78' Elliot Anderson (Yellow Card)",
-            "88' Igor Thiago (Goal)"
+            "88' Igor Thiago (Goal)",
+            "90'+6' Yehor Yarmoliuk (Yellow Card)"
           ],
           "live": true
         },
@@ -341,7 +342,7 @@
           "away": "Celta Vigo",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/85.png",
           "score": "4 - 0",
-          "detail": "CANLI 87'",
+          "detail": "CANLI 89'",
           "venue": "Spotify Camp Nou",
           "events": [
             "42' Gavi (Goal)",
