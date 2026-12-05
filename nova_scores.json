@@ -1,5 +1,5 @@
 {
-  "updated_at": "05.12.2026 11:10",
+  "updated_at": "05.12.2026 11:11",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -343,19 +343,74 @@
       "matches": [
         {
           "league": "Bundesliga",
-          "home": "Bayern",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/132.png",
-          "away": "Paderborn",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/3307.png",
-          "score": "1 - 0",
-          "detail": "FT",
-          "venue": "Allianz Arena",
-          "events": [
-            "11' Michael Olise (Goal)",
-            "76' Mattes Hansen (Yellow Card)",
-            "85' Michael Olise (Yellow Card)",
-            "90'+3' Josip Stanisic (Yellow Card)"
-          ],
+          "home": "Union Berlin",
+          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/598.png",
+          "away": "Hamburg",
+          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/127.png",
+          "score": "VS",
+          "detail": "Scheduled",
+          "venue": "Stadion An der Alten Försterei",
+          "events": [],
+          "live": false
+        },
+        {
+          "league": "Bundesliga",
+          "home": "Leverkusen",
+          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/131.png",
+          "away": "Gladbach",
+          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/268.png",
+          "score": "VS",
+          "detail": "Scheduled",
+          "venue": "BayArena",
+          "events": [],
+          "live": false
+        },
+        {
+          "league": "Bundesliga",
+          "home": "Augsburg",
+          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/3841.png",
+          "away": "Cologne",
+          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/122.png",
+          "score": "VS",
+          "detail": "Scheduled",
+          "venue": "WWK Arena",
+          "events": [],
+          "live": false
+        },
+        {
+          "league": "Bundesliga",
+          "home": "RB Leipzig",
+          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/11420.png",
+          "away": "Mainz",
+          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/2950.png",
+          "score": "VS",
+          "detail": "Scheduled",
+          "venue": "Red Bull Arena",
+          "events": [],
+          "live": false
+        },
+        {
+          "league": "Bundesliga",
+          "home": "Freiburg",
+          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/126.png",
+          "away": "Hoffenheim",
+          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/7911.png",
+          "score": "VS",
+          "detail": "Scheduled",
+          "venue": "Europa-Park Stadion",
+          "events": [],
+          "live": false
+        },
+        {
+          "league": "Bundesliga",
+          "home": "Frankfurt",
+          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/125.png",
+          "away": "Bremen",
+          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/137.png",
+          "score": "VS",
+          "detail": "Scheduled",
+          "venue": "Deutsche Bank Park",
+          "events": [],
           "live": false
         }
       ]
