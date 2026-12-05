@@ -1,5 +1,5 @@
 {
-  "updated_at": "06.12.2026 00:38",
+  "updated_at": "06.12.2026 00:39",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -194,7 +194,7 @@
           "away": "Man City",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/382.png",
           "score": "0 - 1",
-          "detail": "CANLI 80'",
+          "detail": "CANLI 81'",
           "venue": "Gtech Community Stadium",
           "events": [
             "45' Erling Haaland (Penalty - Scored)",
@@ -340,7 +340,7 @@
           "away": "Celta Vigo",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/85.png",
           "score": "3 - 0",
-          "detail": "CANLI 72'",
+          "detail": "CANLI 73'",
           "venue": "Spotify Camp Nou",
           "events": [
             "42' Gavi (Goal)",
@@ -414,21 +414,6 @@
       "matches": [
         {
           "league": "Serie A",
-          "home": "Napoli",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/114.png",
-          "away": "Lecce",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/113.png",
-          "score": "0 - 1",
-          "detail": "CANLI 90'+6'",
-          "venue": "Stadio Diego Armando Maradona",
-          "events": [
-            "8' Kialonda Gaspar (Yellow Card)",
-            "10' Willem Geubbels (Goal)"
-          ],
-          "live": true
-        },
-        {
-          "league": "Serie A",
           "home": "Monza",
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/4007.png",
           "away": "Como",
@@ -464,6 +449,21 @@
             "83' Petar Sucic (Yellow Card)",
             "90' Luis Henrique (Goal)",
             "90'+1' Pio Esposito (Goal - Header)"
+          ],
+          "live": false
+        },
+        {
+          "league": "Serie A",
+          "home": "Napoli",
+          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/114.png",
+          "away": "Lecce",
+          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/113.png",
+          "score": "0 - 1",
+          "detail": "FT",
+          "venue": "Stadio Diego Armando Maradona",
+          "events": [
+            "8' Kialonda Gaspar (Yellow Card)",
+            "10' Willem Geubbels (Goal)"
           ],
           "live": false
         }
