@@ -1,5 +1,5 @@
 {
-  "updated_at": "05.12.2026 20:59",
+  "updated_at": "05.12.2026 21:00",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -194,7 +194,7 @@
           "away": "Coventry",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/388.png",
           "score": "3 - 1",
-          "detail": "CANLI 62'",
+          "detail": "CANLI 64'",
           "venue": "Old Trafford",
           "events": [
             "8' Matheus Cunha (Goal)",
@@ -211,7 +211,7 @@
           "away": "Brighton",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/331.png",
           "score": "0 - 0",
-          "detail": "CANLI 29'",
+          "detail": "CANLI 31'",
           "venue": "The City Ground",
           "events": [],
           "live": true
@@ -329,7 +329,7 @@
           "away": "Real Sociedad",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/89.png",
           "score": "0 - 0",
-          "detail": "CANLI 28'",
+          "detail": "CANLI 30'",
           "venue": "Estadio de la Cerámica",
           "events": [
             "19' Logan Costa (Yellow Card)"
@@ -447,13 +447,14 @@
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/125.png",
           "away": "Bremen",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/137.png",
-          "score": "0 - 1",
-          "detail": "CANLI 29'",
+          "score": "1 - 1",
+          "detail": "CANLI 31'",
           "venue": "Deutsche Bank Park",
           "events": [
             "11' Olivier Deman (Yellow Card)",
             "14' Can Uzun (Yellow Card)",
-            "20' Mick Schmetgens (Goal)"
+            "20' Mick Schmetgens (Goal)",
+            "29' Marco Friedl (Own Goal)"
           ],
           "live": true
         },
