@@ -1,5 +1,5 @@
 {
-  "updated_at": "05.12.2026 22:24",
+  "updated_at": "05.12.2026 22:25",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -461,26 +461,6 @@
       "matches": [
         {
           "league": "Bundesliga",
-          "home": "Frankfurt",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/125.png",
-          "away": "Bremen",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/137.png",
-          "score": "2 - 1",
-          "detail": "CANLI 90'+3'",
-          "venue": "Deutsche Bank Park",
-          "events": [
-            "11' Olivier Deman (Yellow Card)",
-            "14' Can Uzun (Yellow Card)",
-            "20' Mick Schmetgens (Goal)",
-            "29' Marco Friedl (Own Goal)",
-            "64' Farès Chaïbi (Goal)",
-            "71' Amos Pieper (Yellow Card)",
-            "81' Mick Schmetgens (Yellow Card)"
-          ],
-          "live": true
-        },
-        {
-          "league": "Bundesliga",
           "home": "Union Berlin",
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/598.png",
           "away": "Hamburg",
@@ -572,6 +552,26 @@
             "63' Philipp Lienhart (Yellow Card)",
             "73' Rihito Yamamoto (Yellow Card)",
             "77' Igor Matanovic (Yellow Card)"
+          ],
+          "live": false
+        },
+        {
+          "league": "Bundesliga",
+          "home": "Frankfurt",
+          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/125.png",
+          "away": "Bremen",
+          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/137.png",
+          "score": "2 - 1",
+          "detail": "FT",
+          "venue": "Deutsche Bank Park",
+          "events": [
+            "11' Olivier Deman (Yellow Card)",
+            "14' Can Uzun (Yellow Card)",
+            "20' Mick Schmetgens (Goal)",
+            "29' Marco Friedl (Own Goal)",
+            "64' Farès Chaïbi (Goal)",
+            "71' Amos Pieper (Yellow Card)",
+            "81' Mick Schmetgens (Yellow Card)"
           ],
           "live": false
         }
