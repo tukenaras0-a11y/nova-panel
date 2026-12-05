@@ -1,5 +1,5 @@
 {
-  "updated_at": "05.12.2026 23:53",
+  "updated_at": "05.12.2026 23:54",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -342,7 +342,8 @@
           "detail": "CANLI 45'+4'",
           "venue": "Spotify Camp Nou",
           "events": [
-            "42' Gavi (Goal)"
+            "42' Gavi (Goal)",
+            "45'+4' Marcos Alonso (Yellow Card)"
           ],
           "live": true
         },
@@ -413,7 +414,7 @@
           "away": "Lecce",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/113.png",
           "score": "0 - 1",
-          "detail": "CANLI 51'",
+          "detail": "CANLI 52'",
           "venue": "Stadio Diego Armando Maradona",
           "events": [
             "8' Kialonda Gaspar (Yellow Card)",
