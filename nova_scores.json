@@ -1,5 +1,5 @@
 {
-  "updated_at": "05.12.2026 19:50",
+  "updated_at": "05.12.2026 19:51",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -187,7 +187,7 @@
           "away": "Hull",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/306.png",
           "score": "0 - 2",
-          "detail": "CANLI 90'+2'",
+          "detail": "CANLI 90'+3'",
           "venue": "Vitality Stadium",
           "events": [
             "11' Lucas Gourna-Douath (Yellow Card)",
@@ -216,7 +216,8 @@
             "62' Darío Osorio (Yellow Card)",
             "70' Ben Chilwell (Yellow Card)",
             "79' Alysson (Goal)",
-            "84' Brian Madjo (Goal - Header)"
+            "84' Brian Madjo (Goal - Header)",
+            "90' Anan Khalaili (Yellow Card)"
           ],
           "live": true
         },
@@ -227,7 +228,7 @@
           "away": "Ipswich",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/373.png",
           "score": "2 - 1",
-          "detail": "CANLI 90'+1'",
+          "detail": "CANLI 90'+2'",
           "venue": "Elland Road",
           "events": [
             "4' Dominic Calvert-Lewin (Goal)",
@@ -248,7 +249,7 @@
           "away": "Coventry",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/388.png",
           "score": "2 - 0",
-          "detail": "CANLI 13'",
+          "detail": "CANLI 14'",
           "venue": "Old Trafford",
           "events": [
             "8' Matheus Cunha (Goal)",
