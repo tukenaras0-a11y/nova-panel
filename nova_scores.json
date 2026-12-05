@@ -1,5 +1,5 @@
 {
-  "updated_at": "05.12.2026 22:22",
+  "updated_at": "05.12.2026 22:23",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -332,25 +332,6 @@
       "matches": [
         {
           "league": "La Liga",
-          "home": "Villarreal",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/102.png",
-          "away": "Real Sociedad",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/89.png",
-          "score": "3 - 1",
-          "detail": "CANLI 90'+5'",
-          "venue": "Estadio de la Cerámica",
-          "events": [
-            "19' Logan Costa (Yellow Card)",
-            "53' Igor Zubeldia (Yellow Card)",
-            "57' Carlos Romero (Goal)",
-            "67' Georges Mikautadze (Goal)",
-            "78' Luka Sucic (Goal)",
-            "89' Ayoze Pérez (Goal)"
-          ],
-          "live": true
-        },
-        {
-          "league": "La Liga",
           "home": "Racing",
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/87.png",
           "away": "Deportivo",
@@ -382,6 +363,25 @@
             "79' Etta Eyong (Goal - Header)",
             "84' Randy Nteka (Yellow Card)",
             "90'+6' Florian Lejeune (Yellow Card)"
+          ],
+          "live": false
+        },
+        {
+          "league": "La Liga",
+          "home": "Villarreal",
+          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/102.png",
+          "away": "Real Sociedad",
+          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/89.png",
+          "score": "3 - 1",
+          "detail": "FT",
+          "venue": "Estadio de la Cerámica",
+          "events": [
+            "19' Logan Costa (Yellow Card)",
+            "53' Igor Zubeldia (Yellow Card)",
+            "57' Carlos Romero (Goal)",
+            "67' Georges Mikautadze (Goal)",
+            "78' Luka Sucic (Goal)",
+            "89' Ayoze Pérez (Goal)"
           ],
           "live": false
         },
@@ -466,7 +466,7 @@
           "away": "Bremen",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/137.png",
           "score": "2 - 1",
-          "detail": "CANLI 90'+1'",
+          "detail": "CANLI 90'+2'",
           "venue": "Deutsche Bank Park",
           "events": [
             "11' Olivier Deman (Yellow Card)",
