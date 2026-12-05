@@ -1,5 +1,5 @@
 {
-  "updated_at": "05.12.2026 22:20",
+  "updated_at": "05.12.2026 22:21",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -194,11 +194,12 @@
           "away": "Brighton",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/331.png",
           "score": "0 - 0",
-          "detail": "CANLI 90'+3'",
+          "detail": "CANLI 90'+4'",
           "venue": "The City Ground",
           "events": [
             "81' Chema Andrés (Yellow Card)",
-            "90'+2' Jaouen Hadjam (Yellow Card)"
+            "90'+2' Jaouen Hadjam (Yellow Card)",
+            "90'+2' Ousmane Diomande (Yellow Card)"
           ],
           "live": true
         },
@@ -465,7 +466,7 @@
           "away": "Bremen",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/137.png",
           "score": "2 - 1",
-          "detail": "CANLI 89'",
+          "detail": "CANLI 90'",
           "venue": "Deutsche Bank Park",
           "events": [
             "11' Olivier Deman (Yellow Card)",
