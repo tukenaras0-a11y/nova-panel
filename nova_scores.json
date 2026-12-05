@@ -1,5 +1,5 @@
 {
-  "updated_at": "06.12.2026 00:48",
+  "updated_at": "06.12.2026 00:49",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -194,7 +194,7 @@
           "away": "Man City",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/382.png",
           "score": "1 - 1",
-          "detail": "CANLI 90'",
+          "detail": "CANLI 90'+1'",
           "venue": "Gtech Community Stadium",
           "events": [
             "45' Erling Haaland (Penalty - Scored)",
@@ -340,7 +340,7 @@
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/83.png",
           "away": "Celta Vigo",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/85.png",
-          "score": "3 - 0",
+          "score": "4 - 0",
           "detail": "CANLI 82'",
           "venue": "Spotify Camp Nou",
           "events": [
@@ -350,7 +350,8 @@
             "65' Javi Galán (Yellow Card)",
             "67' Hugo Burcio (Yellow Card)",
             "68' Raphinha (Goal)",
-            "76' Javi Rueda (Yellow Card)"
+            "76' Javi Rueda (Yellow Card)",
+            "81' Raphinha (Goal)"
           ],
           "live": true
         },
