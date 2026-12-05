@@ -1,5 +1,5 @@
 {
-  "updated_at": "06.12.2026 00:57",
+  "updated_at": "06.12.2026 00:58",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -342,7 +342,7 @@
           "away": "Celta Vigo",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/85.png",
           "score": "4 - 1",
-          "detail": "CANLI 90'",
+          "detail": "CANLI 90'+1'",
           "venue": "Spotify Camp Nou",
           "events": [
             "42' Gavi (Goal)",
