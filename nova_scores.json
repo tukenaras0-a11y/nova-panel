@@ -1,5 +1,5 @@
 {
-  "updated_at": "05.12.2026 21:05",
+  "updated_at": "05.12.2026 21:06",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -194,7 +194,7 @@
           "away": "Coventry",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/388.png",
           "score": "3 - 1",
-          "detail": "CANLI 68'",
+          "detail": "CANLI 69'",
           "venue": "Old Trafford",
           "events": [
             "8' Matheus Cunha (Goal)",
@@ -212,7 +212,7 @@
           "away": "Brighton",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/331.png",
           "score": "0 - 0",
-          "detail": "CANLI 35'",
+          "detail": "CANLI 36'",
           "venue": "The City Ground",
           "events": [],
           "live": true
@@ -402,7 +402,7 @@
           "events": [
             "2' Farès Ghedjemis (Goal)",
             "9' Marcus Thuram (Goal)",
-            "23' Anthony Oyono (Goal)",
+            "23' Anthony Oyono (Goal - Volley)",
             "30' Tomas Bobcek (Goal)",
             "34' Ilario Monterisi (Yellow Card)",
             "45'+2' Alessio Zerbin (Goal - Header)"
@@ -449,7 +449,7 @@
           "away": "Bremen",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/137.png",
           "score": "1 - 1",
-          "detail": "CANLI 35'",
+          "detail": "CANLI 36'",
           "venue": "Deutsche Bank Park",
           "events": [
             "11' Olivier Deman (Yellow Card)",
