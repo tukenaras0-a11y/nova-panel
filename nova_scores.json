@@ -1,5 +1,5 @@
 {
-  "updated_at": "05.12.2026 16:04",
+  "updated_at": "05.12.2026 16:05",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -11,7 +11,7 @@
           "away": "Alanyaspor",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/9078.png",
           "score": "0 - 1",
-          "detail": "CANLI 4'",
+          "detail": "CANLI 5'",
           "venue": "Diyarbakir Stadyumu",
           "events": [
             "1' Ianis Hagi (Goal)"
@@ -173,13 +173,14 @@
           "away": "Liverpool",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/364.png",
           "score": "1 - 0",
-          "detail": "CANLI 34'",
+          "detail": "CANLI 35'",
           "venue": "Stamford Bridge",
           "events": [
             "13' Ronald Araujo (Yellow Card)",
             "17' Moisés Caicedo (Goal - Header)",
             "27' Levi Colwill (Yellow Card)",
-            "32' Cole Palmer (Yellow Card)"
+            "32' Cole Palmer (Yellow Card)",
+            "33' Alexis Mac Allister (Yellow Card)"
           ],
           "live": true
         },
@@ -267,7 +268,7 @@
           "away": "Deportivo",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/90.png",
           "score": "0 - 0",
-          "detail": "CANLI 4'",
+          "detail": "CANLI 5'",
           "venue": "El Sardineros",
           "events": [],
           "live": true
