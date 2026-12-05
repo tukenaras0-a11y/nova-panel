@@ -1,9 +1,21 @@
 {
-  "updated_at": "05.12.2026 19:00",
+  "updated_at": "05.12.2026 19:01",
   "leagues": [
     {
       "name": "Süper Lig",
       "matches": [
+        {
+          "league": "Süper Lig",
+          "home": "Istanbul BB",
+          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/7914.png",
+          "away": "Fenerbahce",
+          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/436.png",
+          "score": "0 - 0",
+          "detail": "CANLI 1'",
+          "venue": "Basaksehir Fatih Terim Stadium",
+          "events": [],
+          "live": true
+        },
         {
           "league": "Süper Lig",
           "home": "Konyaspor",
@@ -46,18 +58,6 @@
             "84' Lumbardh Dellova (Yellow Card)",
             "85' Samuel Ballet (Goal)"
           ],
-          "live": false
-        },
-        {
-          "league": "Süper Lig",
-          "home": "Istanbul BB",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/7914.png",
-          "away": "Fenerbahce",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/436.png",
-          "score": "VS",
-          "detail": "Scheduled",
-          "venue": "Basaksehir Fatih Terim Stadium",
-          "events": [],
           "live": false
         }
       ]
@@ -229,18 +229,6 @@
         },
         {
           "league": "Premier Lig",
-          "home": "Man Utd",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/360.png",
-          "away": "Coventry",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/388.png",
-          "score": "0 - 0",
-          "detail": "CANLI 0'",
-          "venue": "Old Trafford",
-          "events": [],
-          "live": true
-        },
-        {
-          "league": "Premier Lig",
           "home": "Chelsea",
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/363.png",
           "away": "Liverpool",
@@ -262,6 +250,18 @@
             "86' Víctor Muñoz (Yellow Card)",
             "87' Estêvão (Goal)"
           ],
+          "live": false
+        },
+        {
+          "league": "Premier Lig",
+          "home": "Man Utd",
+          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/360.png",
+          "away": "Coventry",
+          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/388.png",
+          "score": "VS",
+          "detail": "Scheduled",
+          "venue": "Old Trafford",
+          "events": [],
           "live": false
         },
         {
@@ -300,7 +300,7 @@
           "away": "Levante",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/1538.png",
           "score": "1 - 0",
-          "detail": "CANLI 45'",
+          "detail": "CANLI 45'+1'",
           "venue": "Estadio de Vallecas",
           "events": [
             "24' Jorge de Frutos (Goal)"
@@ -406,7 +406,7 @@
           "away": "Hamburg",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/127.png",
           "score": "1 - 1",
-          "detail": "CANLI 69'",
+          "detail": "CANLI 70'",
           "venue": "Stadion An der Alten Försterei",
           "events": [
             "17' Fabio Vieira (Penalty - Scored)",
@@ -436,7 +436,7 @@
           "away": "Cologne",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/122.png",
           "score": "0 - 0",
-          "detail": "CANLI 72'",
+          "detail": "CANLI 73'",
           "venue": "WWK Arena",
           "events": [
             "39'  (Yellow Card)"
@@ -466,7 +466,7 @@
           "away": "Hoffenheim",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/7911.png",
           "score": "1 - 1",
-          "detail": "CANLI 71'",
+          "detail": "CANLI 72'",
           "venue": "Europa-Park Stadion",
           "events": [
             "26' Vincenzo Grifo (Goal)",
