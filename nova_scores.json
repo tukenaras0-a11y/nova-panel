@@ -1,5 +1,5 @@
 {
-  "updated_at": "05.12.2026 19:28",
+  "updated_at": "05.12.2026 19:29",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -11,7 +11,7 @@
           "away": "Fenerbahce",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/436.png",
           "score": "0 - 0",
-          "detail": "CANLI 28'",
+          "detail": "CANLI 29'",
           "venue": "Basaksehir Fatih Terim Stadium",
           "events": [],
           "live": true
@@ -185,7 +185,7 @@
           "away": "Hull",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/306.png",
           "score": "0 - 2",
-          "detail": "CANLI 70'",
+          "detail": "CANLI 71'",
           "venue": "Vitality Stadium",
           "events": [
             "11' Lucas Gourna-Douath (Yellow Card)",
@@ -305,7 +305,7 @@
           "away": "Levante",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/1538.png",
           "score": "1 - 0",
-          "detail": "CANLI 54'",
+          "detail": "CANLI 55'",
           "venue": "Estadio de Vallecas",
           "events": [
             "24' Jorge de Frutos (Goal)"
