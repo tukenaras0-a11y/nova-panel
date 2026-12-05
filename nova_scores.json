@@ -1,5 +1,5 @@
 {
-  "updated_at": "06.12.2026 00:10",
+  "updated_at": "06.12.2026 00:11",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -194,7 +194,7 @@
           "away": "Man City",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/382.png",
           "score": "0 - 1",
-          "detail": "CANLI 52'",
+          "detail": "CANLI 53'",
           "venue": "Gtech Community Stadium",
           "events": [
             "45' Erling Haaland (Penalty - Scored)"
@@ -414,7 +414,7 @@
           "away": "Lecce",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/113.png",
           "score": "0 - 1",
-          "detail": "CANLI 68'",
+          "detail": "CANLI 69'",
           "venue": "Stadio Diego Armando Maradona",
           "events": [
             "8' Kialonda Gaspar (Yellow Card)",
