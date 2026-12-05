@@ -1,5 +1,5 @@
 {
-  "updated_at": "05.12.2026 20:36",
+  "updated_at": "05.12.2026 20:37",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -11,7 +11,7 @@
           "away": "Fenerbahce",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/436.png",
           "score": "2 - 1",
-          "detail": "CANLI 74'",
+          "detail": "CANLI 75'",
           "venue": "Basaksehir Fatih Terim Stadium",
           "events": [
             "30' Milan Skriniar (Own Goal)",
@@ -208,7 +208,7 @@
           "away": "Brighton",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/331.png",
           "score": "0 - 0",
-          "detail": "CANLI 6'",
+          "detail": "CANLI 7'",
           "venue": "The City Ground",
           "events": [],
           "live": true
@@ -326,7 +326,7 @@
           "away": "Real Sociedad",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/89.png",
           "score": "0 - 0",
-          "detail": "CANLI 6'",
+          "detail": "CANLI 7'",
           "venue": "Estadio de la Cerámica",
           "events": [],
           "live": true
@@ -391,13 +391,14 @@
           "away": "Inter Milan",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/110.png",
           "score": "3 - 1",
-          "detail": "CANLI 35'",
+          "detail": "CANLI 36'",
           "venue": "Stadio Benito Stirpe",
           "events": [
             "2' Farès Ghedjemis (Goal)",
             "9' Marcus Thuram (Goal)",
             "23' Anthony Oyono (Goal)",
-            "30' Tomas Bobcek (Goal)"
+            "30' Tomas Bobcek (Goal)",
+            "34' Ilario Monterisi (Yellow Card)"
           ],
           "live": true
         },
