@@ -1,5 +1,5 @@
 {
-  "updated_at": "06.12.2026 00:15",
+  "updated_at": "06.12.2026 00:16",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -339,7 +339,7 @@
           "away": "Celta Vigo",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/85.png",
           "score": "1 - 0",
-          "detail": "CANLI 48'",
+          "detail": "CANLI 49'",
           "venue": "Spotify Camp Nou",
           "events": [
             "42' Gavi (Goal)",
@@ -414,7 +414,7 @@
           "away": "Lecce",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/113.png",
           "score": "0 - 1",
-          "detail": "CANLI 73'",
+          "detail": "CANLI 74'",
           "venue": "Stadio Diego Armando Maradona",
           "events": [
             "8' Kialonda Gaspar (Yellow Card)",
