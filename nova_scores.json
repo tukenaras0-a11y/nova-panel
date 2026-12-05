@@ -1,5 +1,5 @@
 {
-  "updated_at": "05.12.2026 19:40",
+  "updated_at": "05.12.2026 19:41",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -11,7 +11,7 @@
           "away": "Fenerbahce",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/436.png",
           "score": "1 - 0",
-          "detail": "CANLI 40'",
+          "detail": "CANLI 41'",
           "venue": "Basaksehir Fatih Terim Stadium",
           "events": [
             "30' Milan Skriniar (Own Goal)"
@@ -186,7 +186,7 @@
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/349.png",
           "away": "Hull",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/306.png",
-          "score": "0 - 2",
+          "score": "1 - 2",
           "detail": "CANLI 82'",
           "venue": "Vitality Stadium",
           "events": [
@@ -245,7 +245,7 @@
           "away": "Coventry",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/388.png",
           "score": "0 - 0",
-          "detail": "CANLI 3'",
+          "detail": "CANLI 4'",
           "venue": "Old Trafford",
           "events": [],
           "live": true
