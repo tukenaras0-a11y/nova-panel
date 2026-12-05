@@ -1,5 +1,5 @@
 {
-  "updated_at": "05.12.2026 21:41",
+  "updated_at": "05.12.2026 21:42",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -194,7 +194,7 @@
           "away": "Brighton",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/331.png",
           "score": "0 - 0",
-          "detail": "CANLI 53'",
+          "detail": "CANLI 54'",
           "venue": "The City Ground",
           "events": [],
           "live": true
@@ -333,7 +333,7 @@
           "away": "Real Sociedad",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/89.png",
           "score": "0 - 0",
-          "detail": "CANLI 55'",
+          "detail": "CANLI 56'",
           "venue": "Estadio de la Cerámica",
           "events": [
             "19' Logan Costa (Yellow Card)",
@@ -401,7 +401,7 @@
           "away": "Inter Milan",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/110.png",
           "score": "4 - 2",
-          "detail": "CANLI 81'",
+          "detail": "CANLI 82'",
           "venue": "Stadio Benito Stirpe",
           "events": [
             "2' Farès Ghedjemis (Goal)",
@@ -410,7 +410,8 @@
             "30' Tomas Bobcek (Goal)",
             "34' Ilario Monterisi (Yellow Card)",
             "45'+2' Alessio Zerbin (Goal - Header)",
-            "73' Pio Esposito (Goal)"
+            "73' Pio Esposito (Goal)",
+            "79' Patrizio Masini (Yellow Card)"
           ],
           "live": true
         },
@@ -454,7 +455,7 @@
           "away": "Bremen",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/137.png",
           "score": "1 - 1",
-          "detail": "CANLI 50'",
+          "detail": "CANLI 51'",
           "venue": "Deutsche Bank Park",
           "events": [
             "11' Olivier Deman (Yellow Card)",
