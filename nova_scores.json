@@ -11,7 +11,7 @@
           "away": "Fenerbahce",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/436.png",
           "score": "0 - 0",
-          "detail": "CANLI 27'",
+          "detail": "CANLI 28'",
           "venue": "Basaksehir Fatih Terim Stadium",
           "events": [],
           "live": true
@@ -220,14 +220,15 @@
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/357.png",
           "away": "Ipswich",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/373.png",
-          "score": "1 - 0",
+          "score": "1 - 1",
           "detail": "CANLI 69'",
           "venue": "Elland Road",
           "events": [
             "4' Dominic Calvert-Lewin (Goal)",
             "6' Abdoul Ouattara (Yellow Card)",
             "45'+1' Julio Enciso (Yellow Card)",
-            "45'+1' James Justin (Yellow Card)"
+            "45'+1' James Justin (Yellow Card)",
+            "68' Florentino (Goal)"
           ],
           "live": true
         },
@@ -304,7 +305,7 @@
           "away": "Levante",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/1538.png",
           "score": "1 - 0",
-          "detail": "CANLI 53'",
+          "detail": "CANLI 54'",
           "venue": "Estadio de Vallecas",
           "events": [
             "24' Jorge de Frutos (Goal)"
@@ -418,7 +419,7 @@
             "73' Alexander Røssing-Lelesiit (Yellow Card)",
             "73' Janik Haberer (Yellow Card)",
             "89' Michel Aebischer (Yellow Card)",
-            "90'+2' Nicolás Capaldo (Goal - Volley)"
+            "90'+2' Nicolás Capaldo (Goal)"
           ],
           "live": true
         },
