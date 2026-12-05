@@ -1,5 +1,5 @@
 {
-  "updated_at": "05.12.2026 20:29",
+  "updated_at": "05.12.2026 20:30",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -11,7 +11,7 @@
           "away": "Fenerbahce",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/436.png",
           "score": "2 - 1",
-          "detail": "CANLI 67'",
+          "detail": "CANLI 68'",
           "venue": "Basaksehir Fatih Terim Stadium",
           "events": [
             "30' Milan Skriniar (Own Goal)",
@@ -201,6 +201,18 @@
         },
         {
           "league": "Premier Lig",
+          "home": "Nottm Forest",
+          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/393.png",
+          "away": "Brighton",
+          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/331.png",
+          "score": "0 - 0",
+          "detail": "CANLI 1'",
+          "venue": "The City Ground",
+          "events": [],
+          "live": true
+        },
+        {
+          "league": "Premier Lig",
           "home": "Chelsea",
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/363.png",
           "away": "Liverpool",
@@ -286,18 +298,6 @@
             "86' Harry Wilson (Yellow Card)",
             "90'+1' Dominic Calvert-Lewin (Goal - Header)"
           ],
-          "live": false
-        },
-        {
-          "league": "Premier Lig",
-          "home": "Nottm Forest",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/393.png",
-          "away": "Brighton",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/331.png",
-          "score": "VS",
-          "detail": "Scheduled",
-          "venue": "The City Ground",
-          "events": [],
           "live": false
         },
         {
@@ -389,7 +389,7 @@
           "away": "Inter Milan",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/110.png",
           "score": "2 - 1",
-          "detail": "CANLI 28'",
+          "detail": "CANLI 29'",
           "venue": "Stadio Benito Stirpe",
           "events": [
             "2' Farès Ghedjemis (Goal)",
