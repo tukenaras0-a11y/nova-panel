@@ -1,5 +1,5 @@
 {
-  "updated_at": "05.12.2026 22:19",
+  "updated_at": "05.12.2026 22:20",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -194,10 +194,11 @@
           "away": "Brighton",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/331.png",
           "score": "0 - 0",
-          "detail": "CANLI 90'+2'",
+          "detail": "CANLI 90'+3'",
           "venue": "The City Ground",
           "events": [
-            "81' Chema Andrés (Yellow Card)"
+            "81' Chema Andrés (Yellow Card)",
+            "90'+2' Jaouen Hadjam (Yellow Card)"
           ],
           "live": true
         },
@@ -335,7 +336,7 @@
           "away": "Real Sociedad",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/89.png",
           "score": "3 - 1",
-          "detail": "CANLI 90'+3'",
+          "detail": "CANLI 90'+4'",
           "venue": "Estadio de la Cerámica",
           "events": [
             "19' Logan Costa (Yellow Card)",
@@ -464,7 +465,7 @@
           "away": "Bremen",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/137.png",
           "score": "2 - 1",
-          "detail": "CANLI 88'",
+          "detail": "CANLI 89'",
           "venue": "Deutsche Bank Park",
           "events": [
             "11' Olivier Deman (Yellow Card)",
