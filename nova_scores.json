@@ -1,5 +1,5 @@
 {
-  "updated_at": "05.12.2026 17:53",
+  "updated_at": "05.12.2026 17:54",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -287,13 +287,14 @@
           "away": "Deportivo",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/90.png",
           "score": "1 - 2",
-          "detail": "CANLI 90'+5'",
+          "detail": "CANLI 90'+6'",
           "venue": "El Sardineros",
           "events": [
             "26' Sergio Canales (Goal)",
             "38' Giacomo Quagliata (Goal)",
             "47' Pierre-Emerick Aubameyang (Goal - Volley)",
-            "87' José María Giménez (Yellow Card)"
+            "87' José María Giménez (Yellow Card)",
+            "90'+5' Yeremay Hernández (Yellow Card)"
           ],
           "live": true
         },
@@ -388,7 +389,7 @@
           "away": "Hamburg",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/127.png",
           "score": "1 - 1",
-          "detail": "CANLI 23'",
+          "detail": "CANLI 24'",
           "venue": "Stadion An der Alten Försterei",
           "events": [
             "17' Fabio Vieira (Penalty - Scored)",
@@ -403,7 +404,7 @@
           "away": "Gladbach",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/268.png",
           "score": "0 - 1",
-          "detail": "CANLI 23'",
+          "detail": "CANLI 24'",
           "venue": "BayArena",
           "events": [
             "4' Wael Mohya (Goal)"
@@ -417,7 +418,7 @@
           "away": "Cologne",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/122.png",
           "score": "0 - 0",
-          "detail": "CANLI 23'",
+          "detail": "CANLI 24'",
           "venue": "WWK Arena",
           "events": [],
           "live": true
@@ -429,11 +430,12 @@
           "away": "Mainz",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/2950.png",
           "score": "1 - 1",
-          "detail": "CANLI 23'",
+          "detail": "CANLI 24'",
           "venue": "Red Bull Arena",
           "events": [
             "2' Phillip Tietz (Goal)",
-            "10' Rocco Reitz (Goal)"
+            "10' Rocco Reitz (Goal)",
+            "23' Danny da Costa (Yellow Card)"
           ],
           "live": true
         },
@@ -444,7 +446,7 @@
           "away": "Hoffenheim",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/7911.png",
           "score": "0 - 0",
-          "detail": "CANLI 22'",
+          "detail": "CANLI 23'",
           "venue": "Europa-Park Stadion",
           "events": [],
           "live": true
