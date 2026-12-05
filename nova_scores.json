@@ -1,5 +1,5 @@
 {
-  "updated_at": "05.12.2026 20:30",
+  "updated_at": "05.12.2026 20:31",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -11,7 +11,7 @@
           "away": "Fenerbahce",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/436.png",
           "score": "2 - 1",
-          "detail": "CANLI 68'",
+          "detail": "CANLI 69'",
           "venue": "Basaksehir Fatih Terim Stadium",
           "events": [
             "30' Milan Skriniar (Own Goal)",
@@ -319,6 +319,18 @@
       "matches": [
         {
           "league": "La Liga",
+          "home": "Villarreal",
+          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/102.png",
+          "away": "Real Sociedad",
+          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/89.png",
+          "score": "0 - 0",
+          "detail": "CANLI 1'",
+          "venue": "Estadio de la Cerámica",
+          "events": [],
+          "live": true
+        },
+        {
+          "league": "La Liga",
           "home": "Racing",
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/87.png",
           "away": "Deportivo",
@@ -355,18 +367,6 @@
         },
         {
           "league": "La Liga",
-          "home": "Villarreal",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/102.png",
-          "away": "Real Sociedad",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/89.png",
-          "score": "VS",
-          "detail": "Scheduled",
-          "venue": "Estadio de la Cerámica",
-          "events": [],
-          "live": false
-        },
-        {
-          "league": "La Liga",
           "home": "Barcelona",
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/83.png",
           "away": "Celta Vigo",
@@ -389,7 +389,7 @@
           "away": "Inter Milan",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/110.png",
           "score": "2 - 1",
-          "detail": "CANLI 29'",
+          "detail": "CANLI 30'",
           "venue": "Stadio Benito Stirpe",
           "events": [
             "2' Farès Ghedjemis (Goal)",
@@ -431,6 +431,18 @@
     {
       "name": "Bundesliga",
       "matches": [
+        {
+          "league": "Bundesliga",
+          "home": "Frankfurt",
+          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/125.png",
+          "away": "Bremen",
+          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/137.png",
+          "score": "0 - 0",
+          "detail": "CANLI 1'",
+          "venue": "Deutsche Bank Park",
+          "events": [],
+          "live": true
+        },
         {
           "league": "Bundesliga",
           "home": "Union Berlin",
@@ -525,18 +537,6 @@
             "73' Rihito Yamamoto (Yellow Card)",
             "77' Igor Matanovic (Yellow Card)"
           ],
-          "live": false
-        },
-        {
-          "league": "Bundesliga",
-          "home": "Frankfurt",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/125.png",
-          "away": "Bremen",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/137.png",
-          "score": "VS",
-          "detail": "Scheduled",
-          "venue": "Deutsche Bank Park",
-          "events": [],
           "live": false
         }
       ]
