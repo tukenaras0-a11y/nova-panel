@@ -1,5 +1,5 @@
 {
-  "updated_at": "05.12.2026 11:01",
+  "updated_at": "05.12.2026 11:02",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -234,26 +234,50 @@
       "matches": [
         {
           "league": "La Liga",
-          "home": "Alavés",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/96.png",
-          "away": "Espanyol",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/88.png",
-          "score": "2 - 2",
-          "detail": "FT",
-          "venue": "Mendizorrotza",
-          "events": [
-            "11' Lucas Boyé (Penalty - Scored)",
-            "43' Clemens Riedel (Goal - Header)",
-            "69' Ángel Pérez (Yellow Card)",
-            "76' Roberto Fernández (Goal)",
-            "81' Ander Guevara (Yellow Card)",
-            "90'+1' Quilindschy Hartman (Yellow Card)",
-            "90'+3' Omar El Hilali (Red Card)",
-            "90'+3' Edu Expósito (Yellow Card)",
-            "90'+3' Miguel Rodríguez (Yellow Card)",
-            "90'+4' Toni Martínez (Penalty - Scored)",
-            "90'+9' Mariano Díaz (Yellow Card)"
-          ],
+          "home": "Racing",
+          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/87.png",
+          "away": "Deportivo",
+          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/90.png",
+          "score": "VS",
+          "detail": "Scheduled",
+          "venue": "El Sardineros",
+          "events": [],
+          "live": false
+        },
+        {
+          "league": "La Liga",
+          "home": "Rayo",
+          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/101.png",
+          "away": "Levante",
+          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/1538.png",
+          "score": "VS",
+          "detail": "Scheduled",
+          "venue": "Estadio de Vallecas",
+          "events": [],
+          "live": false
+        },
+        {
+          "league": "La Liga",
+          "home": "Villarreal",
+          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/102.png",
+          "away": "Real Sociedad",
+          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/89.png",
+          "score": "VS",
+          "detail": "Scheduled",
+          "venue": "Estadio de la Cerámica",
+          "events": [],
+          "live": false
+        },
+        {
+          "league": "La Liga",
+          "home": "Barcelona",
+          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/83.png",
+          "away": "Celta Vigo",
+          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/85.png",
+          "score": "VS",
+          "detail": "Scheduled",
+          "venue": "Spotify Camp Nou",
+          "events": [],
           "live": false
         }
       ]
