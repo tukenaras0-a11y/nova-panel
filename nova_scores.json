@@ -1,5 +1,5 @@
 {
-  "updated_at": "05.12.2026 14:39",
+  "updated_at": "05.12.2026 14:40",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -10,12 +10,13 @@
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/7648.png",
           "away": "Gaziantep",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/20070.png",
-          "score": "0 - 0",
-          "detail": "CANLI 52'",
+          "score": "1 - 0",
+          "detail": "CANLI 53'",
           "venue": "Medas Konya Büyüksehir Stadyumu",
           "events": [
             "4' Ahmet Oguz (Yellow Card)",
-            "18' Deian Sorescu (Yellow Card)"
+            "18' Deian Sorescu (Yellow Card)",
+            "52' Jackson Muleka (Goal)"
           ],
           "live": true
         },
