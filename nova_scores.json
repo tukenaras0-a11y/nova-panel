@@ -1,5 +1,5 @@
 {
-  "updated_at": "05.12.2026 19:55",
+  "updated_at": "05.12.2026 19:56",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -182,55 +182,12 @@
       "matches": [
         {
           "league": "Premier Lig",
-          "home": "Bournemouth",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/349.png",
-          "away": "Hull",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/306.png",
-          "score": "0 - 2",
-          "detail": "CANLI 90'+7'",
-          "venue": "Vitality Stadium",
-          "events": [
-            "11' Lucas Gourna-Douath (Yellow Card)",
-            "29' Lucas Gourna-Douath (Goal)",
-            "52' Alex Scott (Yellow Card)",
-            "67' Mohamed Belloumi (Goal)",
-            "73' Matt Crooks (Yellow Card)"
-          ],
-          "live": true
-        },
-        {
-          "league": "Premier Lig",
-          "home": "Aston Villa",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/362.png",
-          "away": "C Palace",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/384.png",
-          "score": "3 - 3",
-          "detail": "CANLI 90'+7'",
-          "venue": "Villa Park",
-          "events": [
-            "13' Jean-Philippe Mateta (Goal)",
-            "35' Yéremy Pino (Goal)",
-            "38' Yéremy Pino (Yellow Card)",
-            "42' Jean-Philippe Mateta (Goal - Header)",
-            "52' Jaydee Canvot (Yellow Card)",
-            "62' Darío Osorio (Yellow Card)",
-            "70' Ben Chilwell (Yellow Card)",
-            "79' Alysson (Goal)",
-            "84' Brian Madjo (Goal - Header)",
-            "90' Anan Khalaili (Yellow Card)",
-            "90'+4' Ian Maatsen (Yellow Card)",
-            "90'+5' Ibrahim Mbaye (Goal)"
-          ],
-          "live": true
-        },
-        {
-          "league": "Premier Lig",
           "home": "Man Utd",
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/360.png",
           "away": "Coventry",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/388.png",
           "score": "2 - 0",
-          "detail": "CANLI 18'",
+          "detail": "CANLI 19'",
           "venue": "Old Trafford",
           "events": [
             "8' Matheus Cunha (Goal)",
@@ -260,6 +217,49 @@
             "85' Emmanuel Emegha (Yellow Card)",
             "86' Víctor Muñoz (Yellow Card)",
             "87' Estêvão (Goal)"
+          ],
+          "live": false
+        },
+        {
+          "league": "Premier Lig",
+          "home": "Bournemouth",
+          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/349.png",
+          "away": "Hull",
+          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/306.png",
+          "score": "0 - 2",
+          "detail": "FT",
+          "venue": "Vitality Stadium",
+          "events": [
+            "11' Lucas Gourna-Douath (Yellow Card)",
+            "29' Lucas Gourna-Douath (Goal)",
+            "52' Alex Scott (Yellow Card)",
+            "67' Mohamed Belloumi (Goal)",
+            "73' Matt Crooks (Yellow Card)"
+          ],
+          "live": false
+        },
+        {
+          "league": "Premier Lig",
+          "home": "Aston Villa",
+          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/362.png",
+          "away": "C Palace",
+          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/384.png",
+          "score": "3 - 3",
+          "detail": "FT",
+          "venue": "Villa Park",
+          "events": [
+            "13' Jean-Philippe Mateta (Goal)",
+            "35' Yéremy Pino (Goal)",
+            "38' Yéremy Pino (Yellow Card)",
+            "42' Jean-Philippe Mateta (Goal - Header)",
+            "52' Jaydee Canvot (Yellow Card)",
+            "62' Darío Osorio (Yellow Card)",
+            "70' Ben Chilwell (Yellow Card)",
+            "79' Alysson (Goal)",
+            "84' Brian Madjo (Goal - Header)",
+            "90' Anan Khalaili (Yellow Card)",
+            "90'+4' Ian Maatsen (Yellow Card)",
+            "90'+5' Ibrahim Mbaye (Goal)"
           ],
           "live": false
         },
@@ -320,7 +320,7 @@
           "away": "Levante",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/1538.png",
           "score": "2 - 1",
-          "detail": "CANLI 81'",
+          "detail": "CANLI 82'",
           "venue": "Estadio de Vallecas",
           "events": [
             "24' Jorge de Frutos (Goal)",
