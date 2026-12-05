@@ -1,5 +1,5 @@
 {
-  "updated_at": "05.12.2026 21:04",
+  "updated_at": "05.12.2026 21:05",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -194,13 +194,14 @@
           "away": "Coventry",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/388.png",
           "score": "3 - 1",
-          "detail": "CANLI 67'",
+          "detail": "CANLI 68'",
           "venue": "Old Trafford",
           "events": [
             "8' Matheus Cunha (Goal)",
             "10' Matheus Cunha (Goal)",
             "30' Bruno Fernandes (Goal)",
-            "53' Jack Rudoni (Penalty - Scored)"
+            "53' Jack Rudoni (Penalty - Scored)",
+            "67' Ethan Pinnock (Yellow Card)"
           ],
           "live": true
         },
@@ -211,7 +212,7 @@
           "away": "Brighton",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/331.png",
           "score": "0 - 0",
-          "detail": "CANLI 34'",
+          "detail": "CANLI 35'",
           "venue": "The City Ground",
           "events": [],
           "live": true
@@ -329,7 +330,7 @@
           "away": "Real Sociedad",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/89.png",
           "score": "0 - 0",
-          "detail": "CANLI 34'",
+          "detail": "CANLI 35'",
           "venue": "Estadio de la Cerámica",
           "events": [
             "19' Logan Costa (Yellow Card)"
@@ -448,7 +449,7 @@
           "away": "Bremen",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/137.png",
           "score": "1 - 1",
-          "detail": "CANLI 34'",
+          "detail": "CANLI 35'",
           "venue": "Deutsche Bank Park",
           "events": [
             "11' Olivier Deman (Yellow Card)",
