@@ -1,5 +1,5 @@
 {
-  "updated_at": "05.12.2026 17:26",
+  "updated_at": "05.12.2026 17:27",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -11,7 +11,7 @@
           "away": "Alanyaspor",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/9078.png",
           "score": "0 - 1",
-          "detail": "CANLI 68'",
+          "detail": "CANLI 69'",
           "venue": "Diyarbakir Stadyumu",
           "events": [
             "1' Ianis Hagi (Goal)",
@@ -182,7 +182,7 @@
           "away": "Liverpool",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/364.png",
           "score": "3 - 0",
-          "detail": "CANLI 90'+5'",
+          "detail": "FT",
           "venue": "Stamford Bridge",
           "events": [
             "13' Ronald Araujo (Yellow Card)",
@@ -198,7 +198,7 @@
             "86' Víctor Muñoz (Yellow Card)",
             "87' Estêvão (Goal)"
           ],
-          "live": true
+          "live": false
         },
         {
           "league": "Premier Lig",
@@ -284,7 +284,7 @@
           "away": "Deportivo",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/90.png",
           "score": "1 - 2",
-          "detail": "CANLI 68'",
+          "detail": "CANLI 70'",
           "venue": "El Sardineros",
           "events": [
             "26' Sergio Canales (Goal)",
@@ -341,7 +341,7 @@
           "away": "Como",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/2572.png",
           "score": "0 - 0",
-          "detail": "CANLI 22'",
+          "detail": "CANLI 23'",
           "venue": "U-Power Stadium",
           "events": [],
           "live": true
