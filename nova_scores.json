@@ -1,5 +1,5 @@
 {
-  "updated_at": "05.12.2026 17:30",
+  "updated_at": "05.12.2026 17:31",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -11,7 +11,7 @@
           "away": "Alanyaspor",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/9078.png",
           "score": "0 - 1",
-          "detail": "CANLI 72'",
+          "detail": "CANLI 73'",
           "venue": "Diyarbakir Stadyumu",
           "events": [
             "1' Ianis Hagi (Goal)",
@@ -381,11 +381,11 @@
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/598.png",
           "away": "Hamburg",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/127.png",
-          "score": "VS",
-          "detail": "Scheduled",
+          "score": "0 - 0",
+          "detail": "CANLI 1'",
           "venue": "Stadion An der Alten Försterei",
           "events": [],
-          "live": false
+          "live": true
         },
         {
           "league": "Bundesliga",
@@ -393,11 +393,11 @@
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/131.png",
           "away": "Gladbach",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/268.png",
-          "score": "VS",
-          "detail": "Scheduled",
+          "score": "0 - 0",
+          "detail": "CANLI 1'",
           "venue": "BayArena",
           "events": [],
-          "live": false
+          "live": true
         },
         {
           "league": "Bundesliga",
@@ -405,11 +405,11 @@
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/3841.png",
           "away": "Cologne",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/122.png",
-          "score": "VS",
-          "detail": "Scheduled",
+          "score": "0 - 0",
+          "detail": "CANLI 1'",
           "venue": "WWK Arena",
           "events": [],
-          "live": false
+          "live": true
         },
         {
           "league": "Bundesliga",
@@ -417,11 +417,11 @@
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/11420.png",
           "away": "Mainz",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/2950.png",
-          "score": "VS",
-          "detail": "Scheduled",
+          "score": "0 - 0",
+          "detail": "CANLI 1'",
           "venue": "Red Bull Arena",
           "events": [],
-          "live": false
+          "live": true
         },
         {
           "league": "Bundesliga",
