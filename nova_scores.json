@@ -1,5 +1,5 @@
 {
-  "updated_at": "05.12.2026 20:34",
+  "updated_at": "05.12.2026 20:35",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -11,14 +11,15 @@
           "away": "Fenerbahce",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/436.png",
           "score": "2 - 1",
-          "detail": "CANLI 72'",
+          "detail": "CANLI 73'",
           "venue": "Basaksehir Fatih Terim Stadium",
           "events": [
             "30' Milan Skriniar (Own Goal)",
             "56' Mason Greenwood (Goal)",
             "61' Davie Selke (Goal)",
             "65' Saba Kharebashvili (Yellow Card)",
-            "70' Onur Bulut (Yellow Card)"
+            "70' Onur Bulut (Yellow Card)",
+            "71' Muhammed Sengezer (Yellow Card)"
           ],
           "live": true
         },
@@ -207,7 +208,7 @@
           "away": "Brighton",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/331.png",
           "score": "0 - 0",
-          "detail": "CANLI 4'",
+          "detail": "CANLI 6'",
           "venue": "The City Ground",
           "events": [],
           "live": true
@@ -325,7 +326,7 @@
           "away": "Real Sociedad",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/89.png",
           "score": "0 - 0",
-          "detail": "CANLI 4'",
+          "detail": "CANLI 5'",
           "venue": "Estadio de la Cerámica",
           "events": [],
           "live": true
@@ -390,7 +391,7 @@
           "away": "Inter Milan",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/110.png",
           "score": "3 - 1",
-          "detail": "CANLI 33'",
+          "detail": "CANLI 34'",
           "venue": "Stadio Benito Stirpe",
           "events": [
             "2' Farès Ghedjemis (Goal)",
@@ -440,7 +441,7 @@
           "away": "Bremen",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/137.png",
           "score": "0 - 0",
-          "detail": "CANLI 4'",
+          "detail": "CANLI 5'",
           "venue": "Deutsche Bank Park",
           "events": [],
           "live": true
