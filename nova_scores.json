@@ -1,5 +1,5 @@
 {
-  "updated_at": "05.12.2026 20:02",
+  "updated_at": "05.12.2026 20:03",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -187,7 +187,7 @@
           "away": "Coventry",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/388.png",
           "score": "2 - 0",
-          "detail": "CANLI 25'",
+          "detail": "CANLI 26'",
           "venue": "Old Trafford",
           "events": [
             "8' Matheus Cunha (Goal)",
@@ -320,7 +320,7 @@
           "away": "Levante",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/1538.png",
           "score": "2 - 1",
-          "detail": "CANLI 88'",
+          "detail": "CANLI 89'",
           "venue": "Estadio de Vallecas",
           "events": [
             "24' Jorge de Frutos (Goal)",
@@ -379,6 +379,18 @@
       "matches": [
         {
           "league": "Serie A",
+          "home": "Frosinone",
+          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/4057.png",
+          "away": "Inter Milan",
+          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/110.png",
+          "score": "0 - 0",
+          "detail": "CANLI 1'",
+          "venue": "Stadio Benito Stirpe",
+          "events": [],
+          "live": true
+        },
+        {
+          "league": "Serie A",
           "home": "Monza",
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/4007.png",
           "away": "Como",
@@ -391,18 +403,6 @@
             "56' Ricardo Mangas (Goal - Header)",
             "65' Eddy Kouadio (Yellow Card)"
           ],
-          "live": false
-        },
-        {
-          "league": "Serie A",
-          "home": "Frosinone",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/4057.png",
-          "away": "Inter Milan",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/110.png",
-          "score": "VS",
-          "detail": "Scheduled",
-          "venue": "Stadio Benito Stirpe",
-          "events": [],
           "live": false
         },
         {
