@@ -1,5 +1,5 @@
 {
-  "updated_at": "05.12.2026 20:11",
+  "updated_at": "05.12.2026 20:12",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -11,7 +11,7 @@
           "away": "Fenerbahce",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/436.png",
           "score": "1 - 0",
-          "detail": "CANLI 49'",
+          "detail": "CANLI 50'",
           "venue": "Basaksehir Fatih Terim Stadium",
           "events": [
             "30' Milan Skriniar (Own Goal)"
@@ -187,7 +187,7 @@
           "away": "Coventry",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/388.png",
           "score": "3 - 0",
-          "detail": "CANLI 34'",
+          "detail": "CANLI 35'",
           "venue": "Old Trafford",
           "events": [
             "8' Matheus Cunha (Goal)",
@@ -316,23 +316,6 @@
       "matches": [
         {
           "league": "La Liga",
-          "home": "Rayo",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/101.png",
-          "away": "Levante",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/1538.png",
-          "score": "2 - 1",
-          "detail": "CANLI 90'+7'",
-          "venue": "Estadio de Vallecas",
-          "events": [
-            "24' Jorge de Frutos (Goal)",
-            "57' Álvaro García (Goal)",
-            "79' Etta Eyong (Goal - Header)",
-            "84' Randy Nteka (Yellow Card)"
-          ],
-          "live": true
-        },
-        {
-          "league": "La Liga",
           "home": "Racing",
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/87.png",
           "away": "Deportivo",
@@ -346,6 +329,24 @@
             "47' Pierre-Emerick Aubameyang (Goal - Volley)",
             "87' José María Giménez (Yellow Card)",
             "90'+5' Yeremay Hernández (Yellow Card)"
+          ],
+          "live": false
+        },
+        {
+          "league": "La Liga",
+          "home": "Rayo",
+          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/101.png",
+          "away": "Levante",
+          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/1538.png",
+          "score": "2 - 1",
+          "detail": "FT",
+          "venue": "Estadio de Vallecas",
+          "events": [
+            "24' Jorge de Frutos (Goal)",
+            "57' Álvaro García (Goal)",
+            "79' Etta Eyong (Goal - Header)",
+            "84' Randy Nteka (Yellow Card)",
+            "90'+6' Florian Lejeune (Yellow Card)"
           ],
           "live": false
         },
@@ -384,11 +385,12 @@
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/4057.png",
           "away": "Inter Milan",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/110.png",
-          "score": "1 - 0",
-          "detail": "CANLI 9'",
+          "score": "1 - 1",
+          "detail": "CANLI 10'",
           "venue": "Stadio Benito Stirpe",
           "events": [
-            "2' Farès Ghedjemis (Goal)"
+            "2' Farès Ghedjemis (Goal)",
+            "9' Marcus Thuram (Goal)"
           ],
           "live": true
         },
