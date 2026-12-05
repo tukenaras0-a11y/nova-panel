@@ -1,5 +1,5 @@
 {
-  "updated_at": "05.12.2026 20:31",
+  "updated_at": "05.12.2026 20:32",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -206,7 +206,7 @@
           "away": "Brighton",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/331.png",
           "score": "0 - 0",
-          "detail": "CANLI 1'",
+          "detail": "CANLI 2'",
           "venue": "The City Ground",
           "events": [],
           "live": true
@@ -324,7 +324,7 @@
           "away": "Real Sociedad",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/89.png",
           "score": "0 - 0",
-          "detail": "CANLI 1'",
+          "detail": "CANLI 2'",
           "venue": "Estadio de la Cerámica",
           "events": [],
           "live": true
@@ -388,13 +388,14 @@
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/4057.png",
           "away": "Inter Milan",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/110.png",
-          "score": "2 - 1",
-          "detail": "CANLI 30'",
+          "score": "3 - 1",
+          "detail": "CANLI 31'",
           "venue": "Stadio Benito Stirpe",
           "events": [
             "2' Farès Ghedjemis (Goal)",
             "9' Marcus Thuram (Goal)",
-            "23' Anthony Oyono (Goal - Volley)"
+            "23' Anthony Oyono (Goal)",
+            "30' Tomas Bobcek (Goal)"
           ],
           "live": true
         },
@@ -438,7 +439,7 @@
           "away": "Bremen",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/137.png",
           "score": "0 - 0",
-          "detail": "CANLI 1'",
+          "detail": "CANLI 2'",
           "venue": "Deutsche Bank Park",
           "events": [],
           "live": true
