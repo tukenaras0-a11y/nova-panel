@@ -1,30 +1,9 @@
 {
-  "updated_at": "05.12.2026 20:57",
+  "updated_at": "05.12.2026 20:58",
   "leagues": [
     {
       "name": "Süper Lig",
       "matches": [
-        {
-          "league": "Süper Lig",
-          "home": "Istanbul BB",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/7914.png",
-          "away": "Fenerbahce",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/436.png",
-          "score": "2 - 2",
-          "detail": "CANLI 90'+5'",
-          "venue": "Basaksehir Fatih Terim Stadium",
-          "events": [
-            "30' Milan Skriniar (Own Goal)",
-            "56' Mason Greenwood (Goal)",
-            "61' Davie Selke (Goal)",
-            "65' Saba Kharebashvili (Yellow Card)",
-            "70' Onur Bulut (Yellow Card)",
-            "71' Muhammed Sengezer (Yellow Card)",
-            "84' Jakub Kaluzinski (Yellow Card)",
-            "87' Nene Dorgeles (Goal)"
-          ],
-          "live": true
-        },
         {
           "league": "Süper Lig",
           "home": "Konyaspor",
@@ -66,6 +45,27 @@
             "78' David Bates (Yellow Card)",
             "84' Lumbardh Dellova (Yellow Card)",
             "85' Samuel Ballet (Goal)"
+          ],
+          "live": false
+        },
+        {
+          "league": "Süper Lig",
+          "home": "Istanbul BB",
+          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/7914.png",
+          "away": "Fenerbahce",
+          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/436.png",
+          "score": "2 - 2",
+          "detail": "FT",
+          "venue": "Basaksehir Fatih Terim Stadium",
+          "events": [
+            "30' Milan Skriniar (Own Goal)",
+            "56' Mason Greenwood (Goal)",
+            "61' Davie Selke (Goal)",
+            "65' Saba Kharebashvili (Yellow Card)",
+            "70' Onur Bulut (Yellow Card)",
+            "71' Muhammed Sengezer (Yellow Card)",
+            "84' Jakub Kaluzinski (Yellow Card)",
+            "87' Nene Dorgeles (Goal)"
           ],
           "live": false
         }
@@ -194,7 +194,7 @@
           "away": "Coventry",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/388.png",
           "score": "3 - 1",
-          "detail": "CANLI 60'",
+          "detail": "CANLI 61'",
           "venue": "Old Trafford",
           "events": [
             "8' Matheus Cunha (Goal)",
@@ -211,7 +211,7 @@
           "away": "Brighton",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/331.png",
           "score": "0 - 0",
-          "detail": "CANLI 27'",
+          "detail": "CANLI 28'",
           "venue": "The City Ground",
           "events": [],
           "live": true
@@ -329,7 +329,7 @@
           "away": "Real Sociedad",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/89.png",
           "score": "0 - 0",
-          "detail": "CANLI 27'",
+          "detail": "CANLI 28'",
           "venue": "Estadio de la Cerámica",
           "events": [
             "19' Logan Costa (Yellow Card)"
@@ -448,7 +448,7 @@
           "away": "Bremen",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/137.png",
           "score": "0 - 1",
-          "detail": "CANLI 27'",
+          "detail": "CANLI 28'",
           "venue": "Deutsche Bank Park",
           "events": [
             "11' Olivier Deman (Yellow Card)",
