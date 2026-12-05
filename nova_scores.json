@@ -1,5 +1,5 @@
 {
-  "updated_at": "05.12.2026 22:59",
+  "updated_at": "05.12.2026 23:00",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -189,6 +189,18 @@
       "matches": [
         {
           "league": "Premier Lig",
+          "home": "Brentford",
+          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/337.png",
+          "away": "Man City",
+          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/382.png",
+          "score": "0 - 0",
+          "detail": "CANLI 1'",
+          "venue": "Gtech Community Stadium",
+          "events": [],
+          "live": true
+        },
+        {
+          "league": "Premier Lig",
           "home": "Chelsea",
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/363.png",
           "away": "Liverpool",
@@ -312,18 +324,6 @@
             "90'+2' Ousmane Diomande (Yellow Card)"
           ],
           "live": false
-        },
-        {
-          "league": "Premier Lig",
-          "home": "Brentford",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/337.png",
-          "away": "Man City",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/382.png",
-          "score": "VS",
-          "detail": "Scheduled",
-          "venue": "Gtech Community Stadium",
-          "events": [],
-          "live": false
         }
       ]
     },
@@ -409,7 +409,7 @@
           "away": "Lecce",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/113.png",
           "score": "0 - 1",
-          "detail": "CANLI 13'",
+          "detail": "CANLI 15'",
           "venue": "Stadio Diego Armando Maradona",
           "events": [
             "8' Kialonda Gaspar (Yellow Card)",
