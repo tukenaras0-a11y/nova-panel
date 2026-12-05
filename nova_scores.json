@@ -1,5 +1,5 @@
 {
-  "updated_at": "05.12.2026 21:15",
+  "updated_at": "05.12.2026 21:16",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -194,14 +194,15 @@
           "away": "Coventry",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/388.png",
           "score": "3 - 1",
-          "detail": "CANLI 78'",
+          "detail": "CANLI 79'",
           "venue": "Old Trafford",
           "events": [
             "8' Matheus Cunha (Goal)",
             "10' Matheus Cunha (Goal)",
             "30' Bruno Fernandes (Goal)",
             "53' Jack Rudoni (Penalty - Scored)",
-            "67' Ethan Pinnock (Yellow Card)"
+            "67' Ethan Pinnock (Yellow Card)",
+            "78'  (Yellow Card)"
           ],
           "live": true
         },
@@ -212,7 +213,7 @@
           "away": "Brighton",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/331.png",
           "score": "0 - 0",
-          "detail": "CANLI 45'",
+          "detail": "CANLI 45'+1'",
           "venue": "The City Ground",
           "events": [],
           "live": true
@@ -330,7 +331,7 @@
           "away": "Real Sociedad",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/89.png",
           "score": "0 - 0",
-          "detail": "CANLI 45'",
+          "detail": "CANLI 45'+1'",
           "venue": "Estadio de la Cerámica",
           "events": [
             "19' Logan Costa (Yellow Card)"
@@ -397,7 +398,7 @@
           "away": "Inter Milan",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/110.png",
           "score": "4 - 1",
-          "detail": "CANLI 55'",
+          "detail": "CANLI 56'",
           "venue": "Stadio Benito Stirpe",
           "events": [
             "2' Farès Ghedjemis (Goal)",
@@ -449,7 +450,7 @@
           "away": "Bremen",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/137.png",
           "score": "1 - 1",
-          "detail": "CANLI 45'",
+          "detail": "CANLI 45'+1'",
           "venue": "Deutsche Bank Park",
           "events": [
             "11' Olivier Deman (Yellow Card)",
