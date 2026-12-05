@@ -1,5 +1,5 @@
 {
-  "updated_at": "05.12.2026 20:25",
+  "updated_at": "05.12.2026 20:26",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -11,7 +11,7 @@
           "away": "Fenerbahce",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/436.png",
           "score": "2 - 1",
-          "detail": "CANLI 63'",
+          "detail": "CANLI 64'",
           "venue": "Basaksehir Fatih Terim Stadium",
           "events": [
             "30' Milan Skriniar (Own Goal)",
@@ -189,7 +189,7 @@
           "away": "Coventry",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/388.png",
           "score": "3 - 0",
-          "detail": "CANLI 45'+3'",
+          "detail": "CANLI 45'+4'",
           "venue": "Old Trafford",
           "events": [
             "8' Matheus Cunha (Goal)",
@@ -387,12 +387,13 @@
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/4057.png",
           "away": "Inter Milan",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/110.png",
-          "score": "1 - 1",
-          "detail": "CANLI 24'",
+          "score": "2 - 1",
+          "detail": "CANLI 25'",
           "venue": "Stadio Benito Stirpe",
           "events": [
             "2' Farès Ghedjemis (Goal)",
-            "9' Marcus Thuram (Goal)"
+            "9' Marcus Thuram (Goal)",
+            "23' Anthony Oyono (Goal - Volley)"
           ],
           "live": true
         },
