@@ -1,28 +1,43 @@
 {
-  "updated_at": "05.12.2026 11:05",
+  "updated_at": "05.12.2026 11:06",
   "leagues": [
     {
       "name": "Süper Lig",
       "matches": [
         {
           "league": "Süper Lig",
-          "home": "Galatasaray",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/432.png",
-          "away": "Caykur Rizespor",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/7656.png",
-          "score": "3 - 2",
-          "detail": "FT",
-          "venue": "RAMS Park",
-          "events": [
-            "10' Baris Alper Yilmaz (Goal)",
-            "27' Baris Alper Yilmaz (Penalty - Scored)",
-            "58' Qazim Laçi (Yellow Card)",
-            "63' Emrecan Bulut (Goal)",
-            "65' Deniz Gül (Goal)",
-            "74' Gennaro Borrelli (Goal)",
-            "87' Mario Lemina (Yellow Card)",
-            "90'+1' Davinson Sánchez (Yellow Card)"
-          ],
+          "home": "Konyaspor",
+          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/7648.png",
+          "away": "Gaziantep",
+          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/20070.png",
+          "score": "VS",
+          "detail": "Scheduled",
+          "venue": "Medas Konya Büyüksehir Stadyumu",
+          "events": [],
+          "live": false
+        },
+        {
+          "league": "Süper Lig",
+          "home": "Amed SFK",
+          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/132335.png",
+          "away": "Alanyaspor",
+          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/9078.png",
+          "score": "VS",
+          "detail": "Scheduled",
+          "venue": "Diyarbakir Stadyumu",
+          "events": [],
+          "live": false
+        },
+        {
+          "league": "Süper Lig",
+          "home": "Istanbul BB",
+          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/7914.png",
+          "away": "Fenerbahce",
+          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/436.png",
+          "score": "VS",
+          "detail": "Scheduled",
+          "venue": "Basaksehir Fatih Terim Stadium",
+          "events": [],
           "live": false
         }
       ]
@@ -234,50 +249,26 @@
       "matches": [
         {
           "league": "La Liga",
-          "home": "Racing",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/87.png",
-          "away": "Deportivo",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/90.png",
-          "score": "VS",
-          "detail": "Scheduled",
-          "venue": "El Sardineros",
-          "events": [],
-          "live": false
-        },
-        {
-          "league": "La Liga",
-          "home": "Rayo",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/101.png",
-          "away": "Levante",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/1538.png",
-          "score": "VS",
-          "detail": "Scheduled",
-          "venue": "Estadio de Vallecas",
-          "events": [],
-          "live": false
-        },
-        {
-          "league": "La Liga",
-          "home": "Villarreal",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/102.png",
-          "away": "Real Sociedad",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/89.png",
-          "score": "VS",
-          "detail": "Scheduled",
-          "venue": "Estadio de la Cerámica",
-          "events": [],
-          "live": false
-        },
-        {
-          "league": "La Liga",
-          "home": "Barcelona",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/83.png",
-          "away": "Celta Vigo",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/85.png",
-          "score": "VS",
-          "detail": "Scheduled",
-          "venue": "Spotify Camp Nou",
-          "events": [],
+          "home": "Alavés",
+          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/96.png",
+          "away": "Espanyol",
+          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/88.png",
+          "score": "2 - 2",
+          "detail": "FT",
+          "venue": "Mendizorrotza",
+          "events": [
+            "11' Lucas Boyé (Penalty - Scored)",
+            "43' Clemens Riedel (Goal - Header)",
+            "69' Ángel Pérez (Yellow Card)",
+            "76' Roberto Fernández (Goal)",
+            "81' Ander Guevara (Yellow Card)",
+            "90'+1' Quilindschy Hartman (Yellow Card)",
+            "90'+3' Omar El Hilali (Red Card)",
+            "90'+3' Edu Expósito (Yellow Card)",
+            "90'+3' Miguel Rodríguez (Yellow Card)",
+            "90'+4' Toni Martínez (Penalty - Scored)",
+            "90'+9' Mariano Díaz (Yellow Card)"
+          ],
           "live": false
         }
       ]
@@ -287,23 +278,38 @@
       "matches": [
         {
           "league": "Serie A",
-          "home": "Bologna",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/107.png",
-          "away": "AS Roma",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/104.png",
-          "score": "1 - 0",
-          "detail": "FT",
-          "venue": "Renato Dall'Ara",
-          "events": [
-            "44' Tommaso Pobega (Goal)",
-            "47' Leonardo Balerdi (Yellow Card)",
-            "50' Marten de Roon (Yellow Card)",
-            "57'  (Yellow Card)",
-            "61' Tommaso Pobega (Yellow Card)",
-            "73' Gianluca Mancini (Yellow Card)",
-            "90' Donyell Malen (Yellow Card)",
-            "90'+2' Matìas Soulè (Yellow Card)"
-          ],
+          "home": "Monza",
+          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/4007.png",
+          "away": "Como",
+          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/2572.png",
+          "score": "VS",
+          "detail": "Scheduled",
+          "venue": "U-Power Stadium",
+          "events": [],
+          "live": false
+        },
+        {
+          "league": "Serie A",
+          "home": "Frosinone",
+          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/4057.png",
+          "away": "Inter Milan",
+          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/110.png",
+          "score": "VS",
+          "detail": "Scheduled",
+          "venue": "Stadio Benito Stirpe",
+          "events": [],
+          "live": false
+        },
+        {
+          "league": "Serie A",
+          "home": "Napoli",
+          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/114.png",
+          "away": "Lecce",
+          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/113.png",
+          "score": "VS",
+          "detail": "Scheduled",
+          "venue": "Stadio Diego Armando Maradona",
+          "events": [],
           "live": false
         }
       ]
@@ -313,19 +319,74 @@
       "matches": [
         {
           "league": "Bundesliga",
-          "home": "Bayern",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/132.png",
-          "away": "Paderborn",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/3307.png",
-          "score": "1 - 0",
-          "detail": "FT",
-          "venue": "Allianz Arena",
-          "events": [
-            "11' Michael Olise (Goal)",
-            "76' Mattes Hansen (Yellow Card)",
-            "85' Michael Olise (Yellow Card)",
-            "90'+3' Josip Stanisic (Yellow Card)"
-          ],
+          "home": "Union Berlin",
+          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/598.png",
+          "away": "Hamburg",
+          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/127.png",
+          "score": "VS",
+          "detail": "Scheduled",
+          "venue": "Stadion An der Alten Försterei",
+          "events": [],
+          "live": false
+        },
+        {
+          "league": "Bundesliga",
+          "home": "Leverkusen",
+          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/131.png",
+          "away": "Gladbach",
+          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/268.png",
+          "score": "VS",
+          "detail": "Scheduled",
+          "venue": "BayArena",
+          "events": [],
+          "live": false
+        },
+        {
+          "league": "Bundesliga",
+          "home": "Augsburg",
+          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/3841.png",
+          "away": "Cologne",
+          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/122.png",
+          "score": "VS",
+          "detail": "Scheduled",
+          "venue": "WWK Arena",
+          "events": [],
+          "live": false
+        },
+        {
+          "league": "Bundesliga",
+          "home": "RB Leipzig",
+          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/11420.png",
+          "away": "Mainz",
+          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/2950.png",
+          "score": "VS",
+          "detail": "Scheduled",
+          "venue": "Red Bull Arena",
+          "events": [],
+          "live": false
+        },
+        {
+          "league": "Bundesliga",
+          "home": "Freiburg",
+          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/126.png",
+          "away": "Hoffenheim",
+          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/7911.png",
+          "score": "VS",
+          "detail": "Scheduled",
+          "venue": "Europa-Park Stadion",
+          "events": [],
+          "live": false
+        },
+        {
+          "league": "Bundesliga",
+          "home": "Frankfurt",
+          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/125.png",
+          "away": "Bremen",
+          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/137.png",
+          "score": "VS",
+          "detail": "Scheduled",
+          "venue": "Deutsche Bank Park",
+          "events": [],
           "live": false
         }
       ]
