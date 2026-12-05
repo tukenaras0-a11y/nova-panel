@@ -1,5 +1,5 @@
 {
-  "updated_at": "05.12.2026 16:23",
+  "updated_at": "05.12.2026 16:24",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -11,10 +11,12 @@
           "away": "Alanyaspor",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/9078.png",
           "score": "0 - 1",
-          "detail": "CANLI 23'",
+          "detail": "CANLI 24'",
           "venue": "Diyarbakir Stadyumu",
           "events": [
-            "1' Ianis Hagi (Goal)"
+            "1' Ianis Hagi (Goal)",
+            "23' Fatih Aksoy (Yellow Card)",
+            "24' Lumbardh Dellova (Goal)"
           ],
           "live": true
         },
@@ -268,7 +270,7 @@
           "away": "Deportivo",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/90.png",
           "score": "0 - 0",
-          "detail": "CANLI 23'",
+          "detail": "CANLI 24'",
           "venue": "El Sardineros",
           "events": [],
           "live": true
