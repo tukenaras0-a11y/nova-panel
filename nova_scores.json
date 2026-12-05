@@ -1,5 +1,5 @@
 {
-  "updated_at": "06.12.2026 00:50",
+  "updated_at": "06.12.2026 00:51",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -194,7 +194,7 @@
           "away": "Man City",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/382.png",
           "score": "1 - 1",
-          "detail": "CANLI 90'+3'",
+          "detail": "CANLI 90'+4'",
           "venue": "Gtech Community Stadium",
           "events": [
             "45' Erling Haaland (Penalty - Scored)",
@@ -351,7 +351,8 @@
             "67' Hugo Burcio (Yellow Card)",
             "68' Raphinha (Goal)",
             "76' Javi Rueda (Yellow Card)",
-            "81' Raphinha (Goal)"
+            "81' Raphinha (Goal)",
+            "83' Fermín López (Yellow Card)"
           ],
           "live": true
         },
