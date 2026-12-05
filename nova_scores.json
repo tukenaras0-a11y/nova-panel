@@ -1,5 +1,5 @@
 {
-  "updated_at": "05.12.2026 17:46",
+  "updated_at": "05.12.2026 17:47",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -11,7 +11,7 @@
           "away": "Alanyaspor",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/9078.png",
           "score": "1 - 1",
-          "detail": "CANLI 88'",
+          "detail": "CANLI 89'",
           "venue": "Diyarbakir Stadyumu",
           "events": [
             "1' Ianis Hagi (Goal)",
@@ -287,7 +287,7 @@
           "away": "Deportivo",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/90.png",
           "score": "1 - 2",
-          "detail": "CANLI 88'",
+          "detail": "CANLI 89'",
           "venue": "El Sardineros",
           "events": [
             "26' Sergio Canales (Goal)",
@@ -345,7 +345,7 @@
           "away": "Como",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/2572.png",
           "score": "1 - 0",
-          "detail": "CANLI 42'",
+          "detail": "CANLI 43'",
           "venue": "U-Power Stadium",
           "events": [
             "29' Gustavo Varela (Goal - Volley)"
@@ -388,7 +388,7 @@
           "away": "Hamburg",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/127.png",
           "score": "0 - 0",
-          "detail": "CANLI 16'",
+          "detail": "CANLI 17'",
           "venue": "Stadion An der Alten Försterei",
           "events": [],
           "live": true
@@ -400,7 +400,7 @@
           "away": "Gladbach",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/268.png",
           "score": "0 - 1",
-          "detail": "CANLI 16'",
+          "detail": "CANLI 18'",
           "venue": "BayArena",
           "events": [
             "4' Wael Mohya (Goal)"
@@ -414,7 +414,7 @@
           "away": "Cologne",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/122.png",
           "score": "0 - 0",
-          "detail": "CANLI 16'",
+          "detail": "CANLI 17'",
           "venue": "WWK Arena",
           "events": [],
           "live": true
@@ -426,7 +426,7 @@
           "away": "Mainz",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/2950.png",
           "score": "1 - 1",
-          "detail": "CANLI 16'",
+          "detail": "CANLI 17'",
           "venue": "Red Bull Arena",
           "events": [
             "2' Phillip Tietz (Goal)",
@@ -441,7 +441,7 @@
           "away": "Hoffenheim",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/7911.png",
           "score": "0 - 0",
-          "detail": "CANLI 15'",
+          "detail": "CANLI 16'",
           "venue": "Europa-Park Stadion",
           "events": [],
           "live": true
