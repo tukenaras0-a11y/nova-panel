@@ -1,5 +1,5 @@
 {
-  "updated_at": "05.12.2026 20:24",
+  "updated_at": "05.12.2026 20:25",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -10,12 +10,13 @@
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/7914.png",
           "away": "Fenerbahce",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/436.png",
-          "score": "1 - 1",
-          "detail": "CANLI 61'",
+          "score": "2 - 1",
+          "detail": "CANLI 63'",
           "venue": "Basaksehir Fatih Terim Stadium",
           "events": [
             "30' Milan Skriniar (Own Goal)",
-            "56' Mason Greenwood (Goal)"
+            "56' Mason Greenwood (Goal)",
+            "61' Davie Selke (Goal)"
           ],
           "live": true
         },
@@ -188,7 +189,7 @@
           "away": "Coventry",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/388.png",
           "score": "3 - 0",
-          "detail": "CANLI 45'+2'",
+          "detail": "CANLI 45'+3'",
           "venue": "Old Trafford",
           "events": [
             "8' Matheus Cunha (Goal)",
@@ -387,7 +388,7 @@
           "away": "Inter Milan",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/110.png",
           "score": "1 - 1",
-          "detail": "CANLI 23'",
+          "detail": "CANLI 24'",
           "venue": "Stadio Benito Stirpe",
           "events": [
             "2' Farès Ghedjemis (Goal)",
