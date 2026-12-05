@@ -1,5 +1,5 @@
 {
-  "updated_at": "05.12.2026 18:16",
+  "updated_at": "05.12.2026 18:17",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -185,7 +185,7 @@
           "away": "Hull",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/306.png",
           "score": "0 - 0",
-          "detail": "CANLI 16'",
+          "detail": "CANLI 17'",
           "venue": "Vitality Stadium",
           "events": [
             "11' Lucas Gourna-Douath (Yellow Card)"
@@ -199,7 +199,7 @@
           "away": "C Palace",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/384.png",
           "score": "0 - 1",
-          "detail": "CANLI 16'",
+          "detail": "CANLI 17'",
           "venue": "Villa Park",
           "events": [
             "13' Jean-Philippe Mateta (Goal)"
@@ -213,7 +213,7 @@
           "away": "Ipswich",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/373.png",
           "score": "1 - 0",
-          "detail": "CANLI 16'",
+          "detail": "CANLI 17'",
           "venue": "Elland Road",
           "events": [
             "4' Dominic Calvert-Lewin (Goal)",
@@ -289,6 +289,18 @@
       "matches": [
         {
           "league": "La Liga",
+          "home": "Rayo",
+          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/101.png",
+          "away": "Levante",
+          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/1538.png",
+          "score": "0 - 0",
+          "detail": "CANLI 2'",
+          "venue": "Estadio de Vallecas",
+          "events": [],
+          "live": true
+        },
+        {
+          "league": "La Liga",
           "home": "Racing",
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/87.png",
           "away": "Deportivo",
@@ -303,18 +315,6 @@
             "87' José María Giménez (Yellow Card)",
             "90'+5' Yeremay Hernández (Yellow Card)"
           ],
-          "live": false
-        },
-        {
-          "league": "La Liga",
-          "home": "Rayo",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/101.png",
-          "away": "Levante",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/1538.png",
-          "score": "VS",
-          "detail": "Scheduled",
-          "venue": "Estadio de Vallecas",
-          "events": [],
           "live": false
         },
         {
@@ -396,7 +396,7 @@
           "away": "Hamburg",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/127.png",
           "score": "1 - 1",
-          "detail": "CANLI 45'+1'",
+          "detail": "CANLI 45'+2'",
           "venue": "Stadion An der Alten Försterei",
           "events": [
             "17' Fabio Vieira (Penalty - Scored)",
@@ -439,7 +439,7 @@
           "away": "Mainz",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/2950.png",
           "score": "1 - 1",
-          "detail": "CANLI 45'+1'",
+          "detail": "CANLI 45'+2'",
           "venue": "Red Bull Arena",
           "events": [
             "2' Phillip Tietz (Goal)",
@@ -455,7 +455,7 @@
           "away": "Hoffenheim",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/7911.png",
           "score": "1 - 1",
-          "detail": "CANLI 45'",
+          "detail": "CANLI 45'+1'",
           "venue": "Europa-Park Stadion",
           "events": [
             "26' Vincenzo Grifo (Goal)",
