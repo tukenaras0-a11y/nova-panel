@@ -1,5 +1,5 @@
 {
-  "updated_at": "05.12.2026 23:28",
+  "updated_at": "05.12.2026 23:29",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -194,7 +194,7 @@
           "away": "Man City",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/382.png",
           "score": "0 - 0",
-          "detail": "CANLI 28'",
+          "detail": "CANLI 29'",
           "venue": "Gtech Community Stadium",
           "events": [],
           "live": true
@@ -337,7 +337,7 @@
           "away": "Celta Vigo",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/85.png",
           "score": "0 - 0",
-          "detail": "CANLI 24'",
+          "detail": "CANLI 25'",
           "venue": "Spotify Camp Nou",
           "events": [],
           "live": true
@@ -409,7 +409,7 @@
           "away": "Lecce",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/113.png",
           "score": "0 - 1",
-          "detail": "CANLI 42'",
+          "detail": "CANLI 43'",
           "venue": "Stadio Diego Armando Maradona",
           "events": [
             "8' Kialonda Gaspar (Yellow Card)",
