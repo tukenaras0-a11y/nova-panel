@@ -1,5 +1,5 @@
 {
-  "updated_at": "05.12.2026 23:05",
+  "updated_at": "05.12.2026 23:06",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -194,7 +194,7 @@
           "away": "Man City",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/382.png",
           "score": "0 - 0",
-          "detail": "CANLI 5'",
+          "detail": "CANLI 6'",
           "venue": "Gtech Community Stadium",
           "events": [],
           "live": true
@@ -332,6 +332,18 @@
       "matches": [
         {
           "league": "La Liga",
+          "home": "Barcelona",
+          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/83.png",
+          "away": "Celta Vigo",
+          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/85.png",
+          "score": "0 - 0",
+          "detail": "CANLI 2'",
+          "venue": "Spotify Camp Nou",
+          "events": [],
+          "live": true
+        },
+        {
+          "league": "La Liga",
           "home": "Racing",
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/87.png",
           "away": "Deportivo",
@@ -384,18 +396,6 @@
             "89' Ayoze Pérez (Goal)"
           ],
           "live": false
-        },
-        {
-          "league": "La Liga",
-          "home": "Barcelona",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/83.png",
-          "away": "Celta Vigo",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/85.png",
-          "score": "VS",
-          "detail": "Scheduled",
-          "venue": "Spotify Camp Nou",
-          "events": [],
-          "live": false
         }
       ]
     },
@@ -409,7 +409,7 @@
           "away": "Lecce",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/113.png",
           "score": "0 - 1",
-          "detail": "CANLI 20'",
+          "detail": "CANLI 21'",
           "venue": "Stadio Diego Armando Maradona",
           "events": [
             "8' Kialonda Gaspar (Yellow Card)",
