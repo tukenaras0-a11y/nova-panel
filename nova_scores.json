@@ -1,5 +1,5 @@
 {
-  "updated_at": "05.12.2026 23:10",
+  "updated_at": "05.12.2026 23:11",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -194,7 +194,7 @@
           "away": "Man City",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/382.png",
           "score": "0 - 0",
-          "detail": "CANLI 10'",
+          "detail": "CANLI 11'",
           "venue": "Gtech Community Stadium",
           "events": [],
           "live": true
@@ -337,11 +337,9 @@
           "away": "Celta Vigo",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/85.png",
           "score": "0 - 0",
-          "detail": "CANLI 6'",
+          "detail": "CANLI 7'",
           "venue": "Spotify Camp Nou",
-          "events": [
-            "4' Marcos Alonso (Yellow Card)"
-          ],
+          "events": [],
           "live": true
         },
         {
