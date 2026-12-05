@@ -1,5 +1,5 @@
 {
-  "updated_at": "05.12.2026 19:26",
+  "updated_at": "05.12.2026 19:27",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -11,7 +11,7 @@
           "away": "Fenerbahce",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/436.png",
           "score": "0 - 0",
-          "detail": "CANLI 26'",
+          "detail": "CANLI 27'",
           "venue": "Basaksehir Fatih Terim Stadium",
           "events": [],
           "live": true
@@ -185,12 +185,13 @@
           "away": "Hull",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/306.png",
           "score": "0 - 2",
-          "detail": "CANLI 67'",
+          "detail": "CANLI 69'",
           "venue": "Vitality Stadium",
           "events": [
             "11' Lucas Gourna-Douath (Yellow Card)",
             "29' Lucas Gourna-Douath (Goal)",
-            "52' Alex Scott (Yellow Card)"
+            "52' Alex Scott (Yellow Card)",
+            "67' Mohamed Belloumi (Goal)"
           ],
           "live": true
         },
@@ -201,7 +202,7 @@
           "away": "C Palace",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/384.png",
           "score": "0 - 3",
-          "detail": "CANLI 68'",
+          "detail": "CANLI 69'",
           "venue": "Villa Park",
           "events": [
             "13' Jean-Philippe Mateta (Goal)",
@@ -220,7 +221,7 @@
           "away": "Ipswich",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/373.png",
           "score": "1 - 0",
-          "detail": "CANLI 68'",
+          "detail": "CANLI 69'",
           "venue": "Elland Road",
           "events": [
             "4' Dominic Calvert-Lewin (Goal)",
@@ -303,7 +304,7 @@
           "away": "Levante",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/1538.png",
           "score": "1 - 0",
-          "detail": "CANLI 52'",
+          "detail": "CANLI 53'",
           "venue": "Estadio de Vallecas",
           "events": [
             "24' Jorge de Frutos (Goal)"
@@ -409,7 +410,7 @@
           "away": "Hamburg",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/127.png",
           "score": "1 - 2",
-          "detail": "CANLI 90'+5'",
+          "detail": "CANLI 90'+6'",
           "venue": "Stadion An der Alten Försterei",
           "events": [
             "17' Fabio Vieira (Penalty - Scored)",
@@ -418,25 +419,6 @@
             "73' Janik Haberer (Yellow Card)",
             "89' Michel Aebischer (Yellow Card)",
             "90'+2' Nicolás Capaldo (Goal - Volley)"
-          ],
-          "live": true
-        },
-        {
-          "league": "Bundesliga",
-          "home": "Freiburg",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/126.png",
-          "away": "Hoffenheim",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/7911.png",
-          "score": "1 - 1",
-          "detail": "CANLI 90'+7'",
-          "venue": "Europa-Park Stadion",
-          "events": [
-            "26' Vincenzo Grifo (Goal)",
-            "37' Adam Daghim (Goal)",
-            "52' Vladimír Coufal (Yellow Card)",
-            "63' Philipp Lienhart (Yellow Card)",
-            "73' Rihito Yamamoto (Yellow Card)",
-            "77' Igor Matanovic (Yellow Card)"
           ],
           "live": true
         },
@@ -495,6 +477,25 @@
             "82' Lee Jae-Sung (Goal)",
             "85' Max Finkgrafe (Own Goal)",
             "87' Eric Martel (Yellow Card)"
+          ],
+          "live": false
+        },
+        {
+          "league": "Bundesliga",
+          "home": "Freiburg",
+          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/126.png",
+          "away": "Hoffenheim",
+          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/7911.png",
+          "score": "1 - 1",
+          "detail": "FT",
+          "venue": "Europa-Park Stadion",
+          "events": [
+            "26' Vincenzo Grifo (Goal)",
+            "37' Adam Daghim (Goal)",
+            "52' Vladimír Coufal (Yellow Card)",
+            "63' Philipp Lienhart (Yellow Card)",
+            "73' Rihito Yamamoto (Yellow Card)",
+            "77' Igor Matanovic (Yellow Card)"
           ],
           "live": false
         },
