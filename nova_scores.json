@@ -1,5 +1,5 @@
 {
-  "updated_at": "05.12.2026 19:27",
+  "updated_at": "05.12.2026 19:28",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -185,7 +185,7 @@
           "away": "Hull",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/306.png",
           "score": "0 - 2",
-          "detail": "CANLI 69'",
+          "detail": "CANLI 70'",
           "venue": "Vitality Stadium",
           "events": [
             "11' Lucas Gourna-Douath (Yellow Card)",
@@ -202,7 +202,7 @@
           "away": "C Palace",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/384.png",
           "score": "0 - 3",
-          "detail": "CANLI 69'",
+          "detail": "CANLI 70'",
           "venue": "Villa Park",
           "events": [
             "13' Jean-Philippe Mateta (Goal)",
@@ -221,7 +221,7 @@
           "away": "Ipswich",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/373.png",
           "score": "1 - 1",
-          "detail": "CANLI 69'",
+          "detail": "CANLI 70'",
           "venue": "Elland Road",
           "events": [
             "4' Dominic Calvert-Lewin (Goal)",
@@ -411,7 +411,7 @@
           "away": "Hamburg",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/127.png",
           "score": "1 - 2",
-          "detail": "CANLI 90'+6'",
+          "detail": "FT",
           "venue": "Stadion An der Alten Försterei",
           "events": [
             "17' Fabio Vieira (Penalty - Scored)",
@@ -419,9 +419,9 @@
             "73' Alexander Røssing-Lelesiit (Yellow Card)",
             "73' Janik Haberer (Yellow Card)",
             "89' Michel Aebischer (Yellow Card)",
-            "90'+2' Nicolás Capaldo (Goal)"
+            "90'+2' Nicolás Capaldo (Goal - Volley)"
           ],
-          "live": true
+          "live": false
         },
         {
           "league": "Bundesliga",
