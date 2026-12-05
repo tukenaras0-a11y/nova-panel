@@ -1,5 +1,5 @@
 {
-  "updated_at": "05.12.2026 18:10",
+  "updated_at": "05.12.2026 18:11",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -197,7 +197,7 @@
           "away": "C Palace",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/384.png",
           "score": "0 - 0",
-          "detail": "CANLI 10'",
+          "detail": "CANLI 11'",
           "venue": "Villa Park",
           "events": [],
           "live": true
@@ -209,7 +209,7 @@
           "away": "Ipswich",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/373.png",
           "score": "1 - 0",
-          "detail": "CANLI 10'",
+          "detail": "CANLI 11'",
           "venue": "Elland Road",
           "events": [
             "4' Dominic Calvert-Lewin (Goal)",
@@ -349,7 +349,7 @@
           "away": "Como",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/2572.png",
           "score": "1 - 0",
-          "detail": "CANLI 49'",
+          "detail": "CANLI 50'",
           "venue": "U-Power Stadium",
           "events": [
             "29' Gustavo Varela (Goal - Volley)"
@@ -392,7 +392,7 @@
           "away": "Hamburg",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/127.png",
           "score": "1 - 1",
-          "detail": "CANLI 40'",
+          "detail": "CANLI 41'",
           "venue": "Stadion An der Alten Försterei",
           "events": [
             "17' Fabio Vieira (Penalty - Scored)",
@@ -421,9 +421,11 @@
           "away": "Cologne",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/122.png",
           "score": "0 - 0",
-          "detail": "CANLI 40'",
+          "detail": "CANLI 41'",
           "venue": "WWK Arena",
-          "events": [],
+          "events": [
+            "39'  (Yellow Card)"
+          ],
           "live": true
         },
         {
@@ -433,7 +435,7 @@
           "away": "Mainz",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/2950.png",
           "score": "1 - 1",
-          "detail": "CANLI 40'",
+          "detail": "CANLI 41'",
           "venue": "Red Bull Arena",
           "events": [
             "2' Phillip Tietz (Goal)",
@@ -449,7 +451,7 @@
           "away": "Hoffenheim",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/7911.png",
           "score": "1 - 1",
-          "detail": "CANLI 39'",
+          "detail": "CANLI 40'",
           "venue": "Europa-Park Stadion",
           "events": [
             "26' Vincenzo Grifo (Goal)",
