@@ -1,5 +1,5 @@
 {
-  "updated_at": "05.12.2026 19:44",
+  "updated_at": "05.12.2026 19:45",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -11,7 +11,7 @@
           "away": "Fenerbahce",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/436.png",
           "score": "1 - 0",
-          "detail": "CANLI 44'",
+          "detail": "CANLI 45'+1'",
           "venue": "Basaksehir Fatih Terim Stadium",
           "events": [
             "30' Milan Skriniar (Own Goal)"
@@ -187,7 +187,7 @@
           "away": "Hull",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/306.png",
           "score": "0 - 2",
-          "detail": "CANLI 86'",
+          "detail": "CANLI 87'",
           "venue": "Vitality Stadium",
           "events": [
             "11' Lucas Gourna-Douath (Yellow Card)",
@@ -205,7 +205,7 @@
           "away": "C Palace",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/384.png",
           "score": "2 - 3",
-          "detail": "CANLI 85'",
+          "detail": "CANLI 87'",
           "venue": "Villa Park",
           "events": [
             "13' Jean-Philippe Mateta (Goal)",
@@ -227,7 +227,7 @@
           "away": "Ipswich",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/373.png",
           "score": "1 - 1",
-          "detail": "CANLI 85'",
+          "detail": "CANLI 87'",
           "venue": "Elland Road",
           "events": [
             "4' Dominic Calvert-Lewin (Goal)",
@@ -235,7 +235,8 @@
             "45'+1' Julio Enciso (Yellow Card)",
             "45'+1' James Justin (Yellow Card)",
             "68' Florentino (Goal)",
-            "71' Sasa Lukic (Yellow Card)"
+            "71' Sasa Lukic (Yellow Card)",
+            "86' Harry Wilson (Yellow Card)"
           ],
           "live": true
         },
@@ -245,8 +246,8 @@
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/360.png",
           "away": "Coventry",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/388.png",
-          "score": "0 - 0",
-          "detail": "CANLI 7'",
+          "score": "1 - 0",
+          "detail": "CANLI 9'",
           "venue": "Old Trafford",
           "events": [],
           "live": true
@@ -312,7 +313,7 @@
           "away": "Levante",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/1538.png",
           "score": "2 - 0",
-          "detail": "CANLI 71'",
+          "detail": "CANLI 72'",
           "venue": "Estadio de Vallecas",
           "events": [
             "24' Jorge de Frutos (Goal)",
