@@ -1,5 +1,5 @@
 {
-  "updated_at": "05.12.2026 22:56",
+  "updated_at": "05.12.2026 22:57",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -408,11 +408,12 @@
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/114.png",
           "away": "Lecce",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/113.png",
-          "score": "0 - 0",
-          "detail": "CANLI 10'",
+          "score": "0 - 1",
+          "detail": "CANLI 11'",
           "venue": "Stadio Diego Armando Maradona",
           "events": [
-            "8' Kialonda Gaspar (Yellow Card)"
+            "8' Kialonda Gaspar (Yellow Card)",
+            "10' Willem Geubbels (Goal)"
           ],
           "live": true
         },
