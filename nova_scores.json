@@ -1,5 +1,5 @@
 {
-  "updated_at": "05.12.2026 23:45",
+  "updated_at": "05.12.2026 23:46",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -193,10 +193,12 @@
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/337.png",
           "away": "Man City",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/382.png",
-          "score": "0 - 0",
+          "score": "0 - 1",
           "detail": "CANLI 45'+1'",
           "venue": "Gtech Community Stadium",
-          "events": [],
+          "events": [
+            "45' Erling Haaland (Penalty - Scored)"
+          ],
           "live": true
         },
         {
