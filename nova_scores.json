@@ -1,5 +1,5 @@
 {
-  "updated_at": "05.12.2026 18:25",
+  "updated_at": "05.12.2026 18:26",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -185,7 +185,7 @@
           "away": "Hull",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/306.png",
           "score": "0 - 0",
-          "detail": "CANLI 25'",
+          "detail": "CANLI 26'",
           "venue": "Vitality Stadium",
           "events": [
             "11' Lucas Gourna-Douath (Yellow Card)"
@@ -199,7 +199,7 @@
           "away": "C Palace",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/384.png",
           "score": "0 - 1",
-          "detail": "CANLI 25'",
+          "detail": "CANLI 26'",
           "venue": "Villa Park",
           "events": [
             "13' Jean-Philippe Mateta (Goal)"
@@ -213,7 +213,7 @@
           "away": "Ipswich",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/373.png",
           "score": "1 - 0",
-          "detail": "CANLI 25'",
+          "detail": "CANLI 26'",
           "venue": "Elland Road",
           "events": [
             "4' Dominic Calvert-Lewin (Goal)",
@@ -294,7 +294,7 @@
           "away": "Levante",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/1538.png",
           "score": "0 - 0",
-          "detail": "CANLI 10'",
+          "detail": "CANLI 11'",
           "venue": "Estadio de Vallecas",
           "events": [],
           "live": true
@@ -353,7 +353,7 @@
           "away": "Como",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/2572.png",
           "score": "2 - 0",
-          "detail": "CANLI 63'",
+          "detail": "CANLI 64'",
           "venue": "U-Power Stadium",
           "events": [
             "29' Gustavo Varela (Goal)",
