@@ -1,5 +1,5 @@
 {
-  "updated_at": "05.12.2026 20:44",
+  "updated_at": "05.12.2026 20:45",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -11,7 +11,7 @@
           "away": "Fenerbahce",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/436.png",
           "score": "2 - 1",
-          "detail": "CANLI 82'",
+          "detail": "CANLI 83'",
           "venue": "Basaksehir Fatih Terim Stadium",
           "events": [
             "30' Milan Skriniar (Own Goal)",
@@ -192,7 +192,7 @@
           "away": "Coventry",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/388.png",
           "score": "3 - 0",
-          "detail": "CANLI 47'",
+          "detail": "CANLI 49'",
           "venue": "Old Trafford",
           "events": [
             "8' Matheus Cunha (Goal)",
@@ -208,7 +208,7 @@
           "away": "Brighton",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/331.png",
           "score": "0 - 0",
-          "detail": "CANLI 14'",
+          "detail": "CANLI 16'",
           "venue": "The City Ground",
           "events": [],
           "live": true
@@ -326,7 +326,7 @@
           "away": "Real Sociedad",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/89.png",
           "score": "0 - 0",
-          "detail": "CANLI 14'",
+          "detail": "CANLI 15'",
           "venue": "Estadio de la Cerámica",
           "events": [],
           "live": true
@@ -391,7 +391,7 @@
           "away": "Inter Milan",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/110.png",
           "score": "3 - 1",
-          "detail": "CANLI 43'",
+          "detail": "CANLI 44'",
           "venue": "Stadio Benito Stirpe",
           "events": [
             "2' Farès Ghedjemis (Goal)",
@@ -442,10 +442,11 @@
           "away": "Bremen",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/137.png",
           "score": "0 - 0",
-          "detail": "CANLI 14'",
+          "detail": "CANLI 16'",
           "venue": "Deutsche Bank Park",
           "events": [
-            "11' Olivier Deman (Yellow Card)"
+            "11' Olivier Deman (Yellow Card)",
+            "14' Can Uzun (Yellow Card)"
           ],
           "live": true
         },
