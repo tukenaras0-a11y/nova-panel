@@ -1,5 +1,5 @@
 {
-  "updated_at": "05.12.2026 19:45",
+  "updated_at": "05.12.2026 19:46",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -194,7 +194,8 @@
             "29' Lucas Gourna-Douath (Goal)",
             "52' Alex Scott (Yellow Card)",
             "67' Mohamed Belloumi (Goal)",
-            "73' Matt Crooks (Yellow Card)"
+            "73' Matt Crooks (Yellow Card)",
+            "87' Amine Adli (Goal)"
           ],
           "live": true
         },
@@ -249,7 +250,9 @@
           "score": "1 - 0",
           "detail": "CANLI 9'",
           "venue": "Old Trafford",
-          "events": [],
+          "events": [
+            "8' Matheus Cunha (Goal)"
+          ],
           "live": true
         },
         {
