@@ -1,5 +1,5 @@
 {
-  "updated_at": "05.12.2026 20:17",
+  "updated_at": "05.12.2026 20:18",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -11,7 +11,7 @@
           "away": "Fenerbahce",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/436.png",
           "score": "1 - 0",
-          "detail": "CANLI 55'",
+          "detail": "CANLI 56'",
           "venue": "Basaksehir Fatih Terim Stadium",
           "events": [
             "30' Milan Skriniar (Own Goal)"
@@ -187,7 +187,7 @@
           "away": "Coventry",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/388.png",
           "score": "3 - 0",
-          "detail": "CANLI 40'",
+          "detail": "CANLI 41'",
           "venue": "Old Trafford",
           "events": [
             "8' Matheus Cunha (Goal)",
@@ -386,7 +386,7 @@
           "away": "Inter Milan",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/110.png",
           "score": "1 - 1",
-          "detail": "CANLI 16'",
+          "detail": "CANLI 17'",
           "venue": "Stadio Benito Stirpe",
           "events": [
             "2' Farès Ghedjemis (Goal)",
