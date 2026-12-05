@@ -1,5 +1,5 @@
 {
-  "updated_at": "05.12.2026 19:53",
+  "updated_at": "05.12.2026 19:54",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -187,7 +187,7 @@
           "away": "Hull",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/306.png",
           "score": "0 - 2",
-          "detail": "CANLI 90'+4'",
+          "detail": "CANLI 90'+5'",
           "venue": "Vitality Stadium",
           "events": [
             "11' Lucas Gourna-Douath (Yellow Card)",
@@ -205,7 +205,7 @@
           "away": "C Palace",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/384.png",
           "score": "2 - 3",
-          "detail": "CANLI 90'+4'",
+          "detail": "CANLI 90'+5'",
           "venue": "Villa Park",
           "events": [
             "13' Jean-Philippe Mateta (Goal)",
@@ -217,28 +217,8 @@
             "70' Ben Chilwell (Yellow Card)",
             "79' Alysson (Goal)",
             "84' Brian Madjo (Goal - Header)",
-            "90' Anan Khalaili (Yellow Card)"
-          ],
-          "live": true
-        },
-        {
-          "league": "Premier Lig",
-          "home": "Leeds",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/357.png",
-          "away": "Ipswich",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/373.png",
-          "score": "2 - 1",
-          "detail": "CANLI 90'+4'",
-          "venue": "Elland Road",
-          "events": [
-            "4' Dominic Calvert-Lewin (Goal)",
-            "6' Abdoul Ouattara (Yellow Card)",
-            "45'+1' Julio Enciso (Yellow Card)",
-            "45'+1' James Justin (Yellow Card)",
-            "68' Florentino (Goal)",
-            "71' Sasa Lukic (Yellow Card)",
-            "86' Harry Wilson (Yellow Card)",
-            "90'+1' Dominic Calvert-Lewin (Goal - Header)"
+            "90' Anan Khalaili (Yellow Card)",
+            "90'+4' Ian Maatsen (Yellow Card)"
           ],
           "live": true
         },
@@ -249,7 +229,7 @@
           "away": "Coventry",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/388.png",
           "score": "2 - 0",
-          "detail": "CANLI 16'",
+          "detail": "CANLI 17'",
           "venue": "Old Trafford",
           "events": [
             "8' Matheus Cunha (Goal)",
@@ -279,6 +259,27 @@
             "85' Emmanuel Emegha (Yellow Card)",
             "86' Víctor Muñoz (Yellow Card)",
             "87' Estêvão (Goal)"
+          ],
+          "live": false
+        },
+        {
+          "league": "Premier Lig",
+          "home": "Leeds",
+          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/357.png",
+          "away": "Ipswich",
+          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/373.png",
+          "score": "2 - 1",
+          "detail": "FT",
+          "venue": "Elland Road",
+          "events": [
+            "4' Dominic Calvert-Lewin (Goal)",
+            "6' Abdoul Ouattara (Yellow Card)",
+            "45'+1' Julio Enciso (Yellow Card)",
+            "45'+1' James Justin (Yellow Card)",
+            "68' Florentino (Goal)",
+            "71' Sasa Lukic (Yellow Card)",
+            "86' Harry Wilson (Yellow Card)",
+            "90'+1' Dominic Calvert-Lewin (Goal - Header)"
           ],
           "live": false
         },
@@ -317,12 +318,13 @@
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/101.png",
           "away": "Levante",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/1538.png",
-          "score": "2 - 0",
-          "detail": "CANLI 79'",
+          "score": "2 - 1",
+          "detail": "CANLI 80'",
           "venue": "Estadio de Vallecas",
           "events": [
             "24' Jorge de Frutos (Goal)",
-            "57' Álvaro García (Goal - Volley)"
+            "57' Álvaro García (Goal)",
+            "79' Etta Eyong (Goal - Header)"
           ],
           "live": true
         },
