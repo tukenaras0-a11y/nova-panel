@@ -1,5 +1,5 @@
 {
-  "updated_at": "05.12.2026 17:40",
+  "updated_at": "05.12.2026 17:41",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -11,7 +11,7 @@
           "away": "Alanyaspor",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/9078.png",
           "score": "0 - 1",
-          "detail": "CANLI 82'",
+          "detail": "CANLI 83'",
           "venue": "Diyarbakir Stadyumu",
           "events": [
             "1' Ianis Hagi (Goal)",
@@ -342,7 +342,7 @@
           "away": "Como",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/2572.png",
           "score": "1 - 0",
-          "detail": "CANLI 36'",
+          "detail": "CANLI 37'",
           "venue": "U-Power Stadium",
           "events": [
             "29' Gustavo Varela (Goal - Volley)"
@@ -397,7 +397,7 @@
           "away": "Gladbach",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/268.png",
           "score": "0 - 1",
-          "detail": "CANLI 10'",
+          "detail": "CANLI 11'",
           "venue": "BayArena",
           "events": [
             "4' Wael Mohya (Goal)"
@@ -426,8 +426,8 @@
           "detail": "CANLI 11'",
           "venue": "Red Bull Arena",
           "events": [
-            "2' Phillip Tietz (Goal)",
-            "10' Rocco Reitz (Goal)"
+            "0' Rocco Reitz (Goal)",
+            "2' Phillip Tietz (Goal)"
           ],
           "live": true
         },
@@ -438,7 +438,7 @@
           "away": "Hoffenheim",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/7911.png",
           "score": "0 - 0",
-          "detail": "CANLI 9'",
+          "detail": "CANLI 10'",
           "venue": "Europa-Park Stadion",
           "events": [],
           "live": true
