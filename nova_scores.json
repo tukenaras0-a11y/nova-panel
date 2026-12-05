@@ -1,5 +1,5 @@
 {
-  "updated_at": "05.12.2026 19:10",
+  "updated_at": "05.12.2026 19:11",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -189,7 +189,8 @@
           "venue": "Vitality Stadium",
           "events": [
             "11' Lucas Gourna-Douath (Yellow Card)",
-            "29' Lucas Gourna-Douath (Goal - Volley)"
+            "29' Lucas Gourna-Douath (Goal - Volley)",
+            "52' Alex Scott (Yellow Card)"
           ],
           "live": true
         },
@@ -439,7 +440,7 @@
           "away": "Cologne",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/122.png",
           "score": "1 - 0",
-          "detail": "CANLI 82'",
+          "detail": "CANLI 83'",
           "venue": "WWK Arena",
           "events": [
             "39'  (Yellow Card)",
@@ -455,7 +456,7 @@
           "away": "Mainz",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/2950.png",
           "score": "1 - 1",
-          "detail": "CANLI 81'",
+          "detail": "CANLI 82'",
           "venue": "Red Bull Arena",
           "events": [
             "2' Phillip Tietz (Goal)",
@@ -471,7 +472,7 @@
           "away": "Hoffenheim",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/7911.png",
           "score": "1 - 1",
-          "detail": "CANLI 81'",
+          "detail": "CANLI 82'",
           "venue": "Europa-Park Stadion",
           "events": [
             "26' Vincenzo Grifo (Goal)",
