@@ -1,5 +1,5 @@
 {
-  "updated_at": "05.12.2026 17:23",
+  "updated_at": "05.12.2026 17:24",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -11,7 +11,7 @@
           "away": "Alanyaspor",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/9078.png",
           "score": "0 - 1",
-          "detail": "CANLI 65'",
+          "detail": "CANLI 66'",
           "venue": "Diyarbakir Stadyumu",
           "events": [
             "1' Ianis Hagi (Goal)",
@@ -21,7 +21,8 @@
             "44' Furkan Soyalp (Yellow Card)",
             "45' Maestro (Yellow Card)",
             "51' Samuel Ballet (Yellow Card)",
-            "60' Mehmet Yesil (Yellow Card)"
+            "60' Mehmet Yesil (Yellow Card)",
+            "65' Meschack Elia (Yellow Card)"
           ],
           "live": true
         },
@@ -180,7 +181,7 @@
           "away": "Liverpool",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/364.png",
           "score": "3 - 0",
-          "detail": "CANLI 90'+2'",
+          "detail": "CANLI 90'+3'",
           "venue": "Stamford Bridge",
           "events": [
             "13' Ronald Araujo (Yellow Card)",
@@ -282,7 +283,7 @@
           "away": "Deportivo",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/90.png",
           "score": "1 - 2",
-          "detail": "CANLI 65'",
+          "detail": "CANLI 66'",
           "venue": "El Sardineros",
           "events": [
             "26' Sergio Canales (Goal)",
@@ -339,7 +340,7 @@
           "away": "Como",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/2572.png",
           "score": "0 - 0",
-          "detail": "CANLI 19'",
+          "detail": "CANLI 20'",
           "venue": "U-Power Stadium",
           "events": [],
           "live": true
