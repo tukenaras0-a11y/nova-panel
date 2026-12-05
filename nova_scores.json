@@ -1,5 +1,5 @@
 {
-  "updated_at": "05.12.2026 15:30",
+  "updated_at": "05.12.2026 15:31",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -170,11 +170,11 @@
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/363.png",
           "away": "Liverpool",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/364.png",
-          "score": "VS",
-          "detail": "Scheduled",
+          "score": "0 - 0",
+          "detail": "CANLI 1'",
           "venue": "Stamford Bridge",
           "events": [],
-          "live": false
+          "live": true
         },
         {
           "league": "Premier Lig",
