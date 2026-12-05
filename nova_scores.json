@@ -1,5 +1,5 @@
 {
-  "updated_at": "05.12.2026 22:15",
+  "updated_at": "05.12.2026 22:16",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -194,7 +194,7 @@
           "away": "Brighton",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/331.png",
           "score": "0 - 0",
-          "detail": "CANLI 88'",
+          "detail": "CANLI 89'",
           "venue": "The City Ground",
           "events": [
             "81' Chema Andrés (Yellow Card)"
@@ -334,15 +334,16 @@
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/102.png",
           "away": "Real Sociedad",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/89.png",
-          "score": "2 - 1",
-          "detail": "CANLI 89'",
+          "score": "3 - 1",
+          "detail": "CANLI 90'",
           "venue": "Estadio de la Cerámica",
           "events": [
             "19' Logan Costa (Yellow Card)",
             "53' Igor Zubeldia (Yellow Card)",
             "57' Carlos Romero (Goal)",
             "67' Georges Mikautadze (Goal)",
-            "78' Luka Sucic (Goal)"
+            "78' Luka Sucic (Goal)",
+            "89' Ayoze Pérez (Goal)"
           ],
           "live": true
         },
