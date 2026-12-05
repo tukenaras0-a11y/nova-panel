@@ -1,5 +1,5 @@
 {
-  "updated_at": "05.12.2026 21:28",
+  "updated_at": "05.12.2026 21:29",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -194,7 +194,7 @@
           "away": "Coventry",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/388.png",
           "score": "3 - 1",
-          "detail": "CANLI 90'+1'",
+          "detail": "CANLI 90'+2'",
           "venue": "Old Trafford",
           "events": [
             "8' Matheus Cunha (Goal)",
@@ -398,7 +398,7 @@
           "away": "Inter Milan",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/110.png",
           "score": "4 - 1",
-          "detail": "CANLI 68'",
+          "detail": "CANLI 69'",
           "venue": "Stadio Benito Stirpe",
           "events": [
             "2' Farès Ghedjemis (Goal)",
