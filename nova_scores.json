@@ -1,5 +1,5 @@
 {
-  "updated_at": "05.12.2026 20:49",
+  "updated_at": "05.12.2026 20:50",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -10,8 +10,8 @@
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/7914.png",
           "away": "Fenerbahce",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/436.png",
-          "score": "2 - 1",
-          "detail": "CANLI 87'",
+          "score": "2 - 2",
+          "detail": "CANLI 88'",
           "venue": "Basaksehir Fatih Terim Stadium",
           "events": [
             "30' Milan Skriniar (Own Goal)",
@@ -20,7 +20,8 @@
             "65' Saba Kharebashvili (Yellow Card)",
             "70' Onur Bulut (Yellow Card)",
             "71' Muhammed Sengezer (Yellow Card)",
-            "85' Jakub Kaluzinski (Yellow Card)"
+            "84' Jakub Kaluzinski (Yellow Card)",
+            "87' Nene Dorgeles (Goal)"
           ],
           "live": true
         },
@@ -193,12 +194,13 @@
           "away": "Coventry",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/388.png",
           "score": "3 - 0",
-          "detail": "CANLI 52'",
+          "detail": "CANLI 53'",
           "venue": "Old Trafford",
           "events": [
             "8' Matheus Cunha (Goal)",
             "10' Matheus Cunha (Goal)",
-            "30' Bruno Fernandes (Goal)"
+            "30' Bruno Fernandes (Goal)",
+            "53' Jack Rudoni (Penalty - Scored)"
           ],
           "live": true
         },
@@ -209,7 +211,7 @@
           "away": "Brighton",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/331.png",
           "score": "0 - 0",
-          "detail": "CANLI 19'",
+          "detail": "CANLI 20'",
           "venue": "The City Ground",
           "events": [],
           "live": true
@@ -327,7 +329,7 @@
           "away": "Real Sociedad",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/89.png",
           "score": "0 - 0",
-          "detail": "CANLI 19'",
+          "detail": "CANLI 20'",
           "venue": "Estadio de la Cerámica",
           "events": [],
           "live": true
@@ -391,15 +393,16 @@
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/4057.png",
           "away": "Inter Milan",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/110.png",
-          "score": "3 - 1",
-          "detail": "CANLI 45'+2'",
+          "score": "4 - 1",
+          "detail": "CANLI 45'+3'",
           "venue": "Stadio Benito Stirpe",
           "events": [
             "2' Farès Ghedjemis (Goal)",
             "9' Marcus Thuram (Goal)",
             "23' Anthony Oyono (Goal)",
             "30' Tomas Bobcek (Goal)",
-            "34' Ilario Monterisi (Yellow Card)"
+            "34' Ilario Monterisi (Yellow Card)",
+            "45'+2' Alessio Zerbin (Goal - Header)"
           ],
           "live": true
         },
@@ -442,8 +445,8 @@
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/125.png",
           "away": "Bremen",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/137.png",
-          "score": "0 - 0",
-          "detail": "CANLI 19'",
+          "score": "0 - 1",
+          "detail": "CANLI 21'",
           "venue": "Deutsche Bank Park",
           "events": [
             "11' Olivier Deman (Yellow Card)",
