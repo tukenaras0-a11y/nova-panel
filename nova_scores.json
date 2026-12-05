@@ -1,5 +1,5 @@
 {
-  "updated_at": "05.12.2026 16:51",
+  "updated_at": "05.12.2026 16:52",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -178,7 +178,7 @@
           "away": "Liverpool",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/364.png",
           "score": "1 - 0",
-          "detail": "CANLI 60'",
+          "detail": "CANLI 61'",
           "venue": "Stamford Bridge",
           "events": [
             "13' Ronald Araujo (Yellow Card)",
@@ -186,7 +186,8 @@
             "27' Levi Colwill (Yellow Card)",
             "32' Cole Palmer (Yellow Card)",
             "33' Alexis Mac Allister (Yellow Card)",
-            "51' Bradley Barcola (Yellow Card)"
+            "51' Bradley Barcola (Yellow Card)",
+            "60' Bradley Barcola (Red Card)"
           ],
           "live": true
         },
