@@ -1,5 +1,5 @@
 {
-  "updated_at": "05.12.2026 19:25",
+  "updated_at": "05.12.2026 19:26",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -11,7 +11,7 @@
           "away": "Fenerbahce",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/436.png",
           "score": "0 - 0",
-          "detail": "CANLI 25'",
+          "detail": "CANLI 26'",
           "venue": "Basaksehir Fatih Terim Stadium",
           "events": [],
           "live": true
@@ -184,12 +184,12 @@
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/349.png",
           "away": "Hull",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/306.png",
-          "score": "0 - 1",
-          "detail": "CANLI 66'",
+          "score": "0 - 2",
+          "detail": "CANLI 67'",
           "venue": "Vitality Stadium",
           "events": [
             "11' Lucas Gourna-Douath (Yellow Card)",
-            "29' Lucas Gourna-Douath (Goal - Volley)",
+            "29' Lucas Gourna-Douath (Goal)",
             "52' Alex Scott (Yellow Card)"
           ],
           "live": true
@@ -201,7 +201,7 @@
           "away": "C Palace",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/384.png",
           "score": "0 - 3",
-          "detail": "CANLI 67'",
+          "detail": "CANLI 68'",
           "venue": "Villa Park",
           "events": [
             "13' Jean-Philippe Mateta (Goal)",
@@ -220,7 +220,7 @@
           "away": "Ipswich",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/373.png",
           "score": "1 - 0",
-          "detail": "CANLI 66'",
+          "detail": "CANLI 68'",
           "venue": "Elland Road",
           "events": [
             "4' Dominic Calvert-Lewin (Goal)",
@@ -303,7 +303,7 @@
           "away": "Levante",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/1538.png",
           "score": "1 - 0",
-          "detail": "CANLI 51'",
+          "detail": "CANLI 52'",
           "venue": "Estadio de Vallecas",
           "events": [
             "24' Jorge de Frutos (Goal)"
@@ -409,7 +409,7 @@
           "away": "Hamburg",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/127.png",
           "score": "1 - 2",
-          "detail": "CANLI 90'+4'",
+          "detail": "CANLI 90'+5'",
           "venue": "Stadion An der Alten Försterei",
           "events": [
             "17' Fabio Vieira (Penalty - Scored)",
@@ -428,7 +428,7 @@
           "away": "Hoffenheim",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/7911.png",
           "score": "1 - 1",
-          "detail": "CANLI 90'+6'",
+          "detail": "CANLI 90'+7'",
           "venue": "Europa-Park Stadion",
           "events": [
             "26' Vincenzo Grifo (Goal)",
