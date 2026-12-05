@@ -1,5 +1,5 @@
 {
-  "updated_at": "05.12.2026 19:22",
+  "updated_at": "05.12.2026 19:23",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -11,7 +11,7 @@
           "away": "Fenerbahce",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/436.png",
           "score": "0 - 0",
-          "detail": "CANLI 22'",
+          "detail": "CANLI 23'",
           "venue": "Basaksehir Fatih Terim Stadium",
           "events": [],
           "live": true
@@ -185,7 +185,7 @@
           "away": "Hull",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/306.png",
           "score": "0 - 1",
-          "detail": "CANLI 63'",
+          "detail": "CANLI 64'",
           "venue": "Vitality Stadium",
           "events": [
             "11' Lucas Gourna-Douath (Yellow Card)",
@@ -201,7 +201,7 @@
           "away": "C Palace",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/384.png",
           "score": "0 - 3",
-          "detail": "CANLI 64'",
+          "detail": "CANLI 65'",
           "venue": "Villa Park",
           "events": [
             "13' Jean-Philippe Mateta (Goal)",
@@ -220,7 +220,7 @@
           "away": "Ipswich",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/373.png",
           "score": "1 - 0",
-          "detail": "CANLI 64'",
+          "detail": "CANLI 65'",
           "venue": "Elland Road",
           "events": [
             "4' Dominic Calvert-Lewin (Goal)",
@@ -303,7 +303,7 @@
           "away": "Levante",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/1538.png",
           "score": "1 - 0",
-          "detail": "CANLI 48'",
+          "detail": "CANLI 49'",
           "venue": "Estadio de Vallecas",
           "events": [
             "24' Jorge de Frutos (Goal)"
@@ -409,7 +409,7 @@
           "away": "Hamburg",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/127.png",
           "score": "1 - 1",
-          "detail": "CANLI 90'+1'",
+          "detail": "CANLI 90'+2'",
           "venue": "Stadion An der Alten Försterei",
           "events": [
             "17' Fabio Vieira (Penalty - Scored)",
@@ -427,7 +427,7 @@
           "away": "Gladbach",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/268.png",
           "score": "2 - 1",
-          "detail": "CANLI 90'+4'",
+          "detail": "CANLI 90'+5'",
           "venue": "BayArena",
           "events": [
             "4' Wael Mohya (Goal)",
@@ -439,30 +439,12 @@
         },
         {
           "league": "Bundesliga",
-          "home": "Augsburg",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/3841.png",
-          "away": "Cologne",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/122.png",
-          "score": "2 - 0",
-          "detail": "CANLI 90'+4'",
-          "venue": "WWK Arena",
-          "events": [
-            "39'  (Yellow Card)",
-            "75' Borna Sosa (Own Goal)",
-            "78' Calvin Brackelmann (Yellow Card)",
-            "87' Malek El Mala (Yellow Card)",
-            "90'+1' Jahmai Simpson-Pusey (Own Goal)"
-          ],
-          "live": true
-        },
-        {
-          "league": "Bundesliga",
           "home": "RB Leipzig",
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/11420.png",
           "away": "Mainz",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/2950.png",
           "score": "1 - 3",
-          "detail": "CANLI 90'+3'",
+          "detail": "CANLI 90'+4'",
           "venue": "Red Bull Arena",
           "events": [
             "2' Phillip Tietz (Goal)",
@@ -481,7 +463,7 @@
           "away": "Hoffenheim",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/7911.png",
           "score": "1 - 1",
-          "detail": "CANLI 90'+3'",
+          "detail": "CANLI 90'+4'",
           "venue": "Europa-Park Stadion",
           "events": [
             "26' Vincenzo Grifo (Goal)",
@@ -492,6 +474,26 @@
             "77' Igor Matanovic (Yellow Card)"
           ],
           "live": true
+        },
+        {
+          "league": "Bundesliga",
+          "home": "Augsburg",
+          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/3841.png",
+          "away": "Cologne",
+          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/122.png",
+          "score": "2 - 0",
+          "detail": "FT",
+          "venue": "WWK Arena",
+          "events": [
+            "39'  (Yellow Card)",
+            "75' Borna Sosa (Own Goal)",
+            "78' Calvin Brackelmann (Yellow Card)",
+            "87' Malek El Mala (Yellow Card)",
+            "90'+1' Jahmai Simpson-Pusey (Own Goal)",
+            "90'+4' Said El Mala (Yellow Card)",
+            "90'+4' Fabian Rieder (Yellow Card)"
+          ],
+          "live": false
         },
         {
           "league": "Bundesliga",
