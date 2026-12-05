@@ -1,5 +1,5 @@
 {
-  "updated_at": "05.12.2026 21:56",
+  "updated_at": "05.12.2026 21:57",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -194,7 +194,7 @@
           "away": "Brighton",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/331.png",
           "score": "0 - 0",
-          "detail": "CANLI 69'",
+          "detail": "CANLI 70'",
           "venue": "The City Ground",
           "events": [],
           "live": true
@@ -333,7 +333,7 @@
           "away": "Real Sociedad",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/89.png",
           "score": "2 - 0",
-          "detail": "CANLI 70'",
+          "detail": "CANLI 71'",
           "venue": "Estadio de la Cerámica",
           "events": [
             "19' Logan Costa (Yellow Card)",
@@ -398,12 +398,28 @@
       "matches": [
         {
           "league": "Serie A",
+          "home": "Monza",
+          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/4007.png",
+          "away": "Como",
+          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/2572.png",
+          "score": "2 - 0",
+          "detail": "FT",
+          "venue": "U-Power Stadium",
+          "events": [
+            "29' Gustavo Varela (Goal - Volley)",
+            "56' Ricardo Mangas (Goal - Header)",
+            "65' Eddy Kouadio (Yellow Card)"
+          ],
+          "live": false
+        },
+        {
+          "league": "Serie A",
           "home": "Frosinone",
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/4057.png",
           "away": "Inter Milan",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/110.png",
           "score": "4 - 4",
-          "detail": "CANLI 90'+5'",
+          "detail": "FT",
           "venue": "Stadio Benito Stirpe",
           "events": [
             "2' Farès Ghedjemis (Goal)",
@@ -417,22 +433,6 @@
             "83' Petar Sucic (Yellow Card)",
             "90' Luis Henrique (Goal)",
             "90'+1' Pio Esposito (Goal - Header)"
-          ],
-          "live": true
-        },
-        {
-          "league": "Serie A",
-          "home": "Monza",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/4007.png",
-          "away": "Como",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/2572.png",
-          "score": "2 - 0",
-          "detail": "FT",
-          "venue": "U-Power Stadium",
-          "events": [
-            "29' Gustavo Varela (Goal - Volley)",
-            "56' Ricardo Mangas (Goal - Header)",
-            "65' Eddy Kouadio (Yellow Card)"
           ],
           "live": false
         },
@@ -460,7 +460,7 @@
           "away": "Bremen",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/137.png",
           "score": "2 - 1",
-          "detail": "CANLI 65'",
+          "detail": "CANLI 66'",
           "venue": "Deutsche Bank Park",
           "events": [
             "11' Olivier Deman (Yellow Card)",
