@@ -1,5 +1,5 @@
 {
-  "updated_at": "05.12.2026 21:40",
+  "updated_at": "05.12.2026 21:41",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -333,10 +333,11 @@
           "away": "Real Sociedad",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/89.png",
           "score": "0 - 0",
-          "detail": "CANLI 53'",
+          "detail": "CANLI 55'",
           "venue": "Estadio de la Cerámica",
           "events": [
-            "19' Logan Costa (Yellow Card)"
+            "19' Logan Costa (Yellow Card)",
+            "53' Igor Zubeldia (Yellow Card)"
           ],
           "live": true
         },
@@ -400,7 +401,7 @@
           "away": "Inter Milan",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/110.png",
           "score": "4 - 2",
-          "detail": "CANLI 80'",
+          "detail": "CANLI 81'",
           "venue": "Stadio Benito Stirpe",
           "events": [
             "2' Farès Ghedjemis (Goal)",
@@ -453,7 +454,7 @@
           "away": "Bremen",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/137.png",
           "score": "1 - 1",
-          "detail": "CANLI 49'",
+          "detail": "CANLI 50'",
           "venue": "Deutsche Bank Park",
           "events": [
             "11' Olivier Deman (Yellow Card)",
