@@ -1,5 +1,5 @@
 {
-  "updated_at": "06.12.2026 00:56",
+  "updated_at": "06.12.2026 00:57",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -341,8 +341,8 @@
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/83.png",
           "away": "Celta Vigo",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/85.png",
-          "score": "4 - 0",
-          "detail": "CANLI 89'",
+          "score": "4 - 1",
+          "detail": "CANLI 90'",
           "venue": "Spotify Camp Nou",
           "events": [
             "42' Gavi (Goal)",
@@ -354,7 +354,8 @@
             "76' Javi Rueda (Yellow Card)",
             "81' Raphinha (Goal)",
             "83' Fermín López (Yellow Card)",
-            "84' Ilaix Moriba (Yellow Card)"
+            "84' Ilaix Moriba (Yellow Card)",
+            "89' Williot Swedberg (Goal)"
           ],
           "live": true
         },
