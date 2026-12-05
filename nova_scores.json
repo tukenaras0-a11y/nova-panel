@@ -1,5 +1,5 @@
 {
-  "updated_at": "05.12.2026 21:35",
+  "updated_at": "05.12.2026 21:36",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -194,7 +194,7 @@
           "away": "Brighton",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/331.png",
           "score": "0 - 0",
-          "detail": "CANLI 47'",
+          "detail": "CANLI 48'",
           "venue": "The City Ground",
           "events": [],
           "live": true
@@ -333,7 +333,7 @@
           "away": "Real Sociedad",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/89.png",
           "score": "0 - 0",
-          "detail": "CANLI 48'",
+          "detail": "CANLI 49'",
           "venue": "Estadio de la Cerámica",
           "events": [
             "19' Logan Costa (Yellow Card)"
