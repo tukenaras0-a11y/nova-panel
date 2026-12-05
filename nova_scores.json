@@ -1,9 +1,21 @@
 {
-  "updated_at": "05.12.2026 15:59",
+  "updated_at": "05.12.2026 16:00",
   "leagues": [
     {
       "name": "Süper Lig",
       "matches": [
+        {
+          "league": "Süper Lig",
+          "home": "Amed SFK",
+          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/132335.png",
+          "away": "Alanyaspor",
+          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/9078.png",
+          "score": "0 - 0",
+          "detail": "CANLI 1'",
+          "venue": "Diyarbakir Stadyumu",
+          "events": [],
+          "live": true
+        },
         {
           "league": "Süper Lig",
           "home": "Konyaspor",
@@ -20,18 +32,6 @@
             "77' Melih Ibrahimoglu (Yellow Card)",
             "90'+3' Emir Bars (Goal)"
           ],
-          "live": false
-        },
-        {
-          "league": "Süper Lig",
-          "home": "Amed SFK",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/132335.png",
-          "away": "Alanyaspor",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/9078.png",
-          "score": "VS",
-          "detail": "Scheduled",
-          "venue": "Diyarbakir Stadyumu",
-          "events": [],
           "live": false
         },
         {
@@ -171,7 +171,7 @@
           "away": "Liverpool",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/364.png",
           "score": "1 - 0",
-          "detail": "CANLI 29'",
+          "detail": "CANLI 30'",
           "venue": "Stamford Bridge",
           "events": [
             "13' Ronald Araujo (Yellow Card)",
@@ -263,11 +263,11 @@
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/87.png",
           "away": "Deportivo",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/90.png",
-          "score": "VS",
-          "detail": "Scheduled",
+          "score": "0 - 0",
+          "detail": "CANLI 1'",
           "venue": "El Sardineros",
           "events": [],
-          "live": false
+          "live": true
         },
         {
           "league": "La Liga",
