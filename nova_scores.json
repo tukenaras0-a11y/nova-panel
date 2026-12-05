@@ -1,5 +1,5 @@
 {
-  "updated_at": "05.12.2026 22:52",
+  "updated_at": "05.12.2026 22:53",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -409,7 +409,7 @@
           "away": "Lecce",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/113.png",
           "score": "0 - 0",
-          "detail": "CANLI 6'",
+          "detail": "CANLI 7'",
           "venue": "Stadio Diego Armando Maradona",
           "events": [],
           "live": true
