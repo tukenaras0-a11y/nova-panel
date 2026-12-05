@@ -1,5 +1,5 @@
 {
-  "updated_at": "05.12.2026 19:29",
+  "updated_at": "05.12.2026 19:30",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -11,9 +11,11 @@
           "away": "Fenerbahce",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/436.png",
           "score": "0 - 0",
-          "detail": "CANLI 29'",
+          "detail": "CANLI 31'",
           "venue": "Basaksehir Fatih Terim Stadium",
-          "events": [],
+          "events": [
+            "30' Saba Kharebashvili (Goal)"
+          ],
           "live": true
         },
         {
@@ -185,7 +187,7 @@
           "away": "Hull",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/306.png",
           "score": "0 - 2",
-          "detail": "CANLI 71'",
+          "detail": "CANLI 72'",
           "venue": "Vitality Stadium",
           "events": [
             "11' Lucas Gourna-Douath (Yellow Card)",
@@ -202,7 +204,7 @@
           "away": "C Palace",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/384.png",
           "score": "0 - 3",
-          "detail": "CANLI 70'",
+          "detail": "CANLI 72'",
           "venue": "Villa Park",
           "events": [
             "13' Jean-Philippe Mateta (Goal)",
@@ -210,7 +212,8 @@
             "38' Yéremy Pino (Yellow Card)",
             "42' Jean-Philippe Mateta (Goal - Header)",
             "52' Jaydee Canvot (Yellow Card)",
-            "62' Darío Osorio (Yellow Card)"
+            "62' Darío Osorio (Yellow Card)",
+            "70' Ben Chilwell (Yellow Card)"
           ],
           "live": true
         },
@@ -221,14 +224,15 @@
           "away": "Ipswich",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/373.png",
           "score": "1 - 1",
-          "detail": "CANLI 70'",
+          "detail": "CANLI 72'",
           "venue": "Elland Road",
           "events": [
             "4' Dominic Calvert-Lewin (Goal)",
             "6' Abdoul Ouattara (Yellow Card)",
             "45'+1' Julio Enciso (Yellow Card)",
             "45'+1' James Justin (Yellow Card)",
-            "68' Florentino (Goal)"
+            "68' Florentino (Goal)",
+            "71' Sasa Lukic (Yellow Card)"
           ],
           "live": true
         },
@@ -305,7 +309,7 @@
           "away": "Levante",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/1538.png",
           "score": "1 - 0",
-          "detail": "CANLI 55'",
+          "detail": "CANLI 57'",
           "venue": "Estadio de Vallecas",
           "events": [
             "24' Jorge de Frutos (Goal)"
