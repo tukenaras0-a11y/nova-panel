@@ -1,5 +1,5 @@
 {
-  "updated_at": "05.12.2026 18:30",
+  "updated_at": "05.12.2026 18:31",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -189,7 +189,7 @@
           "venue": "Vitality Stadium",
           "events": [
             "11' Lucas Gourna-Douath (Yellow Card)",
-            "29' Lucas Gourna-Douath (Goal)"
+            "29' Lucas Gourna-Douath (Goal - Volley)"
           ],
           "live": true
         },
@@ -295,7 +295,7 @@
           "away": "Levante",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/1538.png",
           "score": "0 - 0",
-          "detail": "CANLI 15'",
+          "detail": "CANLI 16'",
           "venue": "Estadio de Vallecas",
           "events": [],
           "live": true
