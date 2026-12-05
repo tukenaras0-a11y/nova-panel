@@ -1,5 +1,5 @@
 {
-  "updated_at": "05.12.2026 20:50",
+  "updated_at": "05.12.2026 20:51",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -11,7 +11,7 @@
           "away": "Fenerbahce",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/436.png",
           "score": "2 - 2",
-          "detail": "CANLI 88'",
+          "detail": "CANLI 89'",
           "venue": "Basaksehir Fatih Terim Stadium",
           "events": [
             "30' Milan Skriniar (Own Goal)",
@@ -193,8 +193,8 @@
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/360.png",
           "away": "Coventry",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/388.png",
-          "score": "3 - 0",
-          "detail": "CANLI 53'",
+          "score": "3 - 1",
+          "detail": "CANLI 54'",
           "venue": "Old Trafford",
           "events": [
             "8' Matheus Cunha (Goal)",
@@ -211,7 +211,7 @@
           "away": "Brighton",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/331.png",
           "score": "0 - 0",
-          "detail": "CANLI 20'",
+          "detail": "CANLI 21'",
           "venue": "The City Ground",
           "events": [],
           "live": true
@@ -329,9 +329,11 @@
           "away": "Real Sociedad",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/89.png",
           "score": "0 - 0",
-          "detail": "CANLI 20'",
+          "detail": "CANLI 21'",
           "venue": "Estadio de la Cerámica",
-          "events": [],
+          "events": [
+            "19' Logan Costa (Yellow Card)"
+          ],
           "live": true
         },
         {
@@ -450,7 +452,8 @@
           "venue": "Deutsche Bank Park",
           "events": [
             "11' Olivier Deman (Yellow Card)",
-            "14' Can Uzun (Yellow Card)"
+            "14' Can Uzun (Yellow Card)",
+            "20' Mick Schmetgens (Goal)"
           ],
           "live": true
         },
