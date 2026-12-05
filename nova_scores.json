@@ -1,5 +1,5 @@
 {
-  "updated_at": "05.12.2026 20:27",
+  "updated_at": "05.12.2026 20:28",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -11,12 +11,13 @@
           "away": "Fenerbahce",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/436.png",
           "score": "2 - 1",
-          "detail": "CANLI 65'",
+          "detail": "CANLI 66'",
           "venue": "Basaksehir Fatih Terim Stadium",
           "events": [
             "30' Milan Skriniar (Own Goal)",
             "56' Mason Greenwood (Goal)",
-            "61' Davie Selke (Goal)"
+            "61' Davie Selke (Goal)",
+            "65' Saba Kharebashvili (Yellow Card)"
           ],
           "live": true
         },
@@ -388,7 +389,7 @@
           "away": "Inter Milan",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/110.png",
           "score": "2 - 1",
-          "detail": "CANLI 26'",
+          "detail": "CANLI 27'",
           "venue": "Stadio Benito Stirpe",
           "events": [
             "2' Farès Ghedjemis (Goal)",
