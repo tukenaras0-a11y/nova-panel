@@ -1,5 +1,5 @@
 {
-  "updated_at": "05.12.2026 17:33",
+  "updated_at": "05.12.2026 17:34",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -11,7 +11,7 @@
           "away": "Alanyaspor",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/9078.png",
           "score": "0 - 1",
-          "detail": "CANLI 75'",
+          "detail": "CANLI 76'",
           "venue": "Diyarbakir Stadyumu",
           "events": [
             "1' Ianis Hagi (Goal)",
@@ -284,7 +284,7 @@
           "away": "Deportivo",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/90.png",
           "score": "1 - 2",
-          "detail": "CANLI 75'",
+          "detail": "CANLI 77'",
           "venue": "El Sardineros",
           "events": [
             "26' Sergio Canales (Goal)",
@@ -340,10 +340,12 @@
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/4007.png",
           "away": "Como",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/2572.png",
-          "score": "0 - 0",
-          "detail": "CANLI 29'",
+          "score": "1 - 0",
+          "detail": "CANLI 30'",
           "venue": "U-Power Stadium",
-          "events": [],
+          "events": [
+            "29' Gustavo Varela (Goal)"
+          ],
           "live": true
         },
         {
@@ -382,7 +384,7 @@
           "away": "Hamburg",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/127.png",
           "score": "0 - 0",
-          "detail": "CANLI 3'",
+          "detail": "CANLI 4'",
           "venue": "Stadion An der Alten Försterei",
           "events": [],
           "live": true
@@ -393,8 +395,8 @@
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/131.png",
           "away": "Gladbach",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/268.png",
-          "score": "0 - 0",
-          "detail": "CANLI 3'",
+          "score": "0 - 1",
+          "detail": "CANLI 4'",
           "venue": "BayArena",
           "events": [],
           "live": true
@@ -406,7 +408,7 @@
           "away": "Cologne",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/122.png",
           "score": "0 - 0",
-          "detail": "CANLI 3'",
+          "detail": "CANLI 4'",
           "venue": "WWK Arena",
           "events": [],
           "live": true
@@ -417,10 +419,12 @@
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/11420.png",
           "away": "Mainz",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/2950.png",
-          "score": "0 - 0",
-          "detail": "CANLI 3'",
+          "score": "0 - 1",
+          "detail": "CANLI 4'",
           "venue": "Red Bull Arena",
-          "events": [],
+          "events": [
+            "2' Phillip Tietz (Goal)"
+          ],
           "live": true
         },
         {
@@ -430,7 +434,7 @@
           "away": "Hoffenheim",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/7911.png",
           "score": "0 - 0",
-          "detail": "CANLI 2'",
+          "detail": "CANLI 3'",
           "venue": "Europa-Park Stadion",
           "events": [],
           "live": true
