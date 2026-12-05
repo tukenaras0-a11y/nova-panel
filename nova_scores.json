@@ -1,5 +1,5 @@
 {
-  "updated_at": "05.12.2026 15:36",
+  "updated_at": "05.12.2026 15:37",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -171,7 +171,7 @@
           "away": "Liverpool",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/364.png",
           "score": "0 - 0",
-          "detail": "CANLI 6'",
+          "detail": "CANLI 7'",
           "venue": "Stamford Bridge",
           "events": [],
           "live": true
