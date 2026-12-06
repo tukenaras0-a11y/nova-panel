@@ -1,5 +1,5 @@
 {
-  "updated_at": "07.12.2026 00:09",
+  "updated_at": "07.12.2026 00:10",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -277,12 +277,12 @@
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/1068.png",
           "away": "Betis",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/244.png",
-          "score": "2 - 1",
-          "detail": "CANLI 46'",
+          "score": "2 - 2",
+          "detail": "CANLI 47'",
           "venue": "Riyadh Air Metropolitano",
           "events": [
             "6' Marc Pubill (Goal)",
-            "31' Giuliano Simeone (Goal)",
+            "31' Giuliano Simeone (Goal - Volley)",
             "39' Isco (Goal)",
             "46' Abde Ezzalzouli (Goal)"
           ],
@@ -363,7 +363,7 @@
           "away": "Parma",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/115.png",
           "score": "0 - 0",
-          "detail": "CANLI 66'",
+          "detail": "CANLI 67'",
           "venue": "San Siro",
           "events": [
             "49' Abdoulaye Ndiaye (Yellow Card)"
