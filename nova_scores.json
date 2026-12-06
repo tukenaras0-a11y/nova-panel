@@ -1,5 +1,5 @@
 {
-  "updated_at": "06.12.2026 19:28",
+  "updated_at": "06.12.2026 19:29",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -268,8 +268,8 @@
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/93.png",
           "away": "Real Madrid",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/86.png",
-          "score": "0 - 0",
-          "detail": "CANLI 51'",
+          "score": "1 - 0",
+          "detail": "CANLI 52'",
           "venue": "San Mamés",
           "events": [
             "20' Eduardo Camavinga (Yellow Card)",
@@ -277,7 +277,8 @@
             "33' Aurélien Tchouaméni (Red Card)",
             "39' Oihan Sancet (Yellow Card)",
             "42'  (Yellow Card)",
-            "45'+1' Beñat Gerenabarrena (Yellow Card)"
+            "45'+1' Beñat Gerenabarrena (Yellow Card)",
+            "51' Aymeric Laporte (Goal - Header)"
           ],
           "live": true
         },
