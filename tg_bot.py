@@ -2,11 +2,11 @@ import os, json, urllib.request, urllib.error
 
 TOKEN = os.environ.get("TG_BOT_TOKEN", "").strip()
 CHAT_ID = "@novaiptvduyuru"
-SRV = "http://vipxmedia.online:8080"
+SRV = "http://" + "vipxmedia.online:8080"
 USER = "uuPKde6ovq"
 PASS = "sXIj1NSEhT"
 STATE_FILE = "tg_sent.json"
-TG_BASE = "https://telegram.org" + TOKEN
+TG_BASE = "https://" + "api.telegram.org" + "/bot" + TOKEN
 
 def get_json(url):
     req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0"})
@@ -22,7 +22,7 @@ def send_tg(photo_url, caption):
                 print("PHOTO OK:", r.read().decode())
                 return True
         except Exception as e:
-            print("PHOTO HATA (METINE GECILIYOR):", e)
+            print("PHOTO HATA:", e)
     try:
         data = json.dumps({"chat_id": CHAT_ID, "text": caption, "parse_mode": "HTML"}).encode("utf-8")
         req = urllib.request.Request(TG_BASE + "/sendMessage", data=data, headers={"Content-Type": "application/json"})
@@ -38,7 +38,6 @@ def send_tg(photo_url, caption):
 sent = json.load(open(STATE_FILE, "r", encoding="utf-8")) if os.path.exists(STATE_FILE) else []
 vods = get_json(f"{SRV}/player_api.php?username={USER}&password={PASS}&action=get_vod_streams") or []
 series = get_json(f"{SRV}/player_api.php?username={USER}&password={PASS}&action=get_series") or []
-print(f"BULUNAN FILM: {len(vods)}, DIZI: {len(series)}")
 
 items = []
 for v in vods[-5:]:
@@ -57,8 +56,7 @@ for it in items:
             f"⭐ <b>Nova IPTV — Televizyonun Yeni Yıldızı</b>\n"
             f"🎁 3 • 6 • 12 • 24 Saat Ücretsiz Test Yayını!\n"
             f"📲 WhatsApp: +1 540 260 7795\n"
-            f"✈️ Telegram: +6285143872634\n"
-            f"🌐 Web & İndirme: https://github.io"
+            f"✈️ Telegram: +6285143872634"
         )
         if send_tg(it["icon"], msg):
             sent.append(it["id"])
