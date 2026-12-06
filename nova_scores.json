@@ -1,5 +1,5 @@
 {
-  "updated_at": "06.12.2026 21:17",
+  "updated_at": "06.12.2026 21:18",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -215,7 +215,7 @@
           "away": "Arsenal",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/359.png",
           "score": "1 - 1",
-          "detail": "CANLI 90'",
+          "detail": "CANLI 90'+1'",
           "venue": "Tottenham Hotspur Stadium",
           "events": [
             "28' James Maddison (Yellow Card)",
@@ -278,7 +278,7 @@
           "away": "Valencia",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/94.png",
           "score": "0 - 0",
-          "detail": "CANLI 45'",
+          "detail": "CANLI 45'+1'",
           "venue": "Estadio Coliseum",
           "events": [],
           "live": true
@@ -349,7 +349,7 @@
           "away": "Udinese",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/118.png",
           "score": "2 - 0",
-          "detail": "CANLI 60'",
+          "detail": "CANLI 61'",
           "venue": "Allianz Stadium",
           "events": [
             "17' Christian Kabasele (Own Goal)",
