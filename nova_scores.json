@@ -1,9 +1,21 @@
 {
-  "updated_at": "06.12.2026 15:59",
+  "updated_at": "06.12.2026 16:00",
   "leagues": [
     {
       "name": "Süper Lig",
       "matches": [
+        {
+          "league": "Süper Lig",
+          "home": "Genclerbirli",
+          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/996.png",
+          "away": "Eyupspor",
+          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/20729.png",
+          "score": "0 - 0",
+          "detail": "CANLI 2'",
+          "venue": "Eryaman Stadium",
+          "events": [],
+          "live": true
+        },
         {
           "league": "Süper Lig",
           "home": "Erzurum",
@@ -34,18 +46,6 @@
           "score": "VS",
           "detail": "Scheduled",
           "venue": "Vodafone Park",
-          "events": [],
-          "live": false
-        },
-        {
-          "league": "Süper Lig",
-          "home": "Genclerbirli",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/996.png",
-          "away": "Eyupspor",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/20729.png",
-          "score": "VS",
-          "detail": "Scheduled",
-          "venue": "Eryaman Stadium",
           "events": [],
           "live": false
         },
@@ -280,7 +280,7 @@
           "away": "Torino",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/239.png",
           "score": "2 - 1",
-          "detail": "CANLI 70'",
+          "detail": "CANLI 71'",
           "venue": "Stadio Luigi Ferraris",
           "events": [
             "13' Cesare Casadei (Goal - Header)",
