@@ -1,5 +1,5 @@
 {
-  "updated_at": "06.12.2026 22:22",
+  "updated_at": "06.12.2026 22:31",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -273,27 +273,6 @@
       "matches": [
         {
           "league": "La Liga",
-          "home": "Getafe",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/2922.png",
-          "away": "Valencia",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/94.png",
-          "score": "0 - 3",
-          "detail": "CANLI 90'+3'",
-          "venue": "Estadio Coliseum",
-          "events": [
-            "54' Enes Ünal (Yellow Card)",
-            "55' Pepelu (Yellow Card)",
-            "56' Ramón Terrats (Yellow Card)",
-            "58' Sebastián Boselli (Yellow Card)",
-            "65' Pepelu (Penalty - Scored)",
-            "68' Arnaut Danjuma (Goal)",
-            "78' Arnaut Danjuma (Goal)",
-            "90'+2' Sebastián Boselli (Red Card)"
-          ],
-          "live": true
-        },
-        {
-          "league": "La Liga",
           "home": "Osasuna",
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/97.png",
           "away": "Elche",
@@ -331,6 +310,27 @@
             "74' Hugo Rincón (Yellow Card)",
             "90'+3' Denzel Dumfries (Yellow Card)",
             "90'+4' Aitor Paredes (Yellow Card)"
+          ],
+          "live": false
+        },
+        {
+          "league": "La Liga",
+          "home": "Getafe",
+          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/2922.png",
+          "away": "Valencia",
+          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/94.png",
+          "score": "0 - 3",
+          "detail": "FT",
+          "venue": "Estadio Coliseum",
+          "events": [
+            "54' Enes Ünal (Yellow Card)",
+            "55' Pepelu (Yellow Card)",
+            "56' Ramón Terrats (Yellow Card)",
+            "58' Sebastián Boselli (Yellow Card)",
+            "65' Pepelu (Penalty - Scored)",
+            "68' Arnaut Danjuma (Goal)",
+            "78' Arnaut Danjuma (Goal)",
+            "90'+2' Sebastián Boselli (Red Card)"
           ],
           "live": false
         },
