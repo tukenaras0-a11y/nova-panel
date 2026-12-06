@@ -1,5 +1,5 @@
 {
-  "updated_at": "06.12.2026 17:30",
+  "updated_at": "06.12.2026 17:31",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -11,7 +11,7 @@
           "away": "Samsunspor",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/11429.png",
           "score": "2 - 1",
-          "detail": "CANLI 71'",
+          "detail": "CANLI 72'",
           "venue": "Vodafone Park",
           "events": [
             "19' Dusan Vlahovic (Goal)",
@@ -32,7 +32,7 @@
           "away": "Eyupspor",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/20729.png",
           "score": "0 - 0",
-          "detail": "CANLI 74'",
+          "detail": "CANLI 75'",
           "venue": "Eryaman Stadium",
           "events": [
             "45' Tashkin Ilter (Yellow Card)",
@@ -201,7 +201,7 @@
           "away": "Fulham",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/370.png",
           "score": "1 - 1",
-          "detail": "CANLI 30'",
+          "detail": "CANLI 31'",
           "venue": "Hill Dickinson Stadium",
           "events": [
             "10' Calvin Bassey (Yellow Card)",
@@ -218,7 +218,7 @@
           "away": "Sunderland",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/366.png",
           "score": "0 - 0",
-          "detail": "CANLI 30'",
+          "detail": "CANLI 31'",
           "venue": "St. James' Park",
           "events": [],
           "live": true
@@ -370,11 +370,11 @@
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/133.png",
           "away": "Dortmund",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/124.png",
-          "score": "VS",
-          "detail": "Scheduled",
+          "score": "0 - 0",
+          "detail": "CANLI 1'",
           "venue": "Veltins Arena",
           "events": [],
-          "live": false
+          "live": true
         },
         {
           "league": "Bundesliga",
