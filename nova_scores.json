@@ -1,5 +1,5 @@
 {
-  "updated_at": "06.12.2026 17:23",
+  "updated_at": "06.12.2026 17:24",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -29,7 +29,7 @@
           "away": "Eyupspor",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/20729.png",
           "score": "0 - 0",
-          "detail": "CANLI 67'",
+          "detail": "CANLI 68'",
           "venue": "Eryaman Stadium",
           "events": [
             "45' Tashkin Ilter (Yellow Card)",
@@ -195,12 +195,13 @@
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/368.png",
           "away": "Fulham",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/370.png",
-          "score": "1 - 0",
+          "score": "1 - 1",
           "detail": "CANLI 23'",
           "venue": "Hill Dickinson Stadium",
           "events": [
             "10' Calvin Bassey (Yellow Card)",
-            "19' Thierno Barry (Goal)"
+            "19' Thierno Barry (Goal)",
+            "22' Hugo Larsson (Goal)"
           ],
           "live": true
         },
@@ -211,7 +212,7 @@
           "away": "Sunderland",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/366.png",
           "score": "0 - 0",
-          "detail": "CANLI 22'",
+          "detail": "CANLI 23'",
           "venue": "St. James' Park",
           "events": [],
           "live": true
@@ -240,7 +241,7 @@
           "away": "Elche",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/3751.png",
           "score": "2 - 0",
-          "detail": "CANLI 65'",
+          "detail": "CANLI 66'",
           "venue": "El Sadar",
           "events": [
             "3' Aimar Oroz (Goal)",
@@ -298,7 +299,7 @@
           "away": "Atalanta",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/105.png",
           "score": "0 - 1",
-          "detail": "CANLI 21'",
+          "detail": "CANLI 22'",
           "venue": "Olimpico",
           "events": [
             "15' Franck Kessié (Yellow Card)",
