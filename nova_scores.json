@@ -1,5 +1,5 @@
 {
-  "updated_at": "06.12.2026 18:35",
+  "updated_at": "06.12.2026 18:36",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -263,7 +263,7 @@
           "away": "Real Madrid",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/86.png",
           "score": "0 - 0",
-          "detail": "CANLI 18'",
+          "detail": "CANLI 19'",
           "venue": "San Mamés",
           "events": [],
           "live": true
@@ -321,7 +321,7 @@
           "away": "Atalanta",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/105.png",
           "score": "2 - 2",
-          "detail": "CANLI 77'",
+          "detail": "CANLI 78'",
           "venue": "Olimpico",
           "events": [
             "15' Franck Kessié (Yellow Card)",
@@ -391,7 +391,7 @@
           "away": "Dortmund",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/124.png",
           "score": "0 - 1",
-          "detail": "CANLI 46'",
+          "detail": "CANLI 47'",
           "venue": "Veltins Arena",
           "events": [
             "15' Mert Can Ayhan (Yellow Card)",
