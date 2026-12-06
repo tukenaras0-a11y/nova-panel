@@ -1,5 +1,5 @@
 {
-  "updated_at": "06.12.2026 15:51",
+  "updated_at": "06.12.2026 15:52",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -280,13 +280,14 @@
           "away": "Torino",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/239.png",
           "score": "2 - 1",
-          "detail": "CANLI 62'",
+          "detail": "CANLI 63'",
           "venue": "Stadio Luigi Ferraris",
           "events": [
             "13' Cesare Casadei (Goal - Header)",
             "18' Rolando Mandragora (Yellow Card)",
             "34' Gvidas Gineitis (Yellow Card)",
-            "35' Hamed Traoré (Goal - Free-kick)"
+            "35' Hamed Traoré (Goal - Free-kick)",
+            "61' Junior Messias (Goal)"
           ],
           "live": true
         },
