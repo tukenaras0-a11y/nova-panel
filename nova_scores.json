@@ -1,5 +1,5 @@
 {
-  "updated_at": "06.12.2026 14:08",
+  "updated_at": "06.12.2026 14:09",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -11,9 +11,11 @@
           "away": "Kocaelispor",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/995.png",
           "score": "0 - 0",
-          "detail": "CANLI 37'",
+          "detail": "CANLI 38'",
           "venue": "Erzurum Kazim Karabekir",
-          "events": [],
+          "events": [
+            "38' Tayfur Bingöl (Yellow Card)"
+          ],
           "live": true
         },
         {
