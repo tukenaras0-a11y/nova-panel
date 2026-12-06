@@ -1,5 +1,5 @@
 {
-  "updated_at": "06.12.2026 17:00",
+  "updated_at": "06.12.2026 17:01",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -189,6 +189,18 @@
       "matches": [
         {
           "league": "Premier Lig",
+          "home": "Newcastle",
+          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/361.png",
+          "away": "Sunderland",
+          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/366.png",
+          "score": "0 - 0",
+          "detail": "CANLI 1'",
+          "venue": "St. James' Park",
+          "events": [],
+          "live": true
+        },
+        {
+          "league": "Premier Lig",
           "home": "Everton",
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/368.png",
           "away": "Fulham",
@@ -196,18 +208,6 @@
           "score": "VS",
           "detail": "Scheduled",
           "venue": "Hill Dickinson Stadium",
-          "events": [],
-          "live": false
-        },
-        {
-          "league": "Premier Lig",
-          "home": "Newcastle",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/361.png",
-          "away": "Sunderland",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/366.png",
-          "score": "VS",
-          "detail": "Scheduled",
-          "venue": "St. James' Park",
           "events": [],
           "live": false
         },
