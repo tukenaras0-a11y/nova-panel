@@ -1,5 +1,5 @@
 {
-  "updated_at": "06.12.2026 14:33",
+  "updated_at": "06.12.2026 14:34",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -274,7 +274,7 @@
           "away": "Torino",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/239.png",
           "score": "0 - 0",
-          "detail": "CANLI 2'",
+          "detail": "CANLI 3'",
           "venue": "Stadio Luigi Ferraris",
           "events": [],
           "live": true
