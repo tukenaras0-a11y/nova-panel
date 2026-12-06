@@ -1,5 +1,5 @@
 {
-  "updated_at": "06.12.2026 11:14",
+  "updated_at": "06.12.2026 11:15",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -263,56 +263,7 @@
     },
     {
       "name": "Serie A",
-      "matches": [
-        {
-          "league": "Serie A",
-          "home": "Genoa",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/3263.png",
-          "away": "Torino",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/239.png",
-          "score": "VS",
-          "detail": "Scheduled",
-          "venue": "Stadio Luigi Ferraris",
-          "events": [],
-          "live": false
-        },
-        {
-          "league": "Serie A",
-          "home": "Lazio",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/112.png",
-          "away": "Atalanta",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/105.png",
-          "score": "VS",
-          "detail": "Scheduled",
-          "venue": "Olimpico",
-          "events": [],
-          "live": false
-        },
-        {
-          "league": "Serie A",
-          "home": "Juventus",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/111.png",
-          "away": "Udinese",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/118.png",
-          "score": "VS",
-          "detail": "Scheduled",
-          "venue": "Allianz Stadium",
-          "events": [],
-          "live": false
-        },
-        {
-          "league": "Serie A",
-          "home": "Milan",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/103.png",
-          "away": "Parma",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/115.png",
-          "score": "VS",
-          "detail": "Scheduled",
-          "venue": "San Siro",
-          "events": [],
-          "live": false
-        }
-      ]
+      "matches": []
     },
     {
       "name": "Bundesliga",
