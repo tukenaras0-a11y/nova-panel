@@ -1,5 +1,5 @@
 {
-  "updated_at": "07.12.2026 00:29",
+  "updated_at": "07.12.2026 00:30",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -277,8 +277,8 @@
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/1068.png",
           "away": "Betis",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/244.png",
-          "score": "3 - 4",
-          "detail": "CANLI 67'",
+          "score": "4 - 4",
+          "detail": "CANLI 68'",
           "venue": "Riyadh Air Metropolitano",
           "events": [
             "6' Marc Pubill (Goal)",
@@ -287,7 +287,8 @@
             "46' Abde Ezzalzouli (Goal)",
             "51' Cucho Hernández (Goal)",
             "55' Nelson Deossa (Goal)",
-            "64' Álex Baena (Goal)"
+            "64' Álex Baena (Goal)",
+            "67' Jonathan David (Goal)"
           ],
           "live": true
         },
@@ -366,7 +367,7 @@
           "away": "Parma",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/115.png",
           "score": "1 - 0",
-          "detail": "CANLI 86'",
+          "detail": "CANLI 88'",
           "venue": "San Siro",
           "events": [
             "49' Abdoulaye Ndiaye (Yellow Card)",
