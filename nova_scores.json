@@ -1,9 +1,75 @@
 {
-  "updated_at": "06.12.2026 06:56",
+  "updated_at": "06.12.2026 06:57",
   "leagues": [
     {
       "name": "Süper Lig",
-      "matches": []
+      "matches": [
+        {
+          "league": "Süper Lig",
+          "home": "Konyaspor",
+          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/7648.png",
+          "away": "Gaziantep",
+          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/20070.png",
+          "score": "2 - 0",
+          "detail": "FT",
+          "venue": "Medas Konya Büyüksehir Stadyumu",
+          "events": [
+            "4' Ahmet Oguz (Yellow Card)",
+            "18' Deian Sorescu (Yellow Card)",
+            "52' Jackson Muleka (Goal)",
+            "77' Melih Ibrahimoglu (Yellow Card)",
+            "90'+3' Emir Bars (Goal)"
+          ],
+          "live": false
+        },
+        {
+          "league": "Süper Lig",
+          "home": "Amed SFK",
+          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/132335.png",
+          "away": "Alanyaspor",
+          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/9078.png",
+          "score": "1 - 1",
+          "detail": "FT",
+          "venue": "Diyarbakir Stadyumu",
+          "events": [
+            "1' Ianis Hagi (Goal)",
+            "23' Fatih Aksoy (Yellow Card)",
+            "30' Nuno Lima (Yellow Card)",
+            "31' Dia Saba (Yellow Card)",
+            "44' Furkan Soyalp (Yellow Card)",
+            "45' Maestro (Yellow Card)",
+            "51' Samuel Ballet (Yellow Card)",
+            "60' Mehmet Yesil (Yellow Card)",
+            "65' Meschack Elia (Yellow Card)",
+            "66' Baran Gezek (Yellow Card)",
+            "78' David Bates (Yellow Card)",
+            "84' Lumbardh Dellova (Yellow Card)",
+            "85' Samuel Ballet (Goal)"
+          ],
+          "live": false
+        },
+        {
+          "league": "Süper Lig",
+          "home": "Istanbul BB",
+          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/7914.png",
+          "away": "Fenerbahce",
+          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/436.png",
+          "score": "2 - 2",
+          "detail": "FT",
+          "venue": "Basaksehir Fatih Terim Stadium",
+          "events": [
+            "30' Milan Skriniar (Own Goal)",
+            "56' Mason Greenwood (Goal)",
+            "61' Davie Selke (Goal)",
+            "65' Saba Kharebashvili (Yellow Card)",
+            "70' Onur Bulut (Yellow Card)",
+            "71' Muhammed Sengezer (Yellow Card)",
+            "84' Jakub Kaluzinski (Yellow Card)",
+            "87' Nene Dorgeles (Goal)"
+          ],
+          "live": false
+        }
+      ]
     },
     {
       "name": "Şampiyonlar Ligi",
