@@ -1,5 +1,5 @@
 {
-  "updated_at": "06.12.2026 20:12",
+  "updated_at": "06.12.2026 20:13",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -11,7 +11,7 @@
           "away": "Çorum FK",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/132334.png",
           "score": "2 - 0",
-          "detail": "CANLI 54'",
+          "detail": "CANLI 55'",
           "venue": "Papara Park",
           "events": [
             "10' Mohamed Salah (Goal)",
@@ -213,7 +213,7 @@
           "away": "Arsenal",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/359.png",
           "score": "1 - 0",
-          "detail": "CANLI 42'",
+          "detail": "CANLI 43'",
           "venue": "Tottenham Hotspur Stadium",
           "events": [
             "28' James Maddison (Yellow Card)",
@@ -269,30 +269,6 @@
       "matches": [
         {
           "league": "La Liga",
-          "home": "Athletic",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/93.png",
-          "away": "Real Madrid",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/86.png",
-          "score": "1 - 1",
-          "detail": "CANLI 90'+5'",
-          "venue": "San Mamés",
-          "events": [
-            "20' Eduardo Camavinga (Yellow Card)",
-            "27' Nico Williams (Yellow Card)",
-            "33' Aurélien Tchouaméni (Red Card)",
-            "39' Oihan Sancet (Yellow Card)",
-            "42'  (Yellow Card)",
-            "45'+1' Beñat Gerenabarrena (Yellow Card)",
-            "51' Aymeric Laporte (Goal - Header)",
-            "56' Dean Huijsen (Goal)",
-            "57' Beñat Prados (Yellow Card)",
-            "74' Hugo Rincón (Yellow Card)",
-            "90'+3' Denzel Dumfries (Yellow Card)"
-          ],
-          "live": true
-        },
-        {
-          "league": "La Liga",
           "home": "Osasuna",
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/97.png",
           "away": "Elche",
@@ -305,6 +281,31 @@
             "20' Javier Morcillo (Yellow Card)",
             "33' Lucas Torró (Yellow Card)",
             "50' Ante Budimir (Penalty - Scored)"
+          ],
+          "live": false
+        },
+        {
+          "league": "La Liga",
+          "home": "Athletic",
+          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/93.png",
+          "away": "Real Madrid",
+          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/86.png",
+          "score": "1 - 1",
+          "detail": "FT",
+          "venue": "San Mamés",
+          "events": [
+            "20' Eduardo Camavinga (Yellow Card)",
+            "27' Nico Williams (Yellow Card)",
+            "33' Aurélien Tchouaméni (Red Card)",
+            "39' Oihan Sancet (Yellow Card)",
+            "42'  (Yellow Card)",
+            "45'+1' Beñat Gerenabarrena (Yellow Card)",
+            "51' Aymeric Laporte (Goal - Header)",
+            "56' Dean Huijsen (Goal)",
+            "57' Beñat Prados (Yellow Card)",
+            "74' Hugo Rincón (Yellow Card)",
+            "90'+3' Denzel Dumfries (Yellow Card)",
+            "90'+4' Aitor Paredes (Yellow Card)"
           ],
           "live": false
         },
@@ -344,7 +345,7 @@
           "away": "Udinese",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/118.png",
           "score": "0 - 0",
-          "detail": "CANLI 11'",
+          "detail": "CANLI 12'",
           "venue": "Allianz Stadium",
           "events": [],
           "live": true
@@ -416,12 +417,13 @@
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/10388.png",
           "away": "Stuttgart",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/134.png",
-          "score": "2 - 0",
-          "detail": "CANLI 41'",
+          "score": "3 - 0",
+          "detail": "CANLI 43'",
           "venue": "URSAPHARM-Arena an der Kaiserlinde",
           "events": [
             "13' Francis-Ikechukwu Onyeka (Goal)",
-            "19' Noel Futkeu (Goal)"
+            "19' Noel Futkeu (Goal)",
+            "41' Noel Futkeu (Goal)"
           ],
           "live": true
         },
