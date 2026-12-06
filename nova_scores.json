@@ -1,5 +1,5 @@
 {
-  "updated_at": "06.12.2026 23:16",
+  "updated_at": "06.12.2026 23:17",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -278,7 +278,7 @@
           "away": "Betis",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/244.png",
           "score": "1 - 0",
-          "detail": "CANLI 14'",
+          "detail": "CANLI 15'",
           "venue": "Riyadh Air Metropolitano",
           "events": [
             "6' Marc Pubill (Goal - Volley)"
@@ -360,7 +360,7 @@
           "away": "Parma",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/115.png",
           "score": "0 - 0",
-          "detail": "CANLI 30'",
+          "detail": "CANLI 31'",
           "venue": "San Siro",
           "events": [],
           "live": true
