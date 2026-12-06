@@ -1,5 +1,5 @@
 {
-  "updated_at": "06.12.2026 18:17",
+  "updated_at": "06.12.2026 18:18",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -209,7 +209,7 @@
           "away": "Fulham",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/370.png",
           "score": "1 - 1",
-          "detail": "CANLI 58'",
+          "detail": "CANLI 59'",
           "venue": "Hill Dickinson Stadium",
           "events": [
             "10' Calvin Bassey (Yellow Card)",
@@ -226,7 +226,7 @@
           "away": "Sunderland",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/366.png",
           "score": "0 - 1",
-          "detail": "CANLI 53'",
+          "detail": "CANLI 54'",
           "venue": "St. James' Park",
           "events": [
             "45'+4' Amar Dedic (Yellow Card)",
@@ -255,6 +255,18 @@
       "matches": [
         {
           "league": "La Liga",
+          "home": "Athletic",
+          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/93.png",
+          "away": "Real Madrid",
+          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/86.png",
+          "score": "0 - 0",
+          "detail": "CANLI 1'",
+          "venue": "San Mamés",
+          "events": [],
+          "live": true
+        },
+        {
+          "league": "La Liga",
           "home": "Osasuna",
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/97.png",
           "away": "Elche",
@@ -268,18 +280,6 @@
             "33' Lucas Torró (Yellow Card)",
             "50' Ante Budimir (Penalty - Scored)"
           ],
-          "live": false
-        },
-        {
-          "league": "La Liga",
-          "home": "Athletic",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/93.png",
-          "away": "Real Madrid",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/86.png",
-          "score": "VS",
-          "detail": "Scheduled",
-          "venue": "San Mamés",
-          "events": [],
           "live": false
         },
         {
@@ -318,7 +318,7 @@
           "away": "Atalanta",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/105.png",
           "score": "2 - 2",
-          "detail": "CANLI 59'",
+          "detail": "CANLI 61'",
           "venue": "Olimpico",
           "events": [
             "15' Franck Kessié (Yellow Card)",
