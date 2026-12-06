@@ -1,5 +1,5 @@
 {
-  "updated_at": "06.12.2026 18:56",
+  "updated_at": "06.12.2026 18:57",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -209,7 +209,7 @@
           "away": "Sunderland",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/366.png",
           "score": "0 - 1",
-          "detail": "CANLI 90'+1'",
+          "detail": "CANLI 90'+3'",
           "venue": "St. James' Park",
           "events": [
             "45'+4' Amar Dedic (Yellow Card)",
@@ -266,12 +266,13 @@
           "away": "Real Madrid",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/86.png",
           "score": "0 - 0",
-          "detail": "CANLI 40'",
+          "detail": "CANLI 41'",
           "venue": "San Mamés",
           "events": [
             "20' Eduardo Camavinga (Yellow Card)",
             "27' Nico Williams (Yellow Card)",
-            "33' Aurélien Tchouaméni (Red Card)"
+            "33' Aurélien Tchouaméni (Red Card)",
+            "39' Oihan Sancet (Yellow Card)"
           ],
           "live": true
         },
@@ -401,7 +402,7 @@
           "away": "Dortmund",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/124.png",
           "score": "0 - 1",
-          "detail": "CANLI 67'",
+          "detail": "CANLI 68'",
           "venue": "Veltins Arena",
           "events": [
             "15' Mert Can Ayhan (Yellow Card)",
