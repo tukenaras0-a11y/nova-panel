@@ -1,5 +1,5 @@
 {
-  "updated_at": "06.12.2026 18:32",
+  "updated_at": "06.12.2026 18:33",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -209,14 +209,15 @@
           "away": "Fulham",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/370.png",
           "score": "2 - 1",
-          "detail": "CANLI 73'",
+          "detail": "CANLI 74'",
           "venue": "Hill Dickinson Stadium",
           "events": [
             "10' Calvin Bassey (Yellow Card)",
             "19' Thierno Barry (Goal)",
             "22' Hugo Larsson (Goal)",
             "24' Tyler Dibling (Yellow Card)",
-            "68' Kiernan Dewsbury-Hall (Goal)"
+            "68' Kiernan Dewsbury-Hall (Goal)",
+            "73' Rodrigo Muniz (Yellow Card)"
           ],
           "live": true
         },
@@ -227,7 +228,7 @@
           "away": "Sunderland",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/366.png",
           "score": "0 - 1",
-          "detail": "CANLI 67'",
+          "detail": "CANLI 68'",
           "venue": "St. James' Park",
           "events": [
             "45'+4' Amar Dedic (Yellow Card)",
@@ -262,7 +263,7 @@
           "away": "Real Madrid",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/86.png",
           "score": "0 - 0",
-          "detail": "CANLI 15'",
+          "detail": "CANLI 16'",
           "venue": "San Mamés",
           "events": [],
           "live": true
@@ -328,7 +329,8 @@
             "27' Nikola Krstovic (Goal - Header)",
             "35' Romano Floriani (Goal)",
             "46' Mattia Zaccagni (Goal)",
-            "62' Jon Rowe (Yellow Card)"
+            "62' Jon Rowe (Yellow Card)",
+            "74' Fisayo Dele-Bashiru (Red Card)"
           ],
           "live": true
         },
