@@ -1,5 +1,5 @@
 {
-  "updated_at": "06.12.2026 19:53",
+  "updated_at": "06.12.2026 19:54",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -213,7 +213,7 @@
           "away": "Arsenal",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/359.png",
           "score": "0 - 0",
-          "detail": "CANLI 22'",
+          "detail": "CANLI 23'",
           "venue": "Tottenham Hotspur Stadium",
           "events": [],
           "live": true
@@ -270,7 +270,7 @@
           "away": "Real Madrid",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/86.png",
           "score": "1 - 1",
-          "detail": "CANLI 76'",
+          "detail": "CANLI 77'",
           "venue": "San Mamés",
           "events": [
             "20' Eduardo Camavinga (Yellow Card)",
@@ -281,7 +281,8 @@
             "45'+1' Beñat Gerenabarrena (Yellow Card)",
             "51' Aymeric Laporte (Goal - Header)",
             "56' Dean Huijsen (Goal)",
-            "57' Beñat Prados (Yellow Card)"
+            "57' Beñat Prados (Yellow Card)",
+            "74' Hugo Rincón (Yellow Card)"
           ],
           "live": true
         },
@@ -411,7 +412,7 @@
           "away": "Stuttgart",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/134.png",
           "score": "2 - 0",
-          "detail": "CANLI 22'",
+          "detail": "CANLI 23'",
           "venue": "URSAPHARM-Arena an der Kaiserlinde",
           "events": [
             "13' Francis-Ikechukwu Onyeka (Goal)",
