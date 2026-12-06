@@ -1,5 +1,5 @@
 {
-  "updated_at": "06.12.2026 18:43",
+  "updated_at": "06.12.2026 18:44",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -209,7 +209,7 @@
           "away": "Fulham",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/370.png",
           "score": "2 - 2",
-          "detail": "CANLI 84'",
+          "detail": "CANLI 85'",
           "venue": "Hill Dickinson Stadium",
           "events": [
             "10' Calvin Bassey (Yellow Card)",
@@ -229,7 +229,7 @@
           "away": "Sunderland",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/366.png",
           "score": "0 - 1",
-          "detail": "CANLI 78'",
+          "detail": "CANLI 79'",
           "venue": "St. James' Park",
           "events": [
             "45'+4' Amar Dedic (Yellow Card)",
@@ -264,7 +264,7 @@
           "away": "Real Madrid",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/86.png",
           "score": "0 - 0",
-          "detail": "CANLI 26'",
+          "detail": "CANLI 27'",
           "venue": "San Mamés",
           "events": [
             "20' Eduardo Camavinga (Yellow Card)"
@@ -324,7 +324,7 @@
           "away": "Atalanta",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/105.png",
           "score": "2 - 2",
-          "detail": "CANLI 85'",
+          "detail": "CANLI 86'",
           "venue": "Olimpico",
           "events": [
             "15' Franck Kessié (Yellow Card)",
@@ -334,7 +334,8 @@
             "46' Mattia Zaccagni (Goal)",
             "62' Jon Rowe (Yellow Card)",
             "74' Fisayo Dele-Bashiru (Red Card)",
-            "80' Thomas Kristensen (Yellow Card)"
+            "80' Thomas Kristensen (Yellow Card)",
+            "85' Davide Zappacosta (Yellow Card)"
           ],
           "live": true
         },
@@ -395,7 +396,7 @@
           "away": "Dortmund",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/124.png",
           "score": "0 - 1",
-          "detail": "CANLI 54'",
+          "detail": "CANLI 55'",
           "venue": "Veltins Arena",
           "events": [
             "15' Mert Can Ayhan (Yellow Card)",
