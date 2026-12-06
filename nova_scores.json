@@ -1,5 +1,5 @@
 {
-  "updated_at": "06.12.2026 16:05",
+  "updated_at": "06.12.2026 16:06",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -23,7 +23,7 @@
           "away": "Eyupspor",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/20729.png",
           "score": "0 - 0",
-          "detail": "CANLI 6'",
+          "detail": "CANLI 7'",
           "venue": "Eryaman Stadium",
           "events": [],
           "live": true
@@ -227,7 +227,7 @@
           "away": "Elche",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/3751.png",
           "score": "0 - 0",
-          "detail": "CANLI 4'",
+          "detail": "CANLI 5'",
           "venue": "El Sadar",
           "events": [],
           "live": true
@@ -280,7 +280,7 @@
           "away": "Torino",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/239.png",
           "score": "2 - 1",
-          "detail": "CANLI 76'",
+          "detail": "CANLI 77'",
           "venue": "Stadio Luigi Ferraris",
           "events": [
             "13' Cesare Casadei (Goal - Header)",
