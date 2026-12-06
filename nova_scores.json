@@ -1,5 +1,5 @@
 {
-  "updated_at": "06.12.2026 16:47",
+  "updated_at": "06.12.2026 16:48",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -11,12 +11,13 @@
           "away": "Samsunspor",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/11429.png",
           "score": "1 - 0",
-          "detail": "CANLI 45'+2'",
+          "detail": "CANLI 45'+3'",
           "venue": "Vodafone Park",
           "events": [
             "19' Dusan Vlahovic (Goal)",
             "20'  (Yellow Card)",
-            "45' Josafat Mendes (Red Card)"
+            "45' Josafat Mendes (Red Card)",
+            "45'+2' Antoine Sekongo (Yellow Card)"
           ],
           "live": true
         },
@@ -234,7 +235,7 @@
           "away": "Elche",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/3751.png",
           "score": "1 - 0",
-          "detail": "CANLI 45'",
+          "detail": "CANLI 45'+1'",
           "venue": "El Sadar",
           "events": [
             "3' Aimar Oroz (Goal)",
