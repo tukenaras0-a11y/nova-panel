@@ -1,5 +1,5 @@
 {
-  "updated_at": "06.12.2026 19:35",
+  "updated_at": "06.12.2026 19:36",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -11,7 +11,7 @@
           "away": "Çorum FK",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/132334.png",
           "score": "2 - 0",
-          "detail": "CANLI 35'",
+          "detail": "CANLI 36'",
           "venue": "Papara Park",
           "events": [
             "10' Mohamed Salah (Goal)",
@@ -212,7 +212,7 @@
           "away": "Arsenal",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/359.png",
           "score": "0 - 0",
-          "detail": "CANLI 5'",
+          "detail": "CANLI 6'",
           "venue": "Tottenham Hotspur Stadium",
           "events": [],
           "live": true
@@ -269,7 +269,7 @@
           "away": "Real Madrid",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/86.png",
           "score": "1 - 1",
-          "detail": "CANLI 58'",
+          "detail": "CANLI 59'",
           "venue": "San Mamés",
           "events": [
             "20' Eduardo Camavinga (Yellow Card)",
@@ -279,7 +279,8 @@
             "42'  (Yellow Card)",
             "45'+1' Beñat Gerenabarrena (Yellow Card)",
             "51' Aymeric Laporte (Goal - Header)",
-            "56' Dean Huijsen (Goal)"
+            "56' Dean Huijsen (Goal)",
+            "57' Beñat Prados (Yellow Card)"
           ],
           "live": true
         },
