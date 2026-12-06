@@ -1,5 +1,5 @@
 {
-  "updated_at": "06.12.2026 11:08",
+  "updated_at": "06.12.2026 11:09",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -283,57 +283,50 @@
       "matches": [
         {
           "league": "Serie A",
-          "home": "Monza",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/4007.png",
-          "away": "Como",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/2572.png",
-          "score": "2 - 0",
-          "detail": "FT",
-          "venue": "U-Power Stadium",
-          "events": [
-            "29' Gustavo Varela (Goal - Volley)",
-            "56' Ricardo Mangas (Goal - Header)",
-            "65' Eddy Kouadio (Yellow Card)"
-          ],
+          "home": "Genoa",
+          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/3263.png",
+          "away": "Torino",
+          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/239.png",
+          "score": "VS",
+          "detail": "Scheduled",
+          "venue": "Stadio Luigi Ferraris",
+          "events": [],
           "live": false
         },
         {
           "league": "Serie A",
-          "home": "Frosinone",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/4057.png",
-          "away": "Inter Milan",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/110.png",
-          "score": "4 - 4",
-          "detail": "FT",
-          "venue": "Stadio Benito Stirpe",
-          "events": [
-            "2' Farès Ghedjemis (Goal)",
-            "9' Marcus Thuram (Goal)",
-            "23' Anthony Oyono (Goal)",
-            "30' Tomas Bobcek (Goal)",
-            "34' Ilario Monterisi (Yellow Card)",
-            "45'+2' Alessio Zerbin (Goal - Header)",
-            "73' Pio Esposito (Goal)",
-            "79' Patrizio Masini (Yellow Card)",
-            "83' Petar Sucic (Yellow Card)",
-            "90' Luis Henrique (Goal)",
-            "90'+1' Pio Esposito (Goal - Header)"
-          ],
+          "home": "Lazio",
+          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/112.png",
+          "away": "Atalanta",
+          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/105.png",
+          "score": "VS",
+          "detail": "Scheduled",
+          "venue": "Olimpico",
+          "events": [],
           "live": false
         },
         {
           "league": "Serie A",
-          "home": "Napoli",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/114.png",
-          "away": "Lecce",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/113.png",
-          "score": "0 - 1",
-          "detail": "FT",
-          "venue": "Stadio Diego Armando Maradona",
-          "events": [
-            "8' Kialonda Gaspar (Yellow Card)",
-            "10' Willem Geubbels (Goal)"
-          ],
+          "home": "Juventus",
+          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/111.png",
+          "away": "Udinese",
+          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/118.png",
+          "score": "VS",
+          "detail": "Scheduled",
+          "venue": "Allianz Stadium",
+          "events": [],
+          "live": false
+        },
+        {
+          "league": "Serie A",
+          "home": "Milan",
+          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/103.png",
+          "away": "Parma",
+          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/115.png",
+          "score": "VS",
+          "detail": "Scheduled",
+          "venue": "San Siro",
+          "events": [],
           "live": false
         }
       ]
