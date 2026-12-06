@@ -1,5 +1,5 @@
 {
-  "updated_at": "06.12.2026 17:50",
+  "updated_at": "06.12.2026 17:51",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -10,8 +10,8 @@
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/1895.png",
           "away": "Samsunspor",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/11429.png",
-          "score": "5 - 2",
-          "detail": "CANLI 90'+1'",
+          "score": "6 - 2",
+          "detail": "CANLI 90'+2'",
           "venue": "Vodafone Park",
           "events": [
             "19' Dusan Vlahovic (Goal)",
@@ -227,7 +227,10 @@
           "score": "0 - 1",
           "detail": "CANLI 45'+6'",
           "venue": "St. James' Park",
-          "events": [],
+          "events": [
+            "45'+4' Amar Dedic (Yellow Card)",
+            "45'+5' Trai Hume (Penalty - Scored)"
+          ],
           "live": true
         },
         {
@@ -254,7 +257,7 @@
           "away": "Elche",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/3751.png",
           "score": "2 - 0",
-          "detail": "CANLI 90'+2'",
+          "detail": "CANLI 90'+3'",
           "venue": "El Sadar",
           "events": [
             "3' Aimar Oroz (Goal)",
@@ -379,7 +382,7 @@
           "away": "Dortmund",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/124.png",
           "score": "0 - 1",
-          "detail": "CANLI 20'",
+          "detail": "CANLI 21'",
           "venue": "Veltins Arena",
           "events": [
             "15' Mert Can Ayhan (Yellow Card)",
