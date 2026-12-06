@@ -1,5 +1,5 @@
 {
-  "updated_at": "06.12.2026 18:54",
+  "updated_at": "06.12.2026 18:55",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -209,14 +209,16 @@
           "away": "Sunderland",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/366.png",
           "score": "0 - 1",
-          "detail": "CANLI 90'",
+          "detail": "CANLI 90'+1'",
           "venue": "St. James' Park",
           "events": [
             "45'+4' Amar Dedic (Yellow Card)",
             "45'+5' Trai Hume (Penalty - Scored)",
             "45'+6' Nordi Mukiele (Yellow Card)",
             "45'+7' Amar Dedic (Red Card)",
-            "64' Kevin Danso (Yellow Card)"
+            "64' Kevin Danso (Yellow Card)",
+            "89' Dan Burn (Yellow Card)",
+            "89' Trai Hume (Yellow Card)"
           ],
           "live": true
         },
@@ -264,7 +266,7 @@
           "away": "Real Madrid",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/86.png",
           "score": "0 - 0",
-          "detail": "CANLI 38'",
+          "detail": "CANLI 39'",
           "venue": "San Mamés",
           "events": [
             "20' Eduardo Camavinga (Yellow Card)",
@@ -326,7 +328,7 @@
           "away": "Atalanta",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/105.png",
           "score": "2 - 2",
-          "detail": "CANLI 90'+7'",
+          "detail": "CANLI 90'+8'",
           "venue": "Olimpico",
           "events": [
             "15' Franck Kessié (Yellow Card)",
@@ -399,7 +401,7 @@
           "away": "Dortmund",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/124.png",
           "score": "0 - 1",
-          "detail": "CANLI 65'",
+          "detail": "CANLI 66'",
           "venue": "Veltins Arena",
           "events": [
             "15' Mert Can Ayhan (Yellow Card)",
