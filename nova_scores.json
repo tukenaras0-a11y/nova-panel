@@ -1,5 +1,5 @@
 {
-  "updated_at": "06.12.2026 17:36",
+  "updated_at": "06.12.2026 17:37",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -10,8 +10,8 @@
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/1895.png",
           "away": "Samsunspor",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/11429.png",
-          "score": "3 - 1",
-          "detail": "CANLI 77'",
+          "score": "3 - 2",
+          "detail": "CANLI 78'",
           "venue": "Vodafone Park",
           "events": [
             "19' Dusan Vlahovic (Goal)",
@@ -34,14 +34,15 @@
           "away": "Eyupspor",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/20729.png",
           "score": "0 - 0",
-          "detail": "CANLI 80'",
+          "detail": "CANLI 81'",
           "venue": "Eryaman Stadium",
           "events": [
             "45' Tashkin Ilter (Yellow Card)",
             "45'+1' Arda Çelik (Yellow Card)",
             "61' Pedro Pereira (Yellow Card)",
             "70' Lenny Pintor (Yellow Card)",
-            "73' Yiğit Demir (Yellow Card)"
+            "73' Yiğit Demir (Yellow Card)",
+            "80' Lenny Pintor (Red Card)"
           ],
           "live": true
         },
@@ -203,7 +204,7 @@
           "away": "Fulham",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/370.png",
           "score": "1 - 1",
-          "detail": "CANLI 36'",
+          "detail": "CANLI 37'",
           "venue": "Hill Dickinson Stadium",
           "events": [
             "10' Calvin Bassey (Yellow Card)",
@@ -220,7 +221,7 @@
           "away": "Sunderland",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/366.png",
           "score": "0 - 0",
-          "detail": "CANLI 37'",
+          "detail": "CANLI 38'",
           "venue": "St. James' Park",
           "events": [],
           "live": true
@@ -249,7 +250,7 @@
           "away": "Elche",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/3751.png",
           "score": "2 - 0",
-          "detail": "CANLI 78'",
+          "detail": "CANLI 79'",
           "venue": "El Sadar",
           "events": [
             "3' Aimar Oroz (Goal)",
@@ -307,12 +308,13 @@
           "away": "Atalanta",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/105.png",
           "score": "0 - 2",
-          "detail": "CANLI 35'",
+          "detail": "CANLI 36'",
           "venue": "Olimpico",
           "events": [
             "15' Franck Kessié (Yellow Card)",
             "20' Franck Kessié (Penalty - Scored)",
-            "27' Nikola Krstovic (Goal - Header)"
+            "27' Nikola Krstovic (Goal - Header)",
+            "35' Romano Floriani (Goal)"
           ],
           "live": true
         },
@@ -373,7 +375,7 @@
           "away": "Dortmund",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/124.png",
           "score": "0 - 0",
-          "detail": "CANLI 6'",
+          "detail": "CANLI 7'",
           "venue": "Veltins Arena",
           "events": [],
           "live": true
