@@ -1,5 +1,5 @@
 {
-  "updated_at": "06.12.2026 18:55",
+  "updated_at": "06.12.2026 18:56",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -266,7 +266,7 @@
           "away": "Real Madrid",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/86.png",
           "score": "0 - 0",
-          "detail": "CANLI 39'",
+          "detail": "CANLI 40'",
           "venue": "San Mamés",
           "events": [
             "20' Eduardo Camavinga (Yellow Card)",
@@ -323,29 +323,6 @@
       "matches": [
         {
           "league": "Serie A",
-          "home": "Lazio",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/112.png",
-          "away": "Atalanta",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/105.png",
-          "score": "2 - 2",
-          "detail": "CANLI 90'+8'",
-          "venue": "Olimpico",
-          "events": [
-            "15' Franck Kessié (Yellow Card)",
-            "20' Franck Kessié (Penalty - Scored)",
-            "27' Nikola Krstovic (Goal - Header)",
-            "35' Romano Floriani (Goal)",
-            "46' Mattia Zaccagni (Goal)",
-            "62' Jon Rowe (Yellow Card)",
-            "74' Fisayo Dele-Bashiru (Red Card)",
-            "80' Thomas Kristensen (Yellow Card)",
-            "85' Davide Zappacosta (Yellow Card)",
-            "90' Alfonso Pedraza (Yellow Card)"
-          ],
-          "live": true
-        },
-        {
-          "league": "Serie A",
           "home": "Genoa",
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/3263.png",
           "away": "Torino",
@@ -362,6 +339,29 @@
             "68' Gaetano Oristanio (Yellow Card)",
             "89' Pietro Pellegri (Goal)",
             "90'+1' Lorenzo Venturino (Yellow Card)"
+          ],
+          "live": false
+        },
+        {
+          "league": "Serie A",
+          "home": "Lazio",
+          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/112.png",
+          "away": "Atalanta",
+          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/105.png",
+          "score": "2 - 2",
+          "detail": "FT",
+          "venue": "Olimpico",
+          "events": [
+            "15' Franck Kessié (Yellow Card)",
+            "20' Franck Kessié (Penalty - Scored)",
+            "27' Nikola Krstovic (Goal - Header)",
+            "35' Romano Floriani (Goal)",
+            "46' Mattia Zaccagni (Goal)",
+            "62' Jon Rowe (Yellow Card)",
+            "74' Fisayo Dele-Bashiru (Red Card)",
+            "80' Thomas Kristensen (Yellow Card)",
+            "85' Davide Zappacosta (Yellow Card)",
+            "90' Alfonso Pedraza (Yellow Card)"
           ],
           "live": false
         },
@@ -401,7 +401,7 @@
           "away": "Dortmund",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/124.png",
           "score": "0 - 1",
-          "detail": "CANLI 66'",
+          "detail": "CANLI 67'",
           "venue": "Veltins Arena",
           "events": [
             "15' Mert Can Ayhan (Yellow Card)",
