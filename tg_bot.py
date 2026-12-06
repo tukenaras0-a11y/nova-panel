@@ -1,64 +1,154 @@
-import os, json, urllib.request, urllib.error
+import json
+import os
+import re
+from pathlib import Path
+import requests
 
-TOKEN = os.environ.get("TG_BOT_TOKEN", "").strip()
-CHAT_ID = "@novaiptvduyuru"
-SRV = "http://" + "vipxmedia.online:8080"
-USER = "uuPKde6ovq"
-PASS = "sXIj1NSEhT"
-STATE_FILE = "tg_sent.json"
-TG_BASE = "https://" + "api.telegram.org" + "/bot" + TOKEN
+SRV = "http://vipxmedia.online:8080"
+TG_CHAT = "@novaiptvduyuru"
+SENT_FILE = Path("gonderilenler.json")
 
-def get_json(url):
-    req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0"})
-    with urllib.request.urlopen(req, timeout=20) as r:
-        return json.loads(r.read().decode("utf-8", errors="ignore"))
 
-def send_tg(photo_url, caption):
-    if photo_url and photo_url.startswith("http"):
+def clean_title(raw: str) -> str:
+    if not raw:
+        return ""
+    text = re.sub(r"\s*⭐.*$", "", raw)
+    text = re.sub(r"\s*\[\s*\d+(?:\.\d+)?\s*\]\s*$", "", text)
+    text = re.sub(r"\s{2,}", " ", text)
+    return text.strip()
+
+
+def send_telegram(token: str, caption: str, photo_url: str) -> bool:
+    if photo_url and re.match(r"^https?://", photo_url.strip()):
         try:
-            data = json.dumps({"chat_id": CHAT_ID, "photo": photo_url, "caption": caption, "parse_mode": "HTML"}).encode("utf-8")
-            req = urllib.request.Request(TG_BASE + "/sendPhoto", data=data, headers={"Content-Type": "application/json"})
-            with urllib.request.urlopen(req, timeout=20) as r:
-                print("PHOTO OK:", r.read().decode())
+            r = requests.post(
+                f"https://api.telegram.org/bot{token}/sendPhoto",
+                data={
+                    "chat_id": TG_CHAT,
+                    "photo": photo_url.strip(),
+                    "caption": caption,
+                    "parse_mode": "Markdown",
+                },
+                timeout=25,
+            )
+            print("TG sendPhoto status:", r.status_code, "body:", r.text[:250])
+            if r.ok and r.json().get("ok"):
                 return True
-        except Exception as e:
-            print("PHOTO HATA:", e)
+        except Exception as exc:
+            print("TG sendPhoto exception:", exc)
+
     try:
-        data = json.dumps({"chat_id": CHAT_ID, "text": caption, "parse_mode": "HTML"}).encode("utf-8")
-        req = urllib.request.Request(TG_BASE + "/sendMessage", data=data, headers={"Content-Type": "application/json"})
-        with urllib.request.urlopen(req, timeout=20) as r:
-            print("TEXT OK:", r.read().decode())
+        r = requests.post(
+            f"https://api.telegram.org/bot{token}/sendMessage",
+            data={
+                "chat_id": TG_CHAT,
+                "text": caption,
+                "parse_mode": "Markdown",
+            },
+            timeout=25,
+        )
+        print("TG sendMessage status:", r.status_code, "body:", r.text[:250])
+        if r.ok and r.json().get("ok"):
             return True
-    except urllib.error.HTTPError as he:
-        print("TELEGRAM API HATA:", he.code, he.read().decode())
-    except Exception as e:
-        print("GENEL HATA:", e)
+    except Exception as exc:
+        print("TG sendMessage exception:", exc)
     return False
 
-sent = json.load(open(STATE_FILE, "r", encoding="utf-8")) if os.path.exists(STATE_FILE) else []
-vods = get_json(f"{SRV}/player_api.php?username={USER}&password={PASS}&action=get_vod_streams") or []
-series = get_json(f"{SRV}/player_api.php?username={USER}&password={PASS}&action=get_series") or []
 
-items = []
-for v in vods[-5:]:
-    items.append({"id": f"v_{v.get('stream_id')}", "name": v.get("name", ""), "icon": v.get("stream_icon", ""), "type": "YENİ FİLM"})
-for s in series[-5:]:
-    items.append({"id": f"s_{s.get('series_id')}", "name": s.get("name", ""), "icon": s.get("cover", ""), "type": "YENİ DİZİ"})
+def main() -> None:
+    user = os.getenv("IPTV_USER", "")
+    password = os.getenv("IPTV_PASS", "")
+    token = os.getenv("TG_BOT_TOKEN", "")
 
-if not sent and len(items) > 1:
-    sent = [x["id"] for x in items[:-1]]
+    print(f"ENV kontrol -> IPTV_USER var mi: {bool(user)}, IPTV_PASS var mi: {bool(password)}, TG_BOT_TOKEN var mi: {bool(token)}")
+    print(f"SENT_FILE mevcut mu: {SENT_FILE.exists()} (yol: {SENT_FILE.resolve()})")
 
-for it in items:
-    if it["id"] not in sent:
-        msg = (
-            f"🎬 <b>{it['type']} EKLENDİ!</b>\n"
-            f"📌 <b>{it['name']}</b>\n\n"
-            f"⭐ <b>Nova IPTV — Televizyonun Yeni Yıldızı</b>\n"
-            f"🎁 3 • 6 • 12 • 24 Saat Ücretsiz Test Yayını!\n"
-            f"📲 WhatsApp: +1 540 260 7795\n"
-            f"✈️ Telegram: +6285143872634"
+    sent_list = []
+    if SENT_FILE.exists():
+        raw_sent = SENT_FILE.read_text(encoding="utf-8").strip()
+        print("SENT_FILE icerigi:", raw_sent[:200])
+        if raw_sent:
+            sent_list = json.loads(raw_sent)
+
+    if not user or not password or not token:
+        print("DUR: Eksik ortam degiskeni var! Workflow yaml dosyasindaki env satirlarini ve Secrets isimlerini kontrol et.")
+        return
+
+    try:
+        vod_r = requests.get(
+            f"{SRV}/player_api.php",
+            params={"username": user, "password": password, "action": "get_vod_streams"},
+            timeout=20,
         )
-        if send_tg(it["icon"], msg):
-            sent.append(it["id"])
+        print("VOD status:", vod_r.status_code)
+        vod_resp = vod_r.json()
+    except Exception as exc:
+        print("VOD HATA:", exc)
+        return
 
-json.dump(sent[-200:], open(STATE_FILE, "w", encoding="utf-8"))
+    try:
+        ser_r = requests.get(
+            f"{SRV}/player_api.php",
+            params={"username": user, "password": password, "action": "get_series"},
+            timeout=20,
+        )
+        print("SERIES status:", ser_r.status_code)
+        series_resp = ser_r.json()
+    except Exception as exc:
+        print("SERIES HATA:", exc)
+        return
+
+    vod_count = len(vod_resp) if isinstance(vod_resp, list) else -1
+    ser_count = len(series_resp) if isinstance(series_resp, list) else -1
+    print(f"Gelen kayit sayisi -> VOD: {vod_count}, SERIES: {ser_count}")
+
+    items = []
+    if isinstance(vod_resp, list):
+        for v in vod_resp[-3:]:
+            items.append({
+                "id": f"v_{v.get('stream_id')}",
+                "name": v.get("name", ""),
+                "icon": v.get("stream_icon", ""),
+                "type": "YENI FILM",
+            })
+    if isinstance(series_resp, list):
+        for s in series_resp[-3:]:
+            items.append({
+                "id": f"s_{s.get('series_id')}",
+                "name": s.get("name", ""),
+                "icon": s.get("cover", ""),
+                "type": "YENI DIZI",
+            })
+
+    print("Kontrol edilen son ID'ler:", [x["id"] for x in items])
+    print("Gonderilmis listedeki ID sayisi:", len(sent_list))
+
+    changed = False
+    for item in items:
+        if item["id"] not in sent_list:
+            title = clean_title(item["name"]) or item["name"]
+            print(f"Gonderiliyor: {item['id']} -> {title}")
+            msg = (
+                f"*{item['type']} EKLENDI!*\n"
+                f"*{title}*\n\n"
+                f"Nova IPTV - Televizyonun Yeni Yildizi\n"
+                f"WhatsApp: +1 540 260 7795\n"
+                f"Telegram: +6285143872634"
+            )
+            if send_telegram(token, msg, item["icon"]):
+                sent_list.append(item["id"])
+                if len(sent_list) > 500:
+                    sent_list = sent_list[-500:]
+                changed = True
+        else:
+            print(f"Zaten gonderilmis, atlandi: {item['id']}")
+
+    if changed:
+        SENT_FILE.write_text(json.dumps(sent_list, ensure_ascii=False, indent=2), encoding="utf-8")
+        print("gonderilenler.json guncellendi.")
+    else:
+        print("gonderilenler.json degismedi.")
+
+
+if __name__ == "__main__":
+    main()
