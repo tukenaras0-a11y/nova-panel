@@ -1,5 +1,5 @@
 {
-  "updated_at": "06.12.2026 17:42",
+  "updated_at": "06.12.2026 17:43",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -11,7 +11,7 @@
           "away": "Samsunspor",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/11429.png",
           "score": "3 - 2",
-          "detail": "CANLI 83'",
+          "detail": "CANLI 84'",
           "venue": "Vodafone Park",
           "events": [
             "19' Dusan Vlahovic (Goal)",
@@ -23,7 +23,8 @@
             "66' Leandro Trossard (Yellow Card)",
             "70' Fabio Miretti (Goal)",
             "73' Oh Hyeon-Gyu (Goal)",
-            "76' Mohamed Bayo (Goal)"
+            "76' Mohamed Bayo (Goal)",
+            "83' Fabio Miretti (Goal)"
           ],
           "live": true
         },
@@ -34,7 +35,7 @@
           "away": "Eyupspor",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/20729.png",
           "score": "0 - 0",
-          "detail": "CANLI 86'",
+          "detail": "CANLI 87'",
           "venue": "Eryaman Stadium",
           "events": [
             "45' Tashkin Ilter (Yellow Card)",
@@ -222,7 +223,7 @@
           "away": "Sunderland",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/366.png",
           "score": "0 - 0",
-          "detail": "CANLI 42'",
+          "detail": "CANLI 43'",
           "venue": "St. James' Park",
           "events": [],
           "live": true
@@ -251,7 +252,7 @@
           "away": "Elche",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/3751.png",
           "score": "2 - 0",
-          "detail": "CANLI 84'",
+          "detail": "CANLI 85'",
           "venue": "El Sadar",
           "events": [
             "3' Aimar Oroz (Goal)",
@@ -309,7 +310,7 @@
           "away": "Atalanta",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/105.png",
           "score": "1 - 2",
-          "detail": "CANLI 41'",
+          "detail": "CANLI 42'",
           "venue": "Olimpico",
           "events": [
             "15' Franck Kessié (Yellow Card)",
@@ -376,7 +377,7 @@
           "away": "Dortmund",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/124.png",
           "score": "0 - 0",
-          "detail": "CANLI 12'",
+          "detail": "CANLI 13'",
           "venue": "Veltins Arena",
           "events": [],
           "live": true
