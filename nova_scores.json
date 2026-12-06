@@ -1,5 +1,5 @@
 {
-  "updated_at": "06.12.2026 21:10",
+  "updated_at": "06.12.2026 21:11",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -215,7 +215,7 @@
           "away": "Arsenal",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/359.png",
           "score": "1 - 1",
-          "detail": "CANLI 83'",
+          "detail": "CANLI 84'",
           "venue": "Tottenham Hotspur Stadium",
           "events": [
             "28' James Maddison (Yellow Card)",
@@ -278,7 +278,7 @@
           "away": "Valencia",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/94.png",
           "score": "0 - 0",
-          "detail": "CANLI 38'",
+          "detail": "CANLI 39'",
           "venue": "Estadio Coliseum",
           "events": [],
           "live": true
@@ -349,7 +349,7 @@
           "away": "Udinese",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/118.png",
           "score": "2 - 0",
-          "detail": "CANLI 53'",
+          "detail": "CANLI 54'",
           "venue": "Allianz Stadium",
           "events": [
             "17' Christian Kabasele (Own Goal)",
@@ -425,8 +425,8 @@
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/10388.png",
           "away": "Stuttgart",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/134.png",
-          "score": "4 - 2",
-          "detail": "CANLI 79'",
+          "score": "5 - 2",
+          "detail": "CANLI 80'",
           "venue": "URSAPHARM-Arena an der Kaiserlinde",
           "events": [
             "13' Francis-Ikechukwu Onyeka (Goal)",
@@ -437,7 +437,8 @@
             "72' Maurice Krattenmacher (Goal)",
             "74' Deniz Undav (Goal)",
             "75' Francis-Ikechukwu Onyeka (Yellow Card)",
-            "76' Dzenan Pejcinovic (Goal - Header)"
+            "76' Dzenan Pejcinovic (Goal - Header)",
+            "79' Lasse Günther (Goal)"
           ],
           "live": true
         },
