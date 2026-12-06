@@ -1,5 +1,5 @@
 {
-  "updated_at": "06.12.2026 17:54",
+  "updated_at": "06.12.2026 17:55",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -67,7 +67,8 @@
             "70' Lenny Pintor (Yellow Card)",
             "73' Yiğit Demir (Yellow Card)",
             "80' Lenny Pintor (Red Card)",
-            "86' Ogulcan Ülgün (Yellow Card)"
+            "86' Ogulcan Ülgün (Yellow Card)",
+            "90'+6' Cheikh Niasse (Yellow Card)"
           ],
           "live": false
         },
@@ -384,7 +385,7 @@
           "away": "Dortmund",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/124.png",
           "score": "0 - 1",
-          "detail": "CANLI 24'",
+          "detail": "CANLI 25'",
           "venue": "Veltins Arena",
           "events": [
             "15' Mert Can Ayhan (Yellow Card)",
