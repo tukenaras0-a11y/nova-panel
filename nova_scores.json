@@ -1,5 +1,5 @@
 {
-  "updated_at": "06.12.2026 21:21",
+  "updated_at": "06.12.2026 21:22",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -210,24 +210,6 @@
       "matches": [
         {
           "league": "Premier Lig",
-          "home": "Spurs",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/367.png",
-          "away": "Arsenal",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/359.png",
-          "score": "1 - 1",
-          "detail": "CANLI 90'+4'",
-          "venue": "Tottenham Hotspur Stadium",
-          "events": [
-            "28' James Maddison (Yellow Card)",
-            "37' Mohammed Kudus (Goal)",
-            "38' Sandro Tonali (Yellow Card)",
-            "43' Ezri Konsa (Yellow Card)",
-            "74' Gabriel Magalhães (Goal - Header)"
-          ],
-          "live": true
-        },
-        {
-          "league": "Premier Lig",
           "home": "Everton",
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/368.png",
           "away": "Fulham",
@@ -263,6 +245,24 @@
             "64' Kevin Danso (Yellow Card)",
             "89' Dan Burn (Yellow Card)",
             "89' Trai Hume (Yellow Card)"
+          ],
+          "live": false
+        },
+        {
+          "league": "Premier Lig",
+          "home": "Spurs",
+          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/367.png",
+          "away": "Arsenal",
+          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/359.png",
+          "score": "1 - 1",
+          "detail": "FT",
+          "venue": "Tottenham Hotspur Stadium",
+          "events": [
+            "28' James Maddison (Yellow Card)",
+            "37' Mohammed Kudus (Goal)",
+            "38' Sandro Tonali (Yellow Card)",
+            "43' Ezri Konsa (Yellow Card)",
+            "74' Gabriel Magalhães (Goal - Header)"
           ],
           "live": false
         }
@@ -349,7 +349,7 @@
           "away": "Udinese",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/118.png",
           "score": "2 - 0",
-          "detail": "CANLI 64'",
+          "detail": "CANLI 65'",
           "venue": "Allianz Stadium",
           "events": [
             "17' Christian Kabasele (Own Goal)",
@@ -427,7 +427,7 @@
           "away": "Stuttgart",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/134.png",
           "score": "5 - 2",
-          "detail": "CANLI 90'",
+          "detail": "CANLI 90'+1'",
           "venue": "URSAPHARM-Arena an der Kaiserlinde",
           "events": [
             "13' Francis-Ikechukwu Onyeka (Goal)",
