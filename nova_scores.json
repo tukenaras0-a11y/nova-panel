@@ -1,5 +1,5 @@
 {
-  "updated_at": "06.12.2026 22:07",
+  "updated_at": "06.12.2026 22:08",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -277,8 +277,8 @@
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/2922.png",
           "away": "Valencia",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/94.png",
-          "score": "0 - 2",
-          "detail": "CANLI 77'",
+          "score": "0 - 3",
+          "detail": "CANLI 78'",
           "venue": "Estadio Coliseum",
           "events": [
             "54' Enes Ünal (Yellow Card)",
@@ -286,7 +286,8 @@
             "56' Ramón Terrats (Yellow Card)",
             "58' Sebastián Boselli (Yellow Card)",
             "65' Pepelu (Penalty - Scored)",
-            "68' Arnaut Danjuma (Goal)"
+            "68' Arnaut Danjuma (Goal)",
+            "78' Arnaut Danjuma (Goal)"
           ],
           "live": true
         },
