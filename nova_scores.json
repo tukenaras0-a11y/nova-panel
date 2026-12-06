@@ -1,5 +1,5 @@
 {
-  "updated_at": "07.12.2026 01:03",
+  "updated_at": "07.12.2026 01:04",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -273,32 +273,6 @@
       "matches": [
         {
           "league": "La Liga",
-          "home": "Atlético",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/1068.png",
-          "away": "Betis",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/244.png",
-          "score": "5 - 6",
-          "detail": "CANLI 90'+10'",
-          "venue": "Riyadh Air Metropolitano",
-          "events": [
-            "6' Marc Pubill (Goal)",
-            "31' Giuliano Simeone (Goal)",
-            "39' Isco (Goal)",
-            "46' Abde Ezzalzouli (Goal)",
-            "51' Cucho Hernández (Goal)",
-            "55' Nelson Deossa (Goal)",
-            "64' Álex Baena (Goal)",
-            "67' Jonathan David (Goal)",
-            "78' Marc Bartra (Yellow Card)",
-            "81' Alejandro Grimaldo (Penalty - Scored)",
-            "86' Troy Parrott (Goal)",
-            "90'+5' Dani Ceballos (Yellow Card)",
-            "90'+9' Abde Ezzalzouli (Goal)"
-          ],
-          "live": true
-        },
-        {
-          "league": "La Liga",
           "home": "Osasuna",
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/97.png",
           "away": "Elche",
@@ -357,6 +331,32 @@
             "68' Arnaut Danjuma (Goal)",
             "78' Arnaut Danjuma (Goal)",
             "90'+2' Sebastián Boselli (Red Card)"
+          ],
+          "live": false
+        },
+        {
+          "league": "La Liga",
+          "home": "Atlético",
+          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/1068.png",
+          "away": "Betis",
+          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/244.png",
+          "score": "5 - 6",
+          "detail": "FT",
+          "venue": "Riyadh Air Metropolitano",
+          "events": [
+            "6' Marc Pubill (Goal)",
+            "31' Giuliano Simeone (Goal)",
+            "39' Isco (Goal)",
+            "46' Abde Ezzalzouli (Goal)",
+            "51' Cucho Hernández (Goal)",
+            "55' Nelson Deossa (Goal)",
+            "64' Álex Baena (Goal)",
+            "67' Jonathan David (Goal)",
+            "78' Marc Bartra (Yellow Card)",
+            "81' Alejandro Grimaldo (Penalty - Scored)",
+            "86' Troy Parrott (Goal)",
+            "90'+5' Dani Ceballos (Yellow Card)",
+            "90'+9' Abde Ezzalzouli (Goal)"
           ],
           "live": false
         }
