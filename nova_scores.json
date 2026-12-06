@@ -1,5 +1,5 @@
 {
-  "updated_at": "06.12.2026 18:53",
+  "updated_at": "06.12.2026 18:54",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -204,12 +204,30 @@
       "matches": [
         {
           "league": "Premier Lig",
+          "home": "Newcastle",
+          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/361.png",
+          "away": "Sunderland",
+          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/366.png",
+          "score": "0 - 1",
+          "detail": "CANLI 90'",
+          "venue": "St. James' Park",
+          "events": [
+            "45'+4' Amar Dedic (Yellow Card)",
+            "45'+5' Trai Hume (Penalty - Scored)",
+            "45'+6' Nordi Mukiele (Yellow Card)",
+            "45'+7' Amar Dedic (Red Card)",
+            "64' Kevin Danso (Yellow Card)"
+          ],
+          "live": true
+        },
+        {
+          "league": "Premier Lig",
           "home": "Everton",
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/368.png",
           "away": "Fulham",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/370.png",
           "score": "2 - 2",
-          "detail": "CANLI 90'+4'",
+          "detail": "FT",
           "venue": "Hill Dickinson Stadium",
           "events": [
             "10' Calvin Bassey (Yellow Card)",
@@ -220,25 +238,7 @@
             "73' Rodrigo Muniz (Yellow Card)",
             "82' Kenny Tete (Goal - Header)"
           ],
-          "live": true
-        },
-        {
-          "league": "Premier Lig",
-          "home": "Newcastle",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/361.png",
-          "away": "Sunderland",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/366.png",
-          "score": "0 - 1",
-          "detail": "CANLI 89'",
-          "venue": "St. James' Park",
-          "events": [
-            "45'+4' Amar Dedic (Yellow Card)",
-            "45'+5' Trai Hume (Penalty - Scored)",
-            "45'+6' Nordi Mukiele (Yellow Card)",
-            "45'+7' Amar Dedic (Red Card)",
-            "64' Kevin Danso (Yellow Card)"
-          ],
-          "live": true
+          "live": false
         },
         {
           "league": "Premier Lig",
@@ -264,7 +264,7 @@
           "away": "Real Madrid",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/86.png",
           "score": "0 - 0",
-          "detail": "CANLI 36'",
+          "detail": "CANLI 38'",
           "venue": "San Mamés",
           "events": [
             "20' Eduardo Camavinga (Yellow Card)",
@@ -326,7 +326,7 @@
           "away": "Atalanta",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/105.png",
           "score": "2 - 2",
-          "detail": "CANLI 90'+6'",
+          "detail": "CANLI 90'+7'",
           "venue": "Olimpico",
           "events": [
             "15' Franck Kessié (Yellow Card)",
@@ -399,7 +399,7 @@
           "away": "Dortmund",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/124.png",
           "score": "0 - 1",
-          "detail": "CANLI 64'",
+          "detail": "CANLI 65'",
           "venue": "Veltins Arena",
           "events": [
             "15' Mert Can Ayhan (Yellow Card)",
