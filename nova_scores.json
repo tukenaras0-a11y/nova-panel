@@ -1,5 +1,5 @@
 {
-  "updated_at": "06.12.2026 17:14",
+  "updated_at": "06.12.2026 17:15",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -11,7 +11,7 @@
           "away": "Samsunspor",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/11429.png",
           "score": "1 - 1",
-          "detail": "CANLI 55'",
+          "detail": "CANLI 56'",
           "venue": "Vodafone Park",
           "events": [
             "19' Dusan Vlahovic (Goal)",
@@ -29,7 +29,7 @@
           "away": "Eyupspor",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/20729.png",
           "score": "0 - 0",
-          "detail": "CANLI 58'",
+          "detail": "CANLI 59'",
           "venue": "Eryaman Stadium",
           "events": [
             "45' Tashkin Ilter (Yellow Card)",
@@ -195,7 +195,7 @@
           "away": "Fulham",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/370.png",
           "score": "0 - 0",
-          "detail": "CANLI 14'",
+          "detail": "CANLI 15'",
           "venue": "Hill Dickinson Stadium",
           "events": [
             "10' Calvin Bassey (Yellow Card)"
@@ -209,7 +209,7 @@
           "away": "Sunderland",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/366.png",
           "score": "0 - 0",
-          "detail": "CANLI 14'",
+          "detail": "CANLI 15'",
           "venue": "St. James' Park",
           "events": [],
           "live": true
@@ -238,7 +238,7 @@
           "away": "Elche",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/3751.png",
           "score": "2 - 0",
-          "detail": "CANLI 56'",
+          "detail": "CANLI 58'",
           "venue": "El Sadar",
           "events": [
             "3' Aimar Oroz (Goal)",
@@ -296,7 +296,7 @@
           "away": "Atalanta",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/105.png",
           "score": "0 - 0",
-          "detail": "CANLI 13'",
+          "detail": "CANLI 14'",
           "venue": "Olimpico",
           "events": [],
           "live": true
