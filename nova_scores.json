@@ -1,5 +1,5 @@
 {
-  "updated_at": "06.12.2026 19:41",
+  "updated_at": "06.12.2026 19:42",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -11,11 +11,12 @@
           "away": "Çorum FK",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/132334.png",
           "score": "2 - 0",
-          "detail": "CANLI 40'",
+          "detail": "CANLI 41'",
           "venue": "Papara Park",
           "events": [
             "10' Mohamed Salah (Goal)",
-            "24' Ali Habesoglu (Goal)"
+            "24' Ali Habesoglu (Goal)",
+            "40' Arda Hilmi Şengül (Yellow Card)"
           ],
           "live": true
         },
@@ -212,7 +213,7 @@
           "away": "Arsenal",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/359.png",
           "score": "0 - 0",
-          "detail": "CANLI 10'",
+          "detail": "CANLI 12'",
           "venue": "Tottenham Hotspur Stadium",
           "events": [],
           "live": true
@@ -269,7 +270,7 @@
           "away": "Real Madrid",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/86.png",
           "score": "1 - 1",
-          "detail": "CANLI 64'",
+          "detail": "CANLI 65'",
           "venue": "San Mamés",
           "events": [
             "20' Eduardo Camavinga (Yellow Card)",
@@ -410,7 +411,7 @@
           "away": "Stuttgart",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/134.png",
           "score": "0 - 0",
-          "detail": "CANLI 10'",
+          "detail": "CANLI 11'",
           "venue": "URSAPHARM-Arena an der Kaiserlinde",
           "events": [],
           "live": true
