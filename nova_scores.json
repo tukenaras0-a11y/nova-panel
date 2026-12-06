@@ -1,5 +1,5 @@
 {
-  "updated_at": "07.12.2026 00:38",
+  "updated_at": "07.12.2026 00:39",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -278,7 +278,7 @@
           "away": "Betis",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/244.png",
           "score": "4 - 4",
-          "detail": "CANLI 76'",
+          "detail": "CANLI 77'",
           "venue": "Riyadh Air Metropolitano",
           "events": [
             "6' Marc Pubill (Goal)",
@@ -362,22 +362,6 @@
       "matches": [
         {
           "league": "Serie A",
-          "home": "Milan",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/103.png",
-          "away": "Parma",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/115.png",
-          "score": "1 - 0",
-          "detail": "CANLI 90'+5'",
-          "venue": "San Siro",
-          "events": [
-            "49' Abdoulaye Ndiaye (Yellow Card)",
-            "70' Giovanni Fabbian (Yellow Card)",
-            "83' Ardon Jashari (Goal - Volley)"
-          ],
-          "live": true
-        },
-        {
-          "league": "Serie A",
           "home": "Genoa",
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/3263.png",
           "away": "Torino",
@@ -436,6 +420,23 @@
             "58' Bayo Youssouf (Yellow Card)",
             "77' Kerim Alajbegovic (Goal)",
             "80' Jérémie Boga (Goal)"
+          ],
+          "live": false
+        },
+        {
+          "league": "Serie A",
+          "home": "Milan",
+          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/103.png",
+          "away": "Parma",
+          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/115.png",
+          "score": "1 - 0",
+          "detail": "FT",
+          "venue": "San Siro",
+          "events": [
+            "49' Abdoulaye Ndiaye (Yellow Card)",
+            "70' Giovanni Fabbian (Yellow Card)",
+            "83' Ardon Jashari (Goal - Volley)",
+            "90'+5' Giovanni Fabbian (Red Card)"
           ],
           "live": false
         }
