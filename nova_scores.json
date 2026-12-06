@@ -1,5 +1,5 @@
 {
-  "updated_at": "06.12.2026 21:34",
+  "updated_at": "06.12.2026 21:35",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -278,7 +278,7 @@
           "away": "Valencia",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/94.png",
           "score": "0 - 0",
-          "detail": "CANLI 45'+2'",
+          "detail": "CANLI 46'",
           "venue": "Estadio Coliseum",
           "events": [],
           "live": true
@@ -348,14 +348,15 @@
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/111.png",
           "away": "Udinese",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/118.png",
-          "score": "2 - 0",
-          "detail": "CANLI 77'",
+          "score": "3 - 0",
+          "detail": "CANLI 78'",
           "venue": "Allianz Stadium",
           "events": [
             "17' Christian Kabasele (Own Goal)",
             "24' Hassane Kamara (Yellow Card)",
             "51' Nick Woltemade (Goal)",
-            "58' Bayo Youssouf (Yellow Card)"
+            "58' Bayo Youssouf (Yellow Card)",
+            "77' Kerim Alajbegovic (Goal)"
           ],
           "live": true
         },
