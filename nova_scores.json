@@ -1,5 +1,5 @@
 {
-  "updated_at": "07.12.2026 00:44",
+  "updated_at": "07.12.2026 00:45",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -277,8 +277,8 @@
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/1068.png",
           "away": "Betis",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/244.png",
-          "score": "4 - 4",
-          "detail": "CANLI 81'",
+          "score": "5 - 4",
+          "detail": "CANLI 83'",
           "venue": "Riyadh Air Metropolitano",
           "events": [
             "6' Marc Pubill (Goal)",
@@ -289,7 +289,8 @@
             "55' Nelson Deossa (Goal)",
             "64' Álex Baena (Goal)",
             "67' Jonathan David (Goal)",
-            "78' Marc Bartra (Yellow Card)"
+            "78' Marc Bartra (Yellow Card)",
+            "81' Alejandro Grimaldo (Penalty - Scored)"
           ],
           "live": true
         },
