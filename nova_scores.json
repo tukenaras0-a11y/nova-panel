@@ -1,5 +1,5 @@
 {
-  "updated_at": "06.12.2026 15:01",
+  "updated_at": "06.12.2026 15:02",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -11,7 +11,7 @@
           "away": "Kocaelispor",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/995.png",
           "score": "0 - 1",
-          "detail": "CANLI 71'",
+          "detail": "CANLI 72'",
           "venue": "Erzurum Kazim Karabekir",
           "events": [
             "38' Tayfur Bingöl (Yellow Card)",
@@ -275,7 +275,7 @@
           "away": "Torino",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/239.png",
           "score": "0 - 1",
-          "detail": "CANLI 30'",
+          "detail": "CANLI 31'",
           "venue": "Stadio Luigi Ferraris",
           "events": [
             "13' Cesare Casadei (Goal - Header)",
