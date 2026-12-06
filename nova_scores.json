@@ -1,5 +1,5 @@
 {
-  "updated_at": "06.12.2026 17:24",
+  "updated_at": "06.12.2026 17:25",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -11,14 +11,15 @@
           "away": "Samsunspor",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/11429.png",
           "score": "1 - 1",
-          "detail": "CANLI 64'",
+          "detail": "CANLI 66'",
           "venue": "Vodafone Park",
           "events": [
             "19' Dusan Vlahovic (Goal)",
             "20'  (Yellow Card)",
             "45' Josafat Mendes (Red Card)",
             "45'+2' Antoine Sekongo (Yellow Card)",
-            "53' Mohamed Bayo (Goal)"
+            "53' Mohamed Bayo (Goal)",
+            "65' Tanguy Coulibaly (Yellow Card)"
           ],
           "live": true
         },
@@ -29,7 +30,7 @@
           "away": "Eyupspor",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/20729.png",
           "score": "0 - 0",
-          "detail": "CANLI 68'",
+          "detail": "CANLI 69'",
           "venue": "Eryaman Stadium",
           "events": [
             "45' Tashkin Ilter (Yellow Card)",
@@ -196,7 +197,7 @@
           "away": "Fulham",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/370.png",
           "score": "1 - 1",
-          "detail": "CANLI 23'",
+          "detail": "CANLI 24'",
           "venue": "Hill Dickinson Stadium",
           "events": [
             "10' Calvin Bassey (Yellow Card)",
@@ -212,7 +213,7 @@
           "away": "Sunderland",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/366.png",
           "score": "0 - 0",
-          "detail": "CANLI 23'",
+          "detail": "CANLI 25'",
           "venue": "St. James' Park",
           "events": [],
           "live": true
@@ -241,7 +242,7 @@
           "away": "Elche",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/3751.png",
           "score": "2 - 0",
-          "detail": "CANLI 66'",
+          "detail": "CANLI 67'",
           "venue": "El Sadar",
           "events": [
             "3' Aimar Oroz (Goal)",
@@ -299,7 +300,7 @@
           "away": "Atalanta",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/105.png",
           "score": "0 - 1",
-          "detail": "CANLI 22'",
+          "detail": "CANLI 23'",
           "venue": "Olimpico",
           "events": [
             "15' Franck Kessié (Yellow Card)",
