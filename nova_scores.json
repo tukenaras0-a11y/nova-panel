@@ -1,5 +1,5 @@
 {
-  "updated_at": "06.12.2026 20:45",
+  "updated_at": "06.12.2026 20:46",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -11,7 +11,7 @@
           "away": "Çorum FK",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/132334.png",
           "score": "2 - 0",
-          "detail": "CANLI 87'",
+          "detail": "CANLI 88'",
           "venue": "Papara Park",
           "events": [
             "10' Mohamed Salah (Goal)",
@@ -276,7 +276,7 @@
           "away": "Valencia",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/94.png",
           "score": "0 - 0",
-          "detail": "CANLI 13'",
+          "detail": "CANLI 14'",
           "venue": "Estadio Coliseum",
           "events": [],
           "live": true
@@ -347,7 +347,7 @@
           "away": "Udinese",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/118.png",
           "score": "1 - 0",
-          "detail": "CANLI 44'",
+          "detail": "CANLI 45'",
           "venue": "Allianz Stadium",
           "events": [
             "17' Christian Kabasele (Own Goal)",
