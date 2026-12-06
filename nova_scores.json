@@ -1,5 +1,5 @@
 {
-  "updated_at": "06.12.2026 20:47",
+  "updated_at": "06.12.2026 20:48",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -11,7 +11,7 @@
           "away": "Çorum FK",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/132334.png",
           "score": "2 - 0",
-          "detail": "CANLI 89'",
+          "detail": "CANLI 90'",
           "venue": "Papara Park",
           "events": [
             "10' Mohamed Salah (Goal)",
@@ -214,7 +214,7 @@
           "away": "Arsenal",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/359.png",
           "score": "1 - 0",
-          "detail": "CANLI 59'",
+          "detail": "CANLI 61'",
           "venue": "Tottenham Hotspur Stadium",
           "events": [
             "28' James Maddison (Yellow Card)",
@@ -276,7 +276,7 @@
           "away": "Valencia",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/94.png",
           "score": "0 - 0",
-          "detail": "CANLI 15'",
+          "detail": "CANLI 16'",
           "venue": "Estadio Coliseum",
           "events": [],
           "live": true
@@ -423,7 +423,7 @@
           "away": "Stuttgart",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/134.png",
           "score": "3 - 0",
-          "detail": "CANLI 55'",
+          "detail": "CANLI 56'",
           "venue": "URSAPHARM-Arena an der Kaiserlinde",
           "events": [
             "13' Francis-Ikechukwu Onyeka (Goal)",
