@@ -1,5 +1,5 @@
 {
-  "updated_at": "06.12.2026 16:19",
+  "updated_at": "06.12.2026 16:20",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -10,8 +10,8 @@
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/1895.png",
           "away": "Samsunspor",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/11429.png",
-          "score": "0 - 0",
-          "detail": "CANLI 19'",
+          "score": "1 - 0",
+          "detail": "CANLI 20'",
           "venue": "Vodafone Park",
           "events": [
             "19' Dusan Vlahovic (Goal)"
@@ -25,7 +25,7 @@
           "away": "Eyupspor",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/20729.png",
           "score": "0 - 0",
-          "detail": "CANLI 20'",
+          "detail": "CANLI 21'",
           "venue": "Eryaman Stadium",
           "events": [],
           "live": true
@@ -229,7 +229,7 @@
           "away": "Elche",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/3751.png",
           "score": "1 - 0",
-          "detail": "CANLI 18'",
+          "detail": "CANLI 19'",
           "venue": "El Sadar",
           "events": [
             "3' Aimar Oroz (Goal)"
@@ -283,8 +283,8 @@
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/3263.png",
           "away": "Torino",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/239.png",
-          "score": "2 - 1",
-          "detail": "CANLI 90'",
+          "score": "2 - 2",
+          "detail": "CANLI 90'+1'",
           "venue": "Stadio Luigi Ferraris",
           "events": [
             "13' Cesare Casadei (Goal - Header)",
@@ -292,7 +292,8 @@
             "34' Gvidas Gineitis (Yellow Card)",
             "35' Hamed Traoré (Goal - Free-kick)",
             "61' Junior Messias (Goal)",
-            "68' Gaetano Oristanio (Yellow Card)"
+            "68' Gaetano Oristanio (Yellow Card)",
+            "89' Pietro Pellegri (Goal)"
           ],
           "live": true
         },
