@@ -1,5 +1,5 @@
 {
-  "updated_at": "06.12.2026 11:03",
+  "updated_at": "06.12.2026 11:04",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -337,81 +337,50 @@
       "matches": [
         {
           "league": "La Liga",
-          "home": "Racing",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/87.png",
-          "away": "Deportivo",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/90.png",
-          "score": "1 - 2",
-          "detail": "FT",
-          "venue": "El Sardineros",
-          "events": [
-            "26' Sergio Canales (Goal)",
-            "38' Giacomo Quagliata (Goal)",
-            "47' Pierre-Emerick Aubameyang (Goal - Volley)",
-            "87' José María Giménez (Yellow Card)",
-            "90'+5' Yeremay Hernández (Yellow Card)"
-          ],
+          "home": "Osasuna",
+          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/97.png",
+          "away": "Elche",
+          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/3751.png",
+          "score": "VS",
+          "detail": "Scheduled",
+          "venue": "El Sadar",
+          "events": [],
           "live": false
         },
         {
           "league": "La Liga",
-          "home": "Rayo",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/101.png",
-          "away": "Levante",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/1538.png",
-          "score": "2 - 1",
-          "detail": "FT",
-          "venue": "Estadio de Vallecas",
-          "events": [
-            "24' Jorge de Frutos (Goal)",
-            "57' Álvaro García (Goal)",
-            "79' Etta Eyong (Goal - Header)",
-            "84' Randy Nteka (Yellow Card)",
-            "90'+6' Florian Lejeune (Yellow Card)"
-          ],
+          "home": "Athletic",
+          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/93.png",
+          "away": "Real Madrid",
+          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/86.png",
+          "score": "VS",
+          "detail": "Scheduled",
+          "venue": "San Mamés",
+          "events": [],
           "live": false
         },
         {
           "league": "La Liga",
-          "home": "Villarreal",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/102.png",
-          "away": "Real Sociedad",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/89.png",
-          "score": "3 - 1",
-          "detail": "FT",
-          "venue": "Estadio de la Cerámica",
-          "events": [
-            "19' Logan Costa (Yellow Card)",
-            "53' Igor Zubeldia (Yellow Card)",
-            "57' Carlos Romero (Goal)",
-            "67' Georges Mikautadze (Goal)",
-            "78' Luka Sucic (Goal)",
-            "89' Ayoze Pérez (Goal)"
-          ],
+          "home": "Getafe",
+          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/2922.png",
+          "away": "Valencia",
+          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/94.png",
+          "score": "VS",
+          "detail": "Scheduled",
+          "venue": "Estadio Coliseum",
+          "events": [],
           "live": false
         },
         {
           "league": "La Liga",
-          "home": "Barcelona",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/83.png",
-          "away": "Celta Vigo",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/85.png",
-          "score": "4 - 1",
-          "detail": "FT",
-          "venue": "Spotify Camp Nou",
-          "events": [
-            "42' Gavi (Goal)",
-            "45'+4' Marcos Alonso (Yellow Card)",
-            "57' Anthony Gordon (Goal)",
-            "65' Javi Galán (Yellow Card)",
-            "67' Hugo Burcio (Yellow Card)",
-            "68' Raphinha (Goal)",
-            "76' Javi Rueda (Yellow Card)",
-            "81' Raphinha (Goal)",
-            "83' Fermín López (Yellow Card)",
-            "84' Ilaix Moriba (Yellow Card)",
-            "89' Williot Swedberg (Goal)"
-          ],
+          "home": "Atlético",
+          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/1068.png",
+          "away": "Betis",
+          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/244.png",
+          "score": "VS",
+          "detail": "Scheduled",
+          "venue": "Riyadh Air Metropolitano",
+          "events": [],
           "live": false
         }
       ]
