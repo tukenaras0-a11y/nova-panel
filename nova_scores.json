@@ -1,5 +1,5 @@
 {
-  "updated_at": "06.12.2026 17:20",
+  "updated_at": "06.12.2026 17:21",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -11,7 +11,7 @@
           "away": "Samsunspor",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/11429.png",
           "score": "1 - 1",
-          "detail": "CANLI 61'",
+          "detail": "CANLI 62'",
           "venue": "Vodafone Park",
           "events": [
             "19' Dusan Vlahovic (Goal)",
@@ -29,7 +29,7 @@
           "away": "Eyupspor",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/20729.png",
           "score": "0 - 0",
-          "detail": "CANLI 64'",
+          "detail": "CANLI 65'",
           "venue": "Eryaman Stadium",
           "events": [
             "45' Tashkin Ilter (Yellow Card)",
@@ -195,11 +195,12 @@
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/368.png",
           "away": "Fulham",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/370.png",
-          "score": "0 - 0",
-          "detail": "CANLI 20'",
+          "score": "1 - 0",
+          "detail": "CANLI 21'",
           "venue": "Hill Dickinson Stadium",
           "events": [
-            "10' Calvin Bassey (Yellow Card)"
+            "10' Calvin Bassey (Yellow Card)",
+            "19' Thierno Barry (Goal)"
           ],
           "live": true
         },
@@ -210,7 +211,7 @@
           "away": "Sunderland",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/366.png",
           "score": "0 - 0",
-          "detail": "CANLI 20'",
+          "detail": "CANLI 21'",
           "venue": "St. James' Park",
           "events": [],
           "live": true
@@ -297,7 +298,7 @@
           "away": "Atalanta",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/105.png",
           "score": "0 - 0",
-          "detail": "CANLI 19'",
+          "detail": "CANLI 20'",
           "venue": "Olimpico",
           "events": [
             "15' Franck Kessié (Yellow Card)"
