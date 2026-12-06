@@ -1,5 +1,5 @@
 {
-  "updated_at": "06.12.2026 14:43",
+  "updated_at": "06.12.2026 14:44",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -11,11 +11,12 @@
           "away": "Kocaelispor",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/995.png",
           "score": "0 - 0",
-          "detail": "CANLI 53'",
+          "detail": "CANLI 54'",
           "venue": "Erzurum Kazim Karabekir",
           "events": [
             "38' Tayfur Bingöl (Yellow Card)",
-            "45'+1' Rigoberto Rivas (Yellow Card)"
+            "45'+1' Rigoberto Rivas (Yellow Card)",
+            "53' Florian Ayé (Goal)"
           ],
           "live": true
         },
@@ -274,7 +275,7 @@
           "away": "Torino",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/239.png",
           "score": "0 - 0",
-          "detail": "CANLI 12'",
+          "detail": "CANLI 13'",
           "venue": "Stadio Luigi Ferraris",
           "events": [],
           "live": true
