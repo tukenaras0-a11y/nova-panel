@@ -1,5 +1,5 @@
 {
-  "updated_at": "06.12.2026 21:08",
+  "updated_at": "06.12.2026 21:09",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -215,7 +215,7 @@
           "away": "Arsenal",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/359.png",
           "score": "1 - 1",
-          "detail": "CANLI 81'",
+          "detail": "CANLI 82'",
           "venue": "Tottenham Hotspur Stadium",
           "events": [
             "28' James Maddison (Yellow Card)",
@@ -278,7 +278,7 @@
           "away": "Valencia",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/94.png",
           "score": "0 - 0",
-          "detail": "CANLI 36'",
+          "detail": "CANLI 37'",
           "venue": "Estadio Coliseum",
           "events": [],
           "live": true
@@ -348,12 +348,13 @@
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/111.png",
           "away": "Udinese",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/118.png",
-          "score": "1 - 0",
-          "detail": "CANLI 51'",
+          "score": "2 - 0",
+          "detail": "CANLI 52'",
           "venue": "Allianz Stadium",
           "events": [
             "17' Christian Kabasele (Own Goal)",
-            "24' Hassane Kamara (Yellow Card)"
+            "24' Hassane Kamara (Yellow Card)",
+            "51' Nick Woltemade (Goal)"
           ],
           "live": true
         },
@@ -424,8 +425,8 @@
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/10388.png",
           "away": "Stuttgart",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/134.png",
-          "score": "4 - 1",
-          "detail": "CANLI 77'",
+          "score": "4 - 2",
+          "detail": "CANLI 78'",
           "venue": "URSAPHARM-Arena an der Kaiserlinde",
           "events": [
             "13' Francis-Ikechukwu Onyeka (Goal)",
@@ -435,7 +436,8 @@
             "70' Ramon Hendriks (Yellow Card)",
             "72' Maurice Krattenmacher (Goal)",
             "74' Deniz Undav (Goal)",
-            "75' Francis-Ikechukwu Onyeka (Yellow Card)"
+            "75' Francis-Ikechukwu Onyeka (Yellow Card)",
+            "76' Dzenan Pejcinovic (Goal - Header)"
           ],
           "live": true
         },
