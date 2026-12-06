@@ -1,5 +1,5 @@
 {
-  "updated_at": "06.12.2026 20:48",
+  "updated_at": "06.12.2026 20:49",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -11,7 +11,7 @@
           "away": "Çorum FK",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/132334.png",
           "score": "2 - 0",
-          "detail": "CANLI 90'",
+          "detail": "CANLI 90'+1'",
           "venue": "Papara Park",
           "events": [
             "10' Mohamed Salah (Goal)",
@@ -276,7 +276,7 @@
           "away": "Valencia",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/94.png",
           "score": "0 - 0",
-          "detail": "CANLI 16'",
+          "detail": "CANLI 17'",
           "venue": "Estadio Coliseum",
           "events": [],
           "live": true
@@ -423,7 +423,7 @@
           "away": "Stuttgart",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/134.png",
           "score": "3 - 0",
-          "detail": "CANLI 56'",
+          "detail": "CANLI 57'",
           "venue": "URSAPHARM-Arena an der Kaiserlinde",
           "events": [
             "13' Francis-Ikechukwu Onyeka (Goal)",
