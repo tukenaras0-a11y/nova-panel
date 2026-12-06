@@ -1,5 +1,5 @@
 {
-  "updated_at": "06.12.2026 16:30",
+  "updated_at": "06.12.2026 16:31",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -26,7 +26,7 @@
           "away": "Eyupspor",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/20729.png",
           "score": "0 - 0",
-          "detail": "CANLI 31'",
+          "detail": "CANLI 32'",
           "venue": "Eryaman Stadium",
           "events": [],
           "live": true
@@ -230,7 +230,7 @@
           "away": "Elche",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/3751.png",
           "score": "1 - 0",
-          "detail": "CANLI 29'",
+          "detail": "CANLI 30'",
           "venue": "El Sadar",
           "events": [
             "3' Aimar Oroz (Goal)",
