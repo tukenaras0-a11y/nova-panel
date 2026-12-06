@@ -1,5 +1,5 @@
 {
-  "updated_at": "06.12.2026 23:52",
+  "updated_at": "06.12.2026 23:53",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -362,9 +362,11 @@
           "away": "Parma",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/115.png",
           "score": "0 - 0",
-          "detail": "CANLI 50'",
+          "detail": "CANLI 51'",
           "venue": "San Siro",
-          "events": [],
+          "events": [
+            "49' Abdoulaye Ndiaye (Yellow Card)"
+          ],
           "live": true
         },
         {
