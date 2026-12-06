@@ -1,5 +1,5 @@
 {
-  "updated_at": "06.12.2026 16:18",
+  "updated_at": "06.12.2026 16:19",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -11,9 +11,11 @@
           "away": "Samsunspor",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/11429.png",
           "score": "0 - 0",
-          "detail": "CANLI 18'",
+          "detail": "CANLI 19'",
           "venue": "Vodafone Park",
-          "events": [],
+          "events": [
+            "19' Dusan Vlahovic (Goal)"
+          ],
           "live": true
         },
         {
@@ -23,7 +25,7 @@
           "away": "Eyupspor",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/20729.png",
           "score": "0 - 0",
-          "detail": "CANLI 19'",
+          "detail": "CANLI 20'",
           "venue": "Eryaman Stadium",
           "events": [],
           "live": true
@@ -227,7 +229,7 @@
           "away": "Elche",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/3751.png",
           "score": "1 - 0",
-          "detail": "CANLI 17'",
+          "detail": "CANLI 18'",
           "venue": "El Sadar",
           "events": [
             "3' Aimar Oroz (Goal)"
@@ -282,7 +284,7 @@
           "away": "Torino",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/239.png",
           "score": "2 - 1",
-          "detail": "CANLI 89'",
+          "detail": "CANLI 90'",
           "venue": "Stadio Luigi Ferraris",
           "events": [
             "13' Cesare Casadei (Goal - Header)",
