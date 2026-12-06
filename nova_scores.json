@@ -1,5 +1,5 @@
 {
-  "updated_at": "06.12.2026 21:00",
+  "updated_at": "06.12.2026 21:01",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -277,7 +277,7 @@
           "away": "Valencia",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/94.png",
           "score": "0 - 0",
-          "detail": "CANLI 28'",
+          "detail": "CANLI 29'",
           "venue": "Estadio Coliseum",
           "events": [],
           "live": true
@@ -424,7 +424,7 @@
           "away": "Stuttgart",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/134.png",
           "score": "3 - 0",
-          "detail": "CANLI 69'",
+          "detail": "CANLI 70'",
           "venue": "URSAPHARM-Arena an der Kaiserlinde",
           "events": [
             "13' Francis-Ikechukwu Onyeka (Goal)",
