@@ -1,5 +1,5 @@
 {
-  "updated_at": "06.12.2026 17:01",
+  "updated_at": "06.12.2026 17:02",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -28,7 +28,7 @@
           "away": "Eyupspor",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/20729.png",
           "score": "0 - 0",
-          "detail": "CANLI 45'+1'",
+          "detail": "CANLI 46'",
           "venue": "Eryaman Stadium",
           "events": [
             "45' Tashkin Ilter (Yellow Card)",
@@ -189,27 +189,27 @@
       "matches": [
         {
           "league": "Premier Lig",
-          "home": "Newcastle",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/361.png",
-          "away": "Sunderland",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/366.png",
+          "home": "Everton",
+          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/368.png",
+          "away": "Fulham",
+          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/370.png",
           "score": "0 - 0",
-          "detail": "CANLI 1'",
-          "venue": "St. James' Park",
+          "detail": "CANLI 2'",
+          "venue": "Hill Dickinson Stadium",
           "events": [],
           "live": true
         },
         {
           "league": "Premier Lig",
-          "home": "Everton",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/368.png",
-          "away": "Fulham",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/370.png",
-          "score": "VS",
-          "detail": "Scheduled",
-          "venue": "Hill Dickinson Stadium",
+          "home": "Newcastle",
+          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/361.png",
+          "away": "Sunderland",
+          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/366.png",
+          "score": "0 - 0",
+          "detail": "CANLI 2'",
+          "venue": "St. James' Park",
           "events": [],
-          "live": false
+          "live": true
         },
         {
           "league": "Premier Lig",
@@ -287,6 +287,18 @@
       "matches": [
         {
           "league": "Serie A",
+          "home": "Lazio",
+          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/112.png",
+          "away": "Atalanta",
+          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/105.png",
+          "score": "0 - 0",
+          "detail": "CANLI 1'",
+          "venue": "Olimpico",
+          "events": [],
+          "live": true
+        },
+        {
+          "league": "Serie A",
           "home": "Genoa",
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/3263.png",
           "away": "Torino",
@@ -304,18 +316,6 @@
             "89' Pietro Pellegri (Goal)",
             "90'+1' Lorenzo Venturino (Yellow Card)"
           ],
-          "live": false
-        },
-        {
-          "league": "Serie A",
-          "home": "Lazio",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/112.png",
-          "away": "Atalanta",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/105.png",
-          "score": "VS",
-          "detail": "Scheduled",
-          "venue": "Olimpico",
-          "events": [],
           "live": false
         },
         {
