@@ -1,5 +1,5 @@
 {
-  "updated_at": "06.12.2026 22:49",
+  "updated_at": "06.12.2026 22:50",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -358,7 +358,7 @@
           "away": "Parma",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/115.png",
           "score": "0 - 0",
-          "detail": "CANLI 3'",
+          "detail": "CANLI 4'",
           "venue": "San Siro",
           "events": [],
           "live": true
