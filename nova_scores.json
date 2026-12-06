@@ -1,5 +1,5 @@
 {
-  "updated_at": "06.12.2026 19:03",
+  "updated_at": "06.12.2026 19:04",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -11,7 +11,7 @@
           "away": "Çorum FK",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/132334.png",
           "score": "0 - 0",
-          "detail": "CANLI 3'",
+          "detail": "CANLI 4'",
           "venue": "Papara Park",
           "events": [],
           "live": true
@@ -266,14 +266,15 @@
           "away": "Real Madrid",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/86.png",
           "score": "0 - 0",
-          "detail": "CANLI 45'+2'",
+          "detail": "CANLI 45'+3'",
           "venue": "San Mamés",
           "events": [
             "20' Eduardo Camavinga (Yellow Card)",
             "27' Nico Williams (Yellow Card)",
             "33' Aurélien Tchouaméni (Red Card)",
             "39' Oihan Sancet (Yellow Card)",
-            "42'  (Yellow Card)"
+            "42'  (Yellow Card)",
+            "45'+1' Beñat Gerenabarrena (Yellow Card)"
           ],
           "live": true
         },
@@ -403,7 +404,7 @@
           "away": "Dortmund",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/124.png",
           "score": "0 - 1",
-          "detail": "CANLI 74'",
+          "detail": "CANLI 75'",
           "venue": "Veltins Arena",
           "events": [
             "15' Mert Can Ayhan (Yellow Card)",
