@@ -1,5 +1,5 @@
 {
-  "updated_at": "06.12.2026 19:10",
+  "updated_at": "06.12.2026 19:11",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -10,10 +10,12 @@
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/997.png",
           "away": "Çorum FK",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/132334.png",
-          "score": "0 - 0",
-          "detail": "CANLI 10'",
+          "score": "1 - 0",
+          "detail": "CANLI 11'",
           "venue": "Papara Park",
-          "events": [],
+          "events": [
+            "10' Mohamed Salah (Goal)"
+          ],
           "live": true
         },
         {
@@ -404,7 +406,7 @@
           "away": "Dortmund",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/124.png",
           "score": "0 - 1",
-          "detail": "CANLI 81'",
+          "detail": "CANLI 82'",
           "venue": "Veltins Arena",
           "events": [
             "15' Mert Can Ayhan (Yellow Card)",
