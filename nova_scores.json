@@ -1,5 +1,5 @@
 {
-  "updated_at": "06.12.2026 18:27",
+  "updated_at": "06.12.2026 18:28",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -208,14 +208,15 @@
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/368.png",
           "away": "Fulham",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/370.png",
-          "score": "1 - 1",
-          "detail": "CANLI 68'",
+          "score": "2 - 1",
+          "detail": "CANLI 69'",
           "venue": "Hill Dickinson Stadium",
           "events": [
             "10' Calvin Bassey (Yellow Card)",
             "19' Thierno Barry (Goal)",
             "22' Hugo Larsson (Goal)",
-            "24' Tyler Dibling (Yellow Card)"
+            "24' Tyler Dibling (Yellow Card)",
+            "68' Kiernan Dewsbury-Hall (Goal)"
           ],
           "live": true
         },
@@ -226,7 +227,7 @@
           "away": "Sunderland",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/366.png",
           "score": "0 - 1",
-          "detail": "CANLI 63'",
+          "detail": "CANLI 64'",
           "venue": "St. James' Park",
           "events": [
             "45'+4' Amar Dedic (Yellow Card)",
@@ -260,7 +261,7 @@
           "away": "Real Madrid",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/86.png",
           "score": "0 - 0",
-          "detail": "CANLI 10'",
+          "detail": "CANLI 11'",
           "venue": "San Mamés",
           "events": [],
           "live": true
@@ -318,7 +319,7 @@
           "away": "Atalanta",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/105.png",
           "score": "2 - 2",
-          "detail": "CANLI 69'",
+          "detail": "CANLI 70'",
           "venue": "Olimpico",
           "events": [
             "15' Franck Kessié (Yellow Card)",
