@@ -1,55 +1,9 @@
 {
-  "updated_at": "06.12.2026 17:52",
+  "updated_at": "06.12.2026 17:53",
   "leagues": [
     {
       "name": "Süper Lig",
       "matches": [
-        {
-          "league": "Süper Lig",
-          "home": "Besiktas",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/1895.png",
-          "away": "Samsunspor",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/11429.png",
-          "score": "6 - 2",
-          "detail": "CANLI 90'+2'",
-          "venue": "Vodafone Park",
-          "events": [
-            "19' Dusan Vlahovic (Goal)",
-            "20'  (Yellow Card)",
-            "45' Josafat Mendes (Red Card)",
-            "45'+2' Antoine Sekongo (Yellow Card)",
-            "53' Mohamed Bayo (Goal)",
-            "65' Tanguy Coulibaly (Yellow Card)",
-            "66' Leandro Trossard (Yellow Card)",
-            "70' Fabio Miretti (Goal)",
-            "73' Oh Hyeon-Gyu (Goal)",
-            "76' Mohamed Bayo (Goal)",
-            "83' Fabio Miretti (Goal)",
-            "88' Fabio Miretti (Goal)",
-            "90'+1' Oh Hyeon-Gyu (Goal)"
-          ],
-          "live": true
-        },
-        {
-          "league": "Süper Lig",
-          "home": "Genclerbirli",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/996.png",
-          "away": "Eyupspor",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/20729.png",
-          "score": "0 - 0",
-          "detail": "CANLI 90'+5'",
-          "venue": "Eryaman Stadium",
-          "events": [
-            "45' Tashkin Ilter (Yellow Card)",
-            "45'+1' Arda Çelik (Yellow Card)",
-            "61' Pedro Pereira (Yellow Card)",
-            "70' Lenny Pintor (Yellow Card)",
-            "73' Yiğit Demir (Yellow Card)",
-            "80' Lenny Pintor (Red Card)",
-            "86' Ogulcan Ülgün (Yellow Card)"
-          ],
-          "live": true
-        },
         {
           "league": "Süper Lig",
           "home": "Erzurum",
@@ -68,6 +22,52 @@
             "83' Amar Gerxhaliu (Goal)",
             "86' Mustafa Fettahoglu (Yellow Card)",
             "90'+2' Metehan Altunbas (Goal)"
+          ],
+          "live": false
+        },
+        {
+          "league": "Süper Lig",
+          "home": "Besiktas",
+          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/1895.png",
+          "away": "Samsunspor",
+          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/11429.png",
+          "score": "6 - 2",
+          "detail": "FT",
+          "venue": "Vodafone Park",
+          "events": [
+            "19' Dusan Vlahovic (Goal)",
+            "20'  (Yellow Card)",
+            "45' Josafat Mendes (Red Card)",
+            "45'+2' Antoine Sekongo (Yellow Card)",
+            "53' Mohamed Bayo (Goal)",
+            "65' Tanguy Coulibaly (Yellow Card)",
+            "66' Leandro Trossard (Yellow Card)",
+            "70' Fabio Miretti (Goal)",
+            "73' Oh Hyeon-Gyu (Goal)",
+            "76' Mohamed Bayo (Goal)",
+            "83' Fabio Miretti (Goal)",
+            "88' Fabio Miretti (Goal)",
+            "90'+1' Oh Hyeon-Gyu (Goal)"
+          ],
+          "live": false
+        },
+        {
+          "league": "Süper Lig",
+          "home": "Genclerbirli",
+          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/996.png",
+          "away": "Eyupspor",
+          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/20729.png",
+          "score": "0 - 0",
+          "detail": "FT",
+          "venue": "Eryaman Stadium",
+          "events": [
+            "45' Tashkin Ilter (Yellow Card)",
+            "45'+1' Arda Çelik (Yellow Card)",
+            "61' Pedro Pereira (Yellow Card)",
+            "70' Lenny Pintor (Yellow Card)",
+            "73' Yiğit Demir (Yellow Card)",
+            "80' Lenny Pintor (Red Card)",
+            "86' Ogulcan Ülgün (Yellow Card)"
           ],
           "live": false
         },
@@ -230,7 +230,8 @@
           "events": [
             "45'+4' Amar Dedic (Yellow Card)",
             "45'+5' Trai Hume (Penalty - Scored)",
-            "45'+6' Nordi Mukiele (Yellow Card)"
+            "45'+6' Nordi Mukiele (Yellow Card)",
+            "45'+7' Amar Dedic (Red Card)"
           ],
           "live": true
         },
@@ -258,7 +259,7 @@
           "away": "Elche",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/3751.png",
           "score": "2 - 0",
-          "detail": "CANLI 90'+4'",
+          "detail": "FT",
           "venue": "El Sadar",
           "events": [
             "3' Aimar Oroz (Goal)",
@@ -266,7 +267,7 @@
             "33' Lucas Torró (Yellow Card)",
             "50' Ante Budimir (Penalty - Scored)"
           ],
-          "live": true
+          "live": false
         },
         {
           "league": "La Liga",
@@ -383,7 +384,7 @@
           "away": "Dortmund",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/124.png",
           "score": "0 - 1",
-          "detail": "CANLI 21'",
+          "detail": "CANLI 23'",
           "venue": "Veltins Arena",
           "events": [
             "15' Mert Can Ayhan (Yellow Card)",
