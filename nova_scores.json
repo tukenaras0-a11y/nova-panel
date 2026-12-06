@@ -1,5 +1,5 @@
 {
-  "updated_at": "06.12.2026 17:51",
+  "updated_at": "06.12.2026 17:52",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -37,7 +37,7 @@
           "away": "Eyupspor",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/20729.png",
           "score": "0 - 0",
-          "detail": "CANLI 90'+4'",
+          "detail": "CANLI 90'+5'",
           "venue": "Eryaman Stadium",
           "events": [
             "45' Tashkin Ilter (Yellow Card)",
@@ -225,11 +225,12 @@
           "away": "Sunderland",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/366.png",
           "score": "0 - 1",
-          "detail": "CANLI 45'+6'",
+          "detail": "CANLI 45'+7'",
           "venue": "St. James' Park",
           "events": [
             "45'+4' Amar Dedic (Yellow Card)",
-            "45'+5' Trai Hume (Penalty - Scored)"
+            "45'+5' Trai Hume (Penalty - Scored)",
+            "45'+6' Nordi Mukiele (Yellow Card)"
           ],
           "live": true
         },
@@ -257,7 +258,7 @@
           "away": "Elche",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/3751.png",
           "score": "2 - 0",
-          "detail": "CANLI 90'+3'",
+          "detail": "CANLI 90'+4'",
           "venue": "El Sadar",
           "events": [
             "3' Aimar Oroz (Goal)",
