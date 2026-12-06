@@ -1,5 +1,5 @@
 {
-  "updated_at": "06.12.2026 18:04",
+  "updated_at": "06.12.2026 18:05",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -209,7 +209,7 @@
           "away": "Fulham",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/370.png",
           "score": "1 - 1",
-          "detail": "CANLI 45'+2'",
+          "detail": "CANLI 46'",
           "venue": "Hill Dickinson Stadium",
           "events": [
             "10' Calvin Bassey (Yellow Card)",
@@ -317,14 +317,15 @@
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/112.png",
           "away": "Atalanta",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/105.png",
-          "score": "1 - 2",
-          "detail": "CANLI 47'",
+          "score": "2 - 2",
+          "detail": "CANLI 48'",
           "venue": "Olimpico",
           "events": [
             "15' Franck Kessié (Yellow Card)",
             "20' Franck Kessié (Penalty - Scored)",
             "27' Nikola Krstovic (Goal - Header)",
-            "35' Romano Floriani (Goal)"
+            "35' Romano Floriani (Goal)",
+            "46' Mattia Zaccagni (Goal)"
           ],
           "live": true
         },
@@ -385,7 +386,7 @@
           "away": "Dortmund",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/124.png",
           "score": "0 - 1",
-          "detail": "CANLI 34'",
+          "detail": "CANLI 35'",
           "venue": "Veltins Arena",
           "events": [
             "15' Mert Can Ayhan (Yellow Card)",
