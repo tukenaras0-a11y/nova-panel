@@ -1,5 +1,5 @@
 {
-  "updated_at": "06.12.2026 21:47",
+  "updated_at": "06.12.2026 21:48",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -278,12 +278,13 @@
           "away": "Valencia",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/94.png",
           "score": "0 - 0",
-          "detail": "CANLI 58'",
+          "detail": "CANLI 59'",
           "venue": "Estadio Coliseum",
           "events": [
             "54' Enes Ünal (Yellow Card)",
             "55' Pepelu (Yellow Card)",
-            "56' Ramón Terrats (Yellow Card)"
+            "56' Ramón Terrats (Yellow Card)",
+            "58' Sebastián Boselli (Yellow Card)"
           ],
           "live": true
         },
@@ -353,7 +354,7 @@
           "away": "Udinese",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/118.png",
           "score": "4 - 0",
-          "detail": "CANLI 90'",
+          "detail": "CANLI 90'+1'",
           "venue": "Allianz Stadium",
           "events": [
             "17' Christian Kabasele (Own Goal)",
