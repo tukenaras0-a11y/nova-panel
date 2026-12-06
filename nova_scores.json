@@ -1,5 +1,5 @@
 {
-  "updated_at": "06.12.2026 17:26",
+  "updated_at": "06.12.2026 17:27",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -11,7 +11,7 @@
           "away": "Samsunspor",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/11429.png",
           "score": "1 - 1",
-          "detail": "CANLI 66'",
+          "detail": "CANLI 68'",
           "venue": "Vodafone Park",
           "events": [
             "19' Dusan Vlahovic (Goal)",
@@ -31,12 +31,13 @@
           "away": "Eyupspor",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/20729.png",
           "score": "0 - 0",
-          "detail": "CANLI 70'",
+          "detail": "CANLI 71'",
           "venue": "Eryaman Stadium",
           "events": [
             "45' Tashkin Ilter (Yellow Card)",
             "45'+1' Arda Çelik (Yellow Card)",
-            "61' Pedro Pereira (Yellow Card)"
+            "61' Pedro Pereira (Yellow Card)",
+            "71' Lenny Pintor (Yellow Card)"
           ],
           "live": true
         },
@@ -198,7 +199,7 @@
           "away": "Fulham",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/370.png",
           "score": "1 - 1",
-          "detail": "CANLI 26'",
+          "detail": "CANLI 27'",
           "venue": "Hill Dickinson Stadium",
           "events": [
             "10' Calvin Bassey (Yellow Card)",
@@ -215,7 +216,7 @@
           "away": "Sunderland",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/366.png",
           "score": "0 - 0",
-          "detail": "CANLI 25'",
+          "detail": "CANLI 27'",
           "venue": "St. James' Park",
           "events": [],
           "live": true
@@ -244,7 +245,7 @@
           "away": "Elche",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/3751.png",
           "score": "2 - 0",
-          "detail": "CANLI 68'",
+          "detail": "CANLI 69'",
           "venue": "El Sadar",
           "events": [
             "3' Aimar Oroz (Goal)",
@@ -302,7 +303,7 @@
           "away": "Atalanta",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/105.png",
           "score": "0 - 1",
-          "detail": "CANLI 24'",
+          "detail": "CANLI 25'",
           "venue": "Olimpico",
           "events": [
             "15' Franck Kessié (Yellow Card)",
