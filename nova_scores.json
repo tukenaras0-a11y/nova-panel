@@ -1,5 +1,5 @@
 {
-  "updated_at": "06.12.2026 20:01",
+  "updated_at": "06.12.2026 20:02",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -213,7 +213,7 @@
           "away": "Arsenal",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/359.png",
           "score": "0 - 0",
-          "detail": "CANLI 30'",
+          "detail": "CANLI 31'",
           "venue": "Tottenham Hotspur Stadium",
           "events": [
             "28' James Maddison (Yellow Card)"
@@ -272,7 +272,7 @@
           "away": "Real Madrid",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/86.png",
           "score": "1 - 1",
-          "detail": "CANLI 84'",
+          "detail": "CANLI 85'",
           "venue": "San Mamés",
           "events": [
             "20' Eduardo Camavinga (Yellow Card)",
@@ -336,6 +336,18 @@
       "matches": [
         {
           "league": "Serie A",
+          "home": "Juventus",
+          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/111.png",
+          "away": "Udinese",
+          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/118.png",
+          "score": "0 - 0",
+          "detail": "CANLI 1'",
+          "venue": "Allianz Stadium",
+          "events": [],
+          "live": true
+        },
+        {
+          "league": "Serie A",
           "home": "Genoa",
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/3263.png",
           "away": "Torino",
@@ -380,18 +392,6 @@
         },
         {
           "league": "Serie A",
-          "home": "Juventus",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/111.png",
-          "away": "Udinese",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/118.png",
-          "score": "VS",
-          "detail": "Scheduled",
-          "venue": "Allianz Stadium",
-          "events": [],
-          "live": false
-        },
-        {
-          "league": "Serie A",
           "home": "Milan",
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/103.png",
           "away": "Parma",
@@ -414,7 +414,7 @@
           "away": "Stuttgart",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/134.png",
           "score": "2 - 0",
-          "detail": "CANLI 31'",
+          "detail": "CANLI 32'",
           "venue": "URSAPHARM-Arena an der Kaiserlinde",
           "events": [
             "13' Francis-Ikechukwu Onyeka (Goal)",
