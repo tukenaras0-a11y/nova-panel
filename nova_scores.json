@@ -1,5 +1,5 @@
 {
-  "updated_at": "06.12.2026 19:54",
+  "updated_at": "06.12.2026 19:55",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -213,7 +213,7 @@
           "away": "Arsenal",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/359.png",
           "score": "0 - 0",
-          "detail": "CANLI 23'",
+          "detail": "CANLI 24'",
           "venue": "Tottenham Hotspur Stadium",
           "events": [],
           "live": true
@@ -270,7 +270,7 @@
           "away": "Real Madrid",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/86.png",
           "score": "1 - 1",
-          "detail": "CANLI 77'",
+          "detail": "CANLI 78'",
           "venue": "San Mamés",
           "events": [
             "20' Eduardo Camavinga (Yellow Card)",
@@ -412,7 +412,7 @@
           "away": "Stuttgart",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/134.png",
           "score": "2 - 0",
-          "detail": "CANLI 23'",
+          "detail": "CANLI 24'",
           "venue": "URSAPHARM-Arena an der Kaiserlinde",
           "events": [
             "13' Francis-Ikechukwu Onyeka (Goal)",
