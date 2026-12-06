@@ -1,9 +1,21 @@
 {
-  "updated_at": "06.12.2026 16:00",
+  "updated_at": "06.12.2026 16:01",
   "leagues": [
     {
       "name": "Süper Lig",
       "matches": [
+        {
+          "league": "Süper Lig",
+          "home": "Besiktas",
+          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/1895.png",
+          "away": "Samsunspor",
+          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/11429.png",
+          "score": "0 - 0",
+          "detail": "CANLI 1'",
+          "venue": "Vodafone Park",
+          "events": [],
+          "live": true
+        },
         {
           "league": "Süper Lig",
           "home": "Genclerbirli",
@@ -35,18 +47,6 @@
             "86' Mustafa Fettahoglu (Yellow Card)",
             "90'+2' Metehan Altunbas (Goal)"
           ],
-          "live": false
-        },
-        {
-          "league": "Süper Lig",
-          "home": "Besiktas",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/1895.png",
-          "away": "Samsunspor",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/11429.png",
-          "score": "VS",
-          "detail": "Scheduled",
-          "venue": "Vodafone Park",
-          "events": [],
           "live": false
         },
         {
@@ -280,7 +280,7 @@
           "away": "Torino",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/239.png",
           "score": "2 - 1",
-          "detail": "CANLI 71'",
+          "detail": "CANLI 72'",
           "venue": "Stadio Luigi Ferraris",
           "events": [
             "13' Cesare Casadei (Goal - Header)",
