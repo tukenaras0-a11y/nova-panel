@@ -1,26 +1,41 @@
 name: Nova Telegram Bot
+
 on:
   schedule:
-    - cron: '*/15 * * * *'
+    - cron: "*/5 * * * *"
   workflow_dispatch:
+
 permissions:
   contents: write
+
 jobs:
   run-bot:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
+      - name: Depoyu cek
+        uses: actions/checkout@v4
+
+      - name: Python kur
+        uses: actions/setup-python@v5
         with:
-          python-version: '3.11'
-      - name: Run Telegram Bot
+          python-version: "3.11"
+
+      - name: Bagimliliklari yukle
+        run: pip install requests
+
+      - name: Run python tg_bot.py
         env:
+          IPTV_USER: ${{ secrets.IPTV_USER }}
+          IPTV_PASS: ${{ secrets.IPTV_PASS }}
           TG_BOT_TOKEN: ${{ secrets.TG_BOT_TOKEN }}
         run: python tg_bot.py
-      - name: Save Sent History
+
+      - name: Gonderilenler listesini kaydet
         run: |
-          git config user.name "NovaBot"
-          git config user.email "bot@novaiptv.local"
-          git add tg_sent.json
-          git commit -m "Update sent list" || exit 0
-          git push
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add gonderilenler.json
+          if ! git diff --staged --quiet; then
+            git commit -m "chore: gonderilen icerikleri guncelle"
+            git push
+          fi
