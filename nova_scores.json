@@ -1,5 +1,5 @@
 {
-  "updated_at": "06.12.2026 23:35",
+  "updated_at": "06.12.2026 23:36",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -278,11 +278,11 @@
           "away": "Betis",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/244.png",
           "score": "2 - 0",
-          "detail": "CANLI 33'",
+          "detail": "CANLI 34'",
           "venue": "Riyadh Air Metropolitano",
           "events": [
             "6' Marc Pubill (Goal)",
-            "31' Giuliano Simeone (Goal)"
+            "31' Giuliano Simeone (Goal - Volley)"
           ],
           "live": true
         },
