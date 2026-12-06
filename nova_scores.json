@@ -1,5 +1,5 @@
 {
-  "updated_at": "06.12.2026 20:21",
+  "updated_at": "06.12.2026 20:22",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -11,7 +11,7 @@
           "away": "Çorum FK",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/132334.png",
           "score": "2 - 0",
-          "detail": "CANLI 63'",
+          "detail": "CANLI 64'",
           "venue": "Papara Park",
           "events": [
             "10' Mohamed Salah (Goal)",
@@ -346,7 +346,7 @@
           "away": "Udinese",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/118.png",
           "score": "1 - 0",
-          "detail": "CANLI 20'",
+          "detail": "CANLI 21'",
           "venue": "Allianz Stadium",
           "events": [
             "17' Christian Kabasele (Own Goal)"
