@@ -1,5 +1,5 @@
 {
-  "updated_at": "06.12.2026 11:13",
+  "updated_at": "06.12.2026 11:14",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -319,118 +319,26 @@
       "matches": [
         {
           "league": "Bundesliga",
-          "home": "Union Berlin",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/598.png",
-          "away": "Hamburg",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/127.png",
-          "score": "1 - 2",
-          "detail": "FT",
-          "venue": "Stadion An der Alten Försterei",
-          "events": [
-            "17' Fabio Vieira (Penalty - Scored)",
-            "20' Andrej Ilić (Goal)",
-            "73' Alexander Røssing-Lelesiit (Yellow Card)",
-            "73' Janik Haberer (Yellow Card)",
-            "89' Michel Aebischer (Yellow Card)",
-            "90'+2' Nicolás Capaldo (Goal - Volley)"
-          ],
+          "home": "Schalke",
+          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/133.png",
+          "away": "Dortmund",
+          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/124.png",
+          "score": "VS",
+          "detail": "Scheduled",
+          "venue": "Veltins Arena",
+          "events": [],
           "live": false
         },
         {
           "league": "Bundesliga",
-          "home": "Leverkusen",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/131.png",
-          "away": "Gladbach",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/268.png",
-          "score": "3 - 1",
-          "detail": "FT",
-          "venue": "BayArena",
-          "events": [
-            "4' Wael Mohya (Goal)",
-            "55' Malik Tillman (Yellow Card)",
-            "80' Patrik Schick (Penalty - Scored)",
-            "89' Patrik Schick (Goal - Header)",
-            "90'+5' Philipp Sander (Yellow Card)",
-            "90'+6' Patrik Schick (Penalty - Scored)"
-          ],
-          "live": false
-        },
-        {
-          "league": "Bundesliga",
-          "home": "Augsburg",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/3841.png",
-          "away": "Cologne",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/122.png",
-          "score": "2 - 0",
-          "detail": "FT",
-          "venue": "WWK Arena",
-          "events": [
-            "39'  (Yellow Card)",
-            "75' Borna Sosa (Own Goal)",
-            "78' Calvin Brackelmann (Yellow Card)",
-            "87' Malek El Mala (Yellow Card)",
-            "90'+1' Jahmai Simpson-Pusey (Own Goal)",
-            "90'+4' Said El Mala (Yellow Card)",
-            "90'+4' Fabian Rieder (Yellow Card)"
-          ],
-          "live": false
-        },
-        {
-          "league": "Bundesliga",
-          "home": "RB Leipzig",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/11420.png",
-          "away": "Mainz",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/2950.png",
-          "score": "1 - 3",
-          "detail": "FT",
-          "venue": "Red Bull Arena",
-          "events": [
-            "2' Phillip Tietz (Goal)",
-            "10' Rocco Reitz (Goal)",
-            "23' Danny da Costa (Yellow Card)",
-            "82' Lee Jae-Sung (Goal)",
-            "85' Max Finkgrafe (Own Goal)",
-            "87' Eric Martel (Yellow Card)"
-          ],
-          "live": false
-        },
-        {
-          "league": "Bundesliga",
-          "home": "Freiburg",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/126.png",
-          "away": "Hoffenheim",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/7911.png",
-          "score": "1 - 1",
-          "detail": "FT",
-          "venue": "Europa-Park Stadion",
-          "events": [
-            "26' Vincenzo Grifo (Goal)",
-            "37' Adam Daghim (Goal)",
-            "52' Vladimír Coufal (Yellow Card)",
-            "63' Philipp Lienhart (Yellow Card)",
-            "73' Rihito Yamamoto (Yellow Card)",
-            "77' Igor Matanovic (Yellow Card)"
-          ],
-          "live": false
-        },
-        {
-          "league": "Bundesliga",
-          "home": "Frankfurt",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/125.png",
-          "away": "Bremen",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/137.png",
-          "score": "2 - 1",
-          "detail": "FT",
-          "venue": "Deutsche Bank Park",
-          "events": [
-            "11' Olivier Deman (Yellow Card)",
-            "14' Can Uzun (Yellow Card)",
-            "20' Mick Schmetgens (Goal)",
-            "29' Marco Friedl (Own Goal)",
-            "64' Farès Chaïbi (Goal)",
-            "71' Amos Pieper (Yellow Card)",
-            "81' Mick Schmetgens (Yellow Card)"
-          ],
+          "home": "Elversberg",
+          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/10388.png",
+          "away": "Stuttgart",
+          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/134.png",
+          "score": "VS",
+          "detail": "Scheduled",
+          "venue": "URSAPHARM-Arena an der Kaiserlinde",
+          "events": [],
           "live": false
         }
       ]
