@@ -1,5 +1,5 @@
 {
-  "updated_at": "06.12.2026 19:31",
+  "updated_at": "06.12.2026 19:32",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -11,7 +11,7 @@
           "away": "Çorum FK",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/132334.png",
           "score": "2 - 0",
-          "detail": "CANLI 31'",
+          "detail": "CANLI 32'",
           "venue": "Papara Park",
           "events": [
             "10' Mohamed Salah (Goal)",
@@ -212,7 +212,7 @@
           "away": "Arsenal",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/359.png",
           "score": "0 - 0",
-          "detail": "CANLI 1'",
+          "detail": "CANLI 2'",
           "venue": "Tottenham Hotspur Stadium",
           "events": [],
           "live": true
@@ -269,7 +269,7 @@
           "away": "Real Madrid",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/86.png",
           "score": "1 - 0",
-          "detail": "CANLI 54'",
+          "detail": "CANLI 55'",
           "venue": "San Mamés",
           "events": [
             "20' Eduardo Camavinga (Yellow Card)",
@@ -403,6 +403,18 @@
       "matches": [
         {
           "league": "Bundesliga",
+          "home": "Elversberg",
+          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/10388.png",
+          "away": "Stuttgart",
+          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/134.png",
+          "score": "0 - 0",
+          "detail": "CANLI 1'",
+          "venue": "URSAPHARM-Arena an der Kaiserlinde",
+          "events": [],
+          "live": true
+        },
+        {
+          "league": "Bundesliga",
           "home": "Schalke",
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/133.png",
           "away": "Dortmund",
@@ -417,18 +429,6 @@
             "90'+3' Felix Nmecha (Yellow Card)",
             "90'+3' Hasan Kurucay (Yellow Card)"
           ],
-          "live": false
-        },
-        {
-          "league": "Bundesliga",
-          "home": "Elversberg",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/10388.png",
-          "away": "Stuttgart",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/134.png",
-          "score": "VS",
-          "detail": "Scheduled",
-          "venue": "URSAPHARM-Arena an der Kaiserlinde",
-          "events": [],
           "live": false
         }
       ]
