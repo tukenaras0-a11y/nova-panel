@@ -1,5 +1,5 @@
 {
-  "updated_at": "06.12.2026 20:32",
+  "updated_at": "06.12.2026 20:33",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -11,7 +11,7 @@
           "away": "Çorum FK",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/132334.png",
           "score": "2 - 0",
-          "detail": "CANLI 74'",
+          "detail": "CANLI 75'",
           "venue": "Papara Park",
           "events": [
             "10' Mohamed Salah (Goal)",
@@ -271,6 +271,18 @@
       "matches": [
         {
           "league": "La Liga",
+          "home": "Getafe",
+          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/2922.png",
+          "away": "Valencia",
+          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/94.png",
+          "score": "0 - 0",
+          "detail": "CANLI 1'",
+          "venue": "Estadio Coliseum",
+          "events": [],
+          "live": true
+        },
+        {
+          "league": "La Liga",
           "home": "Osasuna",
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/97.png",
           "away": "Elche",
@@ -313,18 +325,6 @@
         },
         {
           "league": "La Liga",
-          "home": "Getafe",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/2922.png",
-          "away": "Valencia",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/94.png",
-          "score": "VS",
-          "detail": "Scheduled",
-          "venue": "Estadio Coliseum",
-          "events": [],
-          "live": false
-        },
-        {
-          "league": "La Liga",
           "home": "Atlético",
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/1068.png",
           "away": "Betis",
@@ -347,7 +347,7 @@
           "away": "Udinese",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/118.png",
           "score": "1 - 0",
-          "detail": "CANLI 31'",
+          "detail": "CANLI 32'",
           "venue": "Allianz Stadium",
           "events": [
             "17' Christian Kabasele (Own Goal)",
