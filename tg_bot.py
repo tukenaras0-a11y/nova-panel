@@ -6,8 +6,7 @@ SRV = "http://vipxmedia.online:8080"
 USER = "uuPKde6ovq"
 PASS = "sXIj1NSEhT"
 STATE_FILE = "tg_sent.json"
-
-print("TOKEN UZUNLUGU:", len(TOKEN))
+TG_BASE = "https://telegram.org" + TOKEN
 
 def get_json(url):
     req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0"})
@@ -17,18 +16,16 @@ def get_json(url):
 def send_tg(photo_url, caption):
     if photo_url and photo_url.startswith("http"):
         try:
-            api = f"https://telegram.org{TOKEN}/sendPhoto"
             data = json.dumps({"chat_id": CHAT_ID, "photo": photo_url, "caption": caption, "parse_mode": "HTML"}).encode("utf-8")
-            req = urllib.request.Request(api, data=data, headers={"Content-Type": "application/json"})
+            req = urllib.request.Request(TG_BASE + "/sendPhoto", data=data, headers={"Content-Type": "application/json"})
             with urllib.request.urlopen(req, timeout=20) as r:
                 print("PHOTO OK:", r.read().decode())
                 return True
         except Exception as e:
             print("PHOTO HATA (METINE GECILIYOR):", e)
     try:
-        api = f"https://telegram.org{TOKEN}/sendMessage"
         data = json.dumps({"chat_id": CHAT_ID, "text": caption, "parse_mode": "HTML"}).encode("utf-8")
-        req = urllib.request.Request(api, data=data, headers={"Content-Type": "application/json"})
+        req = urllib.request.Request(TG_BASE + "/sendMessage", data=data, headers={"Content-Type": "application/json"})
         with urllib.request.urlopen(req, timeout=20) as r:
             print("TEXT OK:", r.read().decode())
             return True
