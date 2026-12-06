@@ -1,5 +1,5 @@
 {
-  "updated_at": "06.12.2026 19:24",
+  "updated_at": "06.12.2026 19:25",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -10,11 +10,12 @@
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/997.png",
           "away": "Çorum FK",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/132334.png",
-          "score": "1 - 0",
-          "detail": "CANLI 24'",
+          "score": "2 - 0",
+          "detail": "CANLI 25'",
           "venue": "Papara Park",
           "events": [
-            "10' Mohamed Salah (Goal)"
+            "10' Mohamed Salah (Goal)",
+            "24' Ali Habesoglu (Goal)"
           ],
           "live": true
         },
@@ -268,7 +269,7 @@
           "away": "Real Madrid",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/86.png",
           "score": "0 - 0",
-          "detail": "CANLI 46'",
+          "detail": "CANLI 47'",
           "venue": "San Mamés",
           "events": [
             "20' Eduardo Camavinga (Yellow Card)",
