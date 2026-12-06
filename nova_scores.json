@@ -1,5 +1,5 @@
 {
-  "updated_at": "06.12.2026 21:44",
+  "updated_at": "06.12.2026 21:45",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -278,9 +278,11 @@
           "away": "Valencia",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/94.png",
           "score": "0 - 0",
-          "detail": "CANLI 55'",
+          "detail": "CANLI 56'",
           "venue": "Estadio Coliseum",
-          "events": [],
+          "events": [
+            "54' Enes Ünal (Yellow Card)"
+          ],
           "live": true
         },
         {
@@ -349,7 +351,7 @@
           "away": "Udinese",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/118.png",
           "score": "4 - 0",
-          "detail": "CANLI 87'",
+          "detail": "CANLI 88'",
           "venue": "Allianz Stadium",
           "events": [
             "17' Christian Kabasele (Own Goal)",
