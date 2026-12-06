@@ -1,5 +1,5 @@
 {
-  "updated_at": "06.12.2026 18:50",
+  "updated_at": "06.12.2026 18:51",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -209,7 +209,7 @@
           "away": "Fulham",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/370.png",
           "score": "2 - 2",
-          "detail": "CANLI 90'+1'",
+          "detail": "CANLI 90'+2'",
           "venue": "Hill Dickinson Stadium",
           "events": [
             "10' Calvin Bassey (Yellow Card)",
@@ -229,7 +229,7 @@
           "away": "Sunderland",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/366.png",
           "score": "0 - 1",
-          "detail": "CANLI 86'",
+          "detail": "CANLI 87'",
           "venue": "St. James' Park",
           "events": [
             "45'+4' Amar Dedic (Yellow Card)",
@@ -264,12 +264,12 @@
           "away": "Real Madrid",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/86.png",
           "score": "0 - 0",
-          "detail": "CANLI 34'",
+          "detail": "CANLI 35'",
           "venue": "San Mamés",
           "events": [
             "20' Eduardo Camavinga (Yellow Card)",
             "27' Nico Williams (Yellow Card)",
-            "30' Aurélien Tchouaméni (Yellow Card)"
+            "33' Aurélien Tchouaméni (Red Card)"
           ],
           "live": true
         },
@@ -399,7 +399,7 @@
           "away": "Dortmund",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/124.png",
           "score": "0 - 1",
-          "detail": "CANLI 61'",
+          "detail": "CANLI 62'",
           "venue": "Veltins Arena",
           "events": [
             "15' Mert Can Ayhan (Yellow Card)",
