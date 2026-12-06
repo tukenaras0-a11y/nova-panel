@@ -1,5 +1,5 @@
 {
-  "updated_at": "06.12.2026 19:40",
+  "updated_at": "06.12.2026 19:41",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -269,7 +269,7 @@
           "away": "Real Madrid",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/86.png",
           "score": "1 - 1",
-          "detail": "CANLI 63'",
+          "detail": "CANLI 64'",
           "venue": "San Mamés",
           "events": [
             "20' Eduardo Camavinga (Yellow Card)",
@@ -410,7 +410,7 @@
           "away": "Stuttgart",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/134.png",
           "score": "0 - 0",
-          "detail": "CANLI 9'",
+          "detail": "CANLI 10'",
           "venue": "URSAPHARM-Arena an der Kaiserlinde",
           "events": [],
           "live": true
