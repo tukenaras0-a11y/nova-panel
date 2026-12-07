@@ -1,5 +1,5 @@
 {
-  "updated_at": "07.12.2026 21:47",
+  "updated_at": "07.12.2026 21:48",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -11,13 +11,15 @@
           "away": "Goztepe",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/789.png",
           "score": "1 - 1",
-          "detail": "CANLI 90'",
+          "detail": "CANLI 90'+1'",
           "venue": "Recep Tayyip Erdogan Stadium",
           "events": [
             "55' Thiemoko Diarra (Goal)",
             "70' Adem Arous (Yellow Card)",
             "71' Cláudio Winck (Yellow Card)",
-            "88' André Henrique (Goal)"
+            "88' André Henrique (Goal)",
+            "88' Sinclair Armstrong (Yellow Card)",
+            "89' Andreas Gianniotis (Yellow Card)"
           ],
           "live": true
         }
@@ -226,7 +228,7 @@
           "away": "Sassuolo",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/3997.png",
           "score": "1 - 1",
-          "detail": "CANLI 55'",
+          "detail": "CANLI 56'",
           "venue": "Stadio Pier Luigi Penzo",
           "events": [
             "11' Kieron Bowie (Goal)",
