@@ -1,5 +1,5 @@
 {
-  "updated_at": "07.12.2026 21:45",
+  "updated_at": "07.12.2026 21:46",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -16,7 +16,8 @@
           "events": [
             "55' Thiemoko Diarra (Goal)",
             "70' Adem Arous (Yellow Card)",
-            "71' Cláudio Winck (Yellow Card)"
+            "71' Cláudio Winck (Yellow Card)",
+            "88' André Henrique (Goal)"
           ],
           "live": true
         }
@@ -225,7 +226,7 @@
           "away": "Sassuolo",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/3997.png",
           "score": "1 - 1",
-          "detail": "CANLI 53'",
+          "detail": "CANLI 54'",
           "venue": "Stadio Pier Luigi Penzo",
           "events": [
             "11' Kieron Bowie (Goal)",
