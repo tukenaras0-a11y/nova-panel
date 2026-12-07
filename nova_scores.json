@@ -1,5 +1,5 @@
 {
-  "updated_at": "08.12.2026 00:52",
+  "updated_at": "08.12.2026 00:53",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -211,7 +211,7 @@
           "away": "Málaga",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/99.png",
           "score": "6 - 1",
-          "detail": "CANLI 90'+1'",
+          "detail": "CANLI 90'+2'",
           "venue": "Ramón Sánchez Pizjuán Stadium",
           "events": [
             "8' Rubén Vargas (Goal)",
@@ -224,7 +224,8 @@
             "59' Carlos Puga (Yellow Card)",
             "68' Rubén Vargas (Goal)",
             "81' Peque (Goal)",
-            "85' Isaac Romero (Goal - Volley)"
+            "85' Isaac Romero (Goal - Volley)",
+            "90' Giorgi Kochorashvili (Yellow Card)"
           ],
           "live": true
         }
