@@ -1,5 +1,5 @@
 {
-  "updated_at": "07.12.2026 19:59",
+  "updated_at": "07.12.2026 20:00",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -10,11 +10,11 @@
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/6870.png",
           "away": "Goztepe",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/789.png",
-          "score": "VS",
-          "detail": "Scheduled",
+          "score": "0 - 0",
+          "detail": "CANLI 1'",
           "venue": "Recep Tayyip Erdogan Stadium",
           "events": [],
-          "live": false
+          "live": true
         }
       ]
     },
