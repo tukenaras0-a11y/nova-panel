@@ -1,5 +1,5 @@
 {
-  "updated_at": "08.12.2026 00:44",
+  "updated_at": "08.12.2026 00:45",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -211,7 +211,7 @@
           "away": "Málaga",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/99.png",
           "score": "5 - 1",
-          "detail": "CANLI 83'",
+          "detail": "CANLI 84'",
           "venue": "Ramón Sánchez Pizjuán Stadium",
           "events": [
             "8' Rubén Vargas (Goal)",
@@ -234,27 +234,6 @@
       "matches": [
         {
           "league": "Serie A",
-          "home": "Fiorentina",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/109.png",
-          "away": "Cagliari",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/2925.png",
-          "score": "3 - 1",
-          "detail": "CANLI 90'+5'",
-          "venue": "Stadio Artemio Franchi",
-          "events": [
-            "14' Michel Adopo (Goal)",
-            "39' Mateo Pellegrino (Goal - Header)",
-            "44' Mateo Pellegrino (Goal)",
-            "52' Alessandro Deiola (Yellow Card)",
-            "65' Pedro Gonçalves (Yellow Card)",
-            "70' Alessandro Romano (Yellow Card)",
-            "87' Paul Mendy (Red Card)",
-            "90'+2' Christ Inao Oulaï (Goal)"
-          ],
-          "live": true
-        },
-        {
-          "league": "Serie A",
           "home": "Venezia",
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/17530.png",
           "away": "Sassuolo",
@@ -274,6 +253,27 @@
             "73' Andrea Adorante (Goal - Header)",
             "79' Duje Caleta-Car (Yellow Card)",
             "90'+6' Antoine Hainaut (Yellow Card)"
+          ],
+          "live": false
+        },
+        {
+          "league": "Serie A",
+          "home": "Fiorentina",
+          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/109.png",
+          "away": "Cagliari",
+          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/2925.png",
+          "score": "3 - 1",
+          "detail": "FT",
+          "venue": "Stadio Artemio Franchi",
+          "events": [
+            "14' Michel Adopo (Goal)",
+            "39' Mateo Pellegrino (Goal - Header)",
+            "44' Mateo Pellegrino (Goal)",
+            "52' Alessandro Deiola (Yellow Card)",
+            "65' Pedro Gonçalves (Yellow Card)",
+            "70' Alessandro Romano (Yellow Card)",
+            "87' Paul Mendy (Red Card)",
+            "90'+2' Christ Inao Oulaï (Goal)"
           ],
           "live": false
         }
