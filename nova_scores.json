@@ -1,5 +1,5 @@
 {
-  "updated_at": "07.12.2026 21:40",
+  "updated_at": "07.12.2026 21:41",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -11,7 +11,7 @@
           "away": "Goztepe",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/789.png",
           "score": "1 - 0",
-          "detail": "CANLI 83'",
+          "detail": "CANLI 84'",
           "venue": "Recep Tayyip Erdogan Stadium",
           "events": [
             "55' Thiemoko Diarra (Goal)",
@@ -231,7 +231,8 @@
             "11' Kieron Bowie (Goal)",
             "18' Kieron Bowie (Red Card)",
             "22' Simon Sohm (Yellow Card)",
-            "45' Matías Moreno (Yellow Card)"
+            "45' Matías Moreno (Yellow Card)",
+            "48' Andrea Adorante (Goal)"
           ],
           "live": true
         },
