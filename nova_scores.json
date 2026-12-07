@@ -1,5 +1,5 @@
 {
-  "updated_at": "07.12.2026 23:02",
+  "updated_at": "07.12.2026 23:03",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -227,10 +227,12 @@
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/109.png",
           "away": "Cagliari",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/2925.png",
-          "score": "0 - 0",
-          "detail": "CANLI 14'",
+          "score": "0 - 1",
+          "detail": "CANLI 15'",
           "venue": "Stadio Artemio Franchi",
-          "events": [],
+          "events": [
+            "14' Michel Adopo (Goal)"
+          ],
           "live": true
         },
         {
