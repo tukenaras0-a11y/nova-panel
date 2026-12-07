@@ -1,5 +1,5 @@
 {
-  "updated_at": "07.12.2026 11:09",
+  "updated_at": "07.12.2026 11:10",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -216,82 +216,26 @@
       "matches": [
         {
           "league": "Serie A",
-          "home": "Genoa",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/3263.png",
-          "away": "Torino",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/239.png",
-          "score": "2 - 2",
-          "detail": "FT",
-          "venue": "Stadio Luigi Ferraris",
-          "events": [
-            "13' Cesare Casadei (Goal - Header)",
-            "18' Rolando Mandragora (Yellow Card)",
-            "34' Gvidas Gineitis (Yellow Card)",
-            "35' Hamed Traoré (Goal - Free-kick)",
-            "61' Junior Messias (Goal)",
-            "68' Gaetano Oristanio (Yellow Card)",
-            "89' Pietro Pellegri (Goal)",
-            "90'+1' Lorenzo Venturino (Yellow Card)"
-          ],
+          "home": "Venezia",
+          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/17530.png",
+          "away": "Sassuolo",
+          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/3997.png",
+          "score": "VS",
+          "detail": "Scheduled",
+          "venue": "Stadio Pier Luigi Penzo",
+          "events": [],
           "live": false
         },
         {
           "league": "Serie A",
-          "home": "Lazio",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/112.png",
-          "away": "Atalanta",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/105.png",
-          "score": "2 - 2",
-          "detail": "FT",
-          "venue": "Olimpico",
-          "events": [
-            "15' Franck Kessié (Yellow Card)",
-            "20' Franck Kessié (Penalty - Scored)",
-            "27' Nikola Krstovic (Goal - Header)",
-            "35' Romano Floriani (Goal)",
-            "46' Mattia Zaccagni (Goal)",
-            "62' Jon Rowe (Yellow Card)",
-            "74' Fisayo Dele-Bashiru (Red Card)",
-            "80' Thomas Kristensen (Yellow Card)",
-            "85' Davide Zappacosta (Yellow Card)",
-            "90' Alfonso Pedraza (Yellow Card)"
-          ],
-          "live": false
-        },
-        {
-          "league": "Serie A",
-          "home": "Juventus",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/111.png",
-          "away": "Udinese",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/118.png",
-          "score": "4 - 0",
-          "detail": "FT",
-          "venue": "Allianz Stadium",
-          "events": [
-            "17' Christian Kabasele (Own Goal)",
-            "24' Hassane Kamara (Yellow Card)",
-            "51' Nick Woltemade (Goal)",
-            "58' Bayo Youssouf (Yellow Card)",
-            "77' Kerim Alajbegovic (Goal)",
-            "80' Jérémie Boga (Goal)"
-          ],
-          "live": false
-        },
-        {
-          "league": "Serie A",
-          "home": "Milan",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/103.png",
-          "away": "Parma",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/115.png",
-          "score": "1 - 0",
-          "detail": "FT",
-          "venue": "San Siro",
-          "events": [
-            "49' Abdoulaye Ndiaye (Yellow Card)",
-            "70' Giovanni Fabbian (Yellow Card)",
-            "83' Ardon Jashari (Goal - Volley)",
-            "90'+5' Giovanni Fabbian (Red Card)"
-          ],
+          "home": "Fiorentina",
+          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/109.png",
+          "away": "Cagliari",
+          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/2925.png",
+          "score": "VS",
+          "detail": "Scheduled",
+          "venue": "Stadio Artemio Franchi",
+          "events": [],
           "live": false
         }
       ]
