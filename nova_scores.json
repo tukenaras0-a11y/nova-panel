@@ -1,93 +1,19 @@
 {
-  "updated_at": "07.12.2026 10:59",
+  "updated_at": "07.12.2026 11:00",
   "leagues": [
     {
       "name": "Süper Lig",
       "matches": [
         {
           "league": "Süper Lig",
-          "home": "Erzurum",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/19267.png",
-          "away": "Kocaelispor",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/995.png",
-          "score": "2 - 2",
-          "detail": "FT",
-          "venue": "Erzurum Kazim Karabekir",
-          "events": [
-            "38' Tayfur Bingöl (Yellow Card)",
-            "45'+1' Rigoberto Rivas (Yellow Card)",
-            "53' Florian Ayé (Goal)",
-            "72' Amar Gerxhaliu (Yellow Card)",
-            "79' Eren Tozlu (Penalty - Scored)",
-            "83' Amar Gerxhaliu (Goal)",
-            "86' Mustafa Fettahoglu (Yellow Card)",
-            "90'+2' Metehan Altunbas (Goal)"
-          ],
-          "live": false
-        },
-        {
-          "league": "Süper Lig",
-          "home": "Besiktas",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/1895.png",
-          "away": "Samsunspor",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/11429.png",
-          "score": "6 - 2",
-          "detail": "FT",
-          "venue": "Vodafone Park",
-          "events": [
-            "19' Dusan Vlahovic (Goal)",
-            "20'  (Yellow Card)",
-            "45' Josafat Mendes (Red Card)",
-            "45'+2' Antoine Sekongo (Yellow Card)",
-            "53' Mohamed Bayo (Goal)",
-            "65' Tanguy Coulibaly (Yellow Card)",
-            "66' Leandro Trossard (Yellow Card)",
-            "70' Fabio Miretti (Goal)",
-            "73' Oh Hyeon-Gyu (Goal)",
-            "76' Mohamed Bayo (Goal)",
-            "83' Fabio Miretti (Goal)",
-            "88' Fabio Miretti (Goal)",
-            "90'+1' Oh Hyeon-Gyu (Goal)"
-          ],
-          "live": false
-        },
-        {
-          "league": "Süper Lig",
-          "home": "Genclerbirli",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/996.png",
-          "away": "Eyupspor",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/20729.png",
-          "score": "0 - 0",
-          "detail": "FT",
-          "venue": "Eryaman Stadium",
-          "events": [
-            "45' Tashkin Ilter (Yellow Card)",
-            "45'+1' Arda Çelik (Yellow Card)",
-            "61' Pedro Pereira (Yellow Card)",
-            "70' Lenny Pintor (Yellow Card)",
-            "73' Yiğit Demir (Yellow Card)",
-            "80' Lenny Pintor (Red Card)",
-            "86' Ogulcan Ülgün (Yellow Card)",
-            "90'+6' Cheikh Niasse (Yellow Card)"
-          ],
-          "live": false
-        },
-        {
-          "league": "Süper Lig",
-          "home": "Trabzonspor",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/997.png",
-          "away": "Çorum FK",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/132334.png",
-          "score": "3 - 0",
-          "detail": "FT",
-          "venue": "Papara Park",
-          "events": [
-            "10' Mohamed Salah (Goal)",
-            "24' Ali Habesoglu (Goal)",
-            "40' Arda Hilmi Şengül (Yellow Card)",
-            "69' Ermin Mahmic (Yellow Card)",
-            "90'+1' Paul Onuachu (Goal)"
-          ],
+          "home": "Kasimpasa",
+          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/6870.png",
+          "away": "Goztepe",
+          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/789.png",
+          "score": "VS",
+          "detail": "Scheduled",
+          "venue": "Recep Tayyip Erdogan Stadium",
+          "events": [],
           "live": false
         }
       ]
