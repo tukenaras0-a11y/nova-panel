@@ -1,5 +1,5 @@
 {
-  "updated_at": "07.12.2026 20:54",
+  "updated_at": "07.12.2026 20:55",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -221,11 +221,12 @@
           "away": "Sassuolo",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/3997.png",
           "score": "0 - 1",
-          "detail": "CANLI 23'",
+          "detail": "CANLI 24'",
           "venue": "Stadio Pier Luigi Penzo",
           "events": [
             "11' Kieron Bowie (Goal)",
-            "18' Kieron Bowie (Red Card)"
+            "18' Kieron Bowie (Red Card)",
+            "22' Simon Sohm (Yellow Card)"
           ],
           "live": true
         },
