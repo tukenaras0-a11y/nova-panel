@@ -1,5 +1,5 @@
 {
-  "updated_at": "07.12.2026 21:13",
+  "updated_at": "07.12.2026 21:14",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -10,8 +10,8 @@
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/6870.png",
           "away": "Goztepe",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/789.png",
-          "score": "0 - 0",
-          "detail": "CANLI 56'",
+          "score": "1 - 0",
+          "detail": "CANLI 57'",
           "venue": "Recep Tayyip Erdogan Stadium",
           "events": [
             "55' Thiemoko Diarra (Goal)"
@@ -223,7 +223,7 @@
           "away": "Sassuolo",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/3997.png",
           "score": "0 - 1",
-          "detail": "CANLI 42'",
+          "detail": "CANLI 43'",
           "venue": "Stadio Pier Luigi Penzo",
           "events": [
             "11' Kieron Bowie (Goal)",
