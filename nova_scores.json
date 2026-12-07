@@ -1,5 +1,5 @@
 {
-  "updated_at": "07.12.2026 11:04",
+  "updated_at": "07.12.2026 11:05",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -199,91 +199,14 @@
       "matches": [
         {
           "league": "La Liga",
-          "home": "Osasuna",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/97.png",
-          "away": "Elche",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/3751.png",
-          "score": "2 - 0",
-          "detail": "FT",
-          "venue": "El Sadar",
-          "events": [
-            "3' Aimar Oroz (Goal)",
-            "20' Javier Morcillo (Yellow Card)",
-            "33' Lucas Torró (Yellow Card)",
-            "50' Ante Budimir (Penalty - Scored)"
-          ],
-          "live": false
-        },
-        {
-          "league": "La Liga",
-          "home": "Athletic",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/93.png",
-          "away": "Real Madrid",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/86.png",
-          "score": "1 - 1",
-          "detail": "FT",
-          "venue": "San Mamés",
-          "events": [
-            "20' Eduardo Camavinga (Yellow Card)",
-            "27' Nico Williams (Yellow Card)",
-            "33' Aurélien Tchouaméni (Red Card)",
-            "39' Oihan Sancet (Yellow Card)",
-            "42'  (Yellow Card)",
-            "45'+1' Beñat Gerenabarrena (Yellow Card)",
-            "51' Aymeric Laporte (Goal - Header)",
-            "56' Dean Huijsen (Goal)",
-            "57' Beñat Prados (Yellow Card)",
-            "74' Hugo Rincón (Yellow Card)",
-            "90'+3' Denzel Dumfries (Yellow Card)",
-            "90'+4' Aitor Paredes (Yellow Card)"
-          ],
-          "live": false
-        },
-        {
-          "league": "La Liga",
-          "home": "Getafe",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/2922.png",
-          "away": "Valencia",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/94.png",
-          "score": "0 - 3",
-          "detail": "FT",
-          "venue": "Estadio Coliseum",
-          "events": [
-            "54' Enes Ünal (Yellow Card)",
-            "55' Pepelu (Yellow Card)",
-            "56' Ramón Terrats (Yellow Card)",
-            "58' Sebastián Boselli (Yellow Card)",
-            "65' Pepelu (Penalty - Scored)",
-            "68' Arnaut Danjuma (Goal)",
-            "78' Arnaut Danjuma (Goal)",
-            "90'+2' Sebastián Boselli (Red Card)"
-          ],
-          "live": false
-        },
-        {
-          "league": "La Liga",
-          "home": "Atlético",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/1068.png",
-          "away": "Betis",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/244.png",
-          "score": "5 - 6",
-          "detail": "FT",
-          "venue": "Riyadh Air Metropolitano",
-          "events": [
-            "6' Marc Pubill (Goal)",
-            "31' Giuliano Simeone (Goal)",
-            "39' Isco (Goal)",
-            "46' Abde Ezzalzouli (Goal)",
-            "51' Cucho Hernández (Goal)",
-            "55' Nelson Deossa (Goal)",
-            "64' Álex Baena (Goal)",
-            "67' Jonathan David (Goal)",
-            "78' Marc Bartra (Yellow Card)",
-            "81' Alejandro Grimaldo (Penalty - Scored)",
-            "86' Troy Parrott (Goal)",
-            "90'+5' Dani Ceballos (Yellow Card)",
-            "90'+9' Abde Ezzalzouli (Goal)"
-          ],
+          "home": "Sevilla",
+          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/243.png",
+          "away": "Málaga",
+          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/99.png",
+          "score": "VS",
+          "detail": "Scheduled",
+          "venue": "Ramón Sánchez Pizjuán Stadium",
+          "events": [],
           "live": false
         }
       ]
