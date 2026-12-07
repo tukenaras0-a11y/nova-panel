@@ -1,5 +1,5 @@
 {
-  "updated_at": "08.12.2026 00:14",
+  "updated_at": "08.12.2026 00:15",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -211,7 +211,7 @@
           "away": "Málaga",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/99.png",
           "score": "3 - 1",
-          "detail": "CANLI 53'",
+          "detail": "CANLI 54'",
           "venue": "Ramón Sánchez Pizjuán Stadium",
           "events": [
             "8' Rubén Vargas (Goal)",
@@ -235,13 +235,14 @@
           "away": "Cagliari",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/2925.png",
           "score": "2 - 1",
-          "detail": "CANLI 65'",
+          "detail": "CANLI 66'",
           "venue": "Stadio Artemio Franchi",
           "events": [
             "14' Michel Adopo (Goal)",
             "39' Mateo Pellegrino (Goal - Header)",
             "44' Mateo Pellegrino (Goal)",
-            "52' Alessandro Deiola (Yellow Card)"
+            "52' Alessandro Deiola (Yellow Card)",
+            "65' Pedro Gonçalves (Yellow Card)"
           ],
           "live": true
         },
