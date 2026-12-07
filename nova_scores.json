@@ -1,5 +1,5 @@
 {
-  "updated_at": "07.12.2026 23:12",
+  "updated_at": "07.12.2026 23:13",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -211,7 +211,7 @@
           "away": "Málaga",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/99.png",
           "score": "1 - 0",
-          "detail": "CANLI 9'",
+          "detail": "CANLI 10'",
           "venue": "Ramón Sánchez Pizjuán Stadium",
           "events": [
             "8' Rubén Vargas (Goal)"
@@ -230,7 +230,7 @@
           "away": "Cagliari",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/2925.png",
           "score": "0 - 1",
-          "detail": "CANLI 24'",
+          "detail": "CANLI 25'",
           "venue": "Stadio Artemio Franchi",
           "events": [
             "14' Michel Adopo (Goal)"
