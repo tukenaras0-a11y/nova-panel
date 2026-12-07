@@ -1,5 +1,5 @@
 {
-  "updated_at": "07.12.2026 23:16",
+  "updated_at": "07.12.2026 23:17",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -210,11 +210,12 @@
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/243.png",
           "away": "Málaga",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/99.png",
-          "score": "1 - 0",
-          "detail": "CANLI 13'",
+          "score": "1 - 1",
+          "detail": "CANLI 14'",
           "venue": "Ramón Sánchez Pizjuán Stadium",
           "events": [
-            "8' Rubén Vargas (Goal)"
+            "8' Rubén Vargas (Goal)",
+            "13' Enrique Salas (Own Goal)"
           ],
           "live": true
         }
