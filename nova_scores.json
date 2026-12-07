@@ -1,5 +1,5 @@
 {
-  "updated_at": "08.12.2026 00:02",
+  "updated_at": "08.12.2026 00:03",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -234,13 +234,13 @@
           "away": "Cagliari",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/2925.png",
           "score": "2 - 1",
-          "detail": "CANLI 53'",
+          "detail": "CANLI 54'",
           "venue": "Stadio Artemio Franchi",
           "events": [
             "14' Michel Adopo (Goal)",
             "39' Mateo Pellegrino (Goal - Header)",
             "44' Mateo Pellegrino (Goal)",
-            "53' Alessandro Romano (Yellow Card)"
+            "52' Alessandro Deiola (Yellow Card)"
           ],
           "live": true
         },
