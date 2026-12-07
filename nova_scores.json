@@ -1,5 +1,5 @@
 {
-  "updated_at": "07.12.2026 21:27",
+  "updated_at": "07.12.2026 21:28",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -11,10 +11,11 @@
           "away": "Goztepe",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/789.png",
           "score": "1 - 0",
-          "detail": "CANLI 69'",
+          "detail": "CANLI 71'",
           "venue": "Recep Tayyip Erdogan Stadium",
           "events": [
-            "55' Thiemoko Diarra (Goal)"
+            "55' Thiemoko Diarra (Goal)",
+            "70' Adem Arous (Yellow Card)"
           ],
           "live": true
         }
