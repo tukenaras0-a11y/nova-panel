@@ -1,5 +1,5 @@
 {
-  "updated_at": "07.12.2026 22:57",
+  "updated_at": "07.12.2026 22:58",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -228,7 +228,7 @@
           "away": "Cagliari",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/2925.png",
           "score": "0 - 0",
-          "detail": "CANLI 8'",
+          "detail": "CANLI 10'",
           "venue": "Stadio Artemio Franchi",
           "events": [],
           "live": true
