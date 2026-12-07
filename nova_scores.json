@@ -1,5 +1,5 @@
 {
-  "updated_at": "07.12.2026 22:48",
+  "updated_at": "07.12.2026 22:49",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -223,6 +223,18 @@
       "matches": [
         {
           "league": "Serie A",
+          "home": "Fiorentina",
+          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/109.png",
+          "away": "Cagliari",
+          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/2925.png",
+          "score": "0 - 0",
+          "detail": "CANLI 1'",
+          "venue": "Stadio Artemio Franchi",
+          "events": [],
+          "live": true
+        },
+        {
+          "league": "Serie A",
           "home": "Venezia",
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/17530.png",
           "away": "Sassuolo",
@@ -243,18 +255,6 @@
             "79' Duje Caleta-Car (Yellow Card)",
             "90'+6' Antoine Hainaut (Yellow Card)"
           ],
-          "live": false
-        },
-        {
-          "league": "Serie A",
-          "home": "Fiorentina",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/109.png",
-          "away": "Cagliari",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/2925.png",
-          "score": "VS",
-          "detail": "Scheduled",
-          "venue": "Stadio Artemio Franchi",
-          "events": [],
           "live": false
         }
       ]
