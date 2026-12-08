@@ -1,5 +1,5 @@
 {
-  "updated_at": "08.12.2026 23:11",
+  "updated_at": "08.12.2026 23:12",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -28,7 +28,7 @@
           "away": "Galatasaray",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/432.png",
           "score": "0 - 0",
-          "detail": "CANLI 10'",
+          "detail": "CANLI 12'",
           "venue": "OPAP Arena",
           "events": [],
           "live": true
@@ -40,7 +40,7 @@
           "away": "Sporting",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/2250.png",
           "score": "0 - 0",
-          "detail": "CANLI 9'",
+          "detail": "CANLI 10'",
           "venue": "Olimpico",
           "events": [],
           "live": true
@@ -52,7 +52,7 @@
           "away": "PSG",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/160.png",
           "score": "0 - 0",
-          "detail": "CANLI 10'",
+          "detail": "CANLI 11'",
           "venue": "Villa Park",
           "events": [],
           "live": true
@@ -64,7 +64,7 @@
           "away": "Man City",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/382.png",
           "score": "0 - 0",
-          "detail": "CANLI 10'",
+          "detail": "CANLI 11'",
           "venue": "Spotify Camp Nou",
           "events": [],
           "live": true
@@ -76,7 +76,7 @@
           "away": "Slavia Prague",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/494.png",
           "score": "1 - 0",
-          "detail": "CANLI 11'",
+          "detail": "CANLI 12'",
           "venue": "Allianz Arena",
           "events": [
             "5' Hiroki Ito (Goal)"
@@ -90,7 +90,7 @@
           "away": "RB Leipzig",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/11420.png",
           "score": "0 - 0",
-          "detail": "CANLI 9'",
+          "detail": "CANLI 11'",
           "venue": "Old Trafford",
           "events": [],
           "live": true
@@ -101,11 +101,12 @@
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/114.png",
           "away": "Club Brugge",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/570.png",
-          "score": "0 - 0",
-          "detail": "CANLI 10'",
+          "score": "1 - 0",
+          "detail": "CANLI 11'",
           "venue": "Stadio Diego Armando Maradona",
           "events": [
-            "7' Felix Lemarechal (Yellow Card)"
+            "7' Felix Lemarechal (Yellow Card)",
+            "10' Rasmus Højlund (Goal)"
           ],
           "live": true
         },
