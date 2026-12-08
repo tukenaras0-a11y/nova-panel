@@ -1,5 +1,5 @@
 {
-  "updated_at": "09.12.2026 00:52",
+  "updated_at": "09.12.2026 00:53",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -50,7 +50,7 @@
           "away": "Sporting",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/2250.png",
           "score": "0 - 0",
-          "detail": "CANLI 90'+1'",
+          "detail": "CANLI 90'+3'",
           "venue": "Olimpico",
           "events": [
             "16' Eduardo Felicíssimo (Yellow Card)",
@@ -71,7 +71,7 @@
           "away": "Club Brugge",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/570.png",
           "score": "2 - 1",
-          "detail": "CANLI 90'+4'",
+          "detail": "CANLI 90'+5'",
           "venue": "Stadio Diego Armando Maradona",
           "events": [
             "7' Felix Lemarechal (Yellow Card)",
