@@ -1,5 +1,5 @@
 {
-  "updated_at": "08.12.2026 08:06",
+  "updated_at": "08.12.2026 08:07",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -266,45 +266,14 @@
       "matches": [
         {
           "league": "Bundesliga",
-          "home": "Schalke",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/133.png",
-          "away": "Dortmund",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/124.png",
-          "score": "0 - 1",
-          "detail": "FT",
-          "venue": "Veltins Arena",
-          "events": [
-            "15' Mert Can Ayhan (Yellow Card)",
-            "19' Serhou Guirassy (Goal)",
-            "86' Vitalie Becker (Yellow Card)",
-            "90'+3' Felix Nmecha (Yellow Card)",
-            "90'+3' Hasan Kurucay (Yellow Card)"
-          ],
-          "live": false
-        },
-        {
-          "league": "Bundesliga",
-          "home": "Elversberg",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/10388.png",
-          "away": "Stuttgart",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/134.png",
-          "score": "5 - 2",
-          "detail": "FT",
-          "venue": "URSAPHARM-Arena an der Kaiserlinde",
-          "events": [
-            "13' Francis-Ikechukwu Onyeka (Goal)",
-            "19' Noel Futkeu (Goal)",
-            "41' Noel Futkeu (Goal)",
-            "66' Lukasz Poreba (Yellow Card)",
-            "70' Ramon Hendriks (Yellow Card)",
-            "72' Maurice Krattenmacher (Goal)",
-            "74' Deniz Undav (Goal)",
-            "75' Francis-Ikechukwu Onyeka (Yellow Card)",
-            "76' Dzenan Pejcinovic (Goal - Header)",
-            "79' Lasse Günther (Goal)",
-            "80' Lasse Günther (Yellow Card)",
-            "82' Nikolas Nartey (Yellow Card)"
-          ],
+          "home": "Hamburg",
+          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/127.png",
+          "away": "Schalke",
+          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/133.png",
+          "score": "VS",
+          "detail": "Scheduled",
+          "venue": "Volksparkstadion",
+          "events": [],
           "live": false
         }
       ]
