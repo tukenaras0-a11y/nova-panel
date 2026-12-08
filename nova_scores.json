@@ -1,5 +1,5 @@
 {
-  "updated_at": "08.12.2026 20:45",
+  "updated_at": "08.12.2026 20:46",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -27,11 +27,11 @@
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/510.png",
           "away": "Feyenoord",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/142.png",
-          "score": "VS",
-          "detail": "Scheduled",
+          "score": "0 - 0",
+          "detail": "CANLI 1'",
           "venue": "Viking Stadion",
           "events": [],
-          "live": false
+          "live": true
         },
         {
           "league": "Şampiyonlar Ligi",
@@ -39,11 +39,11 @@
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/102.png",
           "away": "Sabah",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/21922.png",
-          "score": "VS",
-          "detail": "Scheduled",
+          "score": "0 - 0",
+          "detail": "CANLI 1'",
           "venue": "Estadio de la Cerámica",
           "events": [],
-          "live": false
+          "live": true
         },
         {
           "league": "Şampiyonlar Ligi",
