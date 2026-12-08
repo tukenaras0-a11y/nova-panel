@@ -1,5 +1,5 @@
 {
-  "updated_at": "08.12.2026 08:12",
+  "updated_at": "08.12.2026 08:13",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -216,47 +216,14 @@
       "matches": [
         {
           "league": "Serie A",
-          "home": "Venezia",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/17530.png",
-          "away": "Sassuolo",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/3997.png",
-          "score": "2 - 1",
-          "detail": "FT",
-          "venue": "Stadio Pier Luigi Penzo",
-          "events": [
-            "11' Kieron Bowie (Goal)",
-            "18' Kieron Bowie (Red Card)",
-            "22' Simon Sohm (Yellow Card)",
-            "45' Matías Moreno (Yellow Card)",
-            "48' Andrea Adorante (Goal)",
-            "49' Enrique Perez (Yellow Card)",
-            "64' Armand Laurienté (Yellow Card)",
-            "66' Gianluca Busio (Yellow Card)",
-            "73' Andrea Adorante (Goal - Header)",
-            "79' Duje Caleta-Car (Yellow Card)",
-            "90'+6' Antoine Hainaut (Yellow Card)"
-          ],
-          "live": false
-        },
-        {
-          "league": "Serie A",
-          "home": "Fiorentina",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/109.png",
-          "away": "Cagliari",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/2925.png",
-          "score": "3 - 1",
-          "detail": "FT",
-          "venue": "Stadio Artemio Franchi",
-          "events": [
-            "14' Michel Adopo (Goal)",
-            "39' Mateo Pellegrino (Goal - Header)",
-            "44' Mateo Pellegrino (Goal)",
-            "52' Alessandro Deiola (Yellow Card)",
-            "65' Pedro Gonçalves (Yellow Card)",
-            "70' Alessandro Romano (Yellow Card)",
-            "87' Paul Mendy (Red Card)",
-            "90'+2' Christ Inao Oulaï (Goal)"
-          ],
+          "home": "Udinese",
+          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/118.png",
+          "away": "Frosinone",
+          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/4057.png",
+          "score": "VS",
+          "detail": "Scheduled",
+          "venue": "Stadio Friuli",
+          "events": [],
           "live": false
         }
       ]
