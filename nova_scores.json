@@ -1,5 +1,5 @@
 {
-  "updated_at": "08.12.2026 22:33",
+  "updated_at": "08.12.2026 22:34",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -28,7 +28,7 @@
           "away": "Feyenoord",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/142.png",
           "score": "3 - 2",
-          "detail": "CANLI 90'",
+          "detail": "CANLI 90'+1'",
           "venue": "Viking Stadion",
           "events": [
             "13' Kristoffer Askildsen (Goal)",
@@ -38,7 +38,8 @@
             "75' Gianni Stensness (Yellow Card)",
             "77' Gianni Stensness (Goal - Header)",
             "80' Oussama Targhaline (Yellow Card)",
-            "87' Luciano Valente (Goal)"
+            "87' Luciano Valente (Goal)",
+            "89' Luciano Valente (Yellow Card)"
           ],
           "live": true
         },
@@ -49,7 +50,7 @@
           "away": "Sabah",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/21922.png",
           "score": "3 - 2",
-          "detail": "CANLI 89'",
+          "detail": "CANLI 90'",
           "venue": "Estadio de la Cerámica",
           "events": [
             "10' Ayoze Pérez (Goal)",
