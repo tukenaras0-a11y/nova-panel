@@ -1,5 +1,5 @@
 {
-  "updated_at": "08.12.2026 23:45",
+  "updated_at": "08.12.2026 23:46",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -46,7 +46,7 @@
           "away": "Sporting",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/2250.png",
           "score": "0 - 0",
-          "detail": "CANLI 44'",
+          "detail": "CANLI 45'",
           "venue": "Olimpico",
           "events": [
             "16' Eduardo Felicíssimo (Yellow Card)",
@@ -76,7 +76,7 @@
           "away": "Man City",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/382.png",
           "score": "1 - 0",
-          "detail": "CANLI 44'",
+          "detail": "CANLI 45'",
           "venue": "Spotify Camp Nou",
           "events": [
             "16' Elliot Anderson (Yellow Card)",
@@ -92,7 +92,7 @@
           "away": "Slavia Prague",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/494.png",
           "score": "1 - 2",
-          "detail": "CANLI 45'",
+          "detail": "CANLI 45'+1'",
           "venue": "Allianz Arena",
           "events": [
             "5' Hiroki Ito (Goal)",
