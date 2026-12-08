@@ -1,5 +1,5 @@
 {
-  "updated_at": "08.12.2026 20:56",
+  "updated_at": "08.12.2026 20:57",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -28,7 +28,7 @@
           "away": "Feyenoord",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/142.png",
           "score": "0 - 0",
-          "detail": "CANLI 10'",
+          "detail": "CANLI 11'",
           "venue": "Viking Stadion",
           "events": [],
           "live": true
@@ -43,7 +43,8 @@
           "detail": "CANLI 11'",
           "venue": "Estadio de la Cerámica",
           "events": [
-            "10' Ayoze Pérez (Goal)"
+            "10' Ayoze Pérez (Goal)",
+            "11' Sergi Cardona (Yellow Card)"
           ],
           "live": true
         },
