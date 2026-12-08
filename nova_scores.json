@@ -1,5 +1,5 @@
 {
-  "updated_at": "09.12.2026 00:22",
+  "updated_at": "09.12.2026 00:23",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -47,7 +47,7 @@
           "away": "Sporting",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/2250.png",
           "score": "0 - 0",
-          "detail": "CANLI 61'",
+          "detail": "CANLI 62'",
           "venue": "Olimpico",
           "events": [
             "16' Eduardo Felicíssimo (Yellow Card)",
@@ -65,11 +65,12 @@
           "away": "PSG",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/160.png",
           "score": "1 - 0",
-          "detail": "CANLI 65'",
+          "detail": "CANLI 66'",
           "venue": "Villa Park",
           "events": [
             "35' Leon Goretzka (Goal)",
-            "60' Willian Pacho (Yellow Card)"
+            "60' Willian Pacho (Yellow Card)",
+            "65' John McGinn (Yellow Card)"
           ],
           "live": true
         },
@@ -80,7 +81,7 @@
           "away": "Man City",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/382.png",
           "score": "1 - 0",
-          "detail": "CANLI 65'",
+          "detail": "CANLI 66'",
           "venue": "Spotify Camp Nou",
           "events": [
             "16' Elliot Anderson (Yellow Card)",
@@ -95,15 +96,16 @@
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/132.png",
           "away": "Slavia Prague",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/494.png",
-          "score": "2 - 3",
-          "detail": "CANLI 64'",
+          "score": "2 - 4",
+          "detail": "CANLI 65'",
           "venue": "Allianz Arena",
           "events": [
             "5' Hiroki Ito (Goal)",
             "19' David Jurásek (Goal)",
             "40' Oskar Kubiak (Goal - Header)",
             "45'+1' David Jurásek (Goal)",
-            "49' Lennart Karl (Goal)"
+            "49' Lennart Karl (Goal)",
+            "64' Oskar Kubiak (Goal)"
           ],
           "live": true
         },
