@@ -1,5 +1,5 @@
 {
-  "updated_at": "08.12.2026 23:05",
+  "updated_at": "08.12.2026 23:06",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -40,7 +40,7 @@
           "away": "Sporting",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/2250.png",
           "score": "0 - 0",
-          "detail": "CANLI 3'",
+          "detail": "CANLI 4'",
           "venue": "Olimpico",
           "events": [],
           "live": true
@@ -52,7 +52,7 @@
           "away": "PSG",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/160.png",
           "score": "0 - 0",
-          "detail": "CANLI 5'",
+          "detail": "CANLI 6'",
           "venue": "Villa Park",
           "events": [],
           "live": true
@@ -75,8 +75,8 @@
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/132.png",
           "away": "Slavia Prague",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/494.png",
-          "score": "0 - 0",
-          "detail": "CANLI 5'",
+          "score": "1 - 0",
+          "detail": "CANLI 6'",
           "venue": "Allianz Arena",
           "events": [
             "5' Hiroki Ito (Goal)"
@@ -90,7 +90,7 @@
           "away": "RB Leipzig",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/11420.png",
           "score": "0 - 0",
-          "detail": "CANLI 3'",
+          "detail": "CANLI 4'",
           "venue": "Old Trafford",
           "events": [],
           "live": true
@@ -102,7 +102,7 @@
           "away": "Club Brugge",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/570.png",
           "score": "0 - 0",
-          "detail": "CANLI 4'",
+          "detail": "CANLI 5'",
           "venue": "Stadio Diego Armando Maradona",
           "events": [],
           "live": true
