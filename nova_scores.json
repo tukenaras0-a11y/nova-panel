@@ -1,5 +1,5 @@
 {
-  "updated_at": "09.12.2026 00:54",
+  "updated_at": "09.12.2026 00:55",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -27,8 +27,8 @@
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/887.png",
           "away": "Galatasaray",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/432.png",
-          "score": "2 - 3",
-          "detail": "CANLI 90'+2'",
+          "score": "3 - 3",
+          "detail": "CANLI 90'+3'",
           "venue": "OPAP Arena",
           "events": [
             "22' Harold Moukoudi (Yellow Card)",
@@ -39,28 +39,8 @@
             "49' Baris Alper Yilmaz (Goal)",
             "61' Filipe Relvas (Yellow Card)",
             "66' Zini (Goal - Header)",
-            "69' Baris Alper Yilmaz (Goal)"
-          ],
-          "live": true
-        },
-        {
-          "league": "Şampiyonlar Ligi",
-          "home": "AS Roma",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/104.png",
-          "away": "Sporting",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/2250.png",
-          "score": "0 - 0",
-          "detail": "CANLI 90'+4'",
-          "venue": "Olimpico",
-          "events": [
-            "16' Eduardo Felicíssimo (Yellow Card)",
-            "19' Mario Hermoso (Yellow Card)",
-            "41' Maxi Araújo (Yellow Card)",
-            "46' Leonardo Balerdi (Yellow Card)",
-            "57' Ibrahima Ba (Yellow Card)",
-            "73' Donyell Malen (Yellow Card)",
-            "85' Emanuele Lulli (Yellow Card)",
-            "89' João Simões (Yellow Card)"
+            "69' Baris Alper Yilmaz (Goal)",
+            "90'+1' Eren Elmali (Yellow Card)"
           ],
           "live": true
         },
@@ -107,6 +87,28 @@
             "87' Carlos Romero (Red Card)",
             "90'+5' Júnior Almeida (Red Card)",
             "90'+5' Georges Mikautadze (Goal - Free-kick)"
+          ],
+          "live": false
+        },
+        {
+          "league": "Şampiyonlar Ligi",
+          "home": "AS Roma",
+          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/104.png",
+          "away": "Sporting",
+          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/2250.png",
+          "score": "0 - 0",
+          "detail": "FT",
+          "venue": "Olimpico",
+          "events": [
+            "16' Eduardo Felicíssimo (Yellow Card)",
+            "19' Mario Hermoso (Yellow Card)",
+            "41' Maxi Araújo (Yellow Card)",
+            "46' Leonardo Balerdi (Yellow Card)",
+            "57' Ibrahima Ba (Yellow Card)",
+            "73' Donyell Malen (Yellow Card)",
+            "85' Emanuele Lulli (Yellow Card)",
+            "89' João Simões (Yellow Card)",
+            "90'+2' Sergi Altimira (Yellow Card)"
           ],
           "live": false
         },
@@ -206,7 +208,7 @@
             "80' Brandon Mechele (Yellow Card)",
             "81' Kevin De Bruyne (Penalty - Scored)",
             "90'+4' Costantino Favasuli (Yellow Card)",
-            "90'+6' Joaquin Seys (Yellow Card)"
+            "90'+5' Joaquin Seys (Yellow Card)"
           ],
           "live": false
         }
