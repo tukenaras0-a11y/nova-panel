@@ -1,5 +1,5 @@
 {
-  "updated_at": "09.12.2026 00:19",
+  "updated_at": "09.12.2026 00:20",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -28,7 +28,7 @@
           "away": "Galatasaray",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/432.png",
           "score": "1 - 2",
-          "detail": "CANLI 56'",
+          "detail": "CANLI 58'",
           "venue": "OPAP Arena",
           "events": [
             "22' Harold Moukoudi (Yellow Card)",
@@ -47,13 +47,14 @@
           "away": "Sporting",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/2250.png",
           "score": "0 - 0",
-          "detail": "CANLI 58'",
+          "detail": "CANLI 59'",
           "venue": "Olimpico",
           "events": [
             "16' Eduardo Felicíssimo (Yellow Card)",
             "19' Mario Hermoso (Yellow Card)",
             "41' Maxi Araújo (Yellow Card)",
-            "46' Leonardo Balerdi (Yellow Card)"
+            "46' Leonardo Balerdi (Yellow Card)",
+            "57' Ibrahima Ba (Yellow Card)"
           ],
           "live": true
         },
@@ -64,7 +65,7 @@
           "away": "PSG",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/160.png",
           "score": "1 - 0",
-          "detail": "CANLI 62'",
+          "detail": "CANLI 64'",
           "venue": "Villa Park",
           "events": [
             "35' Leon Goretzka (Goal)",
@@ -79,7 +80,7 @@
           "away": "Man City",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/382.png",
           "score": "1 - 0",
-          "detail": "CANLI 62'",
+          "detail": "CANLI 63'",
           "venue": "Spotify Camp Nou",
           "events": [
             "16' Elliot Anderson (Yellow Card)",
@@ -95,7 +96,7 @@
           "away": "Slavia Prague",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/494.png",
           "score": "2 - 3",
-          "detail": "CANLI 61'",
+          "detail": "CANLI 62'",
           "venue": "Allianz Arena",
           "events": [
             "5' Hiroki Ito (Goal)",
@@ -113,7 +114,7 @@
           "away": "RB Leipzig",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/11420.png",
           "score": "1 - 0",
-          "detail": "CANLI 61'",
+          "detail": "CANLI 62'",
           "venue": "Old Trafford",
           "events": [
             "33' Mason Mount (Goal)",
@@ -129,7 +130,7 @@
           "away": "Club Brugge",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/570.png",
           "score": "1 - 1",
-          "detail": "CANLI 61'",
+          "detail": "CANLI 63'",
           "venue": "Stadio Diego Armando Maradona",
           "events": [
             "7' Felix Lemarechal (Yellow Card)",
