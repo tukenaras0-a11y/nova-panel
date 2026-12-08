@@ -1,5 +1,5 @@
 {
-  "updated_at": "08.12.2026 22:38",
+  "updated_at": "08.12.2026 22:39",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -27,8 +27,8 @@
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/510.png",
           "away": "Feyenoord",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/142.png",
-          "score": "3 - 3",
-          "detail": "CANLI 90'+5'",
+          "score": "3 - 2",
+          "detail": "CANLI 90'+6'",
           "venue": "Viking Stadion",
           "events": [
             "13' Kristoffer Askildsen (Goal)",
@@ -39,8 +39,7 @@
             "77' Gianni Stensness (Goal - Header)",
             "80' Oussama Targhaline (Yellow Card)",
             "87' Luciano Valente (Goal)",
-            "89' Luciano Valente (Yellow Card)",
-            "90'+4' Gaoussou Diarra (Goal)"
+            "89' Luciano Valente (Yellow Card)"
           ],
           "live": true
         },
@@ -50,8 +49,8 @@
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/102.png",
           "away": "Sabah",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/21922.png",
-          "score": "3 - 2",
-          "detail": "CANLI 90'+4'",
+          "score": "4 - 2",
+          "detail": "CANLI 90'+6'",
           "venue": "Estadio de la Cerámica",
           "events": [
             "10' Ayoze Pérez (Goal)",
@@ -63,7 +62,8 @@
             "69' Tani Oluwaseyi (Yellow Card)",
             "71' Pape Gueye (Goal)",
             "87' Carlos Romero (Red Card)",
-            "90'+2' Júnior Almeida (Yellow Card)"
+            "90'+5' Júnior Almeida (Red Card)",
+            "90'+5' Georges Mikautadze (Goal - Free-kick)"
           ],
           "live": true
         },
