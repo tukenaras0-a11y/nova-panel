@@ -1,5 +1,5 @@
 {
-  "updated_at": "08.12.2026 22:39",
+  "updated_at": "08.12.2026 22:40",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -23,34 +23,12 @@
       "matches": [
         {
           "league": "Şampiyonlar Ligi",
-          "home": "Viking FK",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/510.png",
-          "away": "Feyenoord",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/142.png",
-          "score": "3 - 2",
-          "detail": "CANLI 90'+6'",
-          "venue": "Viking Stadion",
-          "events": [
-            "13' Kristoffer Askildsen (Goal)",
-            "19' Peter Christiansen (Goal)",
-            "25' Givairo Read (Goal)",
-            "61' Charles Vanhoutte (Yellow Card)",
-            "75' Gianni Stensness (Yellow Card)",
-            "77' Gianni Stensness (Goal - Header)",
-            "80' Oussama Targhaline (Yellow Card)",
-            "87' Luciano Valente (Goal)",
-            "89' Luciano Valente (Yellow Card)"
-          ],
-          "live": true
-        },
-        {
-          "league": "Şampiyonlar Ligi",
           "home": "Villarreal",
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/102.png",
           "away": "Sabah",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/21922.png",
           "score": "4 - 2",
-          "detail": "CANLI 90'+6'",
+          "detail": "CANLI 90'+7'",
           "venue": "Estadio de la Cerámica",
           "events": [
             "10' Ayoze Pérez (Goal)",
@@ -66,6 +44,28 @@
             "90'+5' Georges Mikautadze (Goal - Free-kick)"
           ],
           "live": true
+        },
+        {
+          "league": "Şampiyonlar Ligi",
+          "home": "Viking FK",
+          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/510.png",
+          "away": "Feyenoord",
+          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/142.png",
+          "score": "3 - 2",
+          "detail": "FT",
+          "venue": "Viking Stadion",
+          "events": [
+            "13' Kristoffer Askildsen (Goal)",
+            "19' Peter Christiansen (Goal)",
+            "25' Givairo Read (Goal)",
+            "61' Charles Vanhoutte (Yellow Card)",
+            "75' Gianni Stensness (Yellow Card)",
+            "77' Gianni Stensness (Goal - Header)",
+            "80' Oussama Targhaline (Yellow Card)",
+            "87' Luciano Valente (Goal)",
+            "89' Luciano Valente (Yellow Card)"
+          ],
+          "live": false
         },
         {
           "league": "Şampiyonlar Ligi",
