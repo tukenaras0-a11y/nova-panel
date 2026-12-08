@@ -1,5 +1,5 @@
 {
-  "updated_at": "09.12.2026 00:53",
+  "updated_at": "09.12.2026 00:54",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -28,7 +28,7 @@
           "away": "Galatasaray",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/432.png",
           "score": "2 - 3",
-          "detail": "CANLI 90'",
+          "detail": "CANLI 90'+2'",
           "venue": "OPAP Arena",
           "events": [
             "22' Harold Moukoudi (Yellow Card)",
@@ -50,7 +50,7 @@
           "away": "Sporting",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/2250.png",
           "score": "0 - 0",
-          "detail": "CANLI 90'+3'",
+          "detail": "CANLI 90'+4'",
           "venue": "Olimpico",
           "events": [
             "16' Eduardo Felicíssimo (Yellow Card)",
@@ -61,26 +61,6 @@
             "73' Donyell Malen (Yellow Card)",
             "85' Emanuele Lulli (Yellow Card)",
             "89' João Simões (Yellow Card)"
-          ],
-          "live": true
-        },
-        {
-          "league": "Şampiyonlar Ligi",
-          "home": "Napoli",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/114.png",
-          "away": "Club Brugge",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/570.png",
-          "score": "2 - 1",
-          "detail": "CANLI 90'+5'",
-          "venue": "Stadio Diego Armando Maradona",
-          "events": [
-            "7' Felix Lemarechal (Yellow Card)",
-            "10' Rasmus Højlund (Goal)",
-            "36' Nicolo Tresoldi (Goal)",
-            "65' Scott McTominay (Yellow Card)",
-            "69' Rasmus Højlund (Yellow Card)",
-            "80' Brandon Mechele (Yellow Card)",
-            "81' Kevin De Bruyne (Penalty - Scored)"
           ],
           "live": true
         },
@@ -144,7 +124,8 @@
             "60' Willian Pacho (Yellow Card)",
             "65' John McGinn (Yellow Card)",
             "88' Willian Pacho (Goal - Header)",
-            "90' Boubacar Kamara (Yellow Card)"
+            "90' Boubacar Kamara (Yellow Card)",
+            "90'+4' Vitinha (Yellow Card)"
           ],
           "live": false
         },
@@ -204,6 +185,28 @@
             "64' Ezechiel Banzuzi (Yellow Card)",
             "79' Christoph Baumgartner (Yellow Card)",
             "86' David Raum (Yellow Card)"
+          ],
+          "live": false
+        },
+        {
+          "league": "Şampiyonlar Ligi",
+          "home": "Napoli",
+          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/114.png",
+          "away": "Club Brugge",
+          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/570.png",
+          "score": "2 - 1",
+          "detail": "FT",
+          "venue": "Stadio Diego Armando Maradona",
+          "events": [
+            "7' Felix Lemarechal (Yellow Card)",
+            "10' Rasmus Højlund (Goal)",
+            "36' Nicolo Tresoldi (Goal)",
+            "65' Scott McTominay (Yellow Card)",
+            "69' Rasmus Højlund (Yellow Card)",
+            "80' Brandon Mechele (Yellow Card)",
+            "81' Kevin De Bruyne (Penalty - Scored)",
+            "90'+4' Costantino Favasuli (Yellow Card)",
+            "90'+6' Joaquin Seys (Yellow Card)"
           ],
           "live": false
         }
