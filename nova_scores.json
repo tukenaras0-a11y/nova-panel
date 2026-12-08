@@ -1,5 +1,5 @@
 {
-  "updated_at": "08.12.2026 22:40",
+  "updated_at": "08.12.2026 22:41",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -23,30 +23,6 @@
       "matches": [
         {
           "league": "Şampiyonlar Ligi",
-          "home": "Villarreal",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/102.png",
-          "away": "Sabah",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/21922.png",
-          "score": "4 - 2",
-          "detail": "CANLI 90'+7'",
-          "venue": "Estadio de la Cerámica",
-          "events": [
-            "10' Ayoze Pérez (Goal)",
-            "11' Sergi Cardona (Yellow Card)",
-            "12' Ayoze Pérez (Goal)",
-            "27' Veljko Simic (Goal)",
-            "60' Carlos Romero (Yellow Card)",
-            "65' Steve Solvet (Goal)",
-            "69' Tani Oluwaseyi (Yellow Card)",
-            "71' Pape Gueye (Goal)",
-            "87' Carlos Romero (Red Card)",
-            "90'+5' Júnior Almeida (Red Card)",
-            "90'+5' Georges Mikautadze (Goal - Free-kick)"
-          ],
-          "live": true
-        },
-        {
-          "league": "Şampiyonlar Ligi",
           "home": "Viking FK",
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/510.png",
           "away": "Feyenoord",
@@ -64,6 +40,30 @@
             "80' Oussama Targhaline (Yellow Card)",
             "87' Luciano Valente (Goal)",
             "89' Luciano Valente (Yellow Card)"
+          ],
+          "live": false
+        },
+        {
+          "league": "Şampiyonlar Ligi",
+          "home": "Villarreal",
+          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/102.png",
+          "away": "Sabah",
+          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/21922.png",
+          "score": "4 - 2",
+          "detail": "FT",
+          "venue": "Estadio de la Cerámica",
+          "events": [
+            "10' Ayoze Pérez (Goal)",
+            "11' Sergi Cardona (Yellow Card)",
+            "12' Ayoze Pérez (Goal)",
+            "27' Veljko Simic (Goal)",
+            "60' Carlos Romero (Yellow Card)",
+            "65' Steve Solvet (Goal)",
+            "69' Tani Oluwaseyi (Yellow Card)",
+            "71' Pape Gueye (Goal)",
+            "87' Carlos Romero (Red Card)",
+            "90'+5' Júnior Almeida (Red Card)",
+            "90'+5' Georges Mikautadze (Goal - Free-kick)"
           ],
           "live": false
         },
