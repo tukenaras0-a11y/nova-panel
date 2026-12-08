@@ -1,5 +1,5 @@
 {
-  "updated_at": "08.12.2026 23:01",
+  "updated_at": "08.12.2026 23:02",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -23,13 +23,49 @@
       "matches": [
         {
           "league": "Şampiyonlar Ligi",
+          "home": "AEK Athens",
+          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/887.png",
+          "away": "Galatasaray",
+          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/432.png",
+          "score": "0 - 0",
+          "detail": "CANLI 1'",
+          "venue": "OPAP Arena",
+          "events": [],
+          "live": true
+        },
+        {
+          "league": "Şampiyonlar Ligi",
+          "home": "AS Roma",
+          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/104.png",
+          "away": "Sporting",
+          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/2250.png",
+          "score": "0 - 0",
+          "detail": "CANLI 1'",
+          "venue": "Olimpico",
+          "events": [],
+          "live": true
+        },
+        {
+          "league": "Şampiyonlar Ligi",
           "home": "Aston Villa",
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/362.png",
           "away": "PSG",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/160.png",
           "score": "0 - 0",
-          "detail": "CANLI 1'",
+          "detail": "CANLI 2'",
           "venue": "Villa Park",
+          "events": [],
+          "live": true
+        },
+        {
+          "league": "Şampiyonlar Ligi",
+          "home": "Barcelona",
+          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/83.png",
+          "away": "Man City",
+          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/382.png",
+          "score": "0 - 0",
+          "detail": "CANLI 1'",
+          "venue": "Spotify Camp Nou",
           "events": [],
           "live": true
         },
@@ -40,8 +76,20 @@
           "away": "Slavia Prague",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/494.png",
           "score": "0 - 0",
-          "detail": "CANLI 1'",
+          "detail": "CANLI 2'",
           "venue": "Allianz Arena",
+          "events": [],
+          "live": true
+        },
+        {
+          "league": "Şampiyonlar Ligi",
+          "home": "Napoli",
+          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/114.png",
+          "away": "Club Brugge",
+          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/570.png",
+          "score": "0 - 0",
+          "detail": "CANLI 1'",
+          "venue": "Stadio Diego Armando Maradona",
           "events": [],
           "live": true
         },
@@ -93,42 +141,6 @@
         },
         {
           "league": "Şampiyonlar Ligi",
-          "home": "AEK Athens",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/887.png",
-          "away": "Galatasaray",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/432.png",
-          "score": "VS",
-          "detail": "Scheduled",
-          "venue": "OPAP Arena",
-          "events": [],
-          "live": false
-        },
-        {
-          "league": "Şampiyonlar Ligi",
-          "home": "AS Roma",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/104.png",
-          "away": "Sporting",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/2250.png",
-          "score": "VS",
-          "detail": "Scheduled",
-          "venue": "Olimpico",
-          "events": [],
-          "live": false
-        },
-        {
-          "league": "Şampiyonlar Ligi",
-          "home": "Barcelona",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/83.png",
-          "away": "Man City",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/382.png",
-          "score": "VS",
-          "detail": "Scheduled",
-          "venue": "Spotify Camp Nou",
-          "events": [],
-          "live": false
-        },
-        {
-          "league": "Şampiyonlar Ligi",
           "home": "Man Utd",
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/360.png",
           "away": "RB Leipzig",
@@ -136,18 +148,6 @@
           "score": "VS",
           "detail": "Scheduled",
           "venue": "Old Trafford",
-          "events": [],
-          "live": false
-        },
-        {
-          "league": "Şampiyonlar Ligi",
-          "home": "Napoli",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/114.png",
-          "away": "Club Brugge",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/570.png",
-          "score": "VS",
-          "detail": "Scheduled",
-          "venue": "Stadio Diego Armando Maradona",
           "events": [],
           "live": false
         }
