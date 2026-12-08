@@ -1,5 +1,5 @@
 {
-  "updated_at": "08.12.2026 21:04",
+  "updated_at": "08.12.2026 21:05",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -28,10 +28,11 @@
           "away": "Feyenoord",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/142.png",
           "score": "1 - 0",
-          "detail": "CANLI 19'",
+          "detail": "CANLI 20'",
           "venue": "Viking Stadion",
           "events": [
-            "13' Kristoffer Askildsen (Goal)"
+            "13' Kristoffer Askildsen (Goal)",
+            "19' Peter Christiansen (Goal)"
           ],
           "live": true
         },
@@ -42,7 +43,7 @@
           "away": "Sabah",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/21922.png",
           "score": "2 - 0",
-          "detail": "CANLI 19'",
+          "detail": "CANLI 20'",
           "venue": "Estadio de la Cerámica",
           "events": [
             "10' Ayoze Pérez (Goal)",
