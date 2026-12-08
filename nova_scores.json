@@ -1,5 +1,5 @@
 {
-  "updated_at": "08.12.2026 23:36",
+  "updated_at": "08.12.2026 23:37",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -28,12 +28,13 @@
           "away": "Galatasaray",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/432.png",
           "score": "1 - 0",
-          "detail": "CANLI 36'",
+          "detail": "CANLI 37'",
           "venue": "OPAP Arena",
           "events": [
             "22' Harold Moukoudi (Yellow Card)",
             "24' Davinson Sánchez (Yellow Card)",
-            "25' Luka Jovic (Penalty - Scored)"
+            "25' Luka Jovic (Penalty - Scored)",
+            "35' Roland Sallai (Yellow Card)"
           ],
           "live": true
         },
@@ -44,7 +45,7 @@
           "away": "Sporting",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/2250.png",
           "score": "0 - 0",
-          "detail": "CANLI 35'",
+          "detail": "CANLI 36'",
           "venue": "Olimpico",
           "events": [
             "16' Eduardo Felicíssimo (Yellow Card)",
@@ -58,10 +59,12 @@
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/362.png",
           "away": "PSG",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/160.png",
-          "score": "0 - 0",
-          "detail": "CANLI 36'",
+          "score": "1 - 0",
+          "detail": "CANLI 37'",
           "venue": "Villa Park",
-          "events": [],
+          "events": [
+            "35' Leon Goretzka (Goal)"
+          ],
           "live": true
         },
         {
@@ -71,7 +74,7 @@
           "away": "Man City",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/382.png",
           "score": "1 - 0",
-          "detail": "CANLI 35'",
+          "detail": "CANLI 36'",
           "venue": "Spotify Camp Nou",
           "events": [
             "16' Elliot Anderson (Yellow Card)",
@@ -102,7 +105,7 @@
           "away": "RB Leipzig",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/11420.png",
           "score": "1 - 0",
-          "detail": "CANLI 34'",
+          "detail": "CANLI 35'",
           "venue": "Old Trafford",
           "events": [
             "33' Mason Mount (Goal)"
@@ -116,7 +119,7 @@
           "away": "Club Brugge",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/570.png",
           "score": "1 - 0",
-          "detail": "CANLI 35'",
+          "detail": "CANLI 36'",
           "venue": "Stadio Diego Armando Maradona",
           "events": [
             "7' Felix Lemarechal (Yellow Card)",
