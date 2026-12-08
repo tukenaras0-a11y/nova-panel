@@ -1,5 +1,5 @@
 {
-  "updated_at": "08.12.2026 20:52",
+  "updated_at": "08.12.2026 20:53",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -28,7 +28,7 @@
           "away": "Feyenoord",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/142.png",
           "score": "0 - 0",
-          "detail": "CANLI 7'",
+          "detail": "CANLI 8'",
           "venue": "Viking Stadion",
           "events": [],
           "live": true
@@ -40,7 +40,7 @@
           "away": "Sabah",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/21922.png",
           "score": "0 - 0",
-          "detail": "CANLI 6'",
+          "detail": "CANLI 7'",
           "venue": "Estadio de la Cerámica",
           "events": [],
           "live": true
