@@ -1,5 +1,5 @@
 {
-  "updated_at": "08.12.2026 20:55",
+  "updated_at": "08.12.2026 20:56",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -39,10 +39,12 @@
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/102.png",
           "away": "Sabah",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/21922.png",
-          "score": "0 - 0",
-          "detail": "CANLI 10'",
+          "score": "1 - 0",
+          "detail": "CANLI 11'",
           "venue": "Estadio de la Cerámica",
-          "events": [],
+          "events": [
+            "10' Ayoze Pérez (Goal)"
+          ],
           "live": true
         },
         {
