@@ -1,5 +1,5 @@
 {
-  "updated_at": "09.12.2026 00:45",
+  "updated_at": "09.12.2026 00:46",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -28,7 +28,7 @@
           "away": "Galatasaray",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/432.png",
           "score": "2 - 3",
-          "detail": "CANLI 83'",
+          "detail": "CANLI 84'",
           "venue": "OPAP Arena",
           "events": [
             "22' Harold Moukoudi (Yellow Card)",
@@ -74,7 +74,8 @@
           "events": [
             "35' Leon Goretzka (Goal)",
             "60' Willian Pacho (Yellow Card)",
-            "65' John McGinn (Yellow Card)"
+            "65' John McGinn (Yellow Card)",
+            "88' Willian Pacho (Goal - Header)"
           ],
           "live": true
         },
@@ -103,7 +104,7 @@
           "away": "Slavia Prague",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/494.png",
           "score": "3 - 5",
-          "detail": "CANLI 87'",
+          "detail": "CANLI 88'",
           "venue": "Allianz Arena",
           "events": [
             "5' Hiroki Ito (Goal)",
