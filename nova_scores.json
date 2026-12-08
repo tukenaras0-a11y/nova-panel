@@ -1,5 +1,5 @@
 {
-  "updated_at": "08.12.2026 22:59",
+  "updated_at": "08.12.2026 23:00",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -21,6 +21,30 @@
     {
       "name": "Şampiyonlar Ligi",
       "matches": [
+        {
+          "league": "Şampiyonlar Ligi",
+          "home": "Aston Villa",
+          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/362.png",
+          "away": "PSG",
+          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/160.png",
+          "score": "0 - 0",
+          "detail": "CANLI 1'",
+          "venue": "Villa Park",
+          "events": [],
+          "live": true
+        },
+        {
+          "league": "Şampiyonlar Ligi",
+          "home": "Bayern",
+          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/132.png",
+          "away": "Slavia Prague",
+          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/494.png",
+          "score": "0 - 0",
+          "detail": "CANLI 1'",
+          "venue": "Allianz Arena",
+          "events": [],
+          "live": true
+        },
         {
           "league": "Şampiyonlar Ligi",
           "home": "Viking FK",
@@ -93,18 +117,6 @@
         },
         {
           "league": "Şampiyonlar Ligi",
-          "home": "Aston Villa",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/362.png",
-          "away": "PSG",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/160.png",
-          "score": "VS",
-          "detail": "Scheduled",
-          "venue": "Villa Park",
-          "events": [],
-          "live": false
-        },
-        {
-          "league": "Şampiyonlar Ligi",
           "home": "Barcelona",
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/83.png",
           "away": "Man City",
@@ -112,18 +124,6 @@
           "score": "VS",
           "detail": "Scheduled",
           "venue": "Spotify Camp Nou",
-          "events": [],
-          "live": false
-        },
-        {
-          "league": "Şampiyonlar Ligi",
-          "home": "Bayern",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/132.png",
-          "away": "Slavia Prague",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/494.png",
-          "score": "VS",
-          "detail": "Scheduled",
-          "venue": "Allianz Arena",
           "events": [],
           "live": false
         },
