@@ -1,5 +1,5 @@
 {
-  "updated_at": "09.12.2026 00:34",
+  "updated_at": "09.12.2026 00:35",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -50,14 +50,15 @@
           "away": "Sporting",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/2250.png",
           "score": "0 - 0",
-          "detail": "CANLI 74'",
+          "detail": "CANLI 75'",
           "venue": "Olimpico",
           "events": [
             "16' Eduardo Felicíssimo (Yellow Card)",
             "19' Mario Hermoso (Yellow Card)",
             "41' Maxi Araújo (Yellow Card)",
             "46' Leonardo Balerdi (Yellow Card)",
-            "57' Ibrahima Ba (Yellow Card)"
+            "57' Ibrahima Ba (Yellow Card)",
+            "73' Donyell Malen (Yellow Card)"
           ],
           "live": true
         },
@@ -68,7 +69,7 @@
           "away": "PSG",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/160.png",
           "score": "1 - 0",
-          "detail": "CANLI 77'",
+          "detail": "CANLI 78'",
           "venue": "Villa Park",
           "events": [
             "35' Leon Goretzka (Goal)",
@@ -84,7 +85,7 @@
           "away": "Man City",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/382.png",
           "score": "1 - 1",
-          "detail": "CANLI 77'",
+          "detail": "CANLI 78'",
           "venue": "Spotify Camp Nou",
           "events": [
             "16' Elliot Anderson (Yellow Card)",
@@ -100,8 +101,8 @@
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/132.png",
           "away": "Slavia Prague",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/494.png",
-          "score": "2 - 4",
-          "detail": "CANLI 76'",
+          "score": "3 - 4",
+          "detail": "CANLI 77'",
           "venue": "Allianz Arena",
           "events": [
             "5' Hiroki Ito (Goal)",
@@ -109,7 +110,8 @@
             "40' Oskar Kubiak (Goal - Header)",
             "45'+1' David Jurásek (Goal)",
             "49' Lennart Karl (Goal)",
-            "64' Oskar Kubiak (Goal)"
+            "64' Oskar Kubiak (Goal)",
+            "76' Michael Olise (Goal)"
           ],
           "live": true
         },
@@ -120,7 +122,7 @@
           "away": "RB Leipzig",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/11420.png",
           "score": "1 - 1",
-          "detail": "CANLI 76'",
+          "detail": "CANLI 77'",
           "venue": "Old Trafford",
           "events": [
             "33' Mason Mount (Goal)",
@@ -138,7 +140,7 @@
           "away": "Club Brugge",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/570.png",
           "score": "1 - 1",
-          "detail": "CANLI 76'",
+          "detail": "CANLI 78'",
           "venue": "Stadio Diego Armando Maradona",
           "events": [
             "7' Felix Lemarechal (Yellow Card)",
