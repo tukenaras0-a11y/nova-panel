@@ -1,5 +1,5 @@
 {
-  "updated_at": "09.12.2026 00:57",
+  "updated_at": "09.12.2026 00:58",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -28,7 +28,7 @@
           "away": "Galatasaray",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/432.png",
           "score": "3 - 3",
-          "detail": "CANLI 90'+4'",
+          "detail": "CANLI 90'+5'",
           "venue": "OPAP Arena",
           "events": [
             "22' Harold Moukoudi (Yellow Card)",
@@ -41,7 +41,9 @@
             "66' Zini (Goal - Header)",
             "69' Baris Alper Yilmaz (Goal)",
             "90'+1' Eren Elmali (Yellow Card)",
-            "90'+2' Zini (Goal - Volley)"
+            "90'+2' Zini (Goal - Volley)",
+            "90'+5' Mario Lemina (Yellow Card)",
+            "90'+5' Lazaros Rota (Yellow Card)"
           ],
           "live": true
         },
