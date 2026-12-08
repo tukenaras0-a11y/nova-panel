@@ -1,5 +1,5 @@
 {
-  "updated_at": "08.12.2026 21:10",
+  "updated_at": "08.12.2026 21:11",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -27,12 +27,13 @@
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/510.png",
           "away": "Feyenoord",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/142.png",
-          "score": "2 - 0",
-          "detail": "CANLI 25'",
+          "score": "2 - 1",
+          "detail": "CANLI 26'",
           "venue": "Viking Stadion",
           "events": [
             "13' Kristoffer Askildsen (Goal)",
-            "19' Peter Christiansen (Goal)"
+            "19' Peter Christiansen (Goal)",
+            "25' Givairo Read (Goal)"
           ],
           "live": true
         },
