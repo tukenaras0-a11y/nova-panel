@@ -1,5 +1,5 @@
 {
-  "updated_at": "08.12.2026 22:18",
+  "updated_at": "08.12.2026 22:19",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -28,13 +28,14 @@
           "away": "Feyenoord",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/142.png",
           "score": "2 - 1",
-          "detail": "CANLI 75'",
+          "detail": "CANLI 76'",
           "venue": "Viking Stadion",
           "events": [
             "13' Kristoffer Askildsen (Goal)",
             "19' Peter Christiansen (Goal)",
             "25' Givairo Read (Goal)",
-            "61' Charles Vanhoutte (Yellow Card)"
+            "61' Charles Vanhoutte (Yellow Card)",
+            "75' Gianni Stensness (Yellow Card)"
           ],
           "live": true
         },
@@ -45,7 +46,7 @@
           "away": "Sabah",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/21922.png",
           "score": "3 - 2",
-          "detail": "CANLI 74'",
+          "detail": "CANLI 75'",
           "venue": "Estadio de la Cerámica",
           "events": [
             "10' Ayoze Pérez (Goal)",
