@@ -1,5 +1,5 @@
 {
-  "updated_at": "09.12.2026 01:02",
+  "updated_at": "09.12.2026 01:03",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -21,34 +21,6 @@
     {
       "name": "Şampiyonlar Ligi",
       "matches": [
-        {
-          "league": "Şampiyonlar Ligi",
-          "home": "AEK Athens",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/887.png",
-          "away": "Galatasaray",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/432.png",
-          "score": "3 - 3",
-          "detail": "CANLI 90'+9'",
-          "venue": "OPAP Arena",
-          "events": [
-            "22' Harold Moukoudi (Yellow Card)",
-            "24' Davinson Sánchez (Yellow Card)",
-            "25' Luka Jovic (Penalty - Scored)",
-            "35' Roland Sallai (Yellow Card)",
-            "41' Lucas Torreira (Goal - Header)",
-            "49' Baris Alper Yilmaz (Goal)",
-            "61' Filipe Relvas (Yellow Card)",
-            "66' Zini (Goal - Header)",
-            "69' Baris Alper Yilmaz (Goal)",
-            "90'+1' Eren Elmali (Yellow Card)",
-            "90'+2' Zini (Goal - Volley)",
-            "90'+3' Lazaros Rota (Yellow Card)",
-            "90'+5' Mario Lemina (Yellow Card)",
-            "90'+8' Lazaros Rota (Red Card)",
-            "90'+8' Baris Alper Yilmaz (Red Card)"
-          ],
-          "live": true
-        },
         {
           "league": "Şampiyonlar Ligi",
           "home": "Viking FK",
@@ -92,6 +64,34 @@
             "87' Carlos Romero (Red Card)",
             "90'+5' Júnior Almeida (Red Card)",
             "90'+5' Georges Mikautadze (Goal - Free-kick)"
+          ],
+          "live": false
+        },
+        {
+          "league": "Şampiyonlar Ligi",
+          "home": "AEK Athens",
+          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/887.png",
+          "away": "Galatasaray",
+          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/432.png",
+          "score": "3 - 3",
+          "detail": "FT",
+          "venue": "OPAP Arena",
+          "events": [
+            "22' Harold Moukoudi (Yellow Card)",
+            "24' Davinson Sánchez (Yellow Card)",
+            "25' Luka Jovic (Penalty - Scored)",
+            "35' Roland Sallai (Yellow Card)",
+            "41' Lucas Torreira (Goal - Header)",
+            "49' Baris Alper Yilmaz (Goal)",
+            "61' Filipe Relvas (Yellow Card)",
+            "66' Zini (Goal - Header)",
+            "69' Baris Alper Yilmaz (Goal)",
+            "90'+1' Eren Elmali (Yellow Card)",
+            "90'+2' Zini (Goal - Volley)",
+            "90'+3' Lazaros Rota (Yellow Card)",
+            "90'+5' Mario Lemina (Yellow Card)",
+            "90'+8' Lazaros Rota (Red Card)",
+            "90'+8' Baris Alper Yilmaz (Red Card)"
           ],
           "live": false
         },
