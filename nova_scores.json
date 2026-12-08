@@ -1,5 +1,5 @@
 {
-  "updated_at": "09.12.2026 00:23",
+  "updated_at": "09.12.2026 00:24",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -28,7 +28,7 @@
           "away": "Galatasaray",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/432.png",
           "score": "1 - 2",
-          "detail": "CANLI 60'",
+          "detail": "CANLI 62'",
           "venue": "OPAP Arena",
           "events": [
             "22' Harold Moukoudi (Yellow Card)",
@@ -47,7 +47,7 @@
           "away": "Sporting",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/2250.png",
           "score": "0 - 0",
-          "detail": "CANLI 62'",
+          "detail": "CANLI 63'",
           "venue": "Olimpico",
           "events": [
             "16' Eduardo Felicíssimo (Yellow Card)",
@@ -65,7 +65,7 @@
           "away": "PSG",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/160.png",
           "score": "1 - 0",
-          "detail": "CANLI 66'",
+          "detail": "CANLI 67'",
           "venue": "Villa Park",
           "events": [
             "35' Leon Goretzka (Goal)",
@@ -97,7 +97,7 @@
           "away": "Slavia Prague",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/494.png",
           "score": "2 - 4",
-          "detail": "CANLI 65'",
+          "detail": "CANLI 66'",
           "venue": "Allianz Arena",
           "events": [
             "5' Hiroki Ito (Goal)",
@@ -116,13 +116,14 @@
           "away": "RB Leipzig",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/11420.png",
           "score": "1 - 1",
-          "detail": "CANLI 65'",
+          "detail": "CANLI 66'",
           "venue": "Old Trafford",
           "events": [
             "33' Mason Mount (Goal)",
             "52' Luke Shaw (Yellow Card)",
             "56' Noussair Mazraoui (Yellow Card)",
-            "63' Ridle Baku (Goal)"
+            "63' Ridle Baku (Goal)",
+            "64' Ezechiel Banzuzi (Yellow Card)"
           ],
           "live": true
         },
@@ -133,7 +134,7 @@
           "away": "Club Brugge",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/570.png",
           "score": "1 - 1",
-          "detail": "CANLI 65'",
+          "detail": "CANLI 66'",
           "venue": "Stadio Diego Armando Maradona",
           "events": [
             "7' Felix Lemarechal (Yellow Card)",
