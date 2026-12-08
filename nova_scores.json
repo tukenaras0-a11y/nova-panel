@@ -1,5 +1,5 @@
 {
-  "updated_at": "08.12.2026 23:02",
+  "updated_at": "08.12.2026 23:03",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -28,7 +28,7 @@
           "away": "Galatasaray",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/432.png",
           "score": "0 - 0",
-          "detail": "CANLI 1'",
+          "detail": "CANLI 2'",
           "venue": "OPAP Arena",
           "events": [],
           "live": true
@@ -52,7 +52,7 @@
           "away": "PSG",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/160.png",
           "score": "0 - 0",
-          "detail": "CANLI 2'",
+          "detail": "CANLI 3'",
           "venue": "Villa Park",
           "events": [],
           "live": true
@@ -64,7 +64,7 @@
           "away": "Man City",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/382.png",
           "score": "0 - 0",
-          "detail": "CANLI 1'",
+          "detail": "CANLI 2'",
           "venue": "Spotify Camp Nou",
           "events": [],
           "live": true
@@ -76,8 +76,20 @@
           "away": "Slavia Prague",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/494.png",
           "score": "0 - 0",
-          "detail": "CANLI 2'",
+          "detail": "CANLI 3'",
           "venue": "Allianz Arena",
+          "events": [],
+          "live": true
+        },
+        {
+          "league": "Şampiyonlar Ligi",
+          "home": "Man Utd",
+          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/360.png",
+          "away": "RB Leipzig",
+          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/11420.png",
+          "score": "0 - 0",
+          "detail": "CANLI 1'",
+          "venue": "Old Trafford",
           "events": [],
           "live": true
         },
@@ -88,7 +100,7 @@
           "away": "Club Brugge",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/570.png",
           "score": "0 - 0",
-          "detail": "CANLI 1'",
+          "detail": "CANLI 2'",
           "venue": "Stadio Diego Armando Maradona",
           "events": [],
           "live": true
@@ -137,18 +149,6 @@
             "90'+5' Júnior Almeida (Red Card)",
             "90'+5' Georges Mikautadze (Goal - Free-kick)"
           ],
-          "live": false
-        },
-        {
-          "league": "Şampiyonlar Ligi",
-          "home": "Man Utd",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/360.png",
-          "away": "RB Leipzig",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/11420.png",
-          "score": "VS",
-          "detail": "Scheduled",
-          "venue": "Old Trafford",
-          "events": [],
           "live": false
         }
       ]
