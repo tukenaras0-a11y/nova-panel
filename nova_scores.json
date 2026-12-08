@@ -1,5 +1,5 @@
 {
-  "updated_at": "09.12.2026 00:11",
+  "updated_at": "09.12.2026 00:12",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -28,14 +28,15 @@
           "away": "Galatasaray",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/432.png",
           "score": "1 - 2",
-          "detail": "CANLI 49'",
+          "detail": "CANLI 50'",
           "venue": "OPAP Arena",
           "events": [
             "22' Harold Moukoudi (Yellow Card)",
             "24' Davinson Sánchez (Yellow Card)",
             "25' Luka Jovic (Penalty - Scored)",
             "35' Roland Sallai (Yellow Card)",
-            "41' Lucas Torreira (Goal - Header)"
+            "41' Lucas Torreira (Goal - Header)",
+            "49' Baris Alper Yilmaz (Goal)"
           ],
           "live": true
         },
@@ -46,7 +47,7 @@
           "away": "Sporting",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/2250.png",
           "score": "0 - 0",
-          "detail": "CANLI 50'",
+          "detail": "CANLI 51'",
           "venue": "Olimpico",
           "events": [
             "16' Eduardo Felicíssimo (Yellow Card)",
@@ -63,7 +64,7 @@
           "away": "PSG",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/160.png",
           "score": "1 - 0",
-          "detail": "CANLI 55'",
+          "detail": "CANLI 56'",
           "venue": "Villa Park",
           "events": [
             "35' Leon Goretzka (Goal)"
@@ -77,7 +78,7 @@
           "away": "Man City",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/382.png",
           "score": "1 - 0",
-          "detail": "CANLI 54'",
+          "detail": "CANLI 55'",
           "venue": "Spotify Camp Nou",
           "events": [
             "16' Elliot Anderson (Yellow Card)",
@@ -93,7 +94,7 @@
           "away": "Slavia Prague",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/494.png",
           "score": "2 - 3",
-          "detail": "CANLI 53'",
+          "detail": "CANLI 54'",
           "venue": "Allianz Arena",
           "events": [
             "5' Hiroki Ito (Goal)",
@@ -111,10 +112,11 @@
           "away": "RB Leipzig",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/11420.png",
           "score": "1 - 0",
-          "detail": "CANLI 54'",
+          "detail": "CANLI 55'",
           "venue": "Old Trafford",
           "events": [
-            "33' Mason Mount (Goal)"
+            "33' Mason Mount (Goal)",
+            "52' Luke Shaw (Yellow Card)"
           ],
           "live": true
         },
@@ -125,7 +127,7 @@
           "away": "Club Brugge",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/570.png",
           "score": "1 - 1",
-          "detail": "CANLI 54'",
+          "detail": "CANLI 55'",
           "venue": "Stadio Diego Armando Maradona",
           "events": [
             "7' Felix Lemarechal (Yellow Card)",
