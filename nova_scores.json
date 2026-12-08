@@ -1,5 +1,5 @@
 {
-  "updated_at": "09.12.2026 00:30",
+  "updated_at": "09.12.2026 00:31",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -28,7 +28,7 @@
           "away": "Galatasaray",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/432.png",
           "score": "2 - 2",
-          "detail": "CANLI 68'",
+          "detail": "CANLI 69'",
           "venue": "OPAP Arena",
           "events": [
             "22' Harold Moukoudi (Yellow Card)",
@@ -82,8 +82,8 @@
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/83.png",
           "away": "Man City",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/382.png",
-          "score": "1 - 0",
-          "detail": "CANLI 72'",
+          "score": "1 - 1",
+          "detail": "CANLI 74'",
           "venue": "Spotify Camp Nou",
           "events": [
             "16' Elliot Anderson (Yellow Card)",
@@ -99,7 +99,7 @@
           "away": "Slavia Prague",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/494.png",
           "score": "2 - 4",
-          "detail": "CANLI 72'",
+          "detail": "CANLI 73'",
           "venue": "Allianz Arena",
           "events": [
             "5' Hiroki Ito (Goal)",
