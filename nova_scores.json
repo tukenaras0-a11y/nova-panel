@@ -1,5 +1,5 @@
 {
-  "updated_at": "08.12.2026 22:30",
+  "updated_at": "08.12.2026 22:31",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -27,7 +27,7 @@
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/510.png",
           "away": "Feyenoord",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/142.png",
-          "score": "3 - 1",
+          "score": "3 - 2",
           "detail": "CANLI 88'",
           "venue": "Viking Stadion",
           "events": [
@@ -37,7 +37,8 @@
             "61' Charles Vanhoutte (Yellow Card)",
             "75' Gianni Stensness (Yellow Card)",
             "77' Gianni Stensness (Goal - Header)",
-            "80' Oussama Targhaline (Yellow Card)"
+            "80' Oussama Targhaline (Yellow Card)",
+            "87' Luciano Valente (Goal)"
           ],
           "live": true
         },
