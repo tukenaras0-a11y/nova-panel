@@ -1,5 +1,5 @@
 {
-  "updated_at": "09.12.2026 00:01",
+  "updated_at": "09.12.2026 00:02",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -62,7 +62,7 @@
           "away": "PSG",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/160.png",
           "score": "1 - 0",
-          "detail": "CANLI 45'",
+          "detail": "CANLI 46'",
           "venue": "Villa Park",
           "events": [
             "35' Leon Goretzka (Goal)"
