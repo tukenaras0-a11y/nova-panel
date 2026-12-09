@@ -1,5 +1,5 @@
 {
-  "updated_at": "10.12.2026 00:34",
+  "updated_at": "10.12.2026 00:35",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -28,7 +28,7 @@
           "away": "Real Madrid",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/86.png",
           "score": "2 - 4",
-          "detail": "CANLI 73'",
+          "detail": "CANLI 74'",
           "venue": "Emirates Stadium",
           "events": [
             "2' Kylian Mbappé (Goal)",
@@ -51,7 +51,7 @@
           "away": "Inter Milan",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/110.png",
           "score": "1 - 1",
-          "detail": "CANLI 72'",
+          "detail": "CANLI 73'",
           "venue": "Signal Iduna Park",
           "events": [
             "42' Manuel Akanji (Yellow Card)",
@@ -69,8 +69,8 @@
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/4411.png",
           "away": "Fenerbahce",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/436.png",
-          "score": "1 - 1",
-          "detail": "CANLI 76'",
+          "score": "1 - 2",
+          "detail": "CANLI 77'",
           "venue": "Raiffeisen Arena (Linz)",
           "events": [
             "26' Matteo Guendouzi (Goal)",
@@ -78,7 +78,8 @@
             "37' Alemão (Yellow Card)",
             "45' Yvan Dibango (Yellow Card)",
             "58' Samuel Adeniran (Goal)",
-            "62'  (Yellow Card)"
+            "62'  (Yellow Card)",
+            "76' Mason Greenwood (Goal)"
           ],
           "live": true
         },
@@ -89,7 +90,7 @@
           "away": "Bodo/Glimt",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/2980.png",
           "score": "4 - 0",
-          "detail": "CANLI 76'",
+          "detail": "CANLI 77'",
           "venue": "Stade Bollaert-Delelis",
           "events": [
             "20' Florian Thauvin (Goal)",
@@ -107,7 +108,7 @@
           "away": "FC Porto",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/437.png",
           "score": "1 - 0",
-          "detail": "CANLI 75'",
+          "detail": "CANLI 76'",
           "venue": "Anfield",
           "events": [
             "16' Jérémy Jacquet (Yellow Card)",
@@ -125,7 +126,7 @@
           "away": "Atlético",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/1068.png",
           "score": "0 - 1",
-          "detail": "CANLI 74'",
+          "detail": "CANLI 75'",
           "venue": "Philips Stadion",
           "events": [
             "19' Matej Kovár (Yellow Card)",
@@ -143,7 +144,7 @@
           "away": "Lille",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/166.png",
           "score": "0 - 1",
-          "detail": "CANLI 78'",
+          "detail": "CANLI 79'",
           "venue": "MHPArena",
           "events": [
             "3' Ayase Ueda (Goal)",
