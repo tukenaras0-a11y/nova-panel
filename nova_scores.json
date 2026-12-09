@@ -1,5 +1,5 @@
 {
-  "updated_at": "10.12.2026 00:54",
+  "updated_at": "10.12.2026 00:55",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -23,36 +23,12 @@
       "matches": [
         {
           "league": "Şampiyonlar Ligi",
-          "home": "Arsenal",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/359.png",
-          "away": "Real Madrid",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/86.png",
-          "score": "2 - 4",
-          "detail": "CANLI 90'+4'",
-          "venue": "Emirates Stadium",
-          "events": [
-            "2' Kylian Mbappé (Goal)",
-            "4' Yan Diomande (Goal)",
-            "13' Martin Ødegaard (Goal)",
-            "19' Kylian Mbappé (Goal)",
-            "25' Myles Lewis-Skelly (Yellow Card)",
-            "38' Viktor Gyökeres (Goal - Header)",
-            "41' Aurélien Tchouaméni (Yellow Card)",
-            "45'+3' Jude Bellingham (Goal - Volley)",
-            "60' Bruno Guimarães (Yellow Card)",
-            "64' Martin Ødegaard (Yellow Card)",
-            "90'+1' Denzel Dumfries (Yellow Card)"
-          ],
-          "live": true
-        },
-        {
-          "league": "Şampiyonlar Ligi",
           "home": "Dortmund",
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/124.png",
           "away": "Inter Milan",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/110.png",
           "score": "1 - 1",
-          "detail": "CANLI 90'+2'",
+          "detail": "CANLI 90'+3'",
           "venue": "Signal Iduna Park",
           "events": [
             "42' Manuel Akanji (Yellow Card)",
@@ -61,25 +37,6 @@
             "60' Josep Martínez (Yellow Card)",
             "63' Nicolò Barella (Yellow Card)",
             "63' Serhou Guirassy (Penalty - Scored)"
-          ],
-          "live": true
-        },
-        {
-          "league": "Şampiyonlar Ligi",
-          "home": "PSV",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/148.png",
-          "away": "Atlético",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/1068.png",
-          "score": "1 - 1",
-          "detail": "CANLI 90'+4'",
-          "venue": "Philips Stadion",
-          "events": [
-            "19' Matej Kovár (Yellow Card)",
-            "20' Alejandro Grimaldo (Penalty - Scored)",
-            "38' Ruben Van Bommel (Yellow Card)",
-            "68' Pablo Barrios (Yellow Card)",
-            "71' Giuliano Simeone (Yellow Card)",
-            "85' Ricardo Pepi (Goal)"
           ],
           "live": true
         },
@@ -117,6 +74,30 @@
             "44' Alisson Santana (Yellow Card)",
             "55' Marlon Gomes (Goal - Header)",
             "59' Luca Meirelles (Goal)"
+          ],
+          "live": false
+        },
+        {
+          "league": "Şampiyonlar Ligi",
+          "home": "Arsenal",
+          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/359.png",
+          "away": "Real Madrid",
+          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/86.png",
+          "score": "2 - 4",
+          "detail": "FT",
+          "venue": "Emirates Stadium",
+          "events": [
+            "2' Kylian Mbappé (Goal)",
+            "4' Yan Diomande (Goal)",
+            "13' Martin Ødegaard (Goal)",
+            "19' Kylian Mbappé (Goal)",
+            "25' Myles Lewis-Skelly (Yellow Card)",
+            "38' Viktor Gyökeres (Goal - Header)",
+            "41' Aurélien Tchouaméni (Yellow Card)",
+            "45'+3' Jude Bellingham (Goal - Volley)",
+            "60' Bruno Guimarães (Yellow Card)",
+            "64' Martin Ødegaard (Yellow Card)",
+            "90'+1' Denzel Dumfries (Yellow Card)"
           ],
           "live": false
         },
@@ -181,6 +162,26 @@
             "89' Borja Sainz (Goal)",
             "90' Borja Sainz (Yellow Card)",
             "90' Alisson Becker (Yellow Card)"
+          ],
+          "live": false
+        },
+        {
+          "league": "Şampiyonlar Ligi",
+          "home": "PSV",
+          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/148.png",
+          "away": "Atlético",
+          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/1068.png",
+          "score": "1 - 1",
+          "detail": "FT",
+          "venue": "Philips Stadion",
+          "events": [
+            "19' Matej Kovár (Yellow Card)",
+            "20' Alejandro Grimaldo (Penalty - Scored)",
+            "38' Ruben Van Bommel (Yellow Card)",
+            "68' Pablo Barrios (Yellow Card)",
+            "71' Giuliano Simeone (Yellow Card)",
+            "85' Ricardo Pepi (Goal)",
+            "90'+4' Sergiño Dest (Yellow Card)"
           ],
           "live": false
         },
