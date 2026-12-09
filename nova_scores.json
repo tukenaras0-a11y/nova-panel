@@ -1,5 +1,5 @@
 {
-  "updated_at": "09.12.2026 17:50",
+  "updated_at": "09.12.2026 17:51",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -193,8 +193,8 @@
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/101.png",
           "away": "Athletic",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/93.png",
-          "score": "VS",
-          "detail": "Scheduled",
+          "score": "0 - 0",
+          "detail": "Susp",
           "venue": "Estadio de Vallecas",
           "events": [],
           "live": false
