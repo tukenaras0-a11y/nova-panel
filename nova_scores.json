@@ -1,5 +1,5 @@
 {
-  "updated_at": "09.12.2026 22:12",
+  "updated_at": "09.12.2026 22:13",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -44,7 +44,7 @@
           "away": "Shakhtar",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/493.png",
           "score": "0 - 3",
-          "detail": "CANLI 70'",
+          "detail": "CANLI 71'",
           "venue": "Národny Futbalovy Stadión",
           "events": [
             "4' Alisson Santana (Goal)",
@@ -203,7 +203,7 @@
           "away": "Athletic",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/93.png",
           "score": "0 - 0",
-          "detail": "CANLI 37'",
+          "detail": "CANLI 38'",
           "venue": "Estadio de Vallecas",
           "events": [],
           "live": true
