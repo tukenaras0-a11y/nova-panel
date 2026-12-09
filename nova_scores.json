@@ -1,5 +1,5 @@
 {
-  "updated_at": "09.12.2026 20:49",
+  "updated_at": "09.12.2026 20:50",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -28,7 +28,7 @@
           "away": "Como",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/2572.png",
           "score": "0 - 0",
-          "detail": "CANLI 4'",
+          "detail": "CANLI 5'",
           "venue": "Estadio La Cartuja",
           "events": [],
           "live": true
@@ -39,10 +39,12 @@
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/521.png",
           "away": "Shakhtar",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/493.png",
-          "score": "0 - 0",
-          "detail": "CANLI 4'",
+          "score": "0 - 1",
+          "detail": "CANLI 6'",
           "venue": "Národny Futbalovy Stadión",
-          "events": [],
+          "events": [
+            "4' Alisson Santana (Goal)"
+          ],
           "live": true
         },
         {
