@@ -1,5 +1,5 @@
 {
-  "updated_at": "09.12.2026 23:49",
+  "updated_at": "09.12.2026 23:50",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -27,7 +27,7 @@
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/359.png",
           "away": "Real Madrid",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/86.png",
-          "score": "2 - 3",
+          "score": "2 - 4",
           "detail": "CANLI 45'+4'",
           "venue": "Emirates Stadium",
           "events": [
@@ -37,7 +37,8 @@
             "19' Kylian Mbappé (Goal)",
             "25' Myles Lewis-Skelly (Yellow Card)",
             "38' Viktor Gyökeres (Goal - Header)",
-            "41' Aurélien Tchouaméni (Yellow Card)"
+            "41' Aurélien Tchouaméni (Yellow Card)",
+            "45'+3' Jude Bellingham (Goal - Volley)"
           ],
           "live": true
         },
@@ -52,7 +53,8 @@
           "venue": "Signal Iduna Park",
           "events": [
             "42' Manuel Akanji (Yellow Card)",
-            "44' Federico Dimarco (Goal)"
+            "44' Federico Dimarco (Goal)",
+            "45'+2' Joey Veerman (Yellow Card)"
           ],
           "live": true
         },
