@@ -1,5 +1,5 @@
 {
-  "updated_at": "10.12.2026 00:15",
+  "updated_at": "10.12.2026 00:16",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -28,7 +28,7 @@
           "away": "Real Madrid",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/86.png",
           "score": "2 - 4",
-          "detail": "CANLI 55'",
+          "detail": "CANLI 56'",
           "venue": "Emirates Stadium",
           "events": [
             "2' Kylian Mbappé (Goal)",
@@ -49,7 +49,7 @@
           "away": "Inter Milan",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/110.png",
           "score": "0 - 1",
-          "detail": "CANLI 53'",
+          "detail": "CANLI 54'",
           "venue": "Signal Iduna Park",
           "events": [
             "42' Manuel Akanji (Yellow Card)",
@@ -64,14 +64,15 @@
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/4411.png",
           "away": "Fenerbahce",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/436.png",
-          "score": "0 - 1",
-          "detail": "CANLI 58'",
+          "score": "1 - 1",
+          "detail": "CANLI 59'",
           "venue": "Raiffeisen Arena (Linz)",
           "events": [
             "26' Matteo Guendouzi (Goal)",
             "32' Melayro Bogarde (Yellow Card)",
             "37' Alemão (Yellow Card)",
-            "45' Yvan Dibango (Yellow Card)"
+            "45' Yvan Dibango (Yellow Card)",
+            "58' Samuel Adeniran (Goal)"
           ],
           "live": true
         },
@@ -113,7 +114,7 @@
           "away": "Atlético",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/1068.png",
           "score": "0 - 1",
-          "detail": "CANLI 55'",
+          "detail": "CANLI 56'",
           "venue": "Philips Stadion",
           "events": [
             "19' Matej Kovár (Yellow Card)",
@@ -129,7 +130,7 @@
           "away": "Lille",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/166.png",
           "score": "0 - 1",
-          "detail": "CANLI 59'",
+          "detail": "CANLI 60'",
           "venue": "MHPArena",
           "events": [
             "3' Ayase Ueda (Goal)",
