@@ -1,5 +1,5 @@
 {
-  "updated_at": "09.12.2026 08:03",
+  "updated_at": "09.12.2026 08:04",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -224,60 +224,50 @@
       "matches": [
         {
           "league": "Premier Lig",
-          "home": "Everton",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/368.png",
-          "away": "Fulham",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/370.png",
-          "score": "2 - 2",
-          "detail": "FT",
-          "venue": "Hill Dickinson Stadium",
-          "events": [
-            "10' Calvin Bassey (Yellow Card)",
-            "19' Thierno Barry (Goal)",
-            "22' Hugo Larsson (Goal)",
-            "24' Tyler Dibling (Yellow Card)",
-            "68' Kiernan Dewsbury-Hall (Goal)",
-            "73' Rodrigo Muniz (Yellow Card)",
-            "82' Kenny Tete (Goal - Header)"
-          ],
+          "home": "Fulham",
+          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/370.png",
+          "away": "Brentford",
+          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/337.png",
+          "score": "VS",
+          "detail": "Scheduled",
+          "venue": "Craven Cottage",
+          "events": [],
           "live": false
         },
         {
           "league": "Premier Lig",
-          "home": "Newcastle",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/361.png",
-          "away": "Sunderland",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/366.png",
-          "score": "0 - 1",
-          "detail": "FT",
-          "venue": "St. James' Park",
-          "events": [
-            "45'+4' Amar Dedic (Yellow Card)",
-            "45'+5' Trai Hume (Penalty - Scored)",
-            "45'+6' Nordi Mukiele (Yellow Card)",
-            "45'+7' Amar Dedic (Red Card)",
-            "64' Kevin Danso (Yellow Card)",
-            "89' Dan Burn (Yellow Card)",
-            "89' Trai Hume (Yellow Card)"
-          ],
+          "home": "Ipswich",
+          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/373.png",
+          "away": "Newcastle",
+          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/361.png",
+          "score": "VS",
+          "detail": "Scheduled",
+          "venue": "Portman Road",
+          "events": [],
           "live": false
         },
         {
           "league": "Premier Lig",
-          "home": "Spurs",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/367.png",
-          "away": "Arsenal",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/359.png",
-          "score": "1 - 1",
-          "detail": "FT",
-          "venue": "Tottenham Hotspur Stadium",
-          "events": [
-            "28' James Maddison (Yellow Card)",
-            "37' Mohammed Kudus (Goal)",
-            "38' Sandro Tonali (Yellow Card)",
-            "43' Ezri Konsa (Yellow Card)",
-            "74' Gabriel Magalhães (Goal - Header)"
-          ],
+          "home": "Liverpool",
+          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/364.png",
+          "away": "Leeds",
+          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/357.png",
+          "score": "VS",
+          "detail": "Scheduled",
+          "venue": "Anfield",
+          "events": [],
+          "live": false
+        },
+        {
+          "league": "Premier Lig",
+          "home": "Man City",
+          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/382.png",
+          "away": "Chelsea",
+          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/363.png",
+          "score": "VS",
+          "detail": "Scheduled",
+          "venue": "Etihad Stadium",
+          "events": [],
           "live": false
         }
       ]
