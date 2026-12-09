@@ -1,5 +1,5 @@
 {
-  "updated_at": "09.12.2026 23:02",
+  "updated_at": "09.12.2026 23:03",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -28,7 +28,7 @@
           "away": "Real Madrid",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/86.png",
           "score": "0 - 0",
-          "detail": "CANLI 1'",
+          "detail": "CANLI 2'",
           "venue": "Emirates Stadium",
           "events": [],
           "live": true
@@ -40,7 +40,7 @@
           "away": "Inter Milan",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/110.png",
           "score": "0 - 0",
-          "detail": "CANLI 1'",
+          "detail": "CANLI 2'",
           "venue": "Signal Iduna Park",
           "events": [],
           "live": true
@@ -52,7 +52,7 @@
           "away": "Fenerbahce",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/436.png",
           "score": "0 - 0",
-          "detail": "CANLI 2'",
+          "detail": "CANLI 3'",
           "venue": "Raiffeisen Arena (Linz)",
           "events": [],
           "live": true
@@ -64,8 +64,20 @@
           "away": "Bodo/Glimt",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/2980.png",
           "score": "0 - 0",
-          "detail": "CANLI 1'",
+          "detail": "CANLI 2'",
           "venue": "Stade Bollaert-Delelis",
+          "events": [],
+          "live": true
+        },
+        {
+          "league": "Şampiyonlar Ligi",
+          "home": "Liverpool",
+          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/364.png",
+          "away": "FC Porto",
+          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/437.png",
+          "score": "0 - 0",
+          "detail": "CANLI 1'",
+          "venue": "Anfield",
           "events": [],
           "live": true
         },
@@ -76,7 +88,7 @@
           "away": "Atlético",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/1068.png",
           "score": "0 - 0",
-          "detail": "CANLI 1'",
+          "detail": "CANLI 2'",
           "venue": "Philips Stadion",
           "events": [],
           "live": true
@@ -88,7 +100,7 @@
           "away": "Lille",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/166.png",
           "score": "0 - 0",
-          "detail": "CANLI 2'",
+          "detail": "CANLI 3'",
           "venue": "MHPArena",
           "events": [],
           "live": true
@@ -128,18 +140,6 @@
             "55' Marlon Gomes (Goal - Header)",
             "59' Luca Meirelles (Goal)"
           ],
-          "live": false
-        },
-        {
-          "league": "Şampiyonlar Ligi",
-          "home": "Liverpool",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/364.png",
-          "away": "FC Porto",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/437.png",
-          "score": "VS",
-          "detail": "Scheduled",
-          "venue": "Anfield",
-          "events": [],
           "live": false
         }
       ]
@@ -207,7 +207,7 @@
           "away": "Athletic",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/93.png",
           "score": "0 - 2",
-          "detail": "CANLI 59'",
+          "detail": "CANLI 60'",
           "venue": "Estadio de Vallecas",
           "events": [
             "37' Beñat Gerenabarrena (Goal)",
