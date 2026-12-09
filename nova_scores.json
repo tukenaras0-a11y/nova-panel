@@ -1,5 +1,5 @@
 {
-  "updated_at": "10.12.2026 00:11",
+  "updated_at": "10.12.2026 00:12",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -28,7 +28,7 @@
           "away": "Real Madrid",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/86.png",
           "score": "2 - 4",
-          "detail": "CANLI 51'",
+          "detail": "CANLI 52'",
           "venue": "Emirates Stadium",
           "events": [
             "2' Kylian Mbappé (Goal)",
@@ -49,7 +49,7 @@
           "away": "Inter Milan",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/110.png",
           "score": "0 - 1",
-          "detail": "CANLI 49'",
+          "detail": "CANLI 50'",
           "venue": "Signal Iduna Park",
           "events": [
             "42' Manuel Akanji (Yellow Card)",
@@ -82,7 +82,7 @@
           "away": "Bodo/Glimt",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/2980.png",
           "score": "2 - 0",
-          "detail": "CANLI 52'",
+          "detail": "CANLI 53'",
           "venue": "Stade Bollaert-Delelis",
           "events": [
             "20' Florian Thauvin (Goal)",
@@ -98,7 +98,7 @@
           "away": "FC Porto",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/437.png",
           "score": "0 - 0",
-          "detail": "CANLI 52'",
+          "detail": "CANLI 53'",
           "venue": "Anfield",
           "events": [
             "16' Jérémy Jacquet (Yellow Card)",
@@ -113,7 +113,7 @@
           "away": "Atlético",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/1068.png",
           "score": "0 - 1",
-          "detail": "CANLI 51'",
+          "detail": "CANLI 52'",
           "venue": "Philips Stadion",
           "events": [
             "19' Matej Kovár (Yellow Card)",
