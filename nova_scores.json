@@ -1,5 +1,5 @@
 {
-  "updated_at": "10.12.2026 00:56",
+  "updated_at": "10.12.2026 00:57",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -27,8 +27,8 @@
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/124.png",
           "away": "Inter Milan",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/110.png",
-          "score": "1 - 1",
-          "detail": "CANLI 90'+4'",
+          "score": "2 - 1",
+          "detail": "CANLI 90'+5'",
           "venue": "Signal Iduna Park",
           "events": [
             "42' Manuel Akanji (Yellow Card)",
@@ -36,7 +36,8 @@
             "45'+2' Joey Veerman (Yellow Card)",
             "60' Josep Martínez (Yellow Card)",
             "63' Nicolò Barella (Yellow Card)",
-            "63' Serhou Guirassy (Penalty - Scored)"
+            "63' Serhou Guirassy (Penalty - Scored)",
+            "90'+5' Maximilian Beier (Goal)"
           ],
           "live": true
         },
