@@ -1,5 +1,5 @@
 {
-  "updated_at": "09.12.2026 23:19",
+  "updated_at": "09.12.2026 23:20",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -33,7 +33,8 @@
           "events": [
             "2' Kylian Mbappé (Goal)",
             "4' Yan Diomande (Goal)",
-            "13' Martin Ødegaard (Goal)"
+            "13' Martin Ødegaard (Goal)",
+            "19' Kylian Mbappé (Goal)"
           ],
           "live": true
         },
@@ -44,7 +45,7 @@
           "away": "Inter Milan",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/110.png",
           "score": "0 - 0",
-          "detail": "CANLI 17'",
+          "detail": "CANLI 18'",
           "venue": "Signal Iduna Park",
           "events": [],
           "live": true
@@ -56,7 +57,7 @@
           "away": "Fenerbahce",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/436.png",
           "score": "0 - 0",
-          "detail": "CANLI 19'",
+          "detail": "CANLI 20'",
           "venue": "Raiffeisen Arena (Linz)",
           "events": [],
           "live": true
@@ -68,7 +69,7 @@
           "away": "Bodo/Glimt",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/2980.png",
           "score": "0 - 0",
-          "detail": "CANLI 18'",
+          "detail": "CANLI 19'",
           "venue": "Stade Bollaert-Delelis",
           "events": [],
           "live": true
@@ -80,9 +81,11 @@
           "away": "FC Porto",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/437.png",
           "score": "0 - 0",
-          "detail": "CANLI 17'",
+          "detail": "CANLI 18'",
           "venue": "Anfield",
-          "events": [],
+          "events": [
+            "16' Jérémy Jacquet (Yellow Card)"
+          ],
           "live": true
         },
         {
@@ -91,10 +94,13 @@
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/148.png",
           "away": "Atlético",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/1068.png",
-          "score": "0 - 0",
-          "detail": "CANLI 19'",
+          "score": "0 - 1",
+          "detail": "CANLI 20'",
           "venue": "Philips Stadion",
-          "events": [],
+          "events": [
+            "19' Matej Kovár (Yellow Card)",
+            "20' Alejandro Grimaldo (Penalty - Scored)"
+          ],
           "live": true
         },
         {
@@ -104,7 +110,7 @@
           "away": "Lille",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/166.png",
           "score": "0 - 1",
-          "detail": "CANLI 19'",
+          "detail": "CANLI 20'",
           "venue": "MHPArena",
           "events": [
             "3' Ayase Ueda (Goal)"
@@ -213,7 +219,7 @@
           "away": "Athletic",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/93.png",
           "score": "0 - 4",
-          "detail": "CANLI 77'",
+          "detail": "CANLI 78'",
           "venue": "Estadio de Vallecas",
           "events": [
             "37' Beñat Gerenabarrena (Goal)",
