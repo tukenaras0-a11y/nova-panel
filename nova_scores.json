@@ -1,5 +1,5 @@
 {
-  "updated_at": "10.12.2026 00:51",
+  "updated_at": "10.12.2026 00:52",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -28,7 +28,7 @@
           "away": "Real Madrid",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/86.png",
           "score": "2 - 4",
-          "detail": "CANLI 90'",
+          "detail": "CANLI 90'+2'",
           "venue": "Emirates Stadium",
           "events": [
             "2' Kylian Mbappé (Goal)",
@@ -51,7 +51,7 @@
           "away": "Inter Milan",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/110.png",
           "score": "1 - 1",
-          "detail": "CANLI 89'",
+          "detail": "CANLI 90'",
           "venue": "Signal Iduna Park",
           "events": [
             "42' Manuel Akanji (Yellow Card)",
@@ -65,35 +65,12 @@
         },
         {
           "league": "Şampiyonlar Ligi",
-          "home": "LASK Linz",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/4411.png",
-          "away": "Fenerbahce",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/436.png",
-          "score": "2 - 2",
-          "detail": "CANLI 90'+3'",
-          "venue": "Raiffeisen Arena (Linz)",
-          "events": [
-            "26' Matteo Guendouzi (Goal)",
-            "32' Melayro Bogarde (Yellow Card)",
-            "37' Alemão (Yellow Card)",
-            "45' Yvan Dibango (Yellow Card)",
-            "58' Samuel Adeniran (Goal)",
-            "62'  (Yellow Card)",
-            "76' Mason Greenwood (Goal)",
-            "79' Matteo Guendouzi (Yellow Card)",
-            "83' Christoph Lang (Goal)",
-            "90' Archie Brown (Yellow Card)"
-          ],
-          "live": true
-        },
-        {
-          "league": "Şampiyonlar Ligi",
           "home": "Liverpool",
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/364.png",
           "away": "FC Porto",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/437.png",
           "score": "1 - 2",
-          "detail": "CANLI 90'+2'",
+          "detail": "CANLI 90'+3'",
           "venue": "Anfield",
           "events": [
             "16' Jérémy Jacquet (Yellow Card)",
@@ -105,7 +82,7 @@
             "80' Pepê (Goal)",
             "89' Borja Sainz (Goal)",
             "90' Borja Sainz (Yellow Card)",
-            "90'+1' Alisson Becker (Yellow Card)"
+            "90' Alisson Becker (Yellow Card)"
           ],
           "live": true
         },
@@ -116,7 +93,7 @@
           "away": "Atlético",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/1068.png",
           "score": "1 - 1",
-          "detail": "CANLI 90'+1'",
+          "detail": "CANLI 90'+2'",
           "venue": "Philips Stadion",
           "events": [
             "19' Matej Kovár (Yellow Card)",
@@ -125,25 +102,6 @@
             "68' Pablo Barrios (Yellow Card)",
             "71' Giuliano Simeone (Yellow Card)",
             "85' Ricardo Pepi (Goal)"
-          ],
-          "live": true
-        },
-        {
-          "league": "Şampiyonlar Ligi",
-          "home": "Stuttgart",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/134.png",
-          "away": "Lille",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/166.png",
-          "score": "0 - 1",
-          "detail": "CANLI 90'+5'",
-          "venue": "MHPArena",
-          "events": [
-            "3' Ayase Ueda (Goal)",
-            "41' Josha Vagnoman (Yellow Card)",
-            "44' Nikolas Nartey (Yellow Card)",
-            "72' Nathan Ngoy (Yellow Card)",
-            "73' Alexsandro (Yellow Card)",
-            "75' Romain Perraud (Yellow Card)"
           ],
           "live": true
         },
@@ -186,6 +144,29 @@
         },
         {
           "league": "Şampiyonlar Ligi",
+          "home": "LASK Linz",
+          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/4411.png",
+          "away": "Fenerbahce",
+          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/436.png",
+          "score": "2 - 2",
+          "detail": "FT",
+          "venue": "Raiffeisen Arena (Linz)",
+          "events": [
+            "26' Matteo Guendouzi (Goal)",
+            "32' Melayro Bogarde (Yellow Card)",
+            "37' Alemão (Yellow Card)",
+            "45' Yvan Dibango (Yellow Card)",
+            "58' Samuel Adeniran (Goal)",
+            "62'  (Yellow Card)",
+            "76' Mason Greenwood (Goal)",
+            "79' Matteo Guendouzi (Yellow Card)",
+            "83' Christoph Lang (Goal)",
+            "90' Archie Brown (Yellow Card)"
+          ],
+          "live": false
+        },
+        {
+          "league": "Şampiyonlar Ligi",
           "home": "Lens",
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/175.png",
           "away": "Bodo/Glimt",
@@ -199,6 +180,25 @@
             "39' Odin Bjørtuft (Yellow Card)",
             "61' Andrija Bulatovic (Goal)",
             "68' Florian Thauvin (Goal)"
+          ],
+          "live": false
+        },
+        {
+          "league": "Şampiyonlar Ligi",
+          "home": "Stuttgart",
+          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/134.png",
+          "away": "Lille",
+          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/166.png",
+          "score": "0 - 1",
+          "detail": "FT",
+          "venue": "MHPArena",
+          "events": [
+            "3' Ayase Ueda (Goal)",
+            "41' Josha Vagnoman (Yellow Card)",
+            "44' Nikolas Nartey (Yellow Card)",
+            "72' Nathan Ngoy (Yellow Card)",
+            "73' Alexsandro (Yellow Card)",
+            "75' Romain Perraud (Yellow Card)"
           ],
           "live": false
         }
