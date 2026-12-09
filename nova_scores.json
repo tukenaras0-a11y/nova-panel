@@ -1,5 +1,5 @@
 {
-  "updated_at": "09.12.2026 23:00",
+  "updated_at": "09.12.2026 23:01",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -21,6 +21,42 @@
     {
       "name": "Şampiyonlar Ligi",
       "matches": [
+        {
+          "league": "Şampiyonlar Ligi",
+          "home": "LASK Linz",
+          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/4411.png",
+          "away": "Fenerbahce",
+          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/436.png",
+          "score": "0 - 0",
+          "detail": "CANLI 1'",
+          "venue": "Raiffeisen Arena (Linz)",
+          "events": [],
+          "live": true
+        },
+        {
+          "league": "Şampiyonlar Ligi",
+          "home": "PSV",
+          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/148.png",
+          "away": "Atlético",
+          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/1068.png",
+          "score": "0 - 0",
+          "detail": "CANLI 1'",
+          "venue": "Philips Stadion",
+          "events": [],
+          "live": true
+        },
+        {
+          "league": "Şampiyonlar Ligi",
+          "home": "Stuttgart",
+          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/134.png",
+          "away": "Lille",
+          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/166.png",
+          "score": "0 - 0",
+          "detail": "CANLI 1'",
+          "venue": "MHPArena",
+          "events": [],
+          "live": true
+        },
         {
           "league": "Şampiyonlar Ligi",
           "home": "Betis",
@@ -84,18 +120,6 @@
         },
         {
           "league": "Şampiyonlar Ligi",
-          "home": "LASK Linz",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/4411.png",
-          "away": "Fenerbahce",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/436.png",
-          "score": "VS",
-          "detail": "Scheduled",
-          "venue": "Raiffeisen Arena (Linz)",
-          "events": [],
-          "live": false
-        },
-        {
-          "league": "Şampiyonlar Ligi",
           "home": "Lens",
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/175.png",
           "away": "Bodo/Glimt",
@@ -115,30 +139,6 @@
           "score": "VS",
           "detail": "Scheduled",
           "venue": "Anfield",
-          "events": [],
-          "live": false
-        },
-        {
-          "league": "Şampiyonlar Ligi",
-          "home": "PSV",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/148.png",
-          "away": "Atlético",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/1068.png",
-          "score": "VS",
-          "detail": "Scheduled",
-          "venue": "Philips Stadion",
-          "events": [],
-          "live": false
-        },
-        {
-          "league": "Şampiyonlar Ligi",
-          "home": "Stuttgart",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/134.png",
-          "away": "Lille",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/166.png",
-          "score": "VS",
-          "detail": "Scheduled",
-          "venue": "MHPArena",
           "events": [],
           "live": false
         }
