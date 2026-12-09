@@ -1,5 +1,5 @@
 {
-  "updated_at": "09.12.2026 21:30",
+  "updated_at": "09.12.2026 21:31",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -28,7 +28,7 @@
           "away": "Como",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/2572.png",
           "score": "0 - 0",
-          "detail": "CANLI 45'",
+          "detail": "CANLI 45'+1'",
           "venue": "Estadio La Cartuja",
           "events": [
             "24' Aitor Ruibal (Yellow Card)",
