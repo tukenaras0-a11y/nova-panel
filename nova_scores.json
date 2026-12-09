@@ -1,5 +1,5 @@
 {
-  "updated_at": "10.12.2026 00:45",
+  "updated_at": "10.12.2026 00:46",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -28,7 +28,7 @@
           "away": "Real Madrid",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/86.png",
           "score": "2 - 4",
-          "detail": "CANLI 85'",
+          "detail": "CANLI 86'",
           "venue": "Emirates Stadium",
           "events": [
             "2' Kylian Mbappé (Goal)",
@@ -51,7 +51,7 @@
           "away": "Inter Milan",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/110.png",
           "score": "1 - 1",
-          "detail": "CANLI 83'",
+          "detail": "CANLI 84'",
           "venue": "Signal Iduna Park",
           "events": [
             "42' Manuel Akanji (Yellow Card)",
@@ -70,7 +70,7 @@
           "away": "Fenerbahce",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/436.png",
           "score": "2 - 2",
-          "detail": "CANLI 87'",
+          "detail": "CANLI 88'",
           "venue": "Raiffeisen Arena (Linz)",
           "events": [
             "26' Matteo Guendouzi (Goal)",
@@ -92,7 +92,7 @@
           "away": "Bodo/Glimt",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/2980.png",
           "score": "4 - 0",
-          "detail": "CANLI 86'",
+          "detail": "CANLI 87'",
           "venue": "Stade Bollaert-Delelis",
           "events": [
             "20' Florian Thauvin (Goal)",
@@ -110,7 +110,7 @@
           "away": "FC Porto",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/437.png",
           "score": "1 - 1",
-          "detail": "CANLI 86'",
+          "detail": "CANLI 87'",
           "venue": "Anfield",
           "events": [
             "16' Jérémy Jacquet (Yellow Card)",
