@@ -1,5 +1,5 @@
 {
-  "updated_at": "09.12.2026 23:01",
+  "updated_at": "09.12.2026 23:02",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -23,13 +23,49 @@
       "matches": [
         {
           "league": "Şampiyonlar Ligi",
+          "home": "Arsenal",
+          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/359.png",
+          "away": "Real Madrid",
+          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/86.png",
+          "score": "0 - 0",
+          "detail": "CANLI 1'",
+          "venue": "Emirates Stadium",
+          "events": [],
+          "live": true
+        },
+        {
+          "league": "Şampiyonlar Ligi",
+          "home": "Dortmund",
+          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/124.png",
+          "away": "Inter Milan",
+          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/110.png",
+          "score": "0 - 0",
+          "detail": "CANLI 1'",
+          "venue": "Signal Iduna Park",
+          "events": [],
+          "live": true
+        },
+        {
+          "league": "Şampiyonlar Ligi",
           "home": "LASK Linz",
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/4411.png",
           "away": "Fenerbahce",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/436.png",
           "score": "0 - 0",
-          "detail": "CANLI 1'",
+          "detail": "CANLI 2'",
           "venue": "Raiffeisen Arena (Linz)",
+          "events": [],
+          "live": true
+        },
+        {
+          "league": "Şampiyonlar Ligi",
+          "home": "Lens",
+          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/175.png",
+          "away": "Bodo/Glimt",
+          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/2980.png",
+          "score": "0 - 0",
+          "detail": "CANLI 1'",
+          "venue": "Stade Bollaert-Delelis",
           "events": [],
           "live": true
         },
@@ -52,7 +88,7 @@
           "away": "Lille",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/166.png",
           "score": "0 - 0",
-          "detail": "CANLI 1'",
+          "detail": "CANLI 2'",
           "venue": "MHPArena",
           "events": [],
           "live": true
@@ -92,42 +128,6 @@
             "55' Marlon Gomes (Goal - Header)",
             "59' Luca Meirelles (Goal)"
           ],
-          "live": false
-        },
-        {
-          "league": "Şampiyonlar Ligi",
-          "home": "Arsenal",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/359.png",
-          "away": "Real Madrid",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/86.png",
-          "score": "VS",
-          "detail": "Scheduled",
-          "venue": "Emirates Stadium",
-          "events": [],
-          "live": false
-        },
-        {
-          "league": "Şampiyonlar Ligi",
-          "home": "Dortmund",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/124.png",
-          "away": "Inter Milan",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/110.png",
-          "score": "VS",
-          "detail": "Scheduled",
-          "venue": "Signal Iduna Park",
-          "events": [],
-          "live": false
-        },
-        {
-          "league": "Şampiyonlar Ligi",
-          "home": "Lens",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/175.png",
-          "away": "Bodo/Glimt",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/2980.png",
-          "score": "VS",
-          "detail": "Scheduled",
-          "venue": "Stade Bollaert-Delelis",
-          "events": [],
           "live": false
         },
         {
@@ -207,7 +207,7 @@
           "away": "Athletic",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/93.png",
           "score": "0 - 2",
-          "detail": "CANLI 58'",
+          "detail": "CANLI 59'",
           "venue": "Estadio de Vallecas",
           "events": [
             "37' Beñat Gerenabarrena (Goal)",
