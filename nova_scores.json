@@ -1,5 +1,5 @@
 {
-  "updated_at": "09.12.2026 23:41",
+  "updated_at": "09.12.2026 23:42",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -28,7 +28,7 @@
           "away": "Real Madrid",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/86.png",
           "score": "2 - 3",
-          "detail": "CANLI 39'",
+          "detail": "CANLI 41'",
           "venue": "Emirates Stadium",
           "events": [
             "2' Kylian Mbappé (Goal)",
@@ -36,7 +36,8 @@
             "13' Martin Ødegaard (Goal)",
             "19' Kylian Mbappé (Goal)",
             "25' Myles Lewis-Skelly (Yellow Card)",
-            "38' Viktor Gyökeres (Goal - Header)"
+            "38' Viktor Gyökeres (Goal - Header)",
+            "41' Aurélien Tchouaméni (Yellow Card)"
           ],
           "live": true
         },
@@ -47,7 +48,7 @@
           "away": "Inter Milan",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/110.png",
           "score": "0 - 0",
-          "detail": "CANLI 40'",
+          "detail": "CANLI 41'",
           "venue": "Signal Iduna Park",
           "events": [],
           "live": true
@@ -59,7 +60,7 @@
           "away": "Fenerbahce",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/436.png",
           "score": "0 - 1",
-          "detail": "CANLI 41'",
+          "detail": "CANLI 42'",
           "venue": "Raiffeisen Arena (Linz)",
           "events": [
             "26' Matteo Guendouzi (Goal)",
@@ -75,7 +76,7 @@
           "away": "Bodo/Glimt",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/2980.png",
           "score": "2 - 0",
-          "detail": "CANLI 40'",
+          "detail": "CANLI 41'",
           "venue": "Stade Bollaert-Delelis",
           "events": [
             "20' Florian Thauvin (Goal)",
@@ -91,10 +92,11 @@
           "away": "FC Porto",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/437.png",
           "score": "0 - 0",
-          "detail": "CANLI 39'",
+          "detail": "CANLI 40'",
           "venue": "Anfield",
           "events": [
-            "16' Jérémy Jacquet (Yellow Card)"
+            "16' Jérémy Jacquet (Yellow Card)",
+            "39' Pablo Rosario (Yellow Card)"
           ],
           "live": true
         },
@@ -105,7 +107,7 @@
           "away": "Atlético",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/1068.png",
           "score": "0 - 1",
-          "detail": "CANLI 41'",
+          "detail": "CANLI 42'",
           "venue": "Philips Stadion",
           "events": [
             "19' Matej Kovár (Yellow Card)",
