@@ -1,5 +1,5 @@
 {
-  "updated_at": "09.12.2026 23:32",
+  "updated_at": "09.12.2026 23:33",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -28,7 +28,7 @@
           "away": "Real Madrid",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/86.png",
           "score": "1 - 3",
-          "detail": "CANLI 31'",
+          "detail": "CANLI 32'",
           "venue": "Emirates Stadium",
           "events": [
             "2' Kylian Mbappé (Goal)",
@@ -61,7 +61,8 @@
           "detail": "CANLI 32'",
           "venue": "Raiffeisen Arena (Linz)",
           "events": [
-            "26' Matteo Guendouzi (Goal)"
+            "26' Matteo Guendouzi (Goal)",
+            "32' Melayro Bogarde (Yellow Card)"
           ],
           "live": true
         },
@@ -86,7 +87,7 @@
           "away": "FC Porto",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/437.png",
           "score": "0 - 0",
-          "detail": "CANLI 30'",
+          "detail": "CANLI 31'",
           "venue": "Anfield",
           "events": [
             "16' Jérémy Jacquet (Yellow Card)"
@@ -100,7 +101,7 @@
           "away": "Atlético",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/1068.png",
           "score": "0 - 1",
-          "detail": "CANLI 32'",
+          "detail": "CANLI 33'",
           "venue": "Philips Stadion",
           "events": [
             "19' Matej Kovár (Yellow Card)",
@@ -115,7 +116,7 @@
           "away": "Lille",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/166.png",
           "score": "0 - 1",
-          "detail": "CANLI 31'",
+          "detail": "CANLI 32'",
           "venue": "MHPArena",
           "events": [
             "3' Ayase Ueda (Goal)"
@@ -224,7 +225,7 @@
           "away": "Athletic",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/93.png",
           "score": "0 - 4",
-          "detail": "CANLI 90'",
+          "detail": "CANLI 90'+1'",
           "venue": "Estadio de Vallecas",
           "events": [
             "37' Beñat Gerenabarrena (Goal)",
