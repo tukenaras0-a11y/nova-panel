@@ -1,5 +1,5 @@
 {
-  "updated_at": "09.12.2026 23:06",
+  "updated_at": "09.12.2026 23:07",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -27,11 +27,12 @@
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/359.png",
           "away": "Real Madrid",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/86.png",
-          "score": "0 - 1",
-          "detail": "CANLI 5'",
+          "score": "0 - 2",
+          "detail": "CANLI 6'",
           "venue": "Emirates Stadium",
           "events": [
-            "2' Kylian Mbappé (Goal)"
+            "2' Kylian Mbappé (Goal)",
+            "4' Yan Diomande (Goal)"
           ],
           "live": true
         },
@@ -42,7 +43,7 @@
           "away": "Inter Milan",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/110.png",
           "score": "0 - 0",
-          "detail": "CANLI 5'",
+          "detail": "CANLI 6'",
           "venue": "Signal Iduna Park",
           "events": [],
           "live": true
@@ -54,7 +55,7 @@
           "away": "Fenerbahce",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/436.png",
           "score": "0 - 0",
-          "detail": "CANLI 6'",
+          "detail": "CANLI 7'",
           "venue": "Raiffeisen Arena (Linz)",
           "events": [],
           "live": true
@@ -66,7 +67,7 @@
           "away": "Bodo/Glimt",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/2980.png",
           "score": "0 - 0",
-          "detail": "CANLI 5'",
+          "detail": "CANLI 6'",
           "venue": "Stade Bollaert-Delelis",
           "events": [],
           "live": true
@@ -78,7 +79,7 @@
           "away": "FC Porto",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/437.png",
           "score": "0 - 0",
-          "detail": "CANLI 4'",
+          "detail": "CANLI 5'",
           "venue": "Anfield",
           "events": [],
           "live": true
@@ -90,7 +91,7 @@
           "away": "Atlético",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/1068.png",
           "score": "0 - 0",
-          "detail": "CANLI 5'",
+          "detail": "CANLI 6'",
           "venue": "Philips Stadion",
           "events": [],
           "live": true
@@ -102,7 +103,7 @@
           "away": "Lille",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/166.png",
           "score": "0 - 1",
-          "detail": "CANLI 6'",
+          "detail": "CANLI 7'",
           "venue": "MHPArena",
           "events": [
             "3' Ayase Ueda (Goal)"
@@ -211,7 +212,7 @@
           "away": "Athletic",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/93.png",
           "score": "0 - 2",
-          "detail": "CANLI 63'",
+          "detail": "CANLI 64'",
           "venue": "Estadio de Vallecas",
           "events": [
             "37' Beñat Gerenabarrena (Goal)",
