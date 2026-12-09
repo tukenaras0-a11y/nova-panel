@@ -1,5 +1,5 @@
 {
-  "updated_at": "09.12.2026 22:38",
+  "updated_at": "09.12.2026 22:39",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -28,7 +28,7 @@
           "away": "Como",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/2572.png",
           "score": "0 - 0",
-          "detail": "CANLI 90'+6'",
+          "detail": "CANLI 90'+7'",
           "venue": "Estadio La Cartuja",
           "events": [
             "24' Aitor Ruibal (Yellow Card)",
@@ -36,7 +36,8 @@
             "55' Assane Diao (Yellow Card)",
             "74' Ivan Smolcic (Yellow Card)",
             "79' Abde Ezzalzouli (Yellow Card)",
-            "90'+3' Cucho Hernández (Yellow Card)"
+            "90'+3' Cucho Hernández (Yellow Card)",
+            "90'+5' Facundo Bernal (Red Card)"
           ],
           "live": true
         },
