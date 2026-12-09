@@ -1,5 +1,5 @@
 {
-  "updated_at": "10.12.2026 00:53",
+  "updated_at": "10.12.2026 00:54",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -28,7 +28,7 @@
           "away": "Real Madrid",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/86.png",
           "score": "2 - 4",
-          "detail": "CANLI 90'+3'",
+          "detail": "CANLI 90'+4'",
           "venue": "Emirates Stadium",
           "events": [
             "2' Kylian Mbappé (Goal)",
@@ -40,7 +40,8 @@
             "41' Aurélien Tchouaméni (Yellow Card)",
             "45'+3' Jude Bellingham (Goal - Volley)",
             "60' Bruno Guimarães (Yellow Card)",
-            "64' Martin Ødegaard (Yellow Card)"
+            "64' Martin Ødegaard (Yellow Card)",
+            "90'+1' Denzel Dumfries (Yellow Card)"
           ],
           "live": true
         },
@@ -51,7 +52,7 @@
           "away": "Inter Milan",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/110.png",
           "score": "1 - 1",
-          "detail": "CANLI 90'+1'",
+          "detail": "CANLI 90'+2'",
           "venue": "Signal Iduna Park",
           "events": [
             "42' Manuel Akanji (Yellow Card)",
@@ -70,7 +71,7 @@
           "away": "Atlético",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/1068.png",
           "score": "1 - 1",
-          "detail": "CANLI 90'+3'",
+          "detail": "CANLI 90'+4'",
           "venue": "Philips Stadion",
           "events": [
             "19' Matej Kovár (Yellow Card)",
