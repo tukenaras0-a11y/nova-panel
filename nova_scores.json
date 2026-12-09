@@ -1,5 +1,5 @@
 {
-  "updated_at": "09.12.2026 23:15",
+  "updated_at": "09.12.2026 23:16",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -28,7 +28,7 @@
           "away": "Real Madrid",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/86.png",
           "score": "1 - 2",
-          "detail": "CANLI 15'",
+          "detail": "CANLI 16'",
           "venue": "Emirates Stadium",
           "events": [
             "2' Kylian Mbappé (Goal)",
@@ -56,7 +56,7 @@
           "away": "Fenerbahce",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/436.png",
           "score": "0 - 0",
-          "detail": "CANLI 15'",
+          "detail": "CANLI 16'",
           "venue": "Raiffeisen Arena (Linz)",
           "events": [],
           "live": true
@@ -68,7 +68,7 @@
           "away": "Bodo/Glimt",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/2980.png",
           "score": "0 - 0",
-          "detail": "CANLI 14'",
+          "detail": "CANLI 15'",
           "venue": "Stade Bollaert-Delelis",
           "events": [],
           "live": true
@@ -104,7 +104,7 @@
           "away": "Lille",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/166.png",
           "score": "0 - 1",
-          "detail": "CANLI 15'",
+          "detail": "CANLI 16'",
           "venue": "MHPArena",
           "events": [
             "3' Ayase Ueda (Goal)"
@@ -213,7 +213,7 @@
           "away": "Athletic",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/93.png",
           "score": "0 - 3",
-          "detail": "CANLI 73'",
+          "detail": "CANLI 74'",
           "venue": "Estadio de Vallecas",
           "events": [
             "37' Beñat Gerenabarrena (Goal)",
