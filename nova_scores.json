@@ -1,5 +1,5 @@
 {
-  "updated_at": "09.12.2026 22:29",
+  "updated_at": "09.12.2026 22:30",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -28,7 +28,7 @@
           "away": "Como",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/2572.png",
           "score": "0 - 0",
-          "detail": "CANLI 86'",
+          "detail": "CANLI 88'",
           "venue": "Estadio La Cartuja",
           "events": [
             "24' Aitor Ruibal (Yellow Card)",
@@ -46,7 +46,7 @@
           "away": "Shakhtar",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/493.png",
           "score": "0 - 3",
-          "detail": "CANLI 87'",
+          "detail": "CANLI 89'",
           "venue": "Národny Futbalovy Stadión",
           "events": [
             "4' Alisson Santana (Goal)",
@@ -205,7 +205,7 @@
           "away": "Athletic",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/93.png",
           "score": "0 - 2",
-          "detail": "CANLI 45'+9'",
+          "detail": "CANLI 45'+11'",
           "venue": "Estadio de Vallecas",
           "events": [
             "37' Beñat Gerenabarrena (Goal)",
