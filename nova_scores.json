@@ -1,5 +1,5 @@
 {
-  "updated_at": "09.12.2026 22:16",
+  "updated_at": "09.12.2026 22:17",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -28,12 +28,13 @@
           "away": "Como",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/2572.png",
           "score": "0 - 0",
-          "detail": "CANLI 74'",
+          "detail": "CANLI 75'",
           "venue": "Estadio La Cartuja",
           "events": [
             "24' Aitor Ruibal (Yellow Card)",
             "43' Nico Paz (Yellow Card)",
-            "55' Assane Diao (Yellow Card)"
+            "55' Assane Diao (Yellow Card)",
+            "74' Ivan Smolcic (Yellow Card)"
           ],
           "live": true
         },
@@ -44,7 +45,7 @@
           "away": "Shakhtar",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/493.png",
           "score": "0 - 3",
-          "detail": "CANLI 74'",
+          "detail": "CANLI 75'",
           "venue": "Národny Futbalovy Stadión",
           "events": [
             "4' Alisson Santana (Goal)",
@@ -203,7 +204,7 @@
           "away": "Athletic",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/93.png",
           "score": "0 - 1",
-          "detail": "CANLI 41'",
+          "detail": "CANLI 42'",
           "venue": "Estadio de Vallecas",
           "events": [
             "37' Beñat Gerenabarrena (Goal)"
