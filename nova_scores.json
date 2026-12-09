@@ -1,5 +1,5 @@
 {
-  "updated_at": "10.12.2026 00:31",
+  "updated_at": "10.12.2026 00:32",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -28,7 +28,7 @@
           "away": "Real Madrid",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/86.png",
           "score": "2 - 4",
-          "detail": "CANLI 70'",
+          "detail": "CANLI 71'",
           "venue": "Emirates Stadium",
           "events": [
             "2' Kylian Mbappé (Goal)",
@@ -51,7 +51,7 @@
           "away": "Inter Milan",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/110.png",
           "score": "1 - 1",
-          "detail": "CANLI 68'",
+          "detail": "CANLI 70'",
           "venue": "Signal Iduna Park",
           "events": [
             "42' Manuel Akanji (Yellow Card)",
@@ -70,7 +70,7 @@
           "away": "Fenerbahce",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/436.png",
           "score": "1 - 1",
-          "detail": "CANLI 73'",
+          "detail": "CANLI 74'",
           "venue": "Raiffeisen Arena (Linz)",
           "events": [
             "26' Matteo Guendouzi (Goal)",
@@ -89,7 +89,7 @@
           "away": "Bodo/Glimt",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/2980.png",
           "score": "4 - 0",
-          "detail": "CANLI 73'",
+          "detail": "CANLI 74'",
           "venue": "Stade Bollaert-Delelis",
           "events": [
             "20' Florian Thauvin (Goal)",
@@ -107,7 +107,7 @@
           "away": "FC Porto",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/437.png",
           "score": "1 - 0",
-          "detail": "CANLI 72'",
+          "detail": "CANLI 73'",
           "venue": "Anfield",
           "events": [
             "16' Jérémy Jacquet (Yellow Card)",
@@ -124,13 +124,14 @@
           "away": "Atlético",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/1068.png",
           "score": "0 - 1",
-          "detail": "CANLI 71'",
+          "detail": "CANLI 72'",
           "venue": "Philips Stadion",
           "events": [
             "19' Matej Kovár (Yellow Card)",
             "20' Alejandro Grimaldo (Penalty - Scored)",
             "38' Ruben Van Bommel (Yellow Card)",
-            "68' Pablo Barrios (Yellow Card)"
+            "68' Pablo Barrios (Yellow Card)",
+            "71' Giuliano Simeone (Yellow Card)"
           ],
           "live": true
         },
@@ -147,7 +148,9 @@
             "3' Ayase Ueda (Goal)",
             "41' Josha Vagnoman (Yellow Card)",
             "44' Nikolas Nartey (Yellow Card)",
-            "72' Nathan Ngoy (Yellow Card)"
+            "72' Nathan Ngoy (Yellow Card)",
+            "73' Alexsandro (Yellow Card)",
+            "75' Romain Perraud (Yellow Card)"
           ],
           "live": true
         },
