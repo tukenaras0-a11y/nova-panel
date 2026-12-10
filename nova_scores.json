@@ -1,5 +1,5 @@
 {
-  "updated_at": "10.12.2026 08:09",
+  "updated_at": "10.12.2026 08:10",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -265,23 +265,14 @@
       "matches": [
         {
           "league": "La Liga",
-          "home": "Rayo",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/101.png",
-          "away": "Athletic",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/93.png",
-          "score": "0 - 5",
-          "detail": "FT",
-          "venue": "Estadio de Vallecas",
-          "events": [
-            "37' Beñat Gerenabarrena (Goal)",
-            "44' Unai López (Yellow Card)",
-            "44' Beñat Gerenabarrena (Yellow Card)",
-            "45'+2' Oihan Sancet (Goal)",
-            "64' Iñigo Ruiz de Galarreta (Goal - Header)",
-            "73' Aymeric Laporte (Goal - Header)",
-            "84' Jesús Areso (Yellow Card)",
-            "90'+2' Álex Berenguer (Goal)"
-          ],
+          "home": "Elche",
+          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/3751.png",
+          "away": "Sevilla",
+          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/243.png",
+          "score": "VS",
+          "detail": "Scheduled",
+          "venue": "Estadio Martínez Valero",
+          "events": [],
           "live": false
         }
       ]
