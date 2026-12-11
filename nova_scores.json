@@ -1,5 +1,5 @@
 {
-  "updated_at": "11.12.2026 23:17",
+  "updated_at": "11.12.2026 23:18",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -281,7 +281,7 @@
           "away": "Sevilla",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/243.png",
           "score": "0 - 0",
-          "detail": "CANLI 14'",
+          "detail": "CANLI 15'",
           "venue": "Estadio Martínez Valero",
           "events": [],
           "live": true
@@ -298,7 +298,7 @@
           "away": "Frosinone",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/4057.png",
           "score": "0 - 2",
-          "detail": "CANLI 30'",
+          "detail": "CANLI 31'",
           "venue": "Stadio Friuli",
           "events": [
             "3' Farès Ghedjemis (Goal)",
@@ -319,7 +319,7 @@
           "away": "Schalke",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/133.png",
           "score": "0 - 2",
-          "detail": "CANLI 45'+2'",
+          "detail": "CANLI 45'+3'",
           "venue": "Volksparkstadion",
           "events": [
             "10' Kenan Karaman (Goal - Volley)",
