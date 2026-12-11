@@ -1,5 +1,5 @@
 {
-  "updated_at": "11.12.2026 23:30",
+  "updated_at": "11.12.2026 23:31",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -281,7 +281,7 @@
           "away": "Sevilla",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/243.png",
           "score": "0 - 0",
-          "detail": "CANLI 27'",
+          "detail": "CANLI 28'",
           "venue": "Estadio Martínez Valero",
           "events": [],
           "live": true
@@ -304,7 +304,8 @@
             "3' Farès Ghedjemis (Goal)",
             "10' Romano Schmid (Goal)",
             "15'  (Yellow Card)",
-            "32' James Abankwah (Goal)"
+            "32' James Abankwah (Goal)",
+            "42' Ilario Monterisi (Yellow Card)"
           ],
           "live": true
         }
