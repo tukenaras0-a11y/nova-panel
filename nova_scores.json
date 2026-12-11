@@ -1,5 +1,5 @@
 {
-  "updated_at": "12.12.2026 00:54",
+  "updated_at": "12.12.2026 00:57",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -281,14 +281,14 @@
           "away": "Sevilla",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/243.png",
           "score": "0 - 0",
-          "detail": "CANLI 90'+4'",
+          "detail": "FT",
           "venue": "Estadio Martínez Valero",
           "events": [
             "42' Gabriel Suazo (Yellow Card)",
             "54' Marc Aguado (Yellow Card)",
             "65' Federico Redondo (Yellow Card)"
           ],
-          "live": true
+          "live": false
         }
       ]
     },
