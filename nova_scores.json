@@ -1,5 +1,5 @@
 {
-  "updated_at": "11.12.2026 22:50",
+  "updated_at": "11.12.2026 22:51",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -297,10 +297,12 @@
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/118.png",
           "away": "Frosinone",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/4057.png",
-          "score": "0 - 0",
-          "detail": "CANLI 4'",
+          "score": "0 - 1",
+          "detail": "CANLI 5'",
           "venue": "Stadio Friuli",
-          "events": [],
+          "events": [
+            "3' Farès Ghedjemis (Goal)"
+          ],
           "live": true
         }
       ]
