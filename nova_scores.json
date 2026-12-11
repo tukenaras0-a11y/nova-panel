@@ -1,5 +1,5 @@
 {
-  "updated_at": "11.12.2026 22:47",
+  "updated_at": "11.12.2026 22:48",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -297,11 +297,11 @@
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/118.png",
           "away": "Frosinone",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/4057.png",
-          "score": "VS",
-          "detail": "Scheduled",
+          "score": "0 - 0",
+          "detail": "CANLI 2'",
           "venue": "Stadio Friuli",
           "events": [],
-          "live": false
+          "live": true
         }
       ]
     },
@@ -315,7 +315,7 @@
           "away": "Schalke",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/133.png",
           "score": "0 - 2",
-          "detail": "CANLI 17'",
+          "detail": "CANLI 19'",
           "venue": "Volksparkstadion",
           "events": [
             "10' Kenan Karaman (Goal - Volley)",
