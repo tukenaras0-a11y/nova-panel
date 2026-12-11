@@ -1,5 +1,5 @@
 {
-  "updated_at": "12.12.2026 00:26",
+  "updated_at": "12.12.2026 00:27",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -281,11 +281,12 @@
           "away": "Sevilla",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/243.png",
           "score": "0 - 0",
-          "detail": "CANLI 66'",
+          "detail": "CANLI 67'",
           "venue": "Estadio Martínez Valero",
           "events": [
             "42' Gabriel Suazo (Yellow Card)",
-            "54' Marc Aguado (Yellow Card)"
+            "54' Marc Aguado (Yellow Card)",
+            "65' Federico Redondo (Yellow Card)"
           ],
           "live": true
         }
@@ -301,7 +302,7 @@
           "away": "Frosinone",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/4057.png",
           "score": "2 - 2",
-          "detail": "CANLI 82'",
+          "detail": "CANLI 83'",
           "venue": "Stadio Friuli",
           "events": [
             "3' Farès Ghedjemis (Goal)",
@@ -312,7 +313,8 @@
             "50' Gabriele Bracaglia (Yellow Card)",
             "56' Giorgio Cittadini (Yellow Card)",
             "66' Omar Fayed (Yellow Card)",
-            "75' Nicolò Zaniolo (Goal)"
+            "75' Nicolò Zaniolo (Goal)",
+            "81' James Abankwah (Yellow Card)"
           ],
           "live": true
         }
