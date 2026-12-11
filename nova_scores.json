@@ -1,5 +1,5 @@
 {
-  "updated_at": "11.12.2026 23:05",
+  "updated_at": "11.12.2026 23:06",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -281,7 +281,7 @@
           "away": "Sevilla",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/243.png",
           "score": "0 - 0",
-          "detail": "CANLI 2'",
+          "detail": "CANLI 3'",
           "venue": "Estadio Martínez Valero",
           "events": [],
           "live": true
