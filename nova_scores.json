@@ -1,5 +1,5 @@
 {
-  "updated_at": "11.12.2026 21:19",
+  "updated_at": "11.12.2026 21:20",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -11,7 +11,7 @@
           "away": "Amed SFK",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/132335.png",
           "score": "0 - 3",
-          "detail": "CANLI 57'",
+          "detail": "CANLI 58'",
           "venue": "Çorum Sehir Stadyumu",
           "events": [
             "18' Çaglar Söyüncü (Own Goal)",
@@ -22,7 +22,7 @@
             "49' Yira Sor (Yellow Card)",
             "51' Gift Orban (Goal)",
             "55' Ahmed Ildiz (Yellow Card)",
-            "57' Samuel Ballet (Yellow Card)"
+            "56' Samuel Ballet (Yellow Card)"
           ],
           "live": true
         }
