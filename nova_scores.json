@@ -1,5 +1,5 @@
 {
-  "updated_at": "11.12.2026 22:31",
+  "updated_at": "11.12.2026 22:32",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -315,7 +315,7 @@
           "away": "Schalke",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/133.png",
           "score": "0 - 0",
-          "detail": "CANLI 1'",
+          "detail": "CANLI 2'",
           "venue": "Volksparkstadion",
           "events": [],
           "live": true
