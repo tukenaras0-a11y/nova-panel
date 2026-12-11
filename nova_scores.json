@@ -1,5 +1,5 @@
 {
-  "updated_at": "11.12.2026 22:39",
+  "updated_at": "11.12.2026 22:40",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -314,10 +314,12 @@
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/127.png",
           "away": "Schalke",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/133.png",
-          "score": "0 - 0",
-          "detail": "CANLI 9'",
+          "score": "0 - 1",
+          "detail": "CANLI 10'",
           "venue": "Volksparkstadion",
-          "events": [],
+          "events": [
+            "10' Kenan Karaman (Goal)"
+          ],
           "live": true
         }
       ]
