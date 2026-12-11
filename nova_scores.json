@@ -1,5 +1,5 @@
 {
-  "updated_at": "11.12.2026 20:18",
+  "updated_at": "11.12.2026 20:19",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -10,10 +10,12 @@
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/132334.png",
           "away": "Amed SFK",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/132335.png",
-          "score": "0 - 0",
-          "detail": "CANLI 18'",
+          "score": "0 - 1",
+          "detail": "CANLI 19'",
           "venue": "Çorum Sehir Stadyumu",
-          "events": [],
+          "events": [
+            "18' Çaglar Söyüncü (Own Goal)"
+          ],
           "live": true
         }
       ]
