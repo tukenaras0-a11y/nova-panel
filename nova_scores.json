@@ -1,5 +1,5 @@
 {
-  "updated_at": "11.12.2026 23:54",
+  "updated_at": "11.12.2026 23:55",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -300,7 +300,7 @@
           "away": "Frosinone",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/4057.png",
           "score": "1 - 2",
-          "detail": "CANLI 50'",
+          "detail": "CANLI 51'",
           "venue": "Stadio Friuli",
           "events": [
             "3' Farès Ghedjemis (Goal)",
@@ -323,14 +323,15 @@
           "away": "Schalke",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/133.png",
           "score": "0 - 3",
-          "detail": "CANLI 64'",
+          "detail": "CANLI 65'",
           "venue": "Volksparkstadion",
           "events": [
             "10' Kenan Karaman (Goal)",
             "11' Moussa Sylla (Goal)",
             "31' Martin Adeline (Yellow Card)",
             "31' Nicolás Capaldo (Yellow Card)",
-            "45'+4' Hwang Hee-Chan (Goal)"
+            "45'+4' Hwang Hee-Chan (Goal)",
+            "62' Dejan Ljubicic (Yellow Card)"
           ],
           "live": true
         }
