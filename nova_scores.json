@@ -1,5 +1,5 @@
 {
-  "updated_at": "11.12.2026 23:02",
+  "updated_at": "11.12.2026 23:03",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -318,11 +318,13 @@
           "away": "Schalke",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/133.png",
           "score": "0 - 2",
-          "detail": "CANLI 32'",
+          "detail": "CANLI 33'",
           "venue": "Volksparkstadion",
           "events": [
             "10' Kenan Karaman (Goal - Volley)",
-            "11' Moussa Sylla (Goal)"
+            "11' Moussa Sylla (Goal)",
+            "31' Martin Adeline (Yellow Card)",
+            "31' Nicolás Capaldo (Yellow Card)"
           ],
           "live": true
         }
