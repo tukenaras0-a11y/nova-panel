@@ -1,5 +1,5 @@
 {
-  "updated_at": "11.12.2026 21:54",
+  "updated_at": "11.12.2026 21:55",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -11,7 +11,7 @@
           "away": "Amed SFK",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/132335.png",
           "score": "0 - 4",
-          "detail": "CANLI 90'+2'",
+          "detail": "FT",
           "venue": "Çorum Sehir Stadyumu",
           "events": [
             "18' Çaglar Söyüncü (Own Goal)",
@@ -25,7 +25,7 @@
             "56' Samuel Ballet (Yellow Card)",
             "63' Samuel Ballet (Goal)"
           ],
-          "live": true
+          "live": false
         }
       ]
     },
