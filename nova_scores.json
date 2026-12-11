@@ -1,5 +1,5 @@
 {
-  "updated_at": "11.12.2026 23:44",
+  "updated_at": "11.12.2026 23:45",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -281,7 +281,7 @@
           "away": "Sevilla",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/243.png",
           "score": "0 - 0",
-          "detail": "CANLI 41'",
+          "detail": "CANLI 42'",
           "venue": "Estadio Martínez Valero",
           "events": [],
           "live": true
@@ -321,7 +321,7 @@
           "away": "Schalke",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/133.png",
           "score": "0 - 3",
-          "detail": "CANLI 54'",
+          "detail": "CANLI 55'",
           "venue": "Volksparkstadion",
           "events": [
             "10' Kenan Karaman (Goal)",
