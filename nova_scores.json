@@ -1,5 +1,5 @@
 {
-  "updated_at": "12.12.2026 00:39",
+  "updated_at": "12.12.2026 00:40",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -281,7 +281,7 @@
           "away": "Sevilla",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/243.png",
           "score": "0 - 0",
-          "detail": "CANLI 79'",
+          "detail": "CANLI 80'",
           "venue": "Estadio Martínez Valero",
           "events": [
             "42' Gabriel Suazo (Yellow Card)",
@@ -302,7 +302,7 @@
           "away": "Frosinone",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/4057.png",
           "score": "2 - 3",
-          "detail": "CANLI 90'+5'",
+          "detail": "CANLI 90'+6'",
           "venue": "Stadio Friuli",
           "events": [
             "3' Farès Ghedjemis (Goal)",
