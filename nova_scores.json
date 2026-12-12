@@ -1,5 +1,5 @@
 {
-  "updated_at": "13.12.2026 00:55",
+  "updated_at": "13.12.2026 00:56",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -346,22 +346,6 @@
       "matches": [
         {
           "league": "La Liga",
-          "home": "Betis",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/244.png",
-          "away": "Racing",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/87.png",
-          "score": "1 - 1",
-          "detail": "CANLI 90'+4'",
-          "venue": "Estadio La Cartuja",
-          "events": [
-            "18' Facundo González (Yellow Card)",
-            "30' Yassir Zabiri (Goal)",
-            "66' Isco (Goal)"
-          ],
-          "live": true
-        },
-        {
-          "league": "La Liga",
           "home": "Levante",
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/1538.png",
           "away": "Alavés",
@@ -429,6 +413,22 @@
             "80' Gabriel Jesus (Goal)",
             "82' Joaquín Muñoz (Yellow Card)",
             "85' Karim Adeyemi (Goal)"
+          ],
+          "live": false
+        },
+        {
+          "league": "La Liga",
+          "home": "Betis",
+          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/244.png",
+          "away": "Racing",
+          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/87.png",
+          "score": "1 - 1",
+          "detail": "FT",
+          "venue": "Estadio La Cartuja",
+          "events": [
+            "18' Facundo González (Yellow Card)",
+            "30' Yassir Zabiri (Goal)",
+            "66' Isco (Goal)"
           ],
           "live": false
         }
