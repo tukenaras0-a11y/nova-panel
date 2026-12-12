@@ -1,5 +1,5 @@
 {
-  "updated_at": "12.12.2026 20:46",
+  "updated_at": "12.12.2026 20:47",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -11,7 +11,7 @@
           "away": "Galatasaray",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/432.png",
           "score": "0 - 4",
-          "detail": "CANLI 87'",
+          "detail": "CANLI 88'",
           "venue": "Recep Tayyip Erdogan Stadium",
           "events": [
             "17' Alexey Batrakov (Goal)",
@@ -19,7 +19,8 @@
             "34' Gabriel Sara (Goal)",
             "38' Lucas Torreira (Yellow Card)",
             "63' Kaan Ayhan (Yellow Card)",
-            "83' Renato Nhaga (Goal)"
+            "83' Renato Nhaga (Goal)",
+            "87' Talha Ülvan (Yellow Card)"
           ],
           "live": true
         },
@@ -263,7 +264,7 @@
           "away": "Chelsea",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/363.png",
           "score": "0 - 0",
-          "detail": "CANLI 15'",
+          "detail": "CANLI 16'",
           "venue": "Etihad Stadium",
           "events": [],
           "live": true
@@ -337,7 +338,7 @@
           "away": "Barcelona",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/83.png",
           "score": "0 - 0",
-          "detail": "CANLI 14'",
+          "detail": "CANLI 15'",
           "venue": "La Rosaleda",
           "events": [],
           "live": true
@@ -414,8 +415,8 @@
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/113.png",
           "away": "Sassuolo",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/3997.png",
-          "score": "0 - 2",
-          "detail": "CANLI 45'+1'",
+          "score": "0 - 1",
+          "detail": "CANLI 45'+2'",
           "venue": "Via Del Mare",
           "events": [
             "10' Konan N’Dri (Yellow Card)",
@@ -466,7 +467,7 @@
           "away": "Frankfurt",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/125.png",
           "score": "1 - 0",
-          "detail": "CANLI 16'",
+          "detail": "CANLI 17'",
           "venue": "BORUSSIA-PARK",
           "events": [
             "6' Florian Neuhaus (Goal)"
