@@ -1,5 +1,5 @@
 {
-  "updated_at": "12.12.2026 18:00",
+  "updated_at": "12.12.2026 18:01",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -251,6 +251,18 @@
       "matches": [
         {
           "league": "Premier Lig",
+          "home": "Ipswich",
+          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/373.png",
+          "away": "Newcastle",
+          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/361.png",
+          "score": "0 - 0",
+          "detail": "CANLI 1'",
+          "venue": "Portman Road",
+          "events": [],
+          "live": true
+        },
+        {
+          "league": "Premier Lig",
           "home": "Liverpool",
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/364.png",
           "away": "Leeds",
@@ -270,18 +282,6 @@
           "score": "VS",
           "detail": "Scheduled",
           "venue": "Craven Cottage",
-          "events": [],
-          "live": false
-        },
-        {
-          "league": "Premier Lig",
-          "home": "Ipswich",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/373.png",
-          "away": "Newcastle",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/361.png",
-          "score": "VS",
-          "detail": "Scheduled",
-          "venue": "Portman Road",
           "events": [],
           "live": false
         },
@@ -323,7 +323,8 @@
             "89' Dani Requena (Yellow Card)",
             "90'+3' Antonio Sivera (Red Card)",
             "90'+6' Jon Ander Olasagasti (Yellow Card)",
-            "90'+9' Hugo Sotelo (Yellow Card)"
+            "90'+9' Hugo Sotelo (Yellow Card)",
+            "90'+10' Mathew Ryan (Yellow Card)"
           ],
           "live": true
         },
@@ -457,7 +458,7 @@
           "away": "Union Berlin",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/598.png",
           "score": "0 - 0",
-          "detail": "CANLI 30'",
+          "detail": "CANLI 31'",
           "venue": "MHPArena",
           "events": [],
           "live": true
