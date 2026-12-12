@@ -1,5 +1,5 @@
 {
-  "updated_at": "12.12.2026 22:23",
+  "updated_at": "12.12.2026 22:24",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -264,7 +264,7 @@
           "away": "Chelsea",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/363.png",
           "score": "3 - 3",
-          "detail": "CANLI 90'",
+          "detail": "CANLI 90'+1'",
           "venue": "Etihad Stadium",
           "events": [
             "20' Levi Colwill (Goal)",
@@ -349,7 +349,7 @@
           "away": "Barcelona",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/83.png",
           "score": "0 - 6",
-          "detail": "CANLI 90'",
+          "detail": "CANLI 90'+1'",
           "venue": "La Rosaleda",
           "events": [
             "15' Fermín López (Goal)",
@@ -486,33 +486,6 @@
       "matches": [
         {
           "league": "Bundesliga",
-          "home": "Gladbach",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/268.png",
-          "away": "Frankfurt",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/125.png",
-          "score": "2 - 2",
-          "detail": "CANLI 90'+4'",
-          "venue": "BORUSSIA-PARK",
-          "events": [
-            "6' Florian Neuhaus (Goal)",
-            "36' Younes Ebnoutalib (Goal)",
-            "41' Farès Chaïbi (Yellow Card)",
-            "43' Younes Ebnoutalib (Yellow Card)",
-            "43' Fabio Chiarodia (Yellow Card)",
-            "50' Jens Castrop (Yellow Card)",
-            "67' Wael Mohya (Goal)",
-            "78' Lilian Brassier (Yellow Card)",
-            "79' Jeremiaha Maluze (Goal - Header)",
-            "83' Noël Aséko (Yellow Card)",
-            "85' Hugo Bolin (Yellow Card)",
-            "90' Florian Neuhaus (Yellow Card)",
-            "90' Tim Kleindienst (Yellow Card)",
-            "90'  (Yellow Card)"
-          ],
-          "live": true
-        },
-        {
-          "league": "Bundesliga",
           "home": "Dortmund",
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/124.png",
           "away": "Augsburg",
@@ -596,6 +569,33 @@
             "90'+1' Tim Skarke (Yellow Card)",
             "90'+2' Tom Rothe (Yellow Card)",
             "90'+3' Fabian Bredlow (Yellow Card)"
+          ],
+          "live": false
+        },
+        {
+          "league": "Bundesliga",
+          "home": "Gladbach",
+          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/268.png",
+          "away": "Frankfurt",
+          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/125.png",
+          "score": "2 - 2",
+          "detail": "FT",
+          "venue": "BORUSSIA-PARK",
+          "events": [
+            "6' Florian Neuhaus (Goal)",
+            "36' Younes Ebnoutalib (Goal)",
+            "41' Farès Chaïbi (Yellow Card)",
+            "43' Younes Ebnoutalib (Yellow Card)",
+            "43' Fabio Chiarodia (Yellow Card)",
+            "50' Jens Castrop (Yellow Card)",
+            "67' Wael Mohya (Goal)",
+            "78' Lilian Brassier (Yellow Card)",
+            "79' Jeremiaha Maluze (Goal - Header)",
+            "83' Noël Aséko (Yellow Card)",
+            "85' Hugo Bolin (Yellow Card)",
+            "90' Florian Neuhaus (Yellow Card)",
+            "90' Tim Kleindienst (Yellow Card)",
+            "90'  (Yellow Card)"
           ],
           "live": false
         }
