@@ -1,5 +1,5 @@
 {
-  "updated_at": "12.12.2026 17:59",
+  "updated_at": "12.12.2026 18:00",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -251,6 +251,18 @@
       "matches": [
         {
           "league": "Premier Lig",
+          "home": "Liverpool",
+          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/364.png",
+          "away": "Leeds",
+          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/357.png",
+          "score": "0 - 0",
+          "detail": "CANLI 1'",
+          "venue": "Anfield",
+          "events": [],
+          "live": true
+        },
+        {
+          "league": "Premier Lig",
           "home": "Fulham",
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/370.png",
           "away": "Brentford",
@@ -270,18 +282,6 @@
           "score": "VS",
           "detail": "Scheduled",
           "venue": "Portman Road",
-          "events": [],
-          "live": false
-        },
-        {
-          "league": "Premier Lig",
-          "home": "Liverpool",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/364.png",
-          "away": "Leeds",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/357.png",
-          "score": "VS",
-          "detail": "Scheduled",
-          "venue": "Anfield",
           "events": [],
           "live": false
         },
@@ -309,7 +309,7 @@
           "away": "Alavés",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/96.png",
           "score": "3 - 2",
-          "detail": "CANLI 90'+9'",
+          "detail": "CANLI 90'+11'",
           "venue": "Estadi Ciutat de València",
           "events": [
             "5' Petar Ratkov (Goal)",
@@ -322,7 +322,8 @@
             "88' Ville Koski (Yellow Card)",
             "89' Dani Requena (Yellow Card)",
             "90'+3' Antonio Sivera (Red Card)",
-            "90'+6' Jon Ander Olasagasti (Yellow Card)"
+            "90'+6' Jon Ander Olasagasti (Yellow Card)",
+            "90'+9' Hugo Sotelo (Yellow Card)"
           ],
           "live": true
         },
@@ -415,7 +416,7 @@
           "away": "Augsburg",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/3841.png",
           "score": "2 - 0",
-          "detail": "CANLI 29'",
+          "detail": "CANLI 31'",
           "venue": "Signal Iduna Park",
           "events": [
             "17' Juma Bah (Own Goal)",
@@ -430,7 +431,7 @@
           "away": "RB Leipzig",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/11420.png",
           "score": "1 - 0",
-          "detail": "CANLI 29'",
+          "detail": "CANLI 31'",
           "venue": "RheinEnergieStadion",
           "events": [
             "5' Mikey Moore (Goal)"
@@ -444,7 +445,7 @@
           "away": "Elversberg",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/10388.png",
           "score": "0 - 0",
-          "detail": "CANLI 29'",
+          "detail": "CANLI 31'",
           "venue": "Home Deluxe Arena",
           "events": [],
           "live": true
@@ -456,7 +457,7 @@
           "away": "Union Berlin",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/598.png",
           "score": "0 - 0",
-          "detail": "CANLI 29'",
+          "detail": "CANLI 30'",
           "venue": "MHPArena",
           "events": [],
           "live": true
