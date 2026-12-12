@@ -1,5 +1,5 @@
 {
-  "updated_at": "12.12.2026 23:55",
+  "updated_at": "12.12.2026 23:56",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -447,7 +447,8 @@
           "venue": "Giuseppe Sinigaglia",
           "events": [
             "31' Lewis Ferguson (Goal - Header)",
-            "34' Nicoló Casale (Yellow Card)"
+            "34' Nicoló Casale (Yellow Card)",
+            "51' Jayden Addai (Yellow Card)"
           ],
           "live": true
         },
