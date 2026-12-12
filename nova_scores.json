@@ -1,9 +1,21 @@
 {
-  "updated_at": "12.12.2026 19:01",
+  "updated_at": "12.12.2026 19:02",
   "leagues": [
     {
       "name": "Süper Lig",
       "matches": [
+        {
+          "league": "Süper Lig",
+          "home": "Eyupspor",
+          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/20729.png",
+          "away": "Galatasaray",
+          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/432.png",
+          "score": "0 - 0",
+          "detail": "CANLI 1'",
+          "venue": "Recep Tayyip Erdogan Stadium",
+          "events": [],
+          "live": true
+        },
         {
           "league": "Süper Lig",
           "home": "Erzurum",
@@ -41,18 +53,6 @@
             "80' Ianis Hagi (Yellow Card)",
             "90'+3' Enes Keskin (Yellow Card)"
           ],
-          "live": false
-        },
-        {
-          "league": "Süper Lig",
-          "home": "Eyupspor",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/20729.png",
-          "away": "Galatasaray",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/432.png",
-          "score": "VS",
-          "detail": "Scheduled",
-          "venue": "Recep Tayyip Erdogan Stadium",
-          "events": [],
           "live": false
         }
       ]
@@ -322,7 +322,8 @@
           "detail": "CANLI 45'+1'",
           "venue": "Estadio de la Cerámica",
           "events": [
-            "18' Nicolas Pépé (Goal)"
+            "18' Nicolas Pépé (Goal)",
+            "45' Pedro Díaz (Yellow Card)"
           ],
           "live": true
         },
@@ -435,7 +436,7 @@
           "away": "Augsburg",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/3841.png",
           "score": "4 - 2",
-          "detail": "CANLI 70'",
+          "detail": "CANLI 72'",
           "venue": "Signal Iduna Park",
           "events": [
             "17' Juma Bah (Own Goal)",
@@ -457,7 +458,7 @@
           "away": "RB Leipzig",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/11420.png",
           "score": "3 - 1",
-          "detail": "CANLI 72'",
+          "detail": "CANLI 73'",
           "venue": "RheinEnergieStadion",
           "events": [
             "5' Mikey Moore (Goal)",
@@ -466,7 +467,8 @@
             "36' Said El Mala (Penalty - Scored)",
             "45' Christoph Baumgartner (Goal - Header)",
             "51' Tom Krauss (Yellow Card)",
-            "56' Mikey Moore (Yellow Card)"
+            "56' Mikey Moore (Yellow Card)",
+            "73' Ragnar Ache (Goal)"
           ],
           "live": true
         },
@@ -477,7 +479,7 @@
           "away": "Elversberg",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/10388.png",
           "score": "0 - 4",
-          "detail": "CANLI 68'",
+          "detail": "CANLI 69'",
           "venue": "Home Deluxe Arena",
           "events": [
             "35' Francis-Ikechukwu Onyeka (Yellow Card)",
@@ -496,7 +498,7 @@
           "away": "Union Berlin",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/598.png",
           "score": "2 - 0",
-          "detail": "CANLI 71'",
+          "detail": "CANLI 73'",
           "venue": "MHPArena",
           "events": [
             "34' Derrick Köhn (Yellow Card)",
