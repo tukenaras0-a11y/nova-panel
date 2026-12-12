@@ -1,5 +1,5 @@
 {
-  "updated_at": "12.12.2026 23:10",
+  "updated_at": "12.12.2026 23:11",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -440,7 +440,7 @@
           "away": "Bologna",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/107.png",
           "score": "0 - 0",
-          "detail": "CANLI 24'",
+          "detail": "CANLI 25'",
           "venue": "Giuseppe Sinigaglia",
           "events": [],
           "live": true
