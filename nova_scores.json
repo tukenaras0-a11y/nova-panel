@@ -1,5 +1,5 @@
 {
-  "updated_at": "12.12.2026 20:30",
+  "updated_at": "12.12.2026 20:31",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -11,7 +11,7 @@
           "away": "Galatasaray",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/432.png",
           "score": "0 - 3",
-          "detail": "CANLI 71'",
+          "detail": "CANLI 72'",
           "venue": "Recep Tayyip Erdogan Stadium",
           "events": [
             "17' Alexey Batrakov (Goal)",
@@ -414,11 +414,12 @@
           "away": "Sassuolo",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/3997.png",
           "score": "0 - 0",
-          "detail": "CANLI 30'",
+          "detail": "CANLI 31'",
           "venue": "Via Del Mare",
           "events": [
             "10' Konan N’Dri (Yellow Card)",
-            "19' Joel Monteiro (Yellow Card)"
+            "19' Joel Monteiro (Yellow Card)",
+            "30' Danilo Veiga (Yellow Card)"
           ],
           "live": true
         },
@@ -455,6 +456,18 @@
     {
       "name": "Bundesliga",
       "matches": [
+        {
+          "league": "Bundesliga",
+          "home": "Gladbach",
+          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/268.png",
+          "away": "Frankfurt",
+          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/125.png",
+          "score": "0 - 0",
+          "detail": "CANLI 1'",
+          "venue": "BORUSSIA-PARK",
+          "events": [],
+          "live": true
+        },
         {
           "league": "Bundesliga",
           "home": "Dortmund",
@@ -541,18 +554,6 @@
             "90'+2' Tom Rothe (Yellow Card)",
             "90'+3' Fabian Bredlow (Yellow Card)"
           ],
-          "live": false
-        },
-        {
-          "league": "Bundesliga",
-          "home": "Gladbach",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/268.png",
-          "away": "Frankfurt",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/125.png",
-          "score": "VS",
-          "detail": "Scheduled",
-          "venue": "BORUSSIA-PARK",
-          "events": [],
           "live": false
         }
       ]
