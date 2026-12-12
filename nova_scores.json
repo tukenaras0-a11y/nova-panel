@@ -1,5 +1,5 @@
 {
-  "updated_at": "12.12.2026 22:34",
+  "updated_at": "12.12.2026 22:35",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -259,31 +259,6 @@
       "matches": [
         {
           "league": "Premier Lig",
-          "home": "Man City",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/382.png",
-          "away": "Chelsea",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/363.png",
-          "score": "3 - 3",
-          "detail": "CANLI 90'+11'",
-          "venue": "Etihad Stadium",
-          "events": [
-            "20' Levi Colwill (Goal)",
-            "21' Levi Colwill (Yellow Card)",
-            "31' Moisés Caicedo (Yellow Card)",
-            "52' Erling Haaland (Goal)",
-            "62' Iliman Ndiaye (Goal)",
-            "72' Rúben Dias (Yellow Card)",
-            "74' Morgan Rogers (Goal - Header)",
-            "78' Cole Palmer (Goal)",
-            "78' Josko Gvardiol (Yellow Card)",
-            "84' Levi Colwill (Own Goal)",
-            "90'+4' Pep Chavarría (Yellow Card)",
-            "90'+8' Jordan Henderson (Yellow Card)"
-          ],
-          "live": true
-        },
-        {
-          "league": "Premier Lig",
           "home": "Fulham",
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/370.png",
           "away": "Brentford",
@@ -336,6 +311,31 @@
             "78' Joe Gomez (Yellow Card)",
             "85' Sean Longstaff (Yellow Card)",
             "90' Jeremie Frimpong (Yellow Card)"
+          ],
+          "live": false
+        },
+        {
+          "league": "Premier Lig",
+          "home": "Man City",
+          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/382.png",
+          "away": "Chelsea",
+          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/363.png",
+          "score": "3 - 3",
+          "detail": "FT",
+          "venue": "Etihad Stadium",
+          "events": [
+            "20' Levi Colwill (Goal)",
+            "21' Levi Colwill (Yellow Card)",
+            "31' Moisés Caicedo (Yellow Card)",
+            "52' Erling Haaland (Goal)",
+            "62' Iliman Ndiaye (Goal)",
+            "72' Rúben Dias (Yellow Card)",
+            "74' Morgan Rogers (Goal - Header)",
+            "78' Cole Palmer (Goal)",
+            "78' Josko Gvardiol (Yellow Card)",
+            "84' Levi Colwill (Own Goal)",
+            "90'+4' Pep Chavarría (Yellow Card)",
+            "90'+8' Jordan Henderson (Yellow Card)"
           ],
           "live": false
         }
