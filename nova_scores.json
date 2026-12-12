@@ -1,5 +1,5 @@
 {
-  "updated_at": "12.12.2026 19:46",
+  "updated_at": "12.12.2026 19:47",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -261,7 +261,7 @@
           "away": "Brentford",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/337.png",
           "score": "0 - 2",
-          "detail": "CANLI 84'",
+          "detail": "CANLI 85'",
           "venue": "Craven Cottage",
           "events": [
             "5' Jaidon Anthony (Goal)",
@@ -280,7 +280,7 @@
           "away": "Newcastle",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/361.png",
           "score": "0 - 3",
-          "detail": "CANLI 89'",
+          "detail": "CANLI 90'",
           "venue": "Portman Road",
           "events": [
             "1' Matias Fernandez-Pardo (Goal)",
@@ -302,11 +302,11 @@
           "away": "Leeds",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/357.png",
           "score": "0 - 0",
-          "detail": "CANLI 87'",
+          "detail": "CANLI 88'",
           "venue": "Anfield",
           "events": [
             "78' Joe Gomez (Yellow Card)",
-            "86' Sean Longstaff (Yellow Card)"
+            "85' Sean Longstaff (Yellow Card)"
           ],
           "live": true
         },
@@ -334,7 +334,7 @@
           "away": "Rayo",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/101.png",
           "score": "1 - 0",
-          "detail": "CANLI 73'",
+          "detail": "CANLI 74'",
           "venue": "Estadio de la Cerámica",
           "events": [
             "18' Nicolas Pépé (Goal)",
