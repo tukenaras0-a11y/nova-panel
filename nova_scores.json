@@ -1,5 +1,5 @@
 {
-  "updated_at": "12.12.2026 19:37",
+  "updated_at": "12.12.2026 19:38",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -11,7 +11,7 @@
           "away": "Galatasaray",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/432.png",
           "score": "0 - 3",
-          "detail": "CANLI 37'",
+          "detail": "CANLI 38'",
           "venue": "Recep Tayyip Erdogan Stadium",
           "events": [
             "17' Alexey Batrakov (Goal)",
@@ -260,7 +260,7 @@
           "away": "Brentford",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/337.png",
           "score": "0 - 2",
-          "detail": "CANLI 75'",
+          "detail": "CANLI 76'",
           "venue": "Craven Cottage",
           "events": [
             "5' Jaidon Anthony (Goal)",
@@ -279,7 +279,7 @@
           "away": "Newcastle",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/361.png",
           "score": "0 - 3",
-          "detail": "CANLI 79'",
+          "detail": "CANLI 80'",
           "venue": "Portman Road",
           "events": [
             "1' Matias Fernandez-Pardo (Goal)",
@@ -299,9 +299,11 @@
           "away": "Leeds",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/357.png",
           "score": "0 - 0",
-          "detail": "CANLI 78'",
+          "detail": "CANLI 79'",
           "venue": "Anfield",
-          "events": [],
+          "events": [
+            "78' Joe Gomez (Yellow Card)"
+          ],
           "live": true
         },
         {
@@ -328,11 +330,12 @@
           "away": "Rayo",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/101.png",
           "score": "1 - 0",
-          "detail": "CANLI 64'",
+          "detail": "CANLI 66'",
           "venue": "Estadio de la Cerámica",
           "events": [
             "18' Nicolas Pépé (Goal)",
-            "45' Pedro Díaz (Yellow Card)"
+            "45' Pedro Díaz (Yellow Card)",
+            "65' Sergio Camello (Yellow Card)"
           ],
           "live": true
         },
