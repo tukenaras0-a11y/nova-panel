@@ -1,5 +1,5 @@
 {
-  "updated_at": "12.12.2026 17:20",
+  "updated_at": "12.12.2026 17:21",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -10,14 +10,15 @@
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/9078.png",
           "away": "Samsunspor",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/11429.png",
-          "score": "0 - 2",
-          "detail": "CANLI 59'",
+          "score": "1 - 2",
+          "detail": "CANLI 60'",
           "venue": "Kirbiyik Holding Stadyumu",
           "events": [
             "31' Antoine Sekongo (Goal)",
             "35' Haluk Tan (Yellow Card)",
             "44' Antoine Sekongo (Yellow Card)",
-            "45' Mohamed Bayo (Goal)"
+            "45' Mohamed Bayo (Goal)",
+            "59' Gaïus Makouta (Goal)"
           ],
           "live": true
         },
@@ -304,7 +305,7 @@
           "away": "Alavés",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/96.png",
           "score": "3 - 1",
-          "detail": "CANLI 60'",
+          "detail": "CANLI 61'",
           "venue": "Estadi Ciutat de València",
           "events": [
             "5' Petar Ratkov (Goal)",
