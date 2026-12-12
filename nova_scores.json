@@ -1,5 +1,5 @@
 {
-  "updated_at": "12.12.2026 21:50",
+  "updated_at": "12.12.2026 21:51",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -343,14 +343,15 @@
           "away": "Barcelona",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/83.png",
           "score": "0 - 3",
-          "detail": "CANLI 58'",
+          "detail": "CANLI 59'",
           "venue": "La Rosaleda",
           "events": [
             "15' Fermín López (Goal)",
             "33' Fermín López (Goal - Header)",
             "45' Rafa Rodríguez (Yellow Card)",
             "45'+2' Alfonso Herrero (Yellow Card)",
-            "45'+4' Raphinha (Penalty - Scored)"
+            "45'+4' Raphinha (Penalty - Scored)",
+            "57' Carlos Puga (Yellow Card)"
           ],
           "live": true
         },
@@ -427,7 +428,7 @@
           "away": "Sassuolo",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/3997.png",
           "score": "0 - 1",
-          "detail": "CANLI 90'+1'",
+          "detail": "CANLI 90'+2'",
           "venue": "Via Del Mare",
           "events": [
             "10' Konan N’Dri (Yellow Card)",
