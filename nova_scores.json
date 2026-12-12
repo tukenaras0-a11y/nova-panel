@@ -1,5 +1,5 @@
 {
-  "updated_at": "12.12.2026 22:46",
+  "updated_at": "12.12.2026 22:47",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -435,6 +435,18 @@
       "matches": [
         {
           "league": "Serie A",
+          "home": "Como",
+          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/2572.png",
+          "away": "Bologna",
+          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/107.png",
+          "score": "0 - 0",
+          "detail": "CANLI 1'",
+          "venue": "Giuseppe Sinigaglia",
+          "events": [],
+          "live": true
+        },
+        {
+          "league": "Serie A",
           "home": "Cagliari",
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/2925.png",
           "away": "Venezia",
@@ -467,18 +479,6 @@
             "66' Rafael Obrador (Yellow Card)",
             "75' Benjamín Domínguez (Yellow Card)"
           ],
-          "live": false
-        },
-        {
-          "league": "Serie A",
-          "home": "Como",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/2572.png",
-          "away": "Bologna",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/107.png",
-          "score": "VS",
-          "detail": "Scheduled",
-          "venue": "Giuseppe Sinigaglia",
-          "events": [],
           "live": false
         }
       ]
