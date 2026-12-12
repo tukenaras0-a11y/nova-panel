@@ -1,5 +1,5 @@
 {
-  "updated_at": "12.12.2026 20:36",
+  "updated_at": "12.12.2026 20:37",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -11,7 +11,7 @@
           "away": "Galatasaray",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/432.png",
           "score": "0 - 3",
-          "detail": "CANLI 77'",
+          "detail": "CANLI 78'",
           "venue": "Recep Tayyip Erdogan Stadium",
           "events": [
             "17' Alexey Batrakov (Goal)",
@@ -336,7 +336,7 @@
           "away": "Barcelona",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/83.png",
           "score": "0 - 0",
-          "detail": "CANLI 4'",
+          "detail": "CANLI 5'",
           "venue": "La Rosaleda",
           "events": [],
           "live": true
@@ -414,7 +414,7 @@
           "away": "Sassuolo",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/3997.png",
           "score": "0 - 1",
-          "detail": "CANLI 36'",
+          "detail": "CANLI 37'",
           "venue": "Via Del Mare",
           "events": [
             "10' Konan N’Dri (Yellow Card)",
@@ -463,10 +463,12 @@
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/268.png",
           "away": "Frankfurt",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/125.png",
-          "score": "0 - 0",
-          "detail": "CANLI 6'",
+          "score": "1 - 0",
+          "detail": "CANLI 7'",
           "venue": "BORUSSIA-PARK",
-          "events": [],
+          "events": [
+            "6' Florian Neuhaus (Goal)"
+          ],
           "live": true
         },
         {
