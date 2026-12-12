@@ -1,5 +1,5 @@
 {
-  "updated_at": "12.12.2026 17:52",
+  "updated_at": "12.12.2026 17:53",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -11,7 +11,7 @@
           "away": "Samsunspor",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/11429.png",
           "score": "1 - 2",
-          "detail": "CANLI 90'",
+          "detail": "CANLI 90'+1'",
           "venue": "Kirbiyik Holding Stadyumu",
           "events": [
             "31' Antoine Sekongo (Goal)",
@@ -308,7 +308,7 @@
           "away": "Alavés",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/96.png",
           "score": "3 - 2",
-          "detail": "CANLI 90'+2'",
+          "detail": "CANLI 90'+3'",
           "venue": "Estadi Ciutat de València",
           "events": [
             "5' Petar Ratkov (Goal)",
@@ -412,7 +412,7 @@
           "away": "Augsburg",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/3841.png",
           "score": "1 - 0",
-          "detail": "CANLI 22'",
+          "detail": "CANLI 23'",
           "venue": "Signal Iduna Park",
           "events": [
             "17' Juma Bah (Own Goal)"
@@ -426,7 +426,7 @@
           "away": "RB Leipzig",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/11420.png",
           "score": "1 - 0",
-          "detail": "CANLI 22'",
+          "detail": "CANLI 23'",
           "venue": "RheinEnergieStadion",
           "events": [
             "5' Mikey Moore (Goal)"
@@ -440,7 +440,7 @@
           "away": "Elversberg",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/10388.png",
           "score": "0 - 0",
-          "detail": "CANLI 22'",
+          "detail": "CANLI 23'",
           "venue": "Home Deluxe Arena",
           "events": [],
           "live": true
@@ -452,7 +452,7 @@
           "away": "Union Berlin",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/598.png",
           "score": "0 - 0",
-          "detail": "CANLI 21'",
+          "detail": "CANLI 22'",
           "venue": "MHPArena",
           "events": [],
           "live": true
