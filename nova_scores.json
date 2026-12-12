@@ -1,5 +1,5 @@
 {
-  "updated_at": "12.12.2026 21:55",
+  "updated_at": "12.12.2026 21:56",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -263,14 +263,15 @@
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/382.png",
           "away": "Chelsea",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/363.png",
-          "score": "1 - 1",
-          "detail": "CANLI 62'",
+          "score": "2 - 1",
+          "detail": "CANLI 63'",
           "venue": "Etihad Stadium",
           "events": [
             "20' Levi Colwill (Goal)",
             "21' Levi Colwill (Yellow Card)",
             "31' Moisés Caicedo (Yellow Card)",
-            "52' Erling Haaland (Goal)"
+            "52' Erling Haaland (Goal)",
+            "62' Iliman Ndiaye (Goal)"
           ],
           "live": true
         },
@@ -343,7 +344,7 @@
           "away": "Barcelona",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/83.png",
           "score": "0 - 3",
-          "detail": "CANLI 63'",
+          "detail": "CANLI 64'",
           "venue": "La Rosaleda",
           "events": [
             "15' Fermín López (Goal)",
@@ -423,26 +424,6 @@
       "matches": [
         {
           "league": "Serie A",
-          "home": "Lecce",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/113.png",
-          "away": "Sassuolo",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/3997.png",
-          "score": "0 - 1",
-          "detail": "CANLI 90'+6'",
-          "venue": "Via Del Mare",
-          "events": [
-            "10' Konan N’Dri (Yellow Card)",
-            "19' Joel Monteiro (Yellow Card)",
-            "30' Danilo Veiga (Yellow Card)",
-            "34' Kristian Thorstvedt (Goal)",
-            "40' Ignace van der Brempt (Yellow Card)",
-            "66' Rafael Obrador (Yellow Card)",
-            "75' Benjamín Domínguez (Yellow Card)"
-          ],
-          "live": true
-        },
-        {
-          "league": "Serie A",
           "home": "Cagliari",
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/2925.png",
           "away": "Venezia",
@@ -454,6 +435,26 @@
             "60' Redouane Halhal (Yellow Card)",
             "60' Daniel Maldini (Yellow Card)",
             "71' Toma Basic (Yellow Card)"
+          ],
+          "live": false
+        },
+        {
+          "league": "Serie A",
+          "home": "Lecce",
+          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/113.png",
+          "away": "Sassuolo",
+          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/3997.png",
+          "score": "0 - 1",
+          "detail": "FT",
+          "venue": "Via Del Mare",
+          "events": [
+            "10' Konan N’Dri (Yellow Card)",
+            "19' Joel Monteiro (Yellow Card)",
+            "30' Danilo Veiga (Yellow Card)",
+            "34' Kristian Thorstvedt (Goal)",
+            "40' Ignace van der Brempt (Yellow Card)",
+            "66' Rafael Obrador (Yellow Card)",
+            "75' Benjamín Domínguez (Yellow Card)"
           ],
           "live": false
         },
@@ -481,7 +482,7 @@
           "away": "Frankfurt",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/125.png",
           "score": "1 - 1",
-          "detail": "CANLI 65'",
+          "detail": "CANLI 66'",
           "venue": "BORUSSIA-PARK",
           "events": [
             "6' Florian Neuhaus (Goal)",
