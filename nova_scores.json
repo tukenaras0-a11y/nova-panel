@@ -1,5 +1,5 @@
 {
-  "updated_at": "12.12.2026 17:55",
+  "updated_at": "12.12.2026 17:56",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -309,7 +309,7 @@
           "away": "Alavés",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/96.png",
           "score": "3 - 2",
-          "detail": "CANLI 90'+5'",
+          "detail": "CANLI 90'+6'",
           "venue": "Estadi Ciutat de València",
           "events": [
             "5' Petar Ratkov (Goal)",
@@ -428,7 +428,7 @@
           "away": "RB Leipzig",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/11420.png",
           "score": "1 - 0",
-          "detail": "CANLI 25'",
+          "detail": "CANLI 26'",
           "venue": "RheinEnergieStadion",
           "events": [
             "5' Mikey Moore (Goal)"
@@ -442,7 +442,7 @@
           "away": "Elversberg",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/10388.png",
           "score": "0 - 0",
-          "detail": "CANLI 25'",
+          "detail": "CANLI 26'",
           "venue": "Home Deluxe Arena",
           "events": [],
           "live": true
@@ -454,7 +454,7 @@
           "away": "Union Berlin",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/598.png",
           "score": "0 - 0",
-          "detail": "CANLI 24'",
+          "detail": "CANLI 26'",
           "venue": "MHPArena",
           "events": [],
           "live": true
