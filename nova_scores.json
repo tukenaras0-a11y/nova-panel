@@ -1,5 +1,5 @@
 {
-  "updated_at": "12.12.2026 18:02",
+  "updated_at": "12.12.2026 18:03",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -267,10 +267,12 @@
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/373.png",
           "away": "Newcastle",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/361.png",
-          "score": "0 - 0",
-          "detail": "CANLI 2'",
+          "score": "0 - 1",
+          "detail": "CANLI 3'",
           "venue": "Portman Road",
-          "events": [],
+          "events": [
+            "1' Matias Fernandez-Pardo (Goal)"
+          ],
           "live": true
         },
         {
@@ -280,7 +282,7 @@
           "away": "Leeds",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/357.png",
           "score": "0 - 0",
-          "detail": "CANLI 2'",
+          "detail": "CANLI 3'",
           "venue": "Anfield",
           "events": [],
           "live": true
@@ -308,8 +310,8 @@
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/1538.png",
           "away": "Alavés",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/96.png",
-          "score": "3 - 2",
-          "detail": "CANLI 90'+12'",
+          "score": "3 - 3",
+          "detail": "CANLI 90'+13'",
           "venue": "Estadi Ciutat de València",
           "events": [
             "5' Petar Ratkov (Goal)",
@@ -324,7 +326,8 @@
             "90'+3' Antonio Sivera (Red Card)",
             "90'+6' Jon Ander Olasagasti (Yellow Card)",
             "90'+9' Hugo Sotelo (Yellow Card)",
-            "90'+10' Mathew Ryan (Yellow Card)"
+            "90'+10' Mathew Ryan (Yellow Card)",
+            "90'+12' Toni Martínez (Penalty - Scored)"
           ],
           "live": true
         },
@@ -376,7 +379,7 @@
           "away": "Venezia",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/17530.png",
           "score": "0 - 0",
-          "detail": "CANLI 46'",
+          "detail": "CANLI 47'",
           "venue": "Unipol Domus",
           "events": [],
           "live": true
@@ -431,12 +434,13 @@
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/122.png",
           "away": "RB Leipzig",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/11420.png",
-          "score": "1 - 0",
-          "detail": "CANLI 32'",
+          "score": "2 - 0",
+          "detail": "CANLI 33'",
           "venue": "RheinEnergieStadion",
           "events": [
             "5' Mikey Moore (Goal)",
-            "29' Rômulo (Yellow Card)"
+            "29' Rômulo (Yellow Card)",
+            "32' Mikey Moore (Goal)"
           ],
           "live": true
         },
@@ -447,7 +451,7 @@
           "away": "Elversberg",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/10388.png",
           "score": "0 - 0",
-          "detail": "CANLI 32'",
+          "detail": "CANLI 33'",
           "venue": "Home Deluxe Arena",
           "events": [],
           "live": true
@@ -459,7 +463,7 @@
           "away": "Union Berlin",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/598.png",
           "score": "0 - 0",
-          "detail": "CANLI 32'",
+          "detail": "CANLI 33'",
           "venue": "MHPArena",
           "events": [],
           "live": true
