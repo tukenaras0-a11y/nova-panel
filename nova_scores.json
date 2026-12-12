@@ -1,5 +1,5 @@
 {
-  "updated_at": "12.12.2026 19:02",
+  "updated_at": "12.12.2026 19:03",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -11,7 +11,7 @@
           "away": "Galatasaray",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/432.png",
           "score": "0 - 0",
-          "detail": "CANLI 1'",
+          "detail": "CANLI 2'",
           "venue": "Recep Tayyip Erdogan Stadium",
           "events": [],
           "live": true
@@ -457,8 +457,8 @@
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/122.png",
           "away": "RB Leipzig",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/11420.png",
-          "score": "3 - 1",
-          "detail": "CANLI 73'",
+          "score": "4 - 1",
+          "detail": "CANLI 74'",
           "venue": "RheinEnergieStadion",
           "events": [
             "5' Mikey Moore (Goal)",
@@ -468,7 +468,7 @@
             "45' Christoph Baumgartner (Goal - Header)",
             "51' Tom Krauss (Yellow Card)",
             "56' Mikey Moore (Yellow Card)",
-            "73' Ragnar Ache (Goal)"
+            "72' Ragnar Ache (Goal)"
           ],
           "live": true
         },
@@ -479,7 +479,7 @@
           "away": "Elversberg",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/10388.png",
           "score": "0 - 4",
-          "detail": "CANLI 69'",
+          "detail": "CANLI 70'",
           "venue": "Home Deluxe Arena",
           "events": [
             "35' Francis-Ikechukwu Onyeka (Yellow Card)",
