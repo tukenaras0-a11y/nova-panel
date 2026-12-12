@@ -1,5 +1,5 @@
 {
-  "updated_at": "12.12.2026 20:49",
+  "updated_at": "12.12.2026 20:50",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -11,7 +11,7 @@
           "away": "Galatasaray",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/432.png",
           "score": "0 - 4",
-          "detail": "CANLI 90'",
+          "detail": "CANLI 90'+1'",
           "venue": "Recep Tayyip Erdogan Stadium",
           "events": [
             "17' Alexey Batrakov (Goal)",
@@ -264,7 +264,7 @@
           "away": "Chelsea",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/363.png",
           "score": "0 - 0",
-          "detail": "CANLI 18'",
+          "detail": "CANLI 19'",
           "venue": "Etihad Stadium",
           "events": [],
           "live": true
@@ -338,7 +338,7 @@
           "away": "Barcelona",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/83.png",
           "score": "0 - 1",
-          "detail": "CANLI 17'",
+          "detail": "CANLI 18'",
           "venue": "La Rosaleda",
           "events": [
             "15' Fermín López (Goal)"
@@ -469,7 +469,7 @@
           "away": "Frankfurt",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/125.png",
           "score": "1 - 0",
-          "detail": "CANLI 19'",
+          "detail": "CANLI 20'",
           "venue": "BORUSSIA-PARK",
           "events": [
             "6' Florian Neuhaus (Goal)"
