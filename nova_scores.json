@@ -1,5 +1,5 @@
 {
-  "updated_at": "12.12.2026 20:03",
+  "updated_at": "12.12.2026 20:04",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -334,8 +334,8 @@
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/102.png",
           "away": "Rayo",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/101.png",
-          "score": "1 - 0",
-          "detail": "CANLI 90'+1'",
+          "score": "2 - 0",
+          "detail": "CANLI 90'+2'",
           "venue": "Estadio de la Cerámica",
           "events": [
             "18' Nicolas Pépé (Goal)",
@@ -344,7 +344,8 @@
             "67' Sergi Cardona (Yellow Card)",
             "70' Pathé Ciss (Yellow Card)",
             "76' Luiz Júnior (Yellow Card)",
-            "81' Pedro Díaz (Red Card)"
+            "81' Pedro Díaz (Red Card)",
+            "90'+1' Pape Gueye (Goal)"
           ],
           "live": true
         },
@@ -412,7 +413,7 @@
           "away": "Sassuolo",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/3997.png",
           "score": "0 - 0",
-          "detail": "CANLI 2'",
+          "detail": "CANLI 3'",
           "venue": "Via Del Mare",
           "events": [],
           "live": true
