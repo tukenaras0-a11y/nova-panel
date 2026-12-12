@@ -1,5 +1,5 @@
 {
-  "updated_at": "12.12.2026 14:04",
+  "updated_at": "12.12.2026 14:05",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -11,10 +11,11 @@
           "away": "Kasimpasa",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/6870.png",
           "score": "0 - 1",
-          "detail": "CANLI 34'",
+          "detail": "CANLI 35'",
           "venue": "Erzurum Kazim Karabekir",
           "events": [
-            "8' Haris Hajradinovic (Goal)"
+            "8' Haris Hajradinovic (Goal)",
+            "33' Kerem Demirbay (Yellow Card)"
           ],
           "live": true
         },
