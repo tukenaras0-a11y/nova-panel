@@ -1,5 +1,5 @@
 {
-  "updated_at": "12.12.2026 17:37",
+  "updated_at": "12.12.2026 17:38",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -306,7 +306,7 @@
           "away": "Alavés",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/96.png",
           "score": "3 - 2",
-          "detail": "CANLI 77'",
+          "detail": "CANLI 78'",
           "venue": "Estadi Ciutat de València",
           "events": [
             "5' Petar Ratkov (Goal)",
@@ -314,7 +314,7 @@
             "51' Petar Ratkov (Goal - Header)",
             "56' Toni Martínez (Goal)",
             "64' Toni Martínez (Penalty - Scored)",
-            "74' Alejandro Primo (Yellow Card)"
+            "71' Alejandro Primo (Yellow Card)"
           ],
           "live": true
         },
@@ -366,7 +366,7 @@
           "away": "Venezia",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/17530.png",
           "score": "0 - 0",
-          "detail": "CANLI 37'",
+          "detail": "CANLI 38'",
           "venue": "Unipol Domus",
           "events": [],
           "live": true
@@ -407,7 +407,7 @@
           "away": "Augsburg",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/3841.png",
           "score": "0 - 0",
-          "detail": "CANLI 7'",
+          "detail": "CANLI 8'",
           "venue": "Signal Iduna Park",
           "events": [],
           "live": true
@@ -419,7 +419,7 @@
           "away": "RB Leipzig",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/11420.png",
           "score": "1 - 0",
-          "detail": "CANLI 7'",
+          "detail": "CANLI 8'",
           "venue": "RheinEnergieStadion",
           "events": [
             "5' Mikey Moore (Goal)"
@@ -433,7 +433,7 @@
           "away": "Elversberg",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/10388.png",
           "score": "0 - 0",
-          "detail": "CANLI 7'",
+          "detail": "CANLI 8'",
           "venue": "Home Deluxe Arena",
           "events": [],
           "live": true
