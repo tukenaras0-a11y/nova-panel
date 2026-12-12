@@ -1,5 +1,5 @@
 {
-  "updated_at": "12.12.2026 17:29",
+  "updated_at": "12.12.2026 17:30",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -11,14 +11,15 @@
           "away": "Samsunspor",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/11429.png",
           "score": "1 - 2",
-          "detail": "CANLI 68'",
+          "detail": "CANLI 69'",
           "venue": "Kirbiyik Holding Stadyumu",
           "events": [
             "31' Antoine Sekongo (Goal)",
             "35' Haluk Tan (Yellow Card)",
             "44' Antoine Sekongo (Yellow Card)",
             "45' Mohamed Bayo (Goal)",
-            "59' Gaïus Makouta (Goal)"
+            "59' Gaïus Makouta (Goal)",
+            "68' Samed Onur (Yellow Card)"
           ],
           "live": true
         },
@@ -305,7 +306,7 @@
           "away": "Alavés",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/96.png",
           "score": "3 - 2",
-          "detail": "CANLI 69'",
+          "detail": "CANLI 70'",
           "venue": "Estadi Ciutat de València",
           "events": [
             "5' Petar Ratkov (Goal)",
@@ -364,7 +365,7 @@
           "away": "Venezia",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/17530.png",
           "score": "0 - 0",
-          "detail": "CANLI 29'",
+          "detail": "CANLI 31'",
           "venue": "Unipol Domus",
           "events": [],
           "live": true
@@ -400,6 +401,18 @@
       "matches": [
         {
           "league": "Bundesliga",
+          "home": "Paderborn",
+          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/3307.png",
+          "away": "Elversberg",
+          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/10388.png",
+          "score": "0 - 0",
+          "detail": "CANLI 1'",
+          "venue": "Home Deluxe Arena",
+          "events": [],
+          "live": true
+        },
+        {
+          "league": "Bundesliga",
           "home": "Dortmund",
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/124.png",
           "away": "Augsburg",
@@ -419,18 +432,6 @@
           "score": "VS",
           "detail": "Scheduled",
           "venue": "RheinEnergieStadion",
-          "events": [],
-          "live": false
-        },
-        {
-          "league": "Bundesliga",
-          "home": "Paderborn",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/3307.png",
-          "away": "Elversberg",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/10388.png",
-          "score": "VS",
-          "detail": "Scheduled",
-          "venue": "Home Deluxe Arena",
           "events": [],
           "live": false
         },
