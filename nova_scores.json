@@ -1,5 +1,5 @@
 {
-  "updated_at": "12.12.2026 19:33",
+  "updated_at": "12.12.2026 19:34",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -10,8 +10,8 @@
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/20729.png",
           "away": "Galatasaray",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/432.png",
-          "score": "0 - 1",
-          "detail": "CANLI 33'",
+          "score": "0 - 2",
+          "detail": "CANLI 34'",
           "venue": "Recep Tayyip Erdogan Stadium",
           "events": [
             "17' Alexey Batrakov (Goal)",
@@ -259,14 +259,15 @@
           "away": "Brentford",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/337.png",
           "score": "0 - 2",
-          "detail": "CANLI 71'",
+          "detail": "CANLI 72'",
           "venue": "Craven Cottage",
           "events": [
             "5' Jaidon Anthony (Goal)",
             "9' Jorge Cuenca (Yellow Card)",
             "12' Keane Lewis-Potter (Goal - Volley)",
             "14' Shea Charles (Yellow Card)",
-            "53' Kenny Tete (Yellow Card)"
+            "53' Kenny Tete (Yellow Card)",
+            "70' Kevin Schade (Yellow Card)"
           ],
           "live": true
         },
@@ -277,7 +278,7 @@
           "away": "Newcastle",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/361.png",
           "score": "0 - 3",
-          "detail": "CANLI 75'",
+          "detail": "CANLI 76'",
           "venue": "Portman Road",
           "events": [
             "1' Matias Fernandez-Pardo (Goal)",
@@ -297,7 +298,7 @@
           "away": "Leeds",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/357.png",
           "score": "0 - 0",
-          "detail": "CANLI 74'",
+          "detail": "CANLI 75'",
           "venue": "Anfield",
           "events": [],
           "live": true
@@ -326,7 +327,7 @@
           "away": "Rayo",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/101.png",
           "score": "1 - 0",
-          "detail": "CANLI 60'",
+          "detail": "CANLI 61'",
           "venue": "Estadio de la Cerámica",
           "events": [
             "18' Nicolas Pépé (Goal)",
