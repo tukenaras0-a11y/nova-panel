@@ -1,5 +1,5 @@
 {
-  "updated_at": "12.12.2026 11:02",
+  "updated_at": "12.12.2026 11:03",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -276,18 +276,50 @@
       "matches": [
         {
           "league": "La Liga",
-          "home": "Elche",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/3751.png",
-          "away": "Sevilla",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/243.png",
-          "score": "0 - 0",
-          "detail": "FT",
-          "venue": "Estadio Martínez Valero",
-          "events": [
-            "42' Gabriel Suazo (Yellow Card)",
-            "54' Marc Aguado (Yellow Card)",
-            "65' Federico Redondo (Yellow Card)"
-          ],
+          "home": "Levante",
+          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/1538.png",
+          "away": "Alavés",
+          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/96.png",
+          "score": "VS",
+          "detail": "Scheduled",
+          "venue": "Estadi Ciutat de València",
+          "events": [],
+          "live": false
+        },
+        {
+          "league": "La Liga",
+          "home": "Villarreal",
+          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/102.png",
+          "away": "Rayo",
+          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/101.png",
+          "score": "VS",
+          "detail": "Scheduled",
+          "venue": "Estadio de la Cerámica",
+          "events": [],
+          "live": false
+        },
+        {
+          "league": "La Liga",
+          "home": "Málaga",
+          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/99.png",
+          "away": "Barcelona",
+          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/83.png",
+          "score": "VS",
+          "detail": "Scheduled",
+          "venue": "La Rosaleda",
+          "events": [],
+          "live": false
+        },
+        {
+          "league": "La Liga",
+          "home": "Betis",
+          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/244.png",
+          "away": "Racing",
+          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/87.png",
+          "score": "VS",
+          "detail": "Scheduled",
+          "venue": "Estadio La Cartuja",
+          "events": [],
           "live": false
         }
       ]
