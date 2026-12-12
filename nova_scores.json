@@ -1,5 +1,5 @@
 {
-  "updated_at": "12.12.2026 18:21",
+  "updated_at": "12.12.2026 18:22",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -256,7 +256,7 @@
           "away": "Brentford",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/337.png",
           "score": "0 - 2",
-          "detail": "CANLI 20'",
+          "detail": "CANLI 21'",
           "venue": "Craven Cottage",
           "events": [
             "5' Jaidon Anthony (Goal)",
@@ -273,7 +273,7 @@
           "away": "Newcastle",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/361.png",
           "score": "0 - 3",
-          "detail": "CANLI 21'",
+          "detail": "CANLI 22'",
           "venue": "Portman Road",
           "events": [
             "1' Matias Fernandez-Pardo (Goal)",
@@ -289,7 +289,7 @@
           "away": "Leeds",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/357.png",
           "score": "0 - 0",
-          "detail": "CANLI 21'",
+          "detail": "CANLI 22'",
           "venue": "Anfield",
           "events": [],
           "live": true
@@ -318,7 +318,7 @@
           "away": "Rayo",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/101.png",
           "score": "0 - 0",
-          "detail": "CANLI 6'",
+          "detail": "CANLI 7'",
           "venue": "Estadio de la Cerámica",
           "events": [],
           "live": true
@@ -387,7 +387,7 @@
           "away": "Venezia",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/17530.png",
           "score": "0 - 0",
-          "detail": "CANLI 65'",
+          "detail": "CANLI 66'",
           "venue": "Unipol Domus",
           "events": [
             "60' Redouane Halhal (Yellow Card)",
@@ -466,7 +466,7 @@
           "away": "Elversberg",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/10388.png",
           "score": "0 - 2",
-          "detail": "CANLI 45'+6'",
+          "detail": "CANLI 45'+7'",
           "venue": "Home Deluxe Arena",
           "events": [
             "35' Francis-Ikechukwu Onyeka (Yellow Card)",
