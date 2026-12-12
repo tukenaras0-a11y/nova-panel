@@ -1,5 +1,5 @@
 {
-  "updated_at": "12.12.2026 20:02",
+  "updated_at": "12.12.2026 20:03",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -335,7 +335,7 @@
           "away": "Rayo",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/101.png",
           "score": "1 - 0",
-          "detail": "CANLI 90'",
+          "detail": "CANLI 90'+1'",
           "venue": "Estadio de la Cerámica",
           "events": [
             "18' Nicolas Pépé (Goal)",
@@ -412,7 +412,7 @@
           "away": "Sassuolo",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/3997.png",
           "score": "0 - 0",
-          "detail": "CANLI 1'",
+          "detail": "CANLI 2'",
           "venue": "Via Del Mare",
           "events": [],
           "live": true
