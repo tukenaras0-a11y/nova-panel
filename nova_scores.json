@@ -1,5 +1,5 @@
 {
-  "updated_at": "12.12.2026 17:05",
+  "updated_at": "12.12.2026 17:06",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -304,7 +304,7 @@
           "away": "Alavés",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/96.png",
           "score": "2 - 0",
-          "detail": "CANLI 45'+2'",
+          "detail": "CANLI 46'",
           "venue": "Estadi Ciutat de València",
           "events": [
             "5' Petar Ratkov (Goal - Volley)",
@@ -360,7 +360,7 @@
           "away": "Venezia",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/17530.png",
           "score": "0 - 0",
-          "detail": "CANLI 5'",
+          "detail": "CANLI 6'",
           "venue": "Unipol Domus",
           "events": [],
           "live": true
