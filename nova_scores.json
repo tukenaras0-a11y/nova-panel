@@ -1,5 +1,5 @@
 {
-  "updated_at": "12.12.2026 23:12",
+  "updated_at": "12.12.2026 23:13",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -351,7 +351,7 @@
           "away": "Racing",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/87.png",
           "score": "0 - 0",
-          "detail": "CANLI 8'",
+          "detail": "CANLI 9'",
           "venue": "Estadio La Cartuja",
           "events": [],
           "live": true
@@ -440,7 +440,7 @@
           "away": "Bologna",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/107.png",
           "score": "0 - 0",
-          "detail": "CANLI 26'",
+          "detail": "CANLI 27'",
           "venue": "Giuseppe Sinigaglia",
           "events": [],
           "live": true
