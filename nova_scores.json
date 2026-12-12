@@ -1,5 +1,5 @@
 {
-  "updated_at": "12.12.2026 16:06",
+  "updated_at": "12.12.2026 16:07",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -11,7 +11,7 @@
           "away": "Samsunspor",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/11429.png",
           "score": "0 - 0",
-          "detail": "CANLI 7'",
+          "detail": "CANLI 8'",
           "venue": "Kirbiyik Holding Stadyumu",
           "events": [],
           "live": true
@@ -299,7 +299,7 @@
           "away": "Alavés",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/96.png",
           "score": "0 - 0",
-          "detail": "CANLI 5'",
+          "detail": "CANLI 6'",
           "venue": "Estadi Ciutat de València",
           "events": [],
           "live": true
