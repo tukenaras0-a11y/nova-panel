@@ -1,5 +1,5 @@
 {
-  "updated_at": "12.12.2026 19:49",
+  "updated_at": "12.12.2026 19:50",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -261,7 +261,7 @@
           "away": "Brentford",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/337.png",
           "score": "0 - 2",
-          "detail": "CANLI 88'",
+          "detail": "CANLI 89'",
           "venue": "Craven Cottage",
           "events": [
             "5' Jaidon Anthony (Goal)",
@@ -280,7 +280,7 @@
           "away": "Newcastle",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/361.png",
           "score": "0 - 3",
-          "detail": "CANLI 90'+2'",
+          "detail": "CANLI 90'+3'",
           "venue": "Portman Road",
           "events": [
             "1' Matias Fernandez-Pardo (Goal)",
@@ -302,11 +302,12 @@
           "away": "Leeds",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/357.png",
           "score": "0 - 0",
-          "detail": "CANLI 90'",
+          "detail": "CANLI 90'+2'",
           "venue": "Anfield",
           "events": [
             "78' Joe Gomez (Yellow Card)",
-            "85' Sean Longstaff (Yellow Card)"
+            "85' Sean Longstaff (Yellow Card)",
+            "90' Jeremie Frimpong (Yellow Card)"
           ],
           "live": true
         },
@@ -334,14 +335,15 @@
           "away": "Rayo",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/101.png",
           "score": "1 - 0",
-          "detail": "CANLI 76'",
+          "detail": "CANLI 78'",
           "venue": "Estadio de la Cerámica",
           "events": [
             "18' Nicolas Pépé (Goal)",
             "45' Pedro Díaz (Yellow Card)",
             "65' Sergio Camello (Yellow Card)",
             "67' Sergi Cardona (Yellow Card)",
-            "70' Pathé Ciss (Yellow Card)"
+            "70' Pathé Ciss (Yellow Card)",
+            "76' Luiz Júnior (Yellow Card)"
           ],
           "live": true
         },
@@ -464,7 +466,7 @@
             "46' Anton Kade (Goal)",
             "48' Jobe Bellingham (Yellow Card)",
             "57' Marius Wolf (Yellow Card)",
-            "63' Juma Bah (Yellow Card)",
+            "63' Fabian Rieder (Yellow Card)",
             "69' Fabian Rieder (Goal)",
             "83' Felix Nmecha (Yellow Card)"
           ],
