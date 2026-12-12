@@ -1,5 +1,5 @@
 {
-  "updated_at": "12.12.2026 22:31",
+  "updated_at": "12.12.2026 22:32",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -264,7 +264,7 @@
           "away": "Chelsea",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/363.png",
           "score": "3 - 3",
-          "detail": "CANLI 90'+8'",
+          "detail": "CANLI 90'+9'",
           "venue": "Etihad Stadium",
           "events": [
             "20' Levi Colwill (Goal)",
@@ -277,7 +277,8 @@
             "78' Cole Palmer (Goal)",
             "78' Josko Gvardiol (Yellow Card)",
             "84' Levi Colwill (Own Goal)",
-            "90'+4' Pep Chavarría (Yellow Card)"
+            "90'+4' Pep Chavarría (Yellow Card)",
+            "90'+8' Jordan Henderson (Yellow Card)"
           ],
           "live": true
         },
