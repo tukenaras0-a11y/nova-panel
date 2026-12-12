@@ -1,9 +1,21 @@
 {
-  "updated_at": "12.12.2026 15:59",
+  "updated_at": "12.12.2026 16:00",
   "leagues": [
     {
       "name": "Süper Lig",
       "matches": [
+        {
+          "league": "Süper Lig",
+          "home": "Alanyaspor",
+          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/9078.png",
+          "away": "Samsunspor",
+          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/11429.png",
+          "score": "0 - 0",
+          "detail": "CANLI 2'",
+          "venue": "Kirbiyik Holding Stadyumu",
+          "events": [],
+          "live": true
+        },
         {
           "league": "Süper Lig",
           "home": "Erzurum",
@@ -19,18 +31,6 @@
             "39' Jakob Jessen (Yellow Card)",
             "88' Mustafa Yumlu (Red Card)"
           ],
-          "live": false
-        },
-        {
-          "league": "Süper Lig",
-          "home": "Alanyaspor",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/9078.png",
-          "away": "Samsunspor",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/11429.png",
-          "score": "VS",
-          "detail": "Scheduled",
-          "venue": "Kirbiyik Holding Stadyumu",
-          "events": [],
           "live": false
         },
         {
