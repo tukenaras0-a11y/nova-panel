@@ -1,5 +1,5 @@
 {
-  "updated_at": "12.12.2026 23:18",
+  "updated_at": "12.12.2026 23:19",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -351,7 +351,7 @@
           "away": "Racing",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/87.png",
           "score": "0 - 0",
-          "detail": "CANLI 14'",
+          "detail": "CANLI 15'",
           "venue": "Estadio La Cartuja",
           "events": [],
           "live": true
@@ -440,7 +440,7 @@
           "away": "Bologna",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/107.png",
           "score": "0 - 1",
-          "detail": "CANLI 32'",
+          "detail": "CANLI 33'",
           "venue": "Giuseppe Sinigaglia",
           "events": [
             "31' Lewis Ferguson (Goal - Header)"
