@@ -1,5 +1,5 @@
 {
-  "updated_at": "12.12.2026 17:48",
+  "updated_at": "12.12.2026 17:49",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -308,7 +308,7 @@
           "away": "Alavés",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/96.png",
           "score": "3 - 2",
-          "detail": "CANLI 88'",
+          "detail": "CANLI 89'",
           "venue": "Estadi Ciutat de València",
           "events": [
             "5' Petar Ratkov (Goal)",
@@ -317,7 +317,8 @@
             "56' Toni Martínez (Goal)",
             "64' Toni Martínez (Penalty - Scored)",
             "71' Alejandro Primo (Yellow Card)",
-            "80' Etta Eyong (Yellow Card)"
+            "80' Etta Eyong (Yellow Card)",
+            "88' Ville Koski (Yellow Card)"
           ],
           "live": true
         },
@@ -424,7 +425,7 @@
           "away": "RB Leipzig",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/11420.png",
           "score": "1 - 0",
-          "detail": "CANLI 18'",
+          "detail": "CANLI 19'",
           "venue": "RheinEnergieStadion",
           "events": [
             "5' Mikey Moore (Goal)"
@@ -438,7 +439,7 @@
           "away": "Elversberg",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/10388.png",
           "score": "0 - 0",
-          "detail": "CANLI 18'",
+          "detail": "CANLI 19'",
           "venue": "Home Deluxe Arena",
           "events": [],
           "live": true
@@ -450,7 +451,7 @@
           "away": "Union Berlin",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/598.png",
           "score": "0 - 0",
-          "detail": "CANLI 17'",
+          "detail": "CANLI 18'",
           "venue": "MHPArena",
           "events": [],
           "live": true
