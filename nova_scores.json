@@ -1,5 +1,5 @@
 {
-  "updated_at": "12.12.2026 18:23",
+  "updated_at": "12.12.2026 18:24",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -256,7 +256,7 @@
           "away": "Brentford",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/337.png",
           "score": "0 - 2",
-          "detail": "CANLI 22'",
+          "detail": "CANLI 24'",
           "venue": "Craven Cottage",
           "events": [
             "5' Jaidon Anthony (Goal)",
@@ -273,7 +273,7 @@
           "away": "Newcastle",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/361.png",
           "score": "0 - 3",
-          "detail": "CANLI 23'",
+          "detail": "CANLI 24'",
           "venue": "Portman Road",
           "events": [
             "1' Matias Fernandez-Pardo (Goal)",
@@ -289,7 +289,7 @@
           "away": "Leeds",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/357.png",
           "score": "0 - 0",
-          "detail": "CANLI 23'",
+          "detail": "CANLI 24'",
           "venue": "Anfield",
           "events": [],
           "live": true
@@ -318,7 +318,7 @@
           "away": "Rayo",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/101.png",
           "score": "0 - 0",
-          "detail": "CANLI 8'",
+          "detail": "CANLI 9'",
           "venue": "Estadio de la Cerámica",
           "events": [],
           "live": true
