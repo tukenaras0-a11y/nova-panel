@@ -1,5 +1,5 @@
 {
-  "updated_at": "12.12.2026 17:24",
+  "updated_at": "12.12.2026 17:25",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -11,7 +11,7 @@
           "away": "Samsunspor",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/11429.png",
           "score": "1 - 2",
-          "detail": "CANLI 63'",
+          "detail": "CANLI 64'",
           "venue": "Kirbiyik Holding Stadyumu",
           "events": [
             "31' Antoine Sekongo (Goal)",
@@ -304,14 +304,15 @@
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/1538.png",
           "away": "Alavés",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/96.png",
-          "score": "3 - 1",
-          "detail": "CANLI 64'",
+          "score": "3 - 2",
+          "detail": "CANLI 65'",
           "venue": "Estadi Ciutat de València",
           "events": [
             "5' Petar Ratkov (Goal)",
             "18' Petar Ratkov (Goal)",
             "51' Petar Ratkov (Goal - Header)",
-            "56' Toni Martínez (Goal)"
+            "56' Toni Martínez (Goal)",
+            "64' Toni Martínez (Penalty - Scored)"
           ],
           "live": true
         },
