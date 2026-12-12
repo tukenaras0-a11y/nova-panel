@@ -1,5 +1,5 @@
 {
-  "updated_at": "12.12.2026 19:21",
+  "updated_at": "12.12.2026 19:22",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -11,7 +11,7 @@
           "away": "Galatasaray",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/432.png",
           "score": "0 - 1",
-          "detail": "CANLI 21'",
+          "detail": "CANLI 22'",
           "venue": "Recep Tayyip Erdogan Stadium",
           "events": [
             "17' Alexey Batrakov (Goal)"
@@ -258,7 +258,7 @@
           "away": "Brentford",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/337.png",
           "score": "0 - 2",
-          "detail": "CANLI 59'",
+          "detail": "CANLI 60'",
           "venue": "Craven Cottage",
           "events": [
             "5' Jaidon Anthony (Goal)",
@@ -276,7 +276,7 @@
           "away": "Newcastle",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/361.png",
           "score": "0 - 3",
-          "detail": "CANLI 63'",
+          "detail": "CANLI 64'",
           "venue": "Portman Road",
           "events": [
             "1' Matias Fernandez-Pardo (Goal)",
@@ -296,7 +296,7 @@
           "away": "Leeds",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/357.png",
           "score": "0 - 0",
-          "detail": "CANLI 62'",
+          "detail": "CANLI 63'",
           "venue": "Anfield",
           "events": [],
           "live": true
@@ -325,7 +325,7 @@
           "away": "Rayo",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/101.png",
           "score": "1 - 0",
-          "detail": "CANLI 49'",
+          "detail": "CANLI 50'",
           "venue": "Estadio de la Cerámica",
           "events": [
             "18' Nicolas Pépé (Goal)",
@@ -442,7 +442,7 @@
           "away": "Augsburg",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/3841.png",
           "score": "4 - 2",
-          "detail": "CANLI 90'",
+          "detail": "CANLI 90'+1'",
           "venue": "Signal Iduna Park",
           "events": [
             "17' Juma Bah (Own Goal)",
@@ -460,33 +460,12 @@
         },
         {
           "league": "Bundesliga",
-          "home": "Cologne",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/122.png",
-          "away": "RB Leipzig",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/11420.png",
-          "score": "4 - 1",
-          "detail": "CANLI 90'+2'",
-          "venue": "RheinEnergieStadion",
-          "events": [
-            "5' Mikey Moore (Goal)",
-            "29' Rômulo (Yellow Card)",
-            "32' Mikey Moore (Goal)",
-            "36' Said El Mala (Penalty - Scored)",
-            "45' Christoph Baumgartner (Goal - Header)",
-            "51' Tom Krauss (Yellow Card)",
-            "56' Mikey Moore (Yellow Card)",
-            "72' Ragnar Ache (Goal)"
-          ],
-          "live": true
-        },
-        {
-          "league": "Bundesliga",
           "home": "Paderborn",
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/3307.png",
           "away": "Elversberg",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/10388.png",
           "score": "1 - 4",
-          "detail": "CANLI 88'",
+          "detail": "CANLI 89'",
           "venue": "Home Deluxe Arena",
           "events": [
             "35' Francis-Ikechukwu Onyeka (Yellow Card)",
@@ -508,7 +487,7 @@
           "away": "Union Berlin",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/598.png",
           "score": "2 - 1",
-          "detail": "CANLI 90'+1'",
+          "detail": "CANLI 90'+2'",
           "venue": "MHPArena",
           "events": [
             "34' Derrick Köhn (Yellow Card)",
@@ -516,9 +495,31 @@
             "37' Chris Führich (Goal)",
             "44' Jeong Woo-Yeong (Yellow Card)",
             "65' Bilal El Khannouss (Goal)",
-            "75' Tom Rothe (Goal)"
+            "75' Tom Rothe (Goal)",
+            "90'+1' Tim Skarke (Yellow Card)"
           ],
           "live": true
+        },
+        {
+          "league": "Bundesliga",
+          "home": "Cologne",
+          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/122.png",
+          "away": "RB Leipzig",
+          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/11420.png",
+          "score": "4 - 1",
+          "detail": "FT",
+          "venue": "RheinEnergieStadion",
+          "events": [
+            "5' Mikey Moore (Goal)",
+            "29' Rômulo (Yellow Card)",
+            "32' Mikey Moore (Goal)",
+            "36' Said El Mala (Penalty - Scored)",
+            "45' Christoph Baumgartner (Goal - Header)",
+            "51' Tom Krauss (Yellow Card)",
+            "56' Mikey Moore (Yellow Card)",
+            "72' Ragnar Ache (Goal)"
+          ],
+          "live": false
         },
         {
           "league": "Bundesliga",
