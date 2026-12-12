@@ -1,5 +1,5 @@
 {
-  "updated_at": "12.12.2026 19:25",
+  "updated_at": "12.12.2026 19:26",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -11,7 +11,7 @@
           "away": "Galatasaray",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/432.png",
           "score": "0 - 1",
-          "detail": "CANLI 25'",
+          "detail": "CANLI 26'",
           "venue": "Recep Tayyip Erdogan Stadium",
           "events": [
             "17' Alexey Batrakov (Goal)"
@@ -276,7 +276,7 @@
           "away": "Newcastle",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/361.png",
           "score": "0 - 3",
-          "detail": "CANLI 68'",
+          "detail": "CANLI 69'",
           "venue": "Portman Road",
           "events": [
             "1' Matias Fernandez-Pardo (Goal)",
@@ -296,7 +296,7 @@
           "away": "Leeds",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/357.png",
           "score": "0 - 0",
-          "detail": "CANLI 66'",
+          "detail": "CANLI 67'",
           "venue": "Anfield",
           "events": [],
           "live": true
@@ -325,7 +325,7 @@
           "away": "Rayo",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/101.png",
           "score": "1 - 0",
-          "detail": "CANLI 53'",
+          "detail": "CANLI 54'",
           "venue": "Estadio de la Cerámica",
           "events": [
             "18' Nicolas Pépé (Goal)",
@@ -437,35 +437,12 @@
       "matches": [
         {
           "league": "Bundesliga",
-          "home": "Dortmund",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/124.png",
-          "away": "Augsburg",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/3841.png",
-          "score": "4 - 2",
-          "detail": "CANLI 90'+5'",
-          "venue": "Signal Iduna Park",
-          "events": [
-            "17' Juma Bah (Own Goal)",
-            "27' Fábio Silva (Goal)",
-            "36' Felix Nmecha (Goal - Header)",
-            "41' Serhou Guirassy (Goal)",
-            "46' Anton Kade (Goal)",
-            "48' Jobe Bellingham (Yellow Card)",
-            "57' Marius Wolf (Yellow Card)",
-            "63' Juma Bah (Yellow Card)",
-            "69' Fabian Rieder (Goal)",
-            "83' Felix Nmecha (Yellow Card)"
-          ],
-          "live": true
-        },
-        {
-          "league": "Bundesliga",
           "home": "Paderborn",
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/3307.png",
           "away": "Elversberg",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/10388.png",
           "score": "1 - 4",
-          "detail": "CANLI 90'+2'",
+          "detail": "CANLI 90'+3'",
           "venue": "Home Deluxe Arena",
           "events": [
             "35' Francis-Ikechukwu Onyeka (Yellow Card)",
@@ -501,6 +478,29 @@
             "90'+3' Fabian Bredlow (Yellow Card)"
           ],
           "live": true
+        },
+        {
+          "league": "Bundesliga",
+          "home": "Dortmund",
+          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/124.png",
+          "away": "Augsburg",
+          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/3841.png",
+          "score": "4 - 2",
+          "detail": "FT",
+          "venue": "Signal Iduna Park",
+          "events": [
+            "17' Juma Bah (Own Goal)",
+            "27' Fábio Silva (Goal)",
+            "36' Felix Nmecha (Goal - Header)",
+            "41' Serhou Guirassy (Goal)",
+            "46' Anton Kade (Goal)",
+            "48' Jobe Bellingham (Yellow Card)",
+            "57' Marius Wolf (Yellow Card)",
+            "63' Juma Bah (Yellow Card)",
+            "69' Fabian Rieder (Goal)",
+            "83' Felix Nmecha (Yellow Card)"
+          ],
+          "live": false
         },
         {
           "league": "Bundesliga",
