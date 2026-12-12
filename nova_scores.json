@@ -1,5 +1,5 @@
 {
-  "updated_at": "12.12.2026 15:16",
+  "updated_at": "12.12.2026 15:17",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -16,7 +16,8 @@
           "events": [
             "8' Haris Hajradinovic (Goal)",
             "33' Kerem Demirbay (Yellow Card)",
-            "39' Jakob Jessen (Yellow Card)"
+            "39' Jakob Jessen (Yellow Card)",
+            "86' Mustafa Yumlu (Yellow Card)"
           ],
           "live": true
         },
