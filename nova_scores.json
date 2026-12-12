@@ -1,5 +1,5 @@
 {
-  "updated_at": "12.12.2026 20:40",
+  "updated_at": "12.12.2026 20:41",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -11,15 +11,14 @@
           "away": "Galatasaray",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/432.png",
           "score": "0 - 3",
-          "detail": "CANLI 81'",
+          "detail": "CANLI 82'",
           "venue": "Recep Tayyip Erdogan Stadium",
           "events": [
             "17' Alexey Batrakov (Goal)",
             "32' Eren Elmali (Goal)",
             "34' Gabriel Sara (Goal)",
             "38' Lucas Torreira (Yellow Card)",
-            "63' Kaan Ayhan (Yellow Card)",
-            "78' Deniz Gül (Goal)"
+            "63' Kaan Ayhan (Yellow Card)"
           ],
           "live": true
         },
@@ -337,7 +336,7 @@
           "away": "Barcelona",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/83.png",
           "score": "0 - 0",
-          "detail": "CANLI 8'",
+          "detail": "CANLI 9'",
           "venue": "La Rosaleda",
           "events": [],
           "live": true
@@ -415,7 +414,7 @@
           "away": "Sassuolo",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/3997.png",
           "score": "0 - 1",
-          "detail": "CANLI 40'",
+          "detail": "CANLI 41'",
           "venue": "Via Del Mare",
           "events": [
             "10' Konan N’Dri (Yellow Card)",
@@ -465,7 +464,7 @@
           "away": "Frankfurt",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/125.png",
           "score": "1 - 0",
-          "detail": "CANLI 10'",
+          "detail": "CANLI 11'",
           "venue": "BORUSSIA-PARK",
           "events": [
             "6' Florian Neuhaus (Goal)"
