@@ -1,5 +1,5 @@
 {
-  "updated_at": "12.12.2026 19:32",
+  "updated_at": "12.12.2026 19:33",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -11,10 +11,11 @@
           "away": "Galatasaray",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/432.png",
           "score": "0 - 1",
-          "detail": "CANLI 32'",
+          "detail": "CANLI 33'",
           "venue": "Recep Tayyip Erdogan Stadium",
           "events": [
-            "17' Alexey Batrakov (Goal)"
+            "17' Alexey Batrakov (Goal)",
+            "32' Eren Elmali (Goal)"
           ],
           "live": true
         },
@@ -258,7 +259,7 @@
           "away": "Brentford",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/337.png",
           "score": "0 - 2",
-          "detail": "CANLI 70'",
+          "detail": "CANLI 71'",
           "venue": "Craven Cottage",
           "events": [
             "5' Jaidon Anthony (Goal)",
@@ -276,7 +277,7 @@
           "away": "Newcastle",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/361.png",
           "score": "0 - 3",
-          "detail": "CANLI 74'",
+          "detail": "CANLI 75'",
           "venue": "Portman Road",
           "events": [
             "1' Matias Fernandez-Pardo (Goal)",
@@ -296,7 +297,7 @@
           "away": "Leeds",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/357.png",
           "score": "0 - 0",
-          "detail": "CANLI 73'",
+          "detail": "CANLI 74'",
           "venue": "Anfield",
           "events": [],
           "live": true
@@ -325,7 +326,7 @@
           "away": "Rayo",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/101.png",
           "score": "1 - 0",
-          "detail": "CANLI 59'",
+          "detail": "CANLI 60'",
           "venue": "Estadio de la Cerámica",
           "events": [
             "18' Nicolas Pépé (Goal)",
