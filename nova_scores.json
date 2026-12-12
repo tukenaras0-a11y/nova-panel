@@ -1,5 +1,5 @@
 {
-  "updated_at": "12.12.2026 13:31",
+  "updated_at": "12.12.2026 13:32",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -10,11 +10,11 @@
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/19267.png",
           "away": "Kasimpasa",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/6870.png",
-          "score": "VS",
-          "detail": "Scheduled",
+          "score": "0 - 0",
+          "detail": "CANLI 2'",
           "venue": "Erzurum Kazim Karabekir",
           "events": [],
-          "live": false
+          "live": true
         },
         {
           "league": "Süper Lig",
