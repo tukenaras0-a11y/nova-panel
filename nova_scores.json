@@ -1,5 +1,5 @@
 {
-  "updated_at": "12.12.2026 17:30",
+  "updated_at": "12.12.2026 17:31",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -306,7 +306,7 @@
           "away": "Alavés",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/96.png",
           "score": "3 - 2",
-          "detail": "CANLI 70'",
+          "detail": "CANLI 71'",
           "venue": "Estadi Ciutat de València",
           "events": [
             "5' Petar Ratkov (Goal)",
@@ -401,6 +401,30 @@
       "matches": [
         {
           "league": "Bundesliga",
+          "home": "Dortmund",
+          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/124.png",
+          "away": "Augsburg",
+          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/3841.png",
+          "score": "0 - 0",
+          "detail": "CANLI 1'",
+          "venue": "Signal Iduna Park",
+          "events": [],
+          "live": true
+        },
+        {
+          "league": "Bundesliga",
+          "home": "Cologne",
+          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/122.png",
+          "away": "RB Leipzig",
+          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/11420.png",
+          "score": "0 - 0",
+          "detail": "CANLI 1'",
+          "venue": "RheinEnergieStadion",
+          "events": [],
+          "live": true
+        },
+        {
+          "league": "Bundesliga",
           "home": "Paderborn",
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/3307.png",
           "away": "Elversberg",
@@ -410,30 +434,6 @@
           "venue": "Home Deluxe Arena",
           "events": [],
           "live": true
-        },
-        {
-          "league": "Bundesliga",
-          "home": "Dortmund",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/124.png",
-          "away": "Augsburg",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/3841.png",
-          "score": "VS",
-          "detail": "Scheduled",
-          "venue": "Signal Iduna Park",
-          "events": [],
-          "live": false
-        },
-        {
-          "league": "Bundesliga",
-          "home": "Cologne",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/122.png",
-          "away": "RB Leipzig",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/11420.png",
-          "score": "VS",
-          "detail": "Scheduled",
-          "venue": "RheinEnergieStadion",
-          "events": [],
-          "live": false
         },
         {
           "league": "Bundesliga",
