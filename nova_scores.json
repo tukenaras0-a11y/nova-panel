@@ -1,5 +1,5 @@
 {
-  "updated_at": "12.12.2026 18:34",
+  "updated_at": "12.12.2026 18:35",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -256,7 +256,7 @@
           "away": "Brentford",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/337.png",
           "score": "0 - 2",
-          "detail": "CANLI 34'",
+          "detail": "CANLI 35'",
           "venue": "Craven Cottage",
           "events": [
             "5' Jaidon Anthony (Goal)",
@@ -273,7 +273,7 @@
           "away": "Newcastle",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/361.png",
           "score": "0 - 3",
-          "detail": "CANLI 34'",
+          "detail": "CANLI 35'",
           "venue": "Portman Road",
           "events": [
             "1' Matias Fernandez-Pardo (Goal)",
@@ -289,7 +289,7 @@
           "away": "Leeds",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/357.png",
           "score": "0 - 0",
-          "detail": "CANLI 34'",
+          "detail": "CANLI 35'",
           "venue": "Anfield",
           "events": [],
           "live": true
@@ -318,7 +318,7 @@
           "away": "Rayo",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/101.png",
           "score": "1 - 0",
-          "detail": "CANLI 19'",
+          "detail": "CANLI 20'",
           "venue": "Estadio de la Cerámica",
           "events": [
             "18' Nicolas Pépé (Goal)"
@@ -389,7 +389,7 @@
           "away": "Venezia",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/17530.png",
           "score": "0 - 0",
-          "detail": "CANLI 78'",
+          "detail": "CANLI 80'",
           "venue": "Unipol Domus",
           "events": [
             "60' Redouane Halhal (Yellow Card)",
@@ -451,7 +451,7 @@
           "away": "RB Leipzig",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/11420.png",
           "score": "3 - 1",
-          "detail": "CANLI 45'+4'",
+          "detail": "CANLI 46'",
           "venue": "RheinEnergieStadion",
           "events": [
             "5' Mikey Moore (Goal)",
