@@ -1,5 +1,5 @@
 {
-  "updated_at": "12.12.2026 19:05",
+  "updated_at": "12.12.2026 19:06",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -290,7 +290,7 @@
           "away": "Leeds",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/357.png",
           "score": "0 - 0",
-          "detail": "CANLI 46'",
+          "detail": "CANLI 47'",
           "venue": "Anfield",
           "events": [],
           "live": true
@@ -458,7 +458,7 @@
           "away": "RB Leipzig",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/11420.png",
           "score": "4 - 1",
-          "detail": "CANLI 76'",
+          "detail": "CANLI 77'",
           "venue": "RheinEnergieStadion",
           "events": [
             "5' Mikey Moore (Goal)",
@@ -479,7 +479,7 @@
           "away": "Elversberg",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/10388.png",
           "score": "0 - 4",
-          "detail": "CANLI 72'",
+          "detail": "CANLI 73'",
           "venue": "Home Deluxe Arena",
           "events": [
             "35' Francis-Ikechukwu Onyeka (Yellow Card)",
@@ -505,7 +505,8 @@
             "36' Derrick Köhn (Red Card)",
             "37' Chris Führich (Goal)",
             "44' Jeong Woo-Yeong (Yellow Card)",
-            "65' Bilal El Khannouss (Goal)"
+            "65' Bilal El Khannouss (Goal)",
+            "75' Tom Rothe (Goal)"
           ],
           "live": true
         },
