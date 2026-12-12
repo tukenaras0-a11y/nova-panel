@@ -1,5 +1,5 @@
 {
-  "updated_at": "12.12.2026 11:11",
+  "updated_at": "12.12.2026 11:12",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -383,24 +383,62 @@
       "matches": [
         {
           "league": "Bundesliga",
-          "home": "Hamburg",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/127.png",
-          "away": "Schalke",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/133.png",
-          "score": "1 - 3",
-          "detail": "FT",
-          "venue": "Volksparkstadion",
-          "events": [
-            "10' Kenan Karaman (Goal)",
-            "11' Moussa Sylla (Goal)",
-            "31' Martin Adeline (Yellow Card)",
-            "31' Nicolás Capaldo (Yellow Card)",
-            "45'+4' Hwang Hee-Chan (Goal)",
-            "62' Dejan Ljubicic (Yellow Card)",
-            "69' Zakaria El Ouahdi (Yellow Card)",
-            "83' Sebastiaan Bornauw (Goal - Header)",
-            "85' Edin Dzeko (Yellow Card)"
-          ],
+          "home": "Dortmund",
+          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/124.png",
+          "away": "Augsburg",
+          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/3841.png",
+          "score": "VS",
+          "detail": "Scheduled",
+          "venue": "Signal Iduna Park",
+          "events": [],
+          "live": false
+        },
+        {
+          "league": "Bundesliga",
+          "home": "Cologne",
+          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/122.png",
+          "away": "RB Leipzig",
+          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/11420.png",
+          "score": "VS",
+          "detail": "Scheduled",
+          "venue": "RheinEnergieStadion",
+          "events": [],
+          "live": false
+        },
+        {
+          "league": "Bundesliga",
+          "home": "Paderborn",
+          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/3307.png",
+          "away": "Elversberg",
+          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/10388.png",
+          "score": "VS",
+          "detail": "Scheduled",
+          "venue": "Home Deluxe Arena",
+          "events": [],
+          "live": false
+        },
+        {
+          "league": "Bundesliga",
+          "home": "Stuttgart",
+          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/134.png",
+          "away": "Union Berlin",
+          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/598.png",
+          "score": "VS",
+          "detail": "Scheduled",
+          "venue": "MHPArena",
+          "events": [],
+          "live": false
+        },
+        {
+          "league": "Bundesliga",
+          "home": "Gladbach",
+          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/268.png",
+          "away": "Frankfurt",
+          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/125.png",
+          "score": "VS",
+          "detail": "Scheduled",
+          "venue": "BORUSSIA-PARK",
+          "events": [],
           "live": false
         }
       ]
