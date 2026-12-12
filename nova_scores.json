@@ -1,29 +1,9 @@
 {
-  "updated_at": "12.12.2026 20:51",
+  "updated_at": "12.12.2026 20:52",
   "leagues": [
     {
       "name": "Süper Lig",
       "matches": [
-        {
-          "league": "Süper Lig",
-          "home": "Eyupspor",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/20729.png",
-          "away": "Galatasaray",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/432.png",
-          "score": "0 - 4",
-          "detail": "CANLI 90'+2'",
-          "venue": "Recep Tayyip Erdogan Stadium",
-          "events": [
-            "17' Alexey Batrakov (Goal)",
-            "32' Eren Elmali (Goal)",
-            "34' Gabriel Sara (Goal)",
-            "38' Lucas Torreira (Yellow Card)",
-            "63' Kaan Ayhan (Yellow Card)",
-            "83' Renato Nhaga (Goal)",
-            "87' Talha Ülvan (Yellow Card)"
-          ],
-          "live": true
-        },
         {
           "league": "Süper Lig",
           "home": "Erzurum",
@@ -60,6 +40,26 @@
             "78' Yalcin Kayan (Yellow Card)",
             "80' Ianis Hagi (Yellow Card)",
             "90'+3' Enes Keskin (Yellow Card)"
+          ],
+          "live": false
+        },
+        {
+          "league": "Süper Lig",
+          "home": "Eyupspor",
+          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/20729.png",
+          "away": "Galatasaray",
+          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/432.png",
+          "score": "0 - 4",
+          "detail": "FT",
+          "venue": "Recep Tayyip Erdogan Stadium",
+          "events": [
+            "17' Alexey Batrakov (Goal)",
+            "32' Eren Elmali (Goal)",
+            "34' Gabriel Sara (Goal)",
+            "38' Lucas Torreira (Yellow Card)",
+            "63' Kaan Ayhan (Yellow Card)",
+            "83' Renato Nhaga (Goal)",
+            "87' Talha Ülvan (Yellow Card)"
           ],
           "live": false
         }
@@ -263,10 +263,12 @@
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/382.png",
           "away": "Chelsea",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/363.png",
-          "score": "0 - 0",
-          "detail": "CANLI 20'",
+          "score": "0 - 1",
+          "detail": "CANLI 21'",
           "venue": "Etihad Stadium",
-          "events": [],
+          "events": [
+            "20' Levi Colwill (Goal)"
+          ],
           "live": true
         },
         {
@@ -338,7 +340,7 @@
           "away": "Barcelona",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/83.png",
           "score": "0 - 1",
-          "detail": "CANLI 19'",
+          "detail": "CANLI 20'",
           "venue": "La Rosaleda",
           "events": [
             "15' Fermín López (Goal)"
@@ -469,7 +471,7 @@
           "away": "Frankfurt",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/125.png",
           "score": "1 - 0",
-          "detail": "CANLI 21'",
+          "detail": "CANLI 22'",
           "venue": "BORUSSIA-PARK",
           "events": [
             "6' Florian Neuhaus (Goal)"
