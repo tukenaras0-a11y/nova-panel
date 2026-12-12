@@ -1,5 +1,5 @@
 {
-  "updated_at": "12.12.2026 17:42",
+  "updated_at": "12.12.2026 17:43",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -20,7 +20,8 @@
             "45' Mohamed Bayo (Goal)",
             "59' Gaïus Makouta (Goal)",
             "68' Samed Onur (Yellow Card)",
-            "78' Yalcin Kayan (Yellow Card)"
+            "78' Yalcin Kayan (Yellow Card)",
+            "80' Ianis Hagi (Yellow Card)"
           ],
           "live": true
         },
@@ -307,7 +308,7 @@
           "away": "Alavés",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/96.png",
           "score": "3 - 2",
-          "detail": "CANLI 82'",
+          "detail": "CANLI 83'",
           "venue": "Estadi Ciutat de València",
           "events": [
             "5' Petar Ratkov (Goal)",
@@ -368,7 +369,7 @@
           "away": "Venezia",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/17530.png",
           "score": "0 - 0",
-          "detail": "CANLI 42'",
+          "detail": "CANLI 43'",
           "venue": "Unipol Domus",
           "events": [],
           "live": true
@@ -409,7 +410,7 @@
           "away": "Augsburg",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/3841.png",
           "score": "0 - 0",
-          "detail": "CANLI 12'",
+          "detail": "CANLI 13'",
           "venue": "Signal Iduna Park",
           "events": [],
           "live": true
@@ -421,7 +422,7 @@
           "away": "RB Leipzig",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/11420.png",
           "score": "1 - 0",
-          "detail": "CANLI 12'",
+          "detail": "CANLI 13'",
           "venue": "RheinEnergieStadion",
           "events": [
             "5' Mikey Moore (Goal)"
@@ -435,7 +436,7 @@
           "away": "Elversberg",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/10388.png",
           "score": "0 - 0",
-          "detail": "CANLI 12'",
+          "detail": "CANLI 13'",
           "venue": "Home Deluxe Arena",
           "events": [],
           "live": true
