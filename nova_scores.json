@@ -1,5 +1,5 @@
 {
-  "updated_at": "12.12.2026 23:20",
+  "updated_at": "12.12.2026 23:21",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -440,10 +440,11 @@
           "away": "Bologna",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/107.png",
           "score": "0 - 1",
-          "detail": "CANLI 34'",
+          "detail": "CANLI 35'",
           "venue": "Giuseppe Sinigaglia",
           "events": [
-            "31' Lewis Ferguson (Goal - Header)"
+            "31' Lewis Ferguson (Goal - Header)",
+            "34' Nicoló Casale (Yellow Card)"
           ],
           "live": true
         },
