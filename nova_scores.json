@@ -1,5 +1,5 @@
 {
-  "updated_at": "12.12.2026 22:05",
+  "updated_at": "12.12.2026 22:06",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -264,14 +264,15 @@
           "away": "Chelsea",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/363.png",
           "score": "2 - 1",
-          "detail": "CANLI 72'",
+          "detail": "CANLI 73'",
           "venue": "Etihad Stadium",
           "events": [
             "20' Levi Colwill (Goal)",
             "21' Levi Colwill (Yellow Card)",
             "31' Moisés Caicedo (Yellow Card)",
             "52' Erling Haaland (Goal)",
-            "62' Iliman Ndiaye (Goal)"
+            "62' Iliman Ndiaye (Goal)",
+            "72' Rúben Dias (Yellow Card)"
           ],
           "live": true
         },
@@ -344,7 +345,7 @@
           "away": "Barcelona",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/83.png",
           "score": "0 - 3",
-          "detail": "CANLI 73'",
+          "detail": "CANLI 74'",
           "venue": "La Rosaleda",
           "events": [
             "15' Fermín López (Goal)",
@@ -482,7 +483,7 @@
           "away": "Frankfurt",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/125.png",
           "score": "2 - 1",
-          "detail": "CANLI 75'",
+          "detail": "CANLI 76'",
           "venue": "BORUSSIA-PARK",
           "events": [
             "6' Florian Neuhaus (Goal)",
