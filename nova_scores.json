@@ -1,5 +1,5 @@
 {
-  "updated_at": "12.12.2026 19:44",
+  "updated_at": "12.12.2026 19:45",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -11,7 +11,7 @@
           "away": "Galatasaray",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/432.png",
           "score": "0 - 3",
-          "detail": "CANLI 44'",
+          "detail": "CANLI 45'",
           "venue": "Recep Tayyip Erdogan Stadium",
           "events": [
             "17' Alexey Batrakov (Goal)",
@@ -261,7 +261,7 @@
           "away": "Brentford",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/337.png",
           "score": "0 - 2",
-          "detail": "CANLI 82'",
+          "detail": "CANLI 84'",
           "venue": "Craven Cottage",
           "events": [
             "5' Jaidon Anthony (Goal)",
@@ -280,7 +280,7 @@
           "away": "Newcastle",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/361.png",
           "score": "0 - 3",
-          "detail": "CANLI 87'",
+          "detail": "CANLI 88'",
           "venue": "Portman Road",
           "events": [
             "1' Matias Fernandez-Pardo (Goal)",
@@ -302,10 +302,11 @@
           "away": "Leeds",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/357.png",
           "score": "0 - 0",
-          "detail": "CANLI 85'",
+          "detail": "CANLI 87'",
           "venue": "Anfield",
           "events": [
-            "78' Joe Gomez (Yellow Card)"
+            "78' Joe Gomez (Yellow Card)",
+            "86' Sean Longstaff (Yellow Card)"
           ],
           "live": true
         },
@@ -333,13 +334,14 @@
           "away": "Rayo",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/101.png",
           "score": "1 - 0",
-          "detail": "CANLI 71'",
+          "detail": "CANLI 73'",
           "venue": "Estadio de la Cerámica",
           "events": [
             "18' Nicolas Pépé (Goal)",
             "45' Pedro Díaz (Yellow Card)",
             "65' Sergio Camello (Yellow Card)",
-            "67' Sergi Cardona (Yellow Card)"
+            "67' Sergi Cardona (Yellow Card)",
+            "70' Pathé Ciss (Yellow Card)"
           ],
           "live": true
         },
