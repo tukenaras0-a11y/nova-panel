@@ -1,5 +1,5 @@
 {
-  "updated_at": "12.12.2026 19:14",
+  "updated_at": "12.12.2026 19:15",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -11,7 +11,7 @@
           "away": "Galatasaray",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/432.png",
           "score": "0 - 0",
-          "detail": "CANLI 13'",
+          "detail": "CANLI 15'",
           "venue": "Recep Tayyip Erdogan Stadium",
           "events": [],
           "live": true
@@ -256,13 +256,14 @@
           "away": "Brentford",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/337.png",
           "score": "0 - 2",
-          "detail": "CANLI 52'",
+          "detail": "CANLI 54'",
           "venue": "Craven Cottage",
           "events": [
             "5' Jaidon Anthony (Goal)",
             "9' Jorge Cuenca (Yellow Card)",
             "12' Keane Lewis-Potter (Goal - Volley)",
-            "14' Shea Charles (Yellow Card)"
+            "14' Shea Charles (Yellow Card)",
+            "53' Kenny Tete (Yellow Card)"
           ],
           "live": true
         },
@@ -273,14 +274,15 @@
           "away": "Newcastle",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/361.png",
           "score": "0 - 3",
-          "detail": "CANLI 56'",
+          "detail": "CANLI 58'",
           "venue": "Portman Road",
           "events": [
             "1' Matias Fernandez-Pardo (Goal)",
             "7' Matias Fernandez-Pardo (Goal)",
             "9' Dara O'Shea (Own Goal)",
             "44' Issa Diop (Yellow Card)",
-            "49' Abdoul Ouattara (Yellow Card)"
+            "49' Abdoul Ouattara (Yellow Card)",
+            "56' Christian Walton (Yellow Card)"
           ],
           "live": true
         },
@@ -291,7 +293,7 @@
           "away": "Leeds",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/357.png",
           "score": "0 - 0",
-          "detail": "CANLI 55'",
+          "detail": "CANLI 56'",
           "venue": "Anfield",
           "events": [],
           "live": true
@@ -437,7 +439,7 @@
           "away": "Augsburg",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/3841.png",
           "score": "4 - 2",
-          "detail": "CANLI 83'",
+          "detail": "CANLI 84'",
           "venue": "Signal Iduna Park",
           "events": [
             "17' Juma Bah (Own Goal)",
@@ -448,7 +450,8 @@
             "48' Jobe Bellingham (Yellow Card)",
             "57' Marius Wolf (Yellow Card)",
             "63' Juma Bah (Yellow Card)",
-            "69' Fabian Rieder (Goal)"
+            "69' Fabian Rieder (Goal)",
+            "83' Felix Nmecha (Yellow Card)"
           ],
           "live": true
         },
@@ -459,7 +462,7 @@
           "away": "RB Leipzig",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/11420.png",
           "score": "4 - 1",
-          "detail": "CANLI 85'",
+          "detail": "CANLI 86'",
           "venue": "RheinEnergieStadion",
           "events": [
             "5' Mikey Moore (Goal)",
@@ -480,7 +483,7 @@
           "away": "Elversberg",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/10388.png",
           "score": "1 - 4",
-          "detail": "CANLI 81'",
+          "detail": "CANLI 82'",
           "venue": "Home Deluxe Arena",
           "events": [
             "35' Francis-Ikechukwu Onyeka (Yellow Card)",
@@ -488,7 +491,8 @@
             "45'+1' Francis-Ikechukwu Onyeka (Goal)",
             "49' Noel Futkeu (Goal)",
             "51' Francis-Ikechukwu Onyeka (Goal)",
-            "53' Steffen Tigges (Yellow Card)"
+            "53' Steffen Tigges (Yellow Card)",
+            "81' Deniz Zeitler (Goal)"
           ],
           "live": true
         },
@@ -499,7 +503,7 @@
           "away": "Union Berlin",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/598.png",
           "score": "2 - 1",
-          "detail": "CANLI 84'",
+          "detail": "CANLI 85'",
           "venue": "MHPArena",
           "events": [
             "34' Derrick Köhn (Yellow Card)",
