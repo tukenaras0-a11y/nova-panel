@@ -1,5 +1,5 @@
 {
-  "updated_at": "12.12.2026 20:43",
+  "updated_at": "12.12.2026 20:44",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -11,7 +11,7 @@
           "away": "Galatasaray",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/432.png",
           "score": "0 - 4",
-          "detail": "CANLI 84'",
+          "detail": "CANLI 85'",
           "venue": "Recep Tayyip Erdogan Stadium",
           "events": [
             "17' Alexey Batrakov (Goal)",
@@ -263,7 +263,7 @@
           "away": "Chelsea",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/363.png",
           "score": "0 - 0",
-          "detail": "CANLI 12'",
+          "detail": "CANLI 13'",
           "venue": "Etihad Stadium",
           "events": [],
           "live": true
@@ -337,7 +337,7 @@
           "away": "Barcelona",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/83.png",
           "score": "0 - 0",
-          "detail": "CANLI 11'",
+          "detail": "CANLI 12'",
           "venue": "La Rosaleda",
           "events": [],
           "live": true
@@ -415,7 +415,7 @@
           "away": "Sassuolo",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/3997.png",
           "score": "0 - 1",
-          "detail": "CANLI 43'",
+          "detail": "CANLI 44'",
           "venue": "Via Del Mare",
           "events": [
             "10' Konan N’Dri (Yellow Card)",
@@ -466,7 +466,7 @@
           "away": "Frankfurt",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/125.png",
           "score": "1 - 0",
-          "detail": "CANLI 13'",
+          "detail": "CANLI 14'",
           "venue": "BORUSSIA-PARK",
           "events": [
             "6' Florian Neuhaus (Goal)"
