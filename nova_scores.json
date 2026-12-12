@@ -1,5 +1,5 @@
 {
-  "updated_at": "12.12.2026 23:33",
+  "updated_at": "12.12.2026 23:34",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -350,8 +350,8 @@
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/244.png",
           "away": "Racing",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/87.png",
-          "score": "0 - 0",
-          "detail": "CANLI 29'",
+          "score": "0 - 1",
+          "detail": "CANLI 30'",
           "venue": "Estadio La Cartuja",
           "events": [
             "18' Facundo González (Yellow Card)"
