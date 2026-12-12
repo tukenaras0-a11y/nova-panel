@@ -1,5 +1,5 @@
 {
-  "updated_at": "12.12.2026 21:56",
+  "updated_at": "12.12.2026 21:57",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -264,7 +264,7 @@
           "away": "Chelsea",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/363.png",
           "score": "2 - 1",
-          "detail": "CANLI 63'",
+          "detail": "CANLI 64'",
           "venue": "Etihad Stadium",
           "events": [
             "20' Levi Colwill (Goal)",
@@ -344,7 +344,7 @@
           "away": "Barcelona",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/83.png",
           "score": "0 - 3",
-          "detail": "CANLI 64'",
+          "detail": "CANLI 65'",
           "venue": "La Rosaleda",
           "events": [
             "15' Fermín López (Goal)",
@@ -481,8 +481,8 @@
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/268.png",
           "away": "Frankfurt",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/125.png",
-          "score": "1 - 1",
-          "detail": "CANLI 66'",
+          "score": "2 - 1",
+          "detail": "CANLI 67'",
           "venue": "BORUSSIA-PARK",
           "events": [
             "6' Florian Neuhaus (Goal)",
