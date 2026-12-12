@@ -1,5 +1,5 @@
 {
-  "updated_at": "12.12.2026 20:01",
+  "updated_at": "12.12.2026 20:02",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -335,7 +335,7 @@
           "away": "Rayo",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/101.png",
           "score": "1 - 0",
-          "detail": "CANLI 89'",
+          "detail": "CANLI 90'",
           "venue": "Estadio de la Cerámica",
           "events": [
             "18' Nicolas Pépé (Goal)",
@@ -407,6 +407,18 @@
       "matches": [
         {
           "league": "Serie A",
+          "home": "Lecce",
+          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/113.png",
+          "away": "Sassuolo",
+          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/3997.png",
+          "score": "0 - 0",
+          "detail": "CANLI 1'",
+          "venue": "Via Del Mare",
+          "events": [],
+          "live": true
+        },
+        {
+          "league": "Serie A",
           "home": "Cagliari",
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/2925.png",
           "away": "Venezia",
@@ -419,18 +431,6 @@
             "60' Daniel Maldini (Yellow Card)",
             "71' Toma Basic (Yellow Card)"
           ],
-          "live": false
-        },
-        {
-          "league": "Serie A",
-          "home": "Lecce",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/113.png",
-          "away": "Sassuolo",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/3997.png",
-          "score": "VS",
-          "detail": "Scheduled",
-          "venue": "Via Del Mare",
-          "events": [],
           "live": false
         },
         {
