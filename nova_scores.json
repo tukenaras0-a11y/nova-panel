@@ -1,5 +1,5 @@
 {
-  "updated_at": "12.12.2026 20:07",
+  "updated_at": "12.12.2026 20:08",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -11,7 +11,7 @@
           "away": "Galatasaray",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/432.png",
           "score": "0 - 3",
-          "detail": "CANLI 48'",
+          "detail": "CANLI 49'",
           "venue": "Recep Tayyip Erdogan Stadium",
           "events": [
             "17' Alexey Batrakov (Goal)",
@@ -330,27 +330,6 @@
       "matches": [
         {
           "league": "La Liga",
-          "home": "Villarreal",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/102.png",
-          "away": "Rayo",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/101.png",
-          "score": "2 - 0",
-          "detail": "CANLI 90'+5'",
-          "venue": "Estadio de la Cerámica",
-          "events": [
-            "18' Nicolas Pépé (Goal)",
-            "45' Pedro Díaz (Yellow Card)",
-            "65' Sergio Camello (Yellow Card)",
-            "67' Sergi Cardona (Yellow Card)",
-            "70' Pathé Ciss (Yellow Card)",
-            "76' Luiz Júnior (Yellow Card)",
-            "81' Pedro Díaz (Red Card)",
-            "90'+1' Pape Gueye (Goal)"
-          ],
-          "live": true
-        },
-        {
-          "league": "La Liga",
           "home": "Levante",
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/1538.png",
           "away": "Alavés",
@@ -374,6 +353,27 @@
             "90'+10' Mathew Ryan (Yellow Card)",
             "90'+12' Toni Martínez (Penalty - Scored)",
             "90'+14' Carlos Protesoni (Yellow Card)"
+          ],
+          "live": false
+        },
+        {
+          "league": "La Liga",
+          "home": "Villarreal",
+          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/102.png",
+          "away": "Rayo",
+          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/101.png",
+          "score": "2 - 0",
+          "detail": "FT",
+          "venue": "Estadio de la Cerámica",
+          "events": [
+            "18' Nicolas Pépé (Goal)",
+            "45' Pedro Díaz (Yellow Card)",
+            "65' Sergio Camello (Yellow Card)",
+            "67' Sergi Cardona (Yellow Card)",
+            "70' Pathé Ciss (Yellow Card)",
+            "76' Luiz Júnior (Yellow Card)",
+            "81' Pedro Díaz (Red Card)",
+            "90'+1' Pape Gueye (Goal)"
           ],
           "live": false
         },
@@ -413,7 +413,7 @@
           "away": "Sassuolo",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/3997.png",
           "score": "0 - 0",
-          "detail": "CANLI 6'",
+          "detail": "CANLI 7'",
           "venue": "Via Del Mare",
           "events": [],
           "live": true
