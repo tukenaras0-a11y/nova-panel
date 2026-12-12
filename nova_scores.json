@@ -1,5 +1,5 @@
 {
-  "updated_at": "12.12.2026 20:42",
+  "updated_at": "12.12.2026 20:43",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -10,15 +10,16 @@
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/20729.png",
           "away": "Galatasaray",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/432.png",
-          "score": "0 - 3",
-          "detail": "CANLI 83'",
+          "score": "0 - 4",
+          "detail": "CANLI 84'",
           "venue": "Recep Tayyip Erdogan Stadium",
           "events": [
             "17' Alexey Batrakov (Goal)",
             "32' Eren Elmali (Goal)",
             "34' Gabriel Sara (Goal)",
             "38' Lucas Torreira (Yellow Card)",
-            "63' Kaan Ayhan (Yellow Card)"
+            "63' Kaan Ayhan (Yellow Card)",
+            "83' Renato Nhaga (Goal)"
           ],
           "live": true
         },
@@ -262,7 +263,7 @@
           "away": "Chelsea",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/363.png",
           "score": "0 - 0",
-          "detail": "CANLI 11'",
+          "detail": "CANLI 12'",
           "venue": "Etihad Stadium",
           "events": [],
           "live": true
@@ -336,7 +337,7 @@
           "away": "Barcelona",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/83.png",
           "score": "0 - 0",
-          "detail": "CANLI 10'",
+          "detail": "CANLI 11'",
           "venue": "La Rosaleda",
           "events": [],
           "live": true
@@ -414,13 +415,14 @@
           "away": "Sassuolo",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/3997.png",
           "score": "0 - 1",
-          "detail": "CANLI 42'",
+          "detail": "CANLI 43'",
           "venue": "Via Del Mare",
           "events": [
             "10' Konan N’Dri (Yellow Card)",
             "19' Joel Monteiro (Yellow Card)",
             "30' Danilo Veiga (Yellow Card)",
-            "34' Kristian Thorstvedt (Goal)"
+            "34' Kristian Thorstvedt (Goal)",
+            "40' Ignace van der Brempt (Yellow Card)"
           ],
           "live": true
         },
@@ -464,7 +466,7 @@
           "away": "Frankfurt",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/125.png",
           "score": "1 - 0",
-          "detail": "CANLI 12'",
+          "detail": "CANLI 13'",
           "venue": "BORUSSIA-PARK",
           "events": [
             "6' Florian Neuhaus (Goal)"
