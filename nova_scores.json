@@ -1,5 +1,5 @@
 {
-  "updated_at": "13.12.2026 00:19",
+  "updated_at": "13.12.2026 00:20",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -351,7 +351,7 @@
           "away": "Racing",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/87.png",
           "score": "0 - 1",
-          "detail": "CANLI 57'",
+          "detail": "CANLI 59'",
           "venue": "Estadio La Cartuja",
           "events": [
             "18' Facundo González (Yellow Card)",
@@ -442,15 +442,16 @@
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/2572.png",
           "away": "Bologna",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/107.png",
-          "score": "1 - 1",
-          "detail": "CANLI 75'",
+          "score": "2 - 1",
+          "detail": "CANLI 77'",
           "venue": "Giuseppe Sinigaglia",
           "events": [
             "31' Lewis Ferguson (Goal - Header)",
             "34' Nicoló Casale (Yellow Card)",
             "51' Jayden Addai (Yellow Card)",
             "66' Tommaso Pobega (Yellow Card)",
-            "70' Jacobo Ramón (Goal - Volley)"
+            "70' Jacobo Ramón (Goal)",
+            "76' Álex Valle (Goal)"
           ],
           "live": true
         },
