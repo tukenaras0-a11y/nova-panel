@@ -1,5 +1,5 @@
 {
-  "updated_at": "12.12.2026 21:19",
+  "updated_at": "12.12.2026 21:20",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -264,7 +264,7 @@
           "away": "Chelsea",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/363.png",
           "score": "0 - 1",
-          "detail": "CANLI 45'+3'",
+          "detail": "CANLI 45'+4'",
           "venue": "Etihad Stadium",
           "events": [
             "20' Levi Colwill (Goal)",
@@ -342,7 +342,7 @@
           "away": "Barcelona",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/83.png",
           "score": "0 - 2",
-          "detail": "CANLI 45'+1'",
+          "detail": "CANLI 45'+3'",
           "venue": "La Rosaleda",
           "events": [
             "15' Fermín López (Goal)",
@@ -424,7 +424,7 @@
           "away": "Sassuolo",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/3997.png",
           "score": "0 - 1",
-          "detail": "CANLI 59'",
+          "detail": "CANLI 61'",
           "venue": "Via Del Mare",
           "events": [
             "10' Konan N’Dri (Yellow Card)",
