@@ -1,5 +1,5 @@
 {
-  "updated_at": "12.12.2026 22:09",
+  "updated_at": "12.12.2026 22:10",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -264,7 +264,7 @@
           "away": "Chelsea",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/363.png",
           "score": "2 - 2",
-          "detail": "CANLI 76'",
+          "detail": "CANLI 78'",
           "venue": "Etihad Stadium",
           "events": [
             "20' Levi Colwill (Goal)",
@@ -345,8 +345,8 @@
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/99.png",
           "away": "Barcelona",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/83.png",
-          "score": "0 - 3",
-          "detail": "CANLI 76'",
+          "score": "0 - 4",
+          "detail": "CANLI 78'",
           "venue": "La Rosaleda",
           "events": [
             "15' Fermín López (Goal)",
@@ -354,7 +354,8 @@
             "45' Rafa Rodríguez (Yellow Card)",
             "45'+2' Alfonso Herrero (Yellow Card)",
             "45'+4' Raphinha (Penalty - Scored)",
-            "57' Carlos Puga (Yellow Card)"
+            "57' Carlos Puga (Yellow Card)",
+            "76' Gabriel Jesus (Goal)"
           ],
           "live": true
         },
@@ -484,7 +485,7 @@
           "away": "Frankfurt",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/125.png",
           "score": "2 - 2",
-          "detail": "CANLI 79'",
+          "detail": "CANLI 80'",
           "venue": "BORUSSIA-PARK",
           "events": [
             "6' Florian Neuhaus (Goal)",
@@ -494,7 +495,8 @@
             "43' Fabio Chiarodia (Yellow Card)",
             "50' Jens Castrop (Yellow Card)",
             "67' Wael Mohya (Goal)",
-            "78' Lilian Brassier (Yellow Card)"
+            "78' Lilian Brassier (Yellow Card)",
+            "79' Jeremiaha Maluze (Goal - Header)"
           ],
           "live": true
         },
