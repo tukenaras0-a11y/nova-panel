@@ -1,5 +1,5 @@
 {
-  "updated_at": "12.12.2026 19:20",
+  "updated_at": "12.12.2026 19:21",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -11,7 +11,7 @@
           "away": "Galatasaray",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/432.png",
           "score": "0 - 1",
-          "detail": "CANLI 20'",
+          "detail": "CANLI 21'",
           "venue": "Recep Tayyip Erdogan Stadium",
           "events": [
             "17' Alexey Batrakov (Goal)"
@@ -296,7 +296,7 @@
           "away": "Leeds",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/357.png",
           "score": "0 - 0",
-          "detail": "CANLI 61'",
+          "detail": "CANLI 62'",
           "venue": "Anfield",
           "events": [],
           "live": true
@@ -325,7 +325,7 @@
           "away": "Rayo",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/101.png",
           "score": "1 - 0",
-          "detail": "CANLI 48'",
+          "detail": "CANLI 49'",
           "venue": "Estadio de la Cerámica",
           "events": [
             "18' Nicolas Pépé (Goal)",
@@ -465,7 +465,7 @@
           "away": "RB Leipzig",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/11420.png",
           "score": "4 - 1",
-          "detail": "CANLI 90'+1'",
+          "detail": "CANLI 90'+2'",
           "venue": "RheinEnergieStadion",
           "events": [
             "5' Mikey Moore (Goal)",
@@ -486,7 +486,7 @@
           "away": "Elversberg",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/10388.png",
           "score": "1 - 4",
-          "detail": "CANLI 87'",
+          "detail": "CANLI 88'",
           "venue": "Home Deluxe Arena",
           "events": [
             "35' Francis-Ikechukwu Onyeka (Yellow Card)",
