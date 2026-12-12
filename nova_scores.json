@@ -1,5 +1,5 @@
 {
-  "updated_at": "12.12.2026 15:24",
+  "updated_at": "12.12.2026 15:25",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -11,7 +11,7 @@
           "away": "Kasimpasa",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/6870.png",
           "score": "0 - 1",
-          "detail": "CANLI 90'+4'",
+          "detail": "FT",
           "venue": "Erzurum Kazim Karabekir",
           "events": [
             "8' Haris Hajradinovic (Goal)",
@@ -19,7 +19,7 @@
             "39' Jakob Jessen (Yellow Card)",
             "88' Mustafa Yumlu (Red Card)"
           ],
-          "live": true
+          "live": false
         },
         {
           "league": "Süper Lig",
