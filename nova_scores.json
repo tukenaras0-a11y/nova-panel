@@ -1,5 +1,5 @@
 {
-  "updated_at": "12.12.2026 18:59",
+  "updated_at": "12.12.2026 19:00",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -319,7 +319,7 @@
           "away": "Rayo",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/101.png",
           "score": "1 - 0",
-          "detail": "CANLI 44'",
+          "detail": "CANLI 45'+1'",
           "venue": "Estadio de la Cerámica",
           "events": [
             "18' Nicolas Pépé (Goal)"
@@ -434,8 +434,8 @@
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/124.png",
           "away": "Augsburg",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/3841.png",
-          "score": "4 - 1",
-          "detail": "CANLI 68'",
+          "score": "4 - 2",
+          "detail": "CANLI 70'",
           "venue": "Signal Iduna Park",
           "events": [
             "17' Juma Bah (Own Goal)",
@@ -445,7 +445,8 @@
             "46' Anton Kade (Goal)",
             "48' Jobe Bellingham (Yellow Card)",
             "57' Marius Wolf (Yellow Card)",
-            "63' Juma Bah (Yellow Card)"
+            "63' Juma Bah (Yellow Card)",
+            "69' Fabian Rieder (Goal)"
           ],
           "live": true
         },
@@ -456,7 +457,7 @@
           "away": "RB Leipzig",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/11420.png",
           "score": "3 - 1",
-          "detail": "CANLI 70'",
+          "detail": "CANLI 71'",
           "venue": "RheinEnergieStadion",
           "events": [
             "5' Mikey Moore (Goal)",
@@ -476,7 +477,7 @@
           "away": "Elversberg",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/10388.png",
           "score": "0 - 4",
-          "detail": "CANLI 66'",
+          "detail": "CANLI 68'",
           "venue": "Home Deluxe Arena",
           "events": [
             "35' Francis-Ikechukwu Onyeka (Yellow Card)",
@@ -495,7 +496,7 @@
           "away": "Union Berlin",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/598.png",
           "score": "2 - 0",
-          "detail": "CANLI 69'",
+          "detail": "CANLI 71'",
           "venue": "MHPArena",
           "events": [
             "34' Derrick Köhn (Yellow Card)",
