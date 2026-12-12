@@ -1,5 +1,5 @@
 {
-  "updated_at": "12.12.2026 19:17",
+  "updated_at": "12.12.2026 19:18",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -10,10 +10,12 @@
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/20729.png",
           "away": "Galatasaray",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/432.png",
-          "score": "0 - 0",
-          "detail": "CANLI 16'",
+          "score": "0 - 1",
+          "detail": "CANLI 17'",
           "venue": "Recep Tayyip Erdogan Stadium",
-          "events": [],
+          "events": [
+            "17' Alexey Batrakov (Goal)"
+          ],
           "live": true
         },
         {
@@ -256,7 +258,7 @@
           "away": "Brentford",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/337.png",
           "score": "0 - 2",
-          "detail": "CANLI 55'",
+          "detail": "CANLI 56'",
           "venue": "Craven Cottage",
           "events": [
             "5' Jaidon Anthony (Goal)",
@@ -274,7 +276,7 @@
           "away": "Newcastle",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/361.png",
           "score": "0 - 3",
-          "detail": "CANLI 59'",
+          "detail": "CANLI 60'",
           "venue": "Portman Road",
           "events": [
             "1' Matias Fernandez-Pardo (Goal)",
@@ -282,7 +284,8 @@
             "9' Dara O'Shea (Own Goal)",
             "44' Issa Diop (Yellow Card)",
             "49' Abdoul Ouattara (Yellow Card)",
-            "56' Christian Walton (Yellow Card)"
+            "56' Christian Walton (Yellow Card)",
+            "59' Dan Burn (Yellow Card)"
           ],
           "live": true
         },
@@ -293,7 +296,7 @@
           "away": "Leeds",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/357.png",
           "score": "0 - 0",
-          "detail": "CANLI 58'",
+          "detail": "CANLI 59'",
           "venue": "Anfield",
           "events": [],
           "live": true
@@ -322,7 +325,7 @@
           "away": "Rayo",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/101.png",
           "score": "1 - 0",
-          "detail": "CANLI 45'+1'",
+          "detail": "CANLI 46'",
           "venue": "Estadio de la Cerámica",
           "events": [
             "18' Nicolas Pépé (Goal)",
@@ -462,7 +465,7 @@
           "away": "RB Leipzig",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/11420.png",
           "score": "4 - 1",
-          "detail": "CANLI 88'",
+          "detail": "CANLI 89'",
           "venue": "RheinEnergieStadion",
           "events": [
             "5' Mikey Moore (Goal)",
@@ -483,7 +486,7 @@
           "away": "Elversberg",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/10388.png",
           "score": "1 - 4",
-          "detail": "CANLI 84'",
+          "detail": "CANLI 85'",
           "venue": "Home Deluxe Arena",
           "events": [
             "35' Francis-Ikechukwu Onyeka (Yellow Card)",
@@ -503,7 +506,7 @@
           "away": "Union Berlin",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/598.png",
           "score": "2 - 1",
-          "detail": "CANLI 87'",
+          "detail": "CANLI 88'",
           "venue": "MHPArena",
           "events": [
             "34' Derrick Köhn (Yellow Card)",
