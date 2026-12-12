@@ -1,5 +1,5 @@
 {
-  "updated_at": "12.12.2026 21:15",
+  "updated_at": "12.12.2026 21:16",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -474,7 +474,7 @@
           "away": "Frankfurt",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/125.png",
           "score": "1 - 1",
-          "detail": "CANLI 45'",
+          "detail": "CANLI 45'+1'",
           "venue": "BORUSSIA-PARK",
           "events": [
             "6' Florian Neuhaus (Goal)",
