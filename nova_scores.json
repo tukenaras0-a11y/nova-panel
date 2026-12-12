@@ -1,5 +1,5 @@
 {
-  "updated_at": "12.12.2026 22:25",
+  "updated_at": "12.12.2026 22:26",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -264,7 +264,7 @@
           "away": "Chelsea",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/363.png",
           "score": "3 - 3",
-          "detail": "CANLI 90'+2'",
+          "detail": "CANLI 90'+3'",
           "venue": "Etihad Stadium",
           "events": [
             "20' Levi Colwill (Goal)",
@@ -344,29 +344,6 @@
       "matches": [
         {
           "league": "La Liga",
-          "home": "Málaga",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/99.png",
-          "away": "Barcelona",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/83.png",
-          "score": "0 - 6",
-          "detail": "CANLI 90'+2'",
-          "venue": "La Rosaleda",
-          "events": [
-            "15' Fermín López (Goal)",
-            "33' Fermín López (Goal - Header)",
-            "45' Rafa Rodríguez (Yellow Card)",
-            "45'+2' Alfonso Herrero (Yellow Card)",
-            "45'+4' Raphinha (Penalty - Scored)",
-            "57' Carlos Puga (Yellow Card)",
-            "76' Gabriel Jesus (Goal)",
-            "80' Gabriel Jesus (Goal)",
-            "82' Joaquín Muñoz (Yellow Card)",
-            "85' Karim Adeyemi (Goal)"
-          ],
-          "live": true
-        },
-        {
-          "league": "La Liga",
           "home": "Levante",
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/1538.png",
           "away": "Alavés",
@@ -411,6 +388,29 @@
             "76' Luiz Júnior (Yellow Card)",
             "81' Pedro Díaz (Red Card)",
             "90'+1' Pape Gueye (Goal)"
+          ],
+          "live": false
+        },
+        {
+          "league": "La Liga",
+          "home": "Málaga",
+          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/99.png",
+          "away": "Barcelona",
+          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/83.png",
+          "score": "0 - 6",
+          "detail": "FT",
+          "venue": "La Rosaleda",
+          "events": [
+            "15' Fermín López (Goal)",
+            "33' Fermín López (Goal - Header)",
+            "45' Rafa Rodríguez (Yellow Card)",
+            "45'+2' Alfonso Herrero (Yellow Card)",
+            "45'+4' Raphinha (Penalty - Scored)",
+            "57' Carlos Puga (Yellow Card)",
+            "76' Gabriel Jesus (Goal)",
+            "80' Gabriel Jesus (Goal)",
+            "82' Joaquín Muñoz (Yellow Card)",
+            "85' Karim Adeyemi (Goal)"
           ],
           "live": false
         },
