@@ -1,5 +1,5 @@
 {
-  "updated_at": "12.12.2026 13:38",
+  "updated_at": "12.12.2026 13:39",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -13,7 +13,9 @@
           "score": "0 - 0",
           "detail": "CANLI 8'",
           "venue": "Erzurum Kazim Karabekir",
-          "events": [],
+          "events": [
+            "8' Haris Hajradinovic (Goal)"
+          ],
           "live": true
         },
         {
