@@ -1,5 +1,5 @@
 {
-  "updated_at": "12.12.2026 20:15",
+  "updated_at": "12.12.2026 20:16",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -11,7 +11,7 @@
           "away": "Galatasaray",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/432.png",
           "score": "0 - 3",
-          "detail": "CANLI 56'",
+          "detail": "CANLI 57'",
           "venue": "Recep Tayyip Erdogan Stadium",
           "events": [
             "17' Alexey Batrakov (Goal)",
@@ -413,7 +413,7 @@
           "away": "Sassuolo",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/3997.png",
           "score": "0 - 0",
-          "detail": "CANLI 14'",
+          "detail": "CANLI 15'",
           "venue": "Via Del Mare",
           "events": [
             "10' Konan N’Dri (Yellow Card)"
