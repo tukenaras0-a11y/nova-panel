@@ -1,5 +1,5 @@
 {
-  "updated_at": "12.12.2026 19:26",
+  "updated_at": "12.12.2026 19:27",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -11,7 +11,7 @@
           "away": "Galatasaray",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/432.png",
           "score": "0 - 1",
-          "detail": "CANLI 26'",
+          "detail": "CANLI 27'",
           "venue": "Recep Tayyip Erdogan Stadium",
           "events": [
             "17' Alexey Batrakov (Goal)"
@@ -258,7 +258,7 @@
           "away": "Brentford",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/337.png",
           "score": "0 - 2",
-          "detail": "CANLI 64'",
+          "detail": "CANLI 65'",
           "venue": "Craven Cottage",
           "events": [
             "5' Jaidon Anthony (Goal)",
@@ -296,7 +296,7 @@
           "away": "Leeds",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/357.png",
           "score": "0 - 0",
-          "detail": "CANLI 67'",
+          "detail": "CANLI 68'",
           "venue": "Anfield",
           "events": [],
           "live": true
@@ -442,7 +442,7 @@
           "away": "Elversberg",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/10388.png",
           "score": "1 - 4",
-          "detail": "CANLI 90'+3'",
+          "detail": "CANLI 90'+4'",
           "venue": "Home Deluxe Arena",
           "events": [
             "35' Francis-Ikechukwu Onyeka (Yellow Card)",
@@ -454,28 +454,6 @@
             "81' Deniz Zeitler (Goal)",
             "84' Jano Horst (Yellow Card)",
             "86' Felix Keidel (Yellow Card)"
-          ],
-          "live": true
-        },
-        {
-          "league": "Bundesliga",
-          "home": "Stuttgart",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/134.png",
-          "away": "Union Berlin",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/598.png",
-          "score": "2 - 1",
-          "detail": "CANLI 90'+6'",
-          "venue": "MHPArena",
-          "events": [
-            "34' Derrick Köhn (Yellow Card)",
-            "36' Derrick Köhn (Red Card)",
-            "37' Chris Führich (Goal)",
-            "44' Jeong Woo-Yeong (Yellow Card)",
-            "65' Bilal El Khannouss (Goal)",
-            "75' Tom Rothe (Goal)",
-            "90'+1' Tim Skarke (Yellow Card)",
-            "90'+2' Tom Rothe (Yellow Card)",
-            "90'+3' Fabian Bredlow (Yellow Card)"
           ],
           "live": true
         },
@@ -520,6 +498,28 @@
             "51' Tom Krauss (Yellow Card)",
             "56' Mikey Moore (Yellow Card)",
             "72' Ragnar Ache (Goal)"
+          ],
+          "live": false
+        },
+        {
+          "league": "Bundesliga",
+          "home": "Stuttgart",
+          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/134.png",
+          "away": "Union Berlin",
+          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/598.png",
+          "score": "2 - 1",
+          "detail": "FT",
+          "venue": "MHPArena",
+          "events": [
+            "34' Derrick Köhn (Yellow Card)",
+            "36' Derrick Köhn (Red Card)",
+            "37' Chris Führich (Goal)",
+            "44' Jeong Woo-Yeong (Yellow Card)",
+            "65' Bilal El Khannouss (Goal)",
+            "75' Tom Rothe (Goal)",
+            "90'+1' Tim Skarke (Yellow Card)",
+            "90'+2' Tom Rothe (Yellow Card)",
+            "90'+3' Fabian Bredlow (Yellow Card)"
           ],
           "live": false
         },
