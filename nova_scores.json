@@ -1,5 +1,5 @@
 {
-  "updated_at": "12.12.2026 19:40",
+  "updated_at": "12.12.2026 19:41",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -11,7 +11,7 @@
           "away": "Galatasaray",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/432.png",
           "score": "0 - 3",
-          "detail": "CANLI 40'",
+          "detail": "CANLI 41'",
           "venue": "Recep Tayyip Erdogan Stadium",
           "events": [
             "17' Alexey Batrakov (Goal)",
@@ -290,7 +290,8 @@
             "49' Abdoul Ouattara (Yellow Card)",
             "56' Christian Walton (Yellow Card)",
             "59' Dan Burn (Yellow Card)",
-            "81' Cedric Kipre (Yellow Card)"
+            "81' Cedric Kipre (Yellow Card)",
+            "83' Lewis Miley (Yellow Card)"
           ],
           "live": true
         },
@@ -301,7 +302,7 @@
           "away": "Leeds",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/357.png",
           "score": "0 - 0",
-          "detail": "CANLI 81'",
+          "detail": "CANLI 82'",
           "venue": "Anfield",
           "events": [
             "78' Joe Gomez (Yellow Card)"
@@ -337,7 +338,8 @@
           "events": [
             "18' Nicolas Pépé (Goal)",
             "45' Pedro Díaz (Yellow Card)",
-            "65' Sergio Camello (Yellow Card)"
+            "65' Sergio Camello (Yellow Card)",
+            "67' Sergi Cardona (Yellow Card)"
           ],
           "live": true
         },
