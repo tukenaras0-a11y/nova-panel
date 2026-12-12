@@ -1,5 +1,5 @@
 {
-  "updated_at": "12.12.2026 20:34",
+  "updated_at": "12.12.2026 20:35",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -11,7 +11,7 @@
           "away": "Galatasaray",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/432.png",
           "score": "0 - 3",
-          "detail": "CANLI 75'",
+          "detail": "CANLI 76'",
           "venue": "Recep Tayyip Erdogan Stadium",
           "events": [
             "17' Alexey Batrakov (Goal)",
@@ -262,7 +262,7 @@
           "away": "Chelsea",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/363.png",
           "score": "0 - 0",
-          "detail": "CANLI 3'",
+          "detail": "CANLI 4'",
           "venue": "Etihad Stadium",
           "events": [],
           "live": true
@@ -336,7 +336,7 @@
           "away": "Barcelona",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/83.png",
           "score": "0 - 0",
-          "detail": "CANLI 2'",
+          "detail": "CANLI 3'",
           "venue": "La Rosaleda",
           "events": [],
           "live": true
@@ -414,12 +414,13 @@
           "away": "Sassuolo",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/3997.png",
           "score": "0 - 0",
-          "detail": "CANLI 34'",
+          "detail": "CANLI 35'",
           "venue": "Via Del Mare",
           "events": [
             "10' Konan N’Dri (Yellow Card)",
             "19' Joel Monteiro (Yellow Card)",
-            "30' Danilo Veiga (Yellow Card)"
+            "30' Danilo Veiga (Yellow Card)",
+            "34' Kristian Thorstvedt (Goal)"
           ],
           "live": true
         },
@@ -463,7 +464,7 @@
           "away": "Frankfurt",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/125.png",
           "score": "0 - 0",
-          "detail": "CANLI 4'",
+          "detail": "CANLI 5'",
           "venue": "BORUSSIA-PARK",
           "events": [],
           "live": true
