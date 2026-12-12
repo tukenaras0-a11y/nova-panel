@@ -1,5 +1,5 @@
 {
-  "updated_at": "12.12.2026 18:10",
+  "updated_at": "12.12.2026 18:11",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -270,12 +270,13 @@
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/373.png",
           "away": "Newcastle",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/361.png",
-          "score": "0 - 2",
-          "detail": "CANLI 10'",
+          "score": "0 - 3",
+          "detail": "CANLI 11'",
           "venue": "Portman Road",
           "events": [
             "1' Matias Fernandez-Pardo (Goal)",
-            "7' Matias Fernandez-Pardo (Goal)"
+            "7' Matias Fernandez-Pardo (Goal)",
+            "9' Dara O'Shea (Own Goal)"
           ],
           "live": true
         },
@@ -286,7 +287,7 @@
           "away": "Leeds",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/357.png",
           "score": "0 - 0",
-          "detail": "CANLI 10'",
+          "detail": "CANLI 11'",
           "venue": "Anfield",
           "events": [],
           "live": true
@@ -384,7 +385,7 @@
           "away": "Venezia",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/17530.png",
           "score": "0 - 0",
-          "detail": "CANLI 54'",
+          "detail": "CANLI 55'",
           "venue": "Unipol Domus",
           "events": [],
           "live": true
@@ -441,7 +442,7 @@
           "away": "RB Leipzig",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/11420.png",
           "score": "3 - 0",
-          "detail": "CANLI 40'",
+          "detail": "CANLI 41'",
           "venue": "RheinEnergieStadion",
           "events": [
             "5' Mikey Moore (Goal)",
@@ -458,7 +459,7 @@
           "away": "Elversberg",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/10388.png",
           "score": "0 - 0",
-          "detail": "CANLI 40'",
+          "detail": "CANLI 41'",
           "venue": "Home Deluxe Arena",
           "events": [
             "35' Francis-Ikechukwu Onyeka (Yellow Card)"
@@ -472,7 +473,7 @@
           "away": "Union Berlin",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/598.png",
           "score": "1 - 0",
-          "detail": "CANLI 40'",
+          "detail": "CANLI 41'",
           "venue": "MHPArena",
           "events": [
             "34' Derrick Köhn (Yellow Card)",
