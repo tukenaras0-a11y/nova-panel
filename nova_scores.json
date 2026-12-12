@@ -1,5 +1,5 @@
 {
-  "updated_at": "12.12.2026 23:04",
+  "updated_at": "12.12.2026 23:05",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -346,6 +346,18 @@
       "matches": [
         {
           "league": "La Liga",
+          "home": "Betis",
+          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/244.png",
+          "away": "Racing",
+          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/87.png",
+          "score": "0 - 0",
+          "detail": "CANLI 2'",
+          "venue": "Estadio La Cartuja",
+          "events": [],
+          "live": true
+        },
+        {
+          "league": "La Liga",
           "home": "Levante",
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/1538.png",
           "away": "Alavés",
@@ -415,18 +427,6 @@
             "85' Karim Adeyemi (Goal)"
           ],
           "live": false
-        },
-        {
-          "league": "La Liga",
-          "home": "Betis",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/244.png",
-          "away": "Racing",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/87.png",
-          "score": "VS",
-          "detail": "Scheduled",
-          "venue": "Estadio La Cartuja",
-          "events": [],
-          "live": false
         }
       ]
     },
@@ -440,7 +440,7 @@
           "away": "Bologna",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/107.png",
           "score": "0 - 0",
-          "detail": "CANLI 18'",
+          "detail": "CANLI 19'",
           "venue": "Giuseppe Sinigaglia",
           "events": [],
           "live": true
