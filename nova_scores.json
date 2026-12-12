@@ -1,5 +1,5 @@
 {
-  "updated_at": "12.12.2026 19:39",
+  "updated_at": "12.12.2026 19:40",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -11,12 +11,13 @@
           "away": "Galatasaray",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/432.png",
           "score": "0 - 3",
-          "detail": "CANLI 39'",
+          "detail": "CANLI 40'",
           "venue": "Recep Tayyip Erdogan Stadium",
           "events": [
             "17' Alexey Batrakov (Goal)",
             "32' Eren Elmali (Goal)",
-            "34' Gabriel Sara (Goal)"
+            "34' Gabriel Sara (Goal)",
+            "38' Lucas Torreira (Yellow Card)"
           ],
           "live": true
         },
@@ -260,7 +261,7 @@
           "away": "Brentford",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/337.png",
           "score": "0 - 2",
-          "detail": "CANLI 77'",
+          "detail": "CANLI 79'",
           "venue": "Craven Cottage",
           "events": [
             "5' Jaidon Anthony (Goal)",
@@ -279,7 +280,7 @@
           "away": "Newcastle",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/361.png",
           "score": "0 - 3",
-          "detail": "CANLI 81'",
+          "detail": "CANLI 83'",
           "venue": "Portman Road",
           "events": [
             "1' Matias Fernandez-Pardo (Goal)",
@@ -288,7 +289,8 @@
             "44' Issa Diop (Yellow Card)",
             "49' Abdoul Ouattara (Yellow Card)",
             "56' Christian Walton (Yellow Card)",
-            "59' Dan Burn (Yellow Card)"
+            "59' Dan Burn (Yellow Card)",
+            "81' Cedric Kipre (Yellow Card)"
           ],
           "live": true
         },
@@ -299,7 +301,7 @@
           "away": "Leeds",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/357.png",
           "score": "0 - 0",
-          "detail": "CANLI 80'",
+          "detail": "CANLI 81'",
           "venue": "Anfield",
           "events": [
             "78' Joe Gomez (Yellow Card)"
@@ -330,7 +332,7 @@
           "away": "Rayo",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/101.png",
           "score": "1 - 0",
-          "detail": "CANLI 66'",
+          "detail": "CANLI 68'",
           "venue": "Estadio de la Cerámica",
           "events": [
             "18' Nicolas Pépé (Goal)",
