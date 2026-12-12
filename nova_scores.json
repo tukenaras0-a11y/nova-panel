@@ -1,30 +1,43 @@
 {
-  "updated_at": "12.12.2026 11:03",
+  "updated_at": "12.12.2026 11:04",
   "leagues": [
     {
       "name": "Süper Lig",
       "matches": [
         {
           "league": "Süper Lig",
-          "home": "Çorum FK",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/132334.png",
-          "away": "Amed SFK",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/132335.png",
-          "score": "0 - 4",
-          "detail": "FT",
-          "venue": "Çorum Sehir Stadyumu",
-          "events": [
-            "18' Çaglar Söyüncü (Own Goal)",
-            "25'  (Yellow Card)",
-            "32' Ylber Ramadani (Yellow Card)",
-            "39' Gift Orban (Goal)",
-            "45'+3' Jesús Ramírez (Red Card)",
-            "49' Yira Sor (Yellow Card)",
-            "51' Gift Orban (Goal)",
-            "55' Ahmed Ildiz (Yellow Card)",
-            "56' Samuel Ballet (Yellow Card)",
-            "63' Samuel Ballet (Goal)"
-          ],
+          "home": "Erzurum",
+          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/19267.png",
+          "away": "Kasimpasa",
+          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/6870.png",
+          "score": "VS",
+          "detail": "Scheduled",
+          "venue": "Erzurum Kazim Karabekir",
+          "events": [],
+          "live": false
+        },
+        {
+          "league": "Süper Lig",
+          "home": "Alanyaspor",
+          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/9078.png",
+          "away": "Samsunspor",
+          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/11429.png",
+          "score": "VS",
+          "detail": "Scheduled",
+          "venue": "Kirbiyik Holding Stadyumu",
+          "events": [],
+          "live": false
+        },
+        {
+          "league": "Süper Lig",
+          "home": "Eyupspor",
+          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/20729.png",
+          "away": "Galatasaray",
+          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/432.png",
+          "score": "VS",
+          "detail": "Scheduled",
+          "venue": "Recep Tayyip Erdogan Stadium",
+          "events": [],
           "live": false
         }
       ]
