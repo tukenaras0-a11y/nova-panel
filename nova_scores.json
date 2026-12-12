@@ -1,5 +1,5 @@
 {
-  "updated_at": "12.12.2026 19:51",
+  "updated_at": "12.12.2026 19:52",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -261,7 +261,7 @@
           "away": "Brentford",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/337.png",
           "score": "0 - 2",
-          "detail": "CANLI 90'",
+          "detail": "CANLI 90'+1'",
           "venue": "Craven Cottage",
           "events": [
             "5' Jaidon Anthony (Goal)",
@@ -275,12 +275,28 @@
         },
         {
           "league": "Premier Lig",
+          "home": "Liverpool",
+          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/364.png",
+          "away": "Leeds",
+          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/357.png",
+          "score": "0 - 0",
+          "detail": "CANLI 90'+3'",
+          "venue": "Anfield",
+          "events": [
+            "78' Joe Gomez (Yellow Card)",
+            "85' Sean Longstaff (Yellow Card)",
+            "90' Jeremie Frimpong (Yellow Card)"
+          ],
+          "live": true
+        },
+        {
+          "league": "Premier Lig",
           "home": "Ipswich",
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/373.png",
           "away": "Newcastle",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/361.png",
           "score": "0 - 3",
-          "detail": "CANLI 90'+4'",
+          "detail": "FT",
           "venue": "Portman Road",
           "events": [
             "1' Matias Fernandez-Pardo (Goal)",
@@ -293,23 +309,7 @@
             "81' Cedric Kipre (Yellow Card)",
             "83' Lewis Miley (Yellow Card)"
           ],
-          "live": true
-        },
-        {
-          "league": "Premier Lig",
-          "home": "Liverpool",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/364.png",
-          "away": "Leeds",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/357.png",
-          "score": "0 - 0",
-          "detail": "CANLI 90'+2'",
-          "venue": "Anfield",
-          "events": [
-            "78' Joe Gomez (Yellow Card)",
-            "85' Sean Longstaff (Yellow Card)",
-            "90' Jeremie Frimpong (Yellow Card)"
-          ],
-          "live": true
+          "live": false
         },
         {
           "league": "Premier Lig",
@@ -335,7 +335,7 @@
           "away": "Rayo",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/101.png",
           "score": "1 - 0",
-          "detail": "CANLI 79'",
+          "detail": "CANLI 80'",
           "venue": "Estadio de la Cerámica",
           "events": [
             "18' Nicolas Pépé (Goal)",
