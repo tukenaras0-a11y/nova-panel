@@ -1,5 +1,5 @@
 {
-  "updated_at": "12.12.2026 21:26",
+  "updated_at": "12.12.2026 21:27",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -426,14 +426,15 @@
           "away": "Sassuolo",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/3997.png",
           "score": "0 - 1",
-          "detail": "CANLI 66'",
+          "detail": "CANLI 67'",
           "venue": "Via Del Mare",
           "events": [
             "10' Konan N’Dri (Yellow Card)",
             "19' Joel Monteiro (Yellow Card)",
             "30' Danilo Veiga (Yellow Card)",
             "34' Kristian Thorstvedt (Goal)",
-            "40' Ignace van der Brempt (Yellow Card)"
+            "40' Ignace van der Brempt (Yellow Card)",
+            "66' Rafael Obrador (Yellow Card)"
           ],
           "live": true
         },
