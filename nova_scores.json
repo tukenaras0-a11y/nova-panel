@@ -1,5 +1,5 @@
 {
-  "updated_at": "12.12.2026 20:22",
+  "updated_at": "12.12.2026 20:23",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -11,13 +11,14 @@
           "away": "Galatasaray",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/432.png",
           "score": "0 - 3",
-          "detail": "CANLI 63'",
+          "detail": "CANLI 64'",
           "venue": "Recep Tayyip Erdogan Stadium",
           "events": [
             "17' Alexey Batrakov (Goal)",
             "32' Eren Elmali (Goal)",
             "34' Gabriel Sara (Goal)",
-            "38' Lucas Torreira (Yellow Card)"
+            "38' Lucas Torreira (Yellow Card)",
+            "63' Kaan Ayhan (Yellow Card)"
           ],
           "live": true
         },
@@ -413,7 +414,7 @@
           "away": "Sassuolo",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/3997.png",
           "score": "0 - 0",
-          "detail": "CANLI 22'",
+          "detail": "CANLI 23'",
           "venue": "Via Del Mare",
           "events": [
             "10' Konan N’Dri (Yellow Card)",
