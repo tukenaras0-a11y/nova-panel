@@ -1,5 +1,5 @@
 {
-  "updated_at": "12.12.2026 18:06",
+  "updated_at": "12.12.2026 18:07",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -255,10 +255,12 @@
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/370.png",
           "away": "Brentford",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/337.png",
-          "score": "0 - 0",
-          "detail": "CANLI 5'",
+          "score": "0 - 1",
+          "detail": "CANLI 6'",
           "venue": "Craven Cottage",
-          "events": [],
+          "events": [
+            "5' Jaidon Anthony (Goal)"
+          ],
           "live": true
         },
         {
@@ -268,7 +270,7 @@
           "away": "Newcastle",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/361.png",
           "score": "0 - 1",
-          "detail": "CANLI 6'",
+          "detail": "CANLI 7'",
           "venue": "Portman Road",
           "events": [
             "1' Matias Fernandez-Pardo (Goal)"
@@ -282,7 +284,7 @@
           "away": "Leeds",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/357.png",
           "score": "0 - 0",
-          "detail": "CANLI 6'",
+          "detail": "CANLI 7'",
           "venue": "Anfield",
           "events": [],
           "live": true
@@ -380,7 +382,7 @@
           "away": "Venezia",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/17530.png",
           "score": "0 - 0",
-          "detail": "CANLI 50'",
+          "detail": "CANLI 51'",
           "venue": "Unipol Domus",
           "events": [],
           "live": true
@@ -421,11 +423,12 @@
           "away": "Augsburg",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/3841.png",
           "score": "3 - 0",
-          "detail": "CANLI 36'",
+          "detail": "CANLI 37'",
           "venue": "Signal Iduna Park",
           "events": [
             "17' Juma Bah (Own Goal)",
-            "27' Fábio Silva (Goal)"
+            "27' Fábio Silva (Goal)",
+            "36' Felix Nmecha (Goal - Header)"
           ],
           "live": true
         },
@@ -436,7 +439,7 @@
           "away": "RB Leipzig",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/11420.png",
           "score": "3 - 0",
-          "detail": "CANLI 36'",
+          "detail": "CANLI 37'",
           "venue": "RheinEnergieStadion",
           "events": [
             "5' Mikey Moore (Goal)",
@@ -453,7 +456,7 @@
           "away": "Elversberg",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/10388.png",
           "score": "0 - 0",
-          "detail": "CANLI 36'",
+          "detail": "CANLI 37'",
           "venue": "Home Deluxe Arena",
           "events": [
             "35' Francis-Ikechukwu Onyeka (Yellow Card)"
@@ -467,9 +470,11 @@
           "away": "Union Berlin",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/598.png",
           "score": "0 - 0",
-          "detail": "CANLI 36'",
+          "detail": "CANLI 37'",
           "venue": "MHPArena",
-          "events": [],
+          "events": [
+            "34' Derrick Köhn (Yellow Card)"
+          ],
           "live": true
         },
         {
