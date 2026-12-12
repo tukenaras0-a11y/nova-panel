@@ -1,5 +1,5 @@
 {
-  "updated_at": "12.12.2026 21:45",
+  "updated_at": "12.12.2026 21:46",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -269,7 +269,8 @@
           "events": [
             "20' Levi Colwill (Goal)",
             "21' Levi Colwill (Yellow Card)",
-            "31' Moisés Caicedo (Yellow Card)"
+            "31' Moisés Caicedo (Yellow Card)",
+            "52' Erling Haaland (Goal)"
           ],
           "live": true
         },
@@ -342,7 +343,7 @@
           "away": "Barcelona",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/83.png",
           "score": "0 - 3",
-          "detail": "CANLI 52'",
+          "detail": "CANLI 53'",
           "venue": "La Rosaleda",
           "events": [
             "15' Fermín López (Goal)",
