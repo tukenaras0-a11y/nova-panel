@@ -1,5 +1,5 @@
 {
-  "updated_at": "12.12.2026 19:53",
+  "updated_at": "12.12.2026 19:54",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -261,7 +261,7 @@
           "away": "Brentford",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/337.png",
           "score": "0 - 2",
-          "detail": "CANLI 90'+2'",
+          "detail": "CANLI 90'+3'",
           "venue": "Craven Cottage",
           "events": [
             "5' Jaidon Anthony (Goal)",
@@ -270,22 +270,6 @@
             "14' Shea Charles (Yellow Card)",
             "53' Kenny Tete (Yellow Card)",
             "70' Kevin Schade (Yellow Card)"
-          ],
-          "live": true
-        },
-        {
-          "league": "Premier Lig",
-          "home": "Liverpool",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/364.png",
-          "away": "Leeds",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/357.png",
-          "score": "0 - 0",
-          "detail": "CANLI 90'+4'",
-          "venue": "Anfield",
-          "events": [
-            "78' Joe Gomez (Yellow Card)",
-            "85' Sean Longstaff (Yellow Card)",
-            "90' Jeremie Frimpong (Yellow Card)"
           ],
           "live": true
         },
@@ -313,6 +297,22 @@
         },
         {
           "league": "Premier Lig",
+          "home": "Liverpool",
+          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/364.png",
+          "away": "Leeds",
+          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/357.png",
+          "score": "0 - 0",
+          "detail": "FT",
+          "venue": "Anfield",
+          "events": [
+            "78' Joe Gomez (Yellow Card)",
+            "85' Sean Longstaff (Yellow Card)",
+            "90' Jeremie Frimpong (Yellow Card)"
+          ],
+          "live": false
+        },
+        {
+          "league": "Premier Lig",
           "home": "Man City",
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/382.png",
           "away": "Chelsea",
@@ -335,7 +335,7 @@
           "away": "Rayo",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/101.png",
           "score": "1 - 0",
-          "detail": "CANLI 80'",
+          "detail": "CANLI 81'",
           "venue": "Estadio de la Cerámica",
           "events": [
             "18' Nicolas Pépé (Goal)",
@@ -343,7 +343,8 @@
             "65' Sergio Camello (Yellow Card)",
             "67' Sergi Cardona (Yellow Card)",
             "70' Pathé Ciss (Yellow Card)",
-            "76' Luiz Júnior (Yellow Card)"
+            "76' Luiz Júnior (Yellow Card)",
+            "81' Pedro Díaz (Red Card)"
           ],
           "live": true
         },
