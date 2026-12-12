@@ -1,5 +1,5 @@
 {
-  "updated_at": "12.12.2026 18:52",
+  "updated_at": "12.12.2026 18:53",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -319,7 +319,7 @@
           "away": "Rayo",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/101.png",
           "score": "1 - 0",
-          "detail": "CANLI 37'",
+          "detail": "CANLI 38'",
           "venue": "Estadio de la Cerámica",
           "events": [
             "18' Nicolas Pépé (Goal)"
@@ -435,7 +435,7 @@
           "away": "Augsburg",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/3841.png",
           "score": "4 - 1",
-          "detail": "CANLI 62'",
+          "detail": "CANLI 63'",
           "venue": "Signal Iduna Park",
           "events": [
             "17' Juma Bah (Own Goal)",
@@ -455,7 +455,7 @@
           "away": "RB Leipzig",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/11420.png",
           "score": "3 - 1",
-          "detail": "CANLI 63'",
+          "detail": "CANLI 64'",
           "venue": "RheinEnergieStadion",
           "events": [
             "5' Mikey Moore (Goal)",
@@ -475,7 +475,7 @@
           "away": "Elversberg",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/10388.png",
           "score": "0 - 4",
-          "detail": "CANLI 59'",
+          "detail": "CANLI 60'",
           "venue": "Home Deluxe Arena",
           "events": [
             "35' Francis-Ikechukwu Onyeka (Yellow Card)",
@@ -494,7 +494,7 @@
           "away": "Union Berlin",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/598.png",
           "score": "1 - 0",
-          "detail": "CANLI 62'",
+          "detail": "CANLI 63'",
           "venue": "MHPArena",
           "events": [
             "34' Derrick Köhn (Yellow Card)",
