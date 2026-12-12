@@ -1,5 +1,5 @@
 {
-  "updated_at": "12.12.2026 21:06",
+  "updated_at": "12.12.2026 21:07",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -264,7 +264,7 @@
           "away": "Chelsea",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/363.png",
           "score": "0 - 1",
-          "detail": "CANLI 35'",
+          "detail": "CANLI 36'",
           "venue": "Etihad Stadium",
           "events": [
             "20' Levi Colwill (Goal)",
@@ -341,11 +341,12 @@
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/99.png",
           "away": "Barcelona",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/83.png",
-          "score": "0 - 1",
-          "detail": "CANLI 33'",
+          "score": "0 - 2",
+          "detail": "CANLI 34'",
           "venue": "La Rosaleda",
           "events": [
-            "15' Fermín López (Goal)"
+            "15' Fermín López (Goal)",
+            "33' Fermín López (Goal - Header)"
           ],
           "live": true
         },
@@ -422,7 +423,7 @@
           "away": "Sassuolo",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/3997.png",
           "score": "0 - 1",
-          "detail": "CANLI 46'",
+          "detail": "CANLI 47'",
           "venue": "Via Del Mare",
           "events": [
             "10' Konan N’Dri (Yellow Card)",
@@ -472,11 +473,12 @@
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/268.png",
           "away": "Frankfurt",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/125.png",
-          "score": "1 - 0",
-          "detail": "CANLI 36'",
+          "score": "1 - 1",
+          "detail": "CANLI 37'",
           "venue": "BORUSSIA-PARK",
           "events": [
-            "6' Florian Neuhaus (Goal)"
+            "6' Florian Neuhaus (Goal)",
+            "36' Younes Ebnoutalib (Goal)"
           ],
           "live": true
         },
