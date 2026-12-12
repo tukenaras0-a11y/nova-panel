@@ -1,5 +1,5 @@
 {
-  "updated_at": "12.12.2026 16:59",
+  "updated_at": "12.12.2026 17:01",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -359,11 +359,11 @@
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/2925.png",
           "away": "Venezia",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/17530.png",
-          "score": "VS",
-          "detail": "Scheduled",
+          "score": "0 - 0",
+          "detail": "CANLI 1'",
           "venue": "Unipol Domus",
           "events": [],
-          "live": false
+          "live": true
         },
         {
           "league": "Serie A",
