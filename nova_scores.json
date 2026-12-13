@@ -1,5 +1,5 @@
 {
-  "updated_at": "13.12.2026 17:00",
+  "updated_at": "13.12.2026 17:01",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -283,11 +283,11 @@
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/331.png",
           "away": "Everton",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/368.png",
-          "score": "VS",
-          "detail": "Scheduled",
+          "score": "0 - 0",
+          "detail": "CANLI 1'",
           "venue": "American Express Stadium",
           "events": [],
-          "live": false
+          "live": true
         },
         {
           "league": "Premier Lig",
@@ -295,11 +295,11 @@
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/366.png",
           "away": "Nottm Forest",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/393.png",
-          "score": "VS",
-          "detail": "Scheduled",
+          "score": "0 - 0",
+          "detail": "CANLI 1'",
           "venue": "Stadium of Light",
           "events": [],
-          "live": false
+          "live": true
         },
         {
           "league": "Premier Lig",
