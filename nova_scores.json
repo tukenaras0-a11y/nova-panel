@@ -1,5 +1,5 @@
 {
-  "updated_at": "14.12.2026 00:38",
+  "updated_at": "14.12.2026 00:39",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -396,8 +396,8 @@
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/86.png",
           "away": "Osasuna",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/97.png",
-          "score": "3 - 0",
-          "detail": "CANLI 78'",
+          "score": "4 - 0",
+          "detail": "CANLI 79'",
           "venue": "Santiago Bernabéu",
           "events": [
             "20' Raúl Moro (Yellow Card)",
@@ -406,7 +406,8 @@
             "51' Bernardo Silva (Goal)",
             "65'  (Yellow Card)",
             "69' Arda Güler (Goal)",
-            "73' Álvaro Carreras (Yellow Card)"
+            "73' Álvaro Carreras (Yellow Card)",
+            "77' Vinícius Júnior (Goal)"
           ],
           "live": true
         },
@@ -483,23 +484,6 @@
       "matches": [
         {
           "league": "Serie A",
-          "home": "Napoli",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/114.png",
-          "away": "Milan",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/103.png",
-          "score": "1 - 1",
-          "detail": "CANLI 90'+5'",
-          "venue": "Stadio Diego Armando Maradona",
-          "events": [
-            "46' Christian Pulisic (Goal)",
-            "52' Scott McTominay (Goal)",
-            "73' Mathías Olivera (Yellow Card)",
-            "90'+2' Luka Modric (Yellow Card)"
-          ],
-          "live": true
-        },
-        {
-          "league": "Serie A",
           "home": "Lazio",
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/112.png",
           "away": "AS Roma",
@@ -566,6 +550,24 @@
             "81' Adrián Bernabé (Yellow Card)",
             "87' José Romero (Yellow Card)",
             "90'+1' Emanuele Valeri (Yellow Card)"
+          ],
+          "live": false
+        },
+        {
+          "league": "Serie A",
+          "home": "Napoli",
+          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/114.png",
+          "away": "Milan",
+          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/103.png",
+          "score": "1 - 1",
+          "detail": "FT",
+          "venue": "Stadio Diego Armando Maradona",
+          "events": [
+            "46' Christian Pulisic (Goal)",
+            "52' Scott McTominay (Goal)",
+            "73' Mathías Olivera (Yellow Card)",
+            "90'+2' Luka Modric (Yellow Card)",
+            "90'+5' Gonçalo Ramos (Yellow Card)"
           ],
           "live": false
         }
