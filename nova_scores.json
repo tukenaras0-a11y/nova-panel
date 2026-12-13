@@ -1,5 +1,5 @@
 {
-  "updated_at": "13.12.2026 22:18",
+  "updated_at": "13.12.2026 22:19",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -288,7 +288,7 @@
           "away": "Man Utd",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/360.png",
           "score": "0 - 0",
-          "detail": "CANLI 18'",
+          "detail": "CANLI 19'",
           "venue": "Selhurst Park",
           "events": [
             "14' Yéremy Pino (Yellow Card)"
@@ -392,7 +392,7 @@
           "away": "Getafe",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/2922.png",
           "score": "2 - 0",
-          "detail": "CANLI 84'",
+          "detail": "CANLI 85'",
           "venue": "Reale Arena",
           "events": [
             "17' Aihen Muñoz (Yellow Card)",
@@ -560,7 +560,7 @@
           "away": "Leverkusen",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/131.png",
           "score": "0 - 1",
-          "detail": "CANLI 45'+2'",
+          "detail": "CANLI 45'+3'",
           "venue": "Weserstadion",
           "events": [
             "24' Aleix García (Yellow Card)",
