@@ -1,5 +1,5 @@
 {
-  "updated_at": "13.12.2026 17:10",
+  "updated_at": "13.12.2026 17:11",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -31,7 +31,8 @@
           "events": [
             "13' Arthur Masuaku (Yellow Card)",
             "24' Juan (Goal)",
-            "43' Rhaldney (Yellow Card)"
+            "43' Rhaldney (Yellow Card)",
+            "46' Marko Jevtovic (Goal)"
           ],
           "live": true
         },
@@ -298,7 +299,7 @@
           "away": "Nottm Forest",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/393.png",
           "score": "1 - 0",
-          "detail": "CANLI 10'",
+          "detail": "CANLI 11'",
           "venue": "Stadium of Light",
           "events": [
             "4' Wilson Isidor (Goal)"
