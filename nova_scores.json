@@ -1,5 +1,5 @@
 {
-  "updated_at": "13.12.2026 20:52",
+  "updated_at": "13.12.2026 20:53",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -11,7 +11,7 @@
           "away": "Trabzonspor",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/997.png",
           "score": "3 - 1",
-          "detail": "CANLI 89'",
+          "detail": "CANLI 90'+1'",
           "venue": "Şükrü Saracoğlu Stadium",
           "events": [
             "10' Mohamed Salah (Goal)",
@@ -288,7 +288,7 @@
           "away": "Aston Villa",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/362.png",
           "score": "0 - 3",
-          "detail": "CANLI 60'",
+          "detail": "CANLI 61'",
           "venue": "Coventry Building Society Arena",
           "events": [
             "13' Nicolas Jackson (Goal)",
@@ -386,7 +386,7 @@
           "away": "Getafe",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/2922.png",
           "score": "0 - 0",
-          "detail": "CANLI 19'",
+          "detail": "CANLI 20'",
           "venue": "Reale Arena",
           "events": [
             "17' Aihen Muñoz (Yellow Card)"
