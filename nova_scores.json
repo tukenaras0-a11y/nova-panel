@@ -1,5 +1,5 @@
 {
-  "updated_at": "13.12.2026 16:08",
+  "updated_at": "13.12.2026 16:09",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -11,7 +11,7 @@
           "away": "Istanbul BB",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/7914.png",
           "score": "0 - 0",
-          "detail": "CANLI 8'",
+          "detail": "CANLI 9'",
           "venue": "Estadio Caykur Didi",
           "events": [],
           "live": true
@@ -23,7 +23,7 @@
           "away": "Konyaspor",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/7648.png",
           "score": "0 - 0",
-          "detail": "CANLI 6'",
+          "detail": "CANLI 7'",
           "venue": "Göztepe Gürsel Aksel Stadi",
           "events": [],
           "live": true
@@ -330,7 +330,7 @@
           "away": "Valencia",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/94.png",
           "score": "0 - 0",
-          "detail": "CANLI 6'",
+          "detail": "CANLI 7'",
           "venue": "Riyadh Air Metropolitano",
           "events": [],
           "live": true
@@ -382,8 +382,8 @@
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/112.png",
           "away": "AS Roma",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/104.png",
-          "score": "1 - 1",
-          "detail": "CANLI 73'",
+          "score": "2 - 1",
+          "detail": "CANLI 74'",
           "venue": "Olimpico",
           "events": [
             "4' Tijjani Noslin (Goal)",
@@ -392,7 +392,9 @@
             "42' Diogo Leite (Yellow Card)",
             "45'+4'  (Red Card)",
             "45'+6' Leonardo Balerdi (Yellow Card)",
-            "46' Evan Ndicka (Yellow Card)"
+            "46' Evan Ndicka (Yellow Card)",
+            "71' Mile Svilar (Yellow Card)",
+            "73' Mattia Zaccagni (Penalty - Scored)"
           ],
           "live": true
         },
