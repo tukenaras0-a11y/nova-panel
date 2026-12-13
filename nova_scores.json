@@ -1,5 +1,5 @@
 {
-  "updated_at": "13.12.2026 21:31",
+  "updated_at": "13.12.2026 21:32",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -466,7 +466,7 @@
           "away": "Fiorentina",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/109.png",
           "score": "1 - 0",
-          "detail": "CANLI 75'",
+          "detail": "CANLI 76'",
           "venue": "Ennio Tardini",
           "events": [
             "11' Álex Jiménez (Yellow Card)",
@@ -546,6 +546,18 @@
       "matches": [
         {
           "league": "Bundesliga",
+          "home": "Bremen",
+          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/137.png",
+          "away": "Leverkusen",
+          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/131.png",
+          "score": "0 - 0",
+          "detail": "CANLI 1'",
+          "venue": "Weserstadion",
+          "events": [],
+          "live": true
+        },
+        {
+          "league": "Bundesliga",
           "home": "Mainz",
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/2950.png",
           "away": "Freiburg",
@@ -585,18 +597,6 @@
             "85' Fisnik Asllani (Goal)",
             "90'+3' Wouter Burger (Yellow Card)"
           ],
-          "live": false
-        },
-        {
-          "league": "Bundesliga",
-          "home": "Bremen",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/137.png",
-          "away": "Leverkusen",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/131.png",
-          "score": "VS",
-          "detail": "Scheduled",
-          "venue": "Weserstadion",
-          "events": [],
           "live": false
         }
       ]
