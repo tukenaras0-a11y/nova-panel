@@ -1,5 +1,5 @@
 {
-  "updated_at": "13.12.2026 23:29",
+  "updated_at": "13.12.2026 23:30",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -288,7 +288,7 @@
           "away": "Man Utd",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/360.png",
           "score": "2 - 0",
-          "detail": "CANLI 72'",
+          "detail": "CANLI 74'",
           "venue": "Selhurst Park",
           "events": [
             "14' Yéremy Pino (Yellow Card)",
@@ -395,11 +395,12 @@
           "away": "Osasuna",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/97.png",
           "score": "1 - 0",
-          "detail": "CANLI 27'",
+          "detail": "CANLI 29'",
           "venue": "Santiago Bernabéu",
           "events": [
             "20' Raúl Moro (Yellow Card)",
-            "23' Kylian Mbappé (Penalty - Scored)"
+            "23' Kylian Mbappé (Penalty - Scored)",
+            "27' Valentin Rosier (Yellow Card)"
           ],
           "live": true
         },
@@ -481,7 +482,7 @@
           "away": "Milan",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/103.png",
           "score": "0 - 0",
-          "detail": "CANLI 44'",
+          "detail": "CANLI 45'",
           "venue": "Stadio Diego Armando Maradona",
           "events": [],
           "live": true
