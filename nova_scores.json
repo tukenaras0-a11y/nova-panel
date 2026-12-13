@@ -1,5 +1,5 @@
 {
-  "updated_at": "13.12.2026 19:22",
+  "updated_at": "13.12.2026 19:23",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -11,7 +11,7 @@
           "away": "Trabzonspor",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/997.png",
           "score": "0 - 1",
-          "detail": "CANLI 20'",
+          "detail": "CANLI 21'",
           "venue": "Şükrü Saracoğlu Stadium",
           "events": [
             "10' Mohamed Salah (Goal)"
@@ -372,7 +372,7 @@
           "away": "Athletic",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/93.png",
           "score": "1 - 0",
-          "detail": "CANLI 46'",
+          "detail": "CANLI 47'",
           "venue": "Riazor",
           "events": [
             "19' Bil Nsongo (Goal)"
