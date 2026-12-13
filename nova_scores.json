@@ -1,5 +1,5 @@
 {
-  "updated_at": "13.12.2026 21:38",
+  "updated_at": "13.12.2026 21:39",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -466,14 +466,15 @@
           "away": "Fiorentina",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/109.png",
           "score": "1 - 0",
-          "detail": "CANLI 82'",
+          "detail": "CANLI 83'",
           "venue": "Ennio Tardini",
           "events": [
             "11' Álex Jiménez (Yellow Card)",
             "38' Nesta Elphege (Goal - Header)",
             "43' João Mário (Yellow Card)",
             "44' Pontus Almqvist (Yellow Card)",
-            "67' Abdoulaye Ndiaye (Yellow Card)"
+            "67' Abdoulaye Ndiaye (Yellow Card)",
+            "81' Adrián Bernabé (Yellow Card)"
           ],
           "live": true
         },
@@ -551,7 +552,7 @@
           "away": "Leverkusen",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/131.png",
           "score": "0 - 0",
-          "detail": "CANLI 7'",
+          "detail": "CANLI 8'",
           "venue": "Weserstadion",
           "events": [],
           "live": true
