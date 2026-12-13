@@ -1,5 +1,5 @@
 {
-  "updated_at": "13.12.2026 23:24",
+  "updated_at": "13.12.2026 23:25",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -288,7 +288,7 @@
           "away": "Man Utd",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/360.png",
           "score": "2 - 0",
-          "detail": "CANLI 67'",
+          "detail": "CANLI 68'",
           "venue": "Selhurst Park",
           "events": [
             "14' Yéremy Pino (Yellow Card)",
@@ -395,10 +395,11 @@
           "away": "Osasuna",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/97.png",
           "score": "0 - 0",
-          "detail": "CANLI 22'",
+          "detail": "CANLI 23'",
           "venue": "Santiago Bernabéu",
           "events": [
-            "20' Raúl Moro (Yellow Card)"
+            "20' Raúl Moro (Yellow Card)",
+            "23' Kylian Mbappé (Penalty - Scored)"
           ],
           "live": true
         },
@@ -480,7 +481,7 @@
           "away": "Milan",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/103.png",
           "score": "0 - 0",
-          "detail": "CANLI 39'",
+          "detail": "CANLI 40'",
           "venue": "Stadio Diego Armando Maradona",
           "events": [],
           "live": true
@@ -563,27 +564,6 @@
       "matches": [
         {
           "league": "Bundesliga",
-          "home": "Bremen",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/137.png",
-          "away": "Leverkusen",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/131.png",
-          "score": "0 - 3",
-          "detail": "CANLI 90'+3'",
-          "venue": "Weserstadion",
-          "events": [
-            "24' Aleix García (Yellow Card)",
-            "26' Christian Kofane (Goal)",
-            "44' Marco Friedl (Yellow Card)",
-            "51' Afonso Moreira (Goal)",
-            "74' Marco Friedl (Red Card)",
-            "78' Senne Lynen (Yellow Card)",
-            "78' Jarell Quansah (Yellow Card)",
-            "88' Malik Tillman (Goal)"
-          ],
-          "live": true
-        },
-        {
-          "league": "Bundesliga",
           "home": "Mainz",
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/2950.png",
           "away": "Freiburg",
@@ -622,6 +602,27 @@
             "81' Tim Lemperle (Yellow Card)",
             "85' Fisnik Asllani (Goal)",
             "90'+3' Wouter Burger (Yellow Card)"
+          ],
+          "live": false
+        },
+        {
+          "league": "Bundesliga",
+          "home": "Bremen",
+          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/137.png",
+          "away": "Leverkusen",
+          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/131.png",
+          "score": "0 - 3",
+          "detail": "FT",
+          "venue": "Weserstadion",
+          "events": [
+            "24' Aleix García (Yellow Card)",
+            "26' Christian Kofane (Goal)",
+            "44' Marco Friedl (Yellow Card)",
+            "51' Afonso Moreira (Goal)",
+            "74' Marco Friedl (Red Card)",
+            "78' Senne Lynen (Yellow Card)",
+            "78' Jarell Quansah (Yellow Card)",
+            "88' Malik Tillman (Goal)"
           ],
           "live": false
         }
