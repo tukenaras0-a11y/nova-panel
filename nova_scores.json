@@ -1,5 +1,5 @@
 {
-  "updated_at": "13.12.2026 21:25",
+  "updated_at": "13.12.2026 21:26",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -283,29 +283,6 @@
       "matches": [
         {
           "league": "Premier Lig",
-          "home": "Coventry",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/388.png",
-          "away": "Aston Villa",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/362.png",
-          "score": "0 - 6",
-          "detail": "CANLI 90'+3'",
-          "venue": "Coventry Building Society Arena",
-          "events": [
-            "13' Nicolas Jackson (Goal)",
-            "18' Johan Manzambi (Goal)",
-            "40' Milan van Ewijk (Yellow Card)",
-            "49' Nicolas Jackson (Goal)",
-            "51' Johan Manzambi (Yellow Card)",
-            "52' Victor Lindelöf (Yellow Card)",
-            "68' Gustavo Hamer (Yellow Card)",
-            "78' Alysson (Goal)",
-            "80' Alysson (Goal)",
-            "89' Nicolas Jackson (Goal)"
-          ],
-          "live": true
-        },
-        {
-          "league": "Premier Lig",
           "home": "Arsenal",
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/359.png",
           "away": "Bournemouth",
@@ -363,6 +340,29 @@
             "81' Murillo (Yellow Card)",
             "86' Nordi Mukiele (Yellow Card)",
             "90'+5' Ibrahim Sangaré (Yellow Card)"
+          ],
+          "live": false
+        },
+        {
+          "league": "Premier Lig",
+          "home": "Coventry",
+          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/388.png",
+          "away": "Aston Villa",
+          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/362.png",
+          "score": "0 - 6",
+          "detail": "FT",
+          "venue": "Coventry Building Society Arena",
+          "events": [
+            "13' Nicolas Jackson (Goal)",
+            "18' Johan Manzambi (Goal)",
+            "40' Milan van Ewijk (Yellow Card)",
+            "49' Nicolas Jackson (Goal)",
+            "51' Johan Manzambi (Yellow Card)",
+            "52' Victor Lindelöf (Yellow Card)",
+            "68' Gustavo Hamer (Yellow Card)",
+            "78' Alysson (Goal)",
+            "80' Alysson (Goal)",
+            "89' Nicolas Jackson (Goal)"
           ],
           "live": false
         },
@@ -466,7 +466,7 @@
           "away": "Fiorentina",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/109.png",
           "score": "1 - 0",
-          "detail": "CANLI 69'",
+          "detail": "CANLI 70'",
           "venue": "Ennio Tardini",
           "events": [
             "11' Álex Jiménez (Yellow Card)",
