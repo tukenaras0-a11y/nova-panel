@@ -1,5 +1,5 @@
 {
-  "updated_at": "13.12.2026 07:07",
+  "updated_at": "13.12.2026 07:08",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -497,124 +497,7 @@
     },
     {
       "name": "Bundesliga",
-      "matches": [
-        {
-          "league": "Bundesliga",
-          "home": "Dortmund",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/124.png",
-          "away": "Augsburg",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/3841.png",
-          "score": "4 - 2",
-          "detail": "FT",
-          "venue": "Signal Iduna Park",
-          "events": [
-            "17' Juma Bah (Own Goal)",
-            "27' Fábio Silva (Goal)",
-            "36' Felix Nmecha (Goal - Header)",
-            "41' Serhou Guirassy (Goal)",
-            "46' Anton Kade (Goal)",
-            "48' Jobe Bellingham (Yellow Card)",
-            "57' Marius Wolf (Yellow Card)",
-            "63' Fabian Rieder (Yellow Card)",
-            "69' Fabian Rieder (Goal)",
-            "83' Felix Nmecha (Yellow Card)"
-          ],
-          "live": false
-        },
-        {
-          "league": "Bundesliga",
-          "home": "Cologne",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/122.png",
-          "away": "RB Leipzig",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/11420.png",
-          "score": "4 - 1",
-          "detail": "FT",
-          "venue": "RheinEnergieStadion",
-          "events": [
-            "5' Mikey Moore (Goal)",
-            "29' Rômulo (Yellow Card)",
-            "32' Mikey Moore (Goal)",
-            "36' Said El Mala (Penalty - Scored)",
-            "45' Christoph Baumgartner (Goal - Header)",
-            "51' Tom Krauss (Yellow Card)",
-            "56' Mikey Moore (Yellow Card)",
-            "72' Ragnar Ache (Goal)"
-          ],
-          "live": false
-        },
-        {
-          "league": "Bundesliga",
-          "home": "Paderborn",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/3307.png",
-          "away": "Elversberg",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/10388.png",
-          "score": "1 - 4",
-          "detail": "FT",
-          "venue": "Home Deluxe Arena",
-          "events": [
-            "35' Francis-Ikechukwu Onyeka (Yellow Card)",
-            "43' Lukas Petkov (Goal)",
-            "45'+1' Francis-Ikechukwu Onyeka (Goal)",
-            "49' Noel Futkeu (Goal)",
-            "51' Francis-Ikechukwu Onyeka (Goal)",
-            "53' Steffen Tigges (Yellow Card)",
-            "81' Deniz Zeitler (Goal)",
-            "84' Jano Horst (Yellow Card)",
-            "86' Felix Keidel (Yellow Card)"
-          ],
-          "live": false
-        },
-        {
-          "league": "Bundesliga",
-          "home": "Stuttgart",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/134.png",
-          "away": "Union Berlin",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/598.png",
-          "score": "2 - 1",
-          "detail": "FT",
-          "venue": "MHPArena",
-          "events": [
-            "34' Derrick Köhn (Yellow Card)",
-            "36' Derrick Köhn (Red Card)",
-            "37' Chris Führich (Goal)",
-            "44' Jeong Woo-Yeong (Yellow Card)",
-            "65' Bilal El Khannouss (Goal)",
-            "75' Tom Rothe (Goal)",
-            "90'+1' Tim Skarke (Yellow Card)",
-            "90'+2' Tom Rothe (Yellow Card)",
-            "90'+3' Fabian Bredlow (Yellow Card)"
-          ],
-          "live": false
-        },
-        {
-          "league": "Bundesliga",
-          "home": "Gladbach",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/268.png",
-          "away": "Frankfurt",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/125.png",
-          "score": "2 - 2",
-          "detail": "FT",
-          "venue": "BORUSSIA-PARK",
-          "events": [
-            "6' Florian Neuhaus (Goal)",
-            "36' Younes Ebnoutalib (Goal)",
-            "41' Farès Chaïbi (Yellow Card)",
-            "43' Younes Ebnoutalib (Yellow Card)",
-            "43' Fabio Chiarodia (Yellow Card)",
-            "50' Jens Castrop (Yellow Card)",
-            "67' Wael Mohya (Goal)",
-            "78' Lilian Brassier (Yellow Card)",
-            "79' Jeremiaha Maluze (Goal - Header)",
-            "83' Noël Aséko (Yellow Card)",
-            "85' Hugo Bolin (Yellow Card)",
-            "90' Florian Neuhaus (Yellow Card)",
-            "90' Tim Kleindienst (Yellow Card)",
-            "90'  (Yellow Card)",
-            "90'+3' Ansgar Knauff (Yellow Card)"
-          ],
-          "live": false
-        }
-      ]
+      "matches": []
     }
   ]
 }
