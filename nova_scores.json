@@ -1,5 +1,5 @@
 {
-  "updated_at": "13.12.2026 23:02",
+  "updated_at": "13.12.2026 23:03",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -288,7 +288,7 @@
           "away": "Man Utd",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/360.png",
           "score": "1 - 0",
-          "detail": "CANLI 45'+1'",
+          "detail": "CANLI 46'",
           "venue": "Selhurst Park",
           "events": [
             "14' Yéremy Pino (Yellow Card)",
@@ -388,6 +388,18 @@
       "matches": [
         {
           "league": "La Liga",
+          "home": "Real Madrid",
+          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/86.png",
+          "away": "Osasuna",
+          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/97.png",
+          "score": "0 - 0",
+          "detail": "CANLI 1'",
+          "venue": "Santiago Bernabéu",
+          "events": [],
+          "live": true
+        },
+        {
+          "league": "La Liga",
           "home": "Atlético",
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/1068.png",
           "away": "Valencia",
@@ -451,18 +463,6 @@
             "90'+2' Nemanja Gudelj (Yellow Card)"
           ],
           "live": false
-        },
-        {
-          "league": "La Liga",
-          "home": "Real Madrid",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/86.png",
-          "away": "Osasuna",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/97.png",
-          "score": "VS",
-          "detail": "Scheduled",
-          "venue": "Santiago Bernabéu",
-          "events": [],
-          "live": false
         }
       ]
     },
@@ -476,7 +476,7 @@
           "away": "Milan",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/103.png",
           "score": "0 - 0",
-          "detail": "CANLI 17'",
+          "detail": "CANLI 18'",
           "venue": "Stadio Diego Armando Maradona",
           "events": [],
           "live": true
@@ -564,7 +564,7 @@
           "away": "Leverkusen",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/131.png",
           "score": "0 - 2",
-          "detail": "CANLI 71'",
+          "detail": "CANLI 72'",
           "venue": "Weserstadion",
           "events": [
             "24' Aleix García (Yellow Card)",
