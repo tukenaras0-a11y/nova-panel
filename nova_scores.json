@@ -1,5 +1,5 @@
 {
-  "updated_at": "13.12.2026 18:46",
+  "updated_at": "13.12.2026 18:47",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -279,7 +279,7 @@
           "away": "Bournemouth",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/349.png",
           "score": "4 - 1",
-          "detail": "CANLI 89'",
+          "detail": "CANLI 90'",
           "venue": "Emirates Stadium",
           "events": [
             "9' Kai Havertz (Penalty - Scored)",
@@ -297,7 +297,7 @@
           "away": "Everton",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/368.png",
           "score": "2 - 1",
-          "detail": "CANLI 87'",
+          "detail": "CANLI 88'",
           "venue": "American Express Stadium",
           "events": [
             "21' Pascal Gross (Goal)",
@@ -316,7 +316,7 @@
           "away": "Nottm Forest",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/393.png",
           "score": "2 - 2",
-          "detail": "CANLI 87'",
+          "detail": "CANLI 88'",
           "venue": "Stadium of Light",
           "events": [
             "4' Wilson Isidor (Goal)",
@@ -325,7 +325,8 @@
             "56' Luke O'Nien (Yellow Card)",
             "61' Luke O'Nien (Goal)",
             "71' Ousmane Diomande (Yellow Card)",
-            "81' Murillo (Yellow Card)"
+            "81' Murillo (Yellow Card)",
+            "86' Nordi Mukiele (Yellow Card)"
           ],
           "live": true
         },
@@ -365,7 +366,7 @@
           "away": "Athletic",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/93.png",
           "score": "1 - 0",
-          "detail": "CANLI 29'",
+          "detail": "CANLI 30'",
           "venue": "Riazor",
           "events": [
             "19' Bil Nsongo (Goal)"
@@ -429,8 +430,8 @@
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/110.png",
           "away": "Torino",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/239.png",
-          "score": "2 - 3",
-          "detail": "CANLI 88'",
+          "score": "3 - 3",
+          "detail": "CANLI 89'",
           "venue": "San Siro",
           "events": [
             "8' Ché Adams (Goal)",
@@ -440,7 +441,8 @@
             "60' Giovanni Simeone (Goal - Header)",
             "62' Pietro Comuzzo (Yellow Card)",
             "63'  (Yellow Card)",
-            "84' Pietro Comuzzo (Red Card)"
+            "84' Pietro Comuzzo (Red Card)",
+            "89' Lautaro Martínez (Goal - Header)"
           ],
           "live": true
         },
@@ -507,7 +509,7 @@
           "away": "Freiburg",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/126.png",
           "score": "1 - 2",
-          "detail": "CANLI 57'",
+          "detail": "CANLI 59'",
           "venue": "MEWA ARENA",
           "events": [
             "1' Ransford-Yeboah Königsdörffer (Goal)",
