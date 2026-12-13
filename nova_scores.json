@@ -1,5 +1,5 @@
 {
-  "updated_at": "13.12.2026 17:25",
+  "updated_at": "13.12.2026 17:26",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -27,14 +27,15 @@
           "away": "Konyaspor",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/7648.png",
           "score": "2 - 1",
-          "detail": "CANLI 62'",
+          "detail": "CANLI 63'",
           "venue": "Göztepe Gürsel Aksel Stadi",
           "events": [
             "13' Arthur Masuaku (Yellow Card)",
             "24' Juan (Goal)",
             "43' Rhaldney (Yellow Card)",
             "46' Marko Jevtovic (Goal)",
-            "61' André Henrique (Goal)"
+            "61' André Henrique (Goal)",
+            "62' Deniz Turuc (Yellow Card)"
           ],
           "live": true
         },
@@ -275,7 +276,7 @@
           "away": "Bournemouth",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/349.png",
           "score": "1 - 0",
-          "detail": "CANLI 25'",
+          "detail": "CANLI 26'",
           "venue": "Emirates Stadium",
           "events": [
             "9' Kai Havertz (Penalty - Scored)"
@@ -289,7 +290,7 @@
           "away": "Everton",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/368.png",
           "score": "1 - 0",
-          "detail": "CANLI 25'",
+          "detail": "CANLI 26'",
           "venue": "American Express Stadium",
           "events": [
             "21' Pascal Gross (Goal)"
@@ -303,7 +304,7 @@
           "away": "Nottm Forest",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/393.png",
           "score": "1 - 0",
-          "detail": "CANLI 25'",
+          "detail": "CANLI 26'",
           "venue": "Stadium of Light",
           "events": [
             "4' Wilson Isidor (Goal)"
@@ -407,7 +408,7 @@
           "away": "Torino",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/239.png",
           "score": "1 - 1",
-          "detail": "CANLI 25'",
+          "detail": "CANLI 26'",
           "venue": "San Siro",
           "events": [
             "8' Ché Adams (Goal)",
