@@ -1,5 +1,5 @@
 {
-  "updated_at": "13.12.2026 21:07",
+  "updated_at": "13.12.2026 21:08",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -288,7 +288,7 @@
           "away": "Aston Villa",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/362.png",
           "score": "0 - 3",
-          "detail": "CANLI 75'",
+          "detail": "CANLI 76'",
           "venue": "Coventry Building Society Arena",
           "events": [
             "13' Nicolas Jackson (Goal)",
@@ -387,10 +387,12 @@
           "away": "Getafe",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/2922.png",
           "score": "0 - 0",
-          "detail": "CANLI 34'",
+          "detail": "CANLI 35'",
           "venue": "Reale Arena",
           "events": [
-            "17' Aihen Muñoz (Yellow Card)"
+            "17' Aihen Muñoz (Yellow Card)",
+            "32' Mamadou Sarr (Yellow Card)",
+            "32' Carlos Soler (Yellow Card)"
           ],
           "live": true
         },
@@ -459,7 +461,7 @@
           "away": "Fiorentina",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/109.png",
           "score": "1 - 0",
-          "detail": "CANLI 51'",
+          "detail": "CANLI 52'",
           "venue": "Ennio Tardini",
           "events": [
             "11' Álex Jiménez (Yellow Card)",
@@ -543,7 +545,7 @@
           "away": "Bayern",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/132.png",
           "score": "2 - 1",
-          "detail": "CANLI 79'",
+          "detail": "CANLI 80'",
           "venue": "PreZero Arena",
           "events": [
             "19' Adam Hlozek (Penalty - Scored)",
