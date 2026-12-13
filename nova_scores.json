@@ -1,5 +1,5 @@
 {
-  "updated_at": "13.12.2026 15:41",
+  "updated_at": "13.12.2026 15:42",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -383,7 +383,7 @@
           "away": "AS Roma",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/104.png",
           "score": "1 - 1",
-          "detail": "CANLI 46'",
+          "detail": "CANLI 47'",
           "venue": "Olimpico",
           "events": [
             "4' Tijjani Noslin (Goal)",
@@ -391,7 +391,8 @@
             "39' Paulo Dybala (Yellow Card)",
             "42' Diogo Leite (Yellow Card)",
             "45'+4'  (Red Card)",
-            "45'+6' Leonardo Balerdi (Yellow Card)"
+            "45'+6' Leonardo Balerdi (Yellow Card)",
+            "46' Evan Ndicka (Yellow Card)"
           ],
           "live": true
         },
