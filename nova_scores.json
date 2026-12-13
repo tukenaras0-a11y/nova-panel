@@ -1,5 +1,5 @@
 {
-  "updated_at": "13.12.2026 18:22",
+  "updated_at": "13.12.2026 18:23",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -279,7 +279,7 @@
           "away": "Bournemouth",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/349.png",
           "score": "3 - 1",
-          "detail": "CANLI 65'",
+          "detail": "CANLI 66'",
           "venue": "Emirates Stadium",
           "events": [
             "9' Kai Havertz (Penalty - Scored)",
@@ -296,7 +296,7 @@
           "away": "Everton",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/368.png",
           "score": "2 - 0",
-          "detail": "CANLI 63'",
+          "detail": "CANLI 64'",
           "venue": "American Express Stadium",
           "events": [
             "21' Pascal Gross (Goal)",
@@ -314,7 +314,7 @@
           "away": "Nottm Forest",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/393.png",
           "score": "2 - 2",
-          "detail": "CANLI 63'",
+          "detail": "CANLI 64'",
           "venue": "Stadium of Light",
           "events": [
             "4' Wilson Isidor (Goal)",
@@ -361,7 +361,7 @@
           "away": "Athletic",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/93.png",
           "score": "0 - 0",
-          "detail": "CANLI 5'",
+          "detail": "CANLI 6'",
           "venue": "Riazor",
           "events": [],
           "live": true
@@ -424,7 +424,7 @@
           "away": "Torino",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/239.png",
           "score": "2 - 3",
-          "detail": "CANLI 64'",
+          "detail": "CANLI 65'",
           "venue": "San Siro",
           "events": [
             "8' Ché Adams (Goal)",
