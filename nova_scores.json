@@ -1,5 +1,5 @@
 {
-  "updated_at": "14.12.2026 00:36",
+  "updated_at": "14.12.2026 00:37",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -488,12 +488,13 @@
           "away": "Milan",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/103.png",
           "score": "1 - 1",
-          "detail": "CANLI 90'+3'",
+          "detail": "CANLI 90'+4'",
           "venue": "Stadio Diego Armando Maradona",
           "events": [
             "46' Christian Pulisic (Goal)",
             "52' Scott McTominay (Goal)",
-            "73' Mathías Olivera (Yellow Card)"
+            "73' Mathías Olivera (Yellow Card)",
+            "90'+2' Luka Modric (Yellow Card)"
           ],
           "live": true
         },
