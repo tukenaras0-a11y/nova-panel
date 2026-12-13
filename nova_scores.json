@@ -1,5 +1,5 @@
 {
-  "updated_at": "13.12.2026 20:42",
+  "updated_at": "13.12.2026 20:43",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -11,7 +11,7 @@
           "away": "Trabzonspor",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/997.png",
           "score": "3 - 1",
-          "detail": "CANLI 79'",
+          "detail": "CANLI 80'",
           "venue": "Şükrü Saracoğlu Stadium",
           "events": [
             "10' Mohamed Salah (Goal)",
@@ -288,13 +288,14 @@
           "away": "Aston Villa",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/362.png",
           "score": "0 - 3",
-          "detail": "CANLI 50'",
+          "detail": "CANLI 51'",
           "venue": "Coventry Building Society Arena",
           "events": [
             "13' Nicolas Jackson (Goal)",
             "18' Johan Manzambi (Goal)",
             "40' Milan van Ewijk (Yellow Card)",
-            "49' Nicolas Jackson (Goal)"
+            "49' Nicolas Jackson (Goal)",
+            "51' Johan Manzambi (Yellow Card)"
           ],
           "live": true
         },
@@ -384,7 +385,7 @@
           "away": "Getafe",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/2922.png",
           "score": "0 - 0",
-          "detail": "CANLI 8'",
+          "detail": "CANLI 9'",
           "venue": "Reale Arena",
           "events": [],
           "live": true
@@ -454,7 +455,7 @@
           "away": "Fiorentina",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/109.png",
           "score": "1 - 0",
-          "detail": "CANLI 42'",
+          "detail": "CANLI 43'",
           "venue": "Ennio Tardini",
           "events": [
             "11' Álex Jiménez (Yellow Card)",
@@ -536,7 +537,7 @@
           "away": "Bayern",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/132.png",
           "score": "1 - 1",
-          "detail": "CANLI 54'",
+          "detail": "CANLI 55'",
           "venue": "PreZero Arena",
           "events": [
             "19' Adam Hlozek (Penalty - Scored)",
