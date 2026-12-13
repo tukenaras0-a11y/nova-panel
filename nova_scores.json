@@ -1,5 +1,5 @@
 {
-  "updated_at": "13.12.2026 15:23",
+  "updated_at": "13.12.2026 15:24",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -11,7 +11,7 @@
           "away": "Genclerbirli",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/996.png",
           "score": "2 - 1",
-          "detail": "CANLI 90'+1'",
+          "detail": "CANLI 90'+2'",
           "venue": "Yildiz Entegre Kocaeli Stadyumu",
           "events": [
             "3' Makana Baku (Goal)",
@@ -23,7 +23,8 @@
             "80' Berkan Kutlu (Yellow Card)",
             "87' Adama Traoré (Yellow Card)",
             "89' Mahamadou Susoho (Yellow Card)",
-            "89' Ogulcan Ülgün (Yellow Card)"
+            "89' Ogulcan Ülgün (Yellow Card)",
+            "90'+2' Pedro Pereira (Yellow Card)"
           ],
           "live": true
         },
@@ -389,7 +390,8 @@
             "31' Donyell Malen (Goal - Header)",
             "39' Paulo Dybala (Yellow Card)",
             "42' Diogo Leite (Yellow Card)",
-            "45'+4'  (Red Card)"
+            "45'+4'  (Red Card)",
+            "45'+6' Leonardo Balerdi (Yellow Card)"
           ],
           "live": true
         },
