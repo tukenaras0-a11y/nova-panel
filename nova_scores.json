@@ -1,5 +1,5 @@
 {
-  "updated_at": "13.12.2026 14:35",
+  "updated_at": "13.12.2026 14:36",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -377,9 +377,11 @@
           "away": "AS Roma",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/104.png",
           "score": "0 - 0",
-          "detail": "CANLI 3'",
+          "detail": "CANLI 4'",
           "venue": "Olimpico",
-          "events": [],
+          "events": [
+            "4' Tijjani Noslin (Goal)"
+          ],
           "live": true
         },
         {
