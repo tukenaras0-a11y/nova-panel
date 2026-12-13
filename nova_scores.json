@@ -1,5 +1,5 @@
 {
-  "updated_at": "14.12.2026 00:37",
+  "updated_at": "14.12.2026 00:38",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -397,7 +397,7 @@
           "away": "Osasuna",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/97.png",
           "score": "3 - 0",
-          "detail": "CANLI 76'",
+          "detail": "CANLI 78'",
           "venue": "Santiago Bernabéu",
           "events": [
             "20' Raúl Moro (Yellow Card)",
@@ -488,7 +488,7 @@
           "away": "Milan",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/103.png",
           "score": "1 - 1",
-          "detail": "CANLI 90'+4'",
+          "detail": "CANLI 90'+5'",
           "venue": "Stadio Diego Armando Maradona",
           "events": [
             "46' Christian Pulisic (Goal)",
