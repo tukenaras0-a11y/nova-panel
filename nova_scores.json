@@ -1,5 +1,5 @@
 {
-  "updated_at": "14.12.2026 00:54",
+  "updated_at": "14.12.2026 00:55",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -392,28 +392,6 @@
       "matches": [
         {
           "league": "La Liga",
-          "home": "Real Madrid",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/86.png",
-          "away": "Osasuna",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/97.png",
-          "score": "5 - 0",
-          "detail": "CANLI 90'+3'",
-          "venue": "Santiago Bernabéu",
-          "events": [
-            "20' Raúl Moro (Yellow Card)",
-            "23' Kylian Mbappé (Penalty - Scored)",
-            "27' Valentin Rosier (Yellow Card)",
-            "51' Bernardo Silva (Goal)",
-            "65'  (Yellow Card)",
-            "69' Arda Güler (Goal)",
-            "73' Álvaro Carreras (Yellow Card)",
-            "77' Vinícius Júnior (Goal)",
-            "87' Carlos Espí (Goal)"
-          ],
-          "live": true
-        },
-        {
-          "league": "La Liga",
           "home": "Atlético",
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/1068.png",
           "away": "Valencia",
@@ -475,6 +453,28 @@
             "88' Davinchi (Red Card)",
             "90'+2' Luka Sucic (Yellow Card)",
             "90'+2' Nemanja Gudelj (Yellow Card)"
+          ],
+          "live": false
+        },
+        {
+          "league": "La Liga",
+          "home": "Real Madrid",
+          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/86.png",
+          "away": "Osasuna",
+          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/97.png",
+          "score": "5 - 0",
+          "detail": "FT",
+          "venue": "Santiago Bernabéu",
+          "events": [
+            "20' Raúl Moro (Yellow Card)",
+            "23' Kylian Mbappé (Penalty - Scored)",
+            "27' Valentin Rosier (Yellow Card)",
+            "51' Bernardo Silva (Goal)",
+            "65'  (Yellow Card)",
+            "69' Arda Güler (Goal)",
+            "73' Álvaro Carreras (Yellow Card)",
+            "77' Vinícius Júnior (Goal)",
+            "87' Carlos Espí (Goal)"
           ],
           "live": false
         }
