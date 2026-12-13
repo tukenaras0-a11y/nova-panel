@@ -1,5 +1,5 @@
 {
-  "updated_at": "13.12.2026 15:15",
+  "updated_at": "13.12.2026 15:16",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -384,7 +384,8 @@
           "events": [
             "4' Tijjani Noslin (Goal)",
             "31' Donyell Malen (Goal - Header)",
-            "39' Paulo Dybala (Yellow Card)"
+            "39' Paulo Dybala (Yellow Card)",
+            "42' Diogo Leite (Yellow Card)"
           ],
           "live": true
         },
