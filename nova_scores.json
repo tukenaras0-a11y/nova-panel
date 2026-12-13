@@ -1,5 +1,5 @@
 {
-  "updated_at": "13.12.2026 20:02",
+  "updated_at": "13.12.2026 20:03",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -282,12 +282,13 @@
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/388.png",
           "away": "Aston Villa",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/362.png",
-          "score": "0 - 2",
-          "detail": "CANLI 32'",
+          "score": "0 - 3",
+          "detail": "CANLI 33'",
           "venue": "Coventry Building Society Arena",
           "events": [
             "13' Nicolas Jackson (Goal)",
-            "18' Johan Manzambi (Goal - Volley)"
+            "18' Johan Manzambi (Goal)",
+            "31' Ibrahim Mbaye (Goal)"
           ],
           "live": true
         },
@@ -377,7 +378,7 @@
           "away": "Athletic",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/93.png",
           "score": "1 - 1",
-          "detail": "CANLI 86'",
+          "detail": "CANLI 87'",
           "venue": "Riazor",
           "events": [
             "19' Bil Nsongo (Goal)",
@@ -446,7 +447,7 @@
           "away": "Fiorentina",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/109.png",
           "score": "0 - 0",
-          "detail": "CANLI 2'",
+          "detail": "CANLI 3'",
           "venue": "Ennio Tardini",
           "events": [],
           "live": true
@@ -525,7 +526,7 @@
           "away": "Bayern",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/132.png",
           "score": "1 - 1",
-          "detail": "CANLI 32'",
+          "detail": "CANLI 33'",
           "venue": "PreZero Arena",
           "events": [
             "19' Adam Hlozek (Penalty - Scored)",
