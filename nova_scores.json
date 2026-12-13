@@ -1,5 +1,5 @@
 {
-  "updated_at": "13.12.2026 18:11",
+  "updated_at": "13.12.2026 18:12",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -279,7 +279,7 @@
           "away": "Bournemouth",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/349.png",
           "score": "2 - 1",
-          "detail": "CANLI 54'",
+          "detail": "CANLI 55'",
           "venue": "Emirates Stadium",
           "events": [
             "9' Kai Havertz (Penalty - Scored)",
@@ -295,7 +295,7 @@
           "away": "Everton",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/368.png",
           "score": "1 - 0",
-          "detail": "CANLI 52'",
+          "detail": "CANLI 53'",
           "venue": "American Express Stadium",
           "events": [
             "21' Pascal Gross (Goal)",
@@ -311,7 +311,7 @@
           "away": "Nottm Forest",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/393.png",
           "score": "1 - 1",
-          "detail": "CANLI 52'",
+          "detail": "CANLI 53'",
           "venue": "Stadium of Light",
           "events": [
             "4' Wilson Isidor (Goal)",
@@ -418,7 +418,7 @@
           "away": "Torino",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/239.png",
           "score": "2 - 2",
-          "detail": "CANLI 53'",
+          "detail": "CANLI 55'",
           "venue": "San Siro",
           "events": [
             "8' Ché Adams (Goal)",
@@ -491,7 +491,7 @@
           "away": "Freiburg",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/126.png",
           "score": "1 - 2",
-          "detail": "CANLI 41'",
+          "detail": "CANLI 42'",
           "venue": "MEWA ARENA",
           "events": [
             "1' Ransford-Yeboah Königsdörffer (Goal)",
