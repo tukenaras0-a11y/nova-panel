@@ -1,5 +1,5 @@
 {
-  "updated_at": "13.12.2026 20:29",
+  "updated_at": "13.12.2026 20:30",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -11,7 +11,7 @@
           "away": "Trabzonspor",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/997.png",
           "score": "3 - 1",
-          "detail": "CANLI 66'",
+          "detail": "CANLI 68'",
           "venue": "Şükrü Saracoğlu Stadium",
           "events": [
             "10' Mohamed Salah (Goal)",
@@ -19,7 +19,8 @@
             "44' Milan Skriniar (Goal)",
             "46' Vedat Muriqi (Goal)",
             "49' Fabinho (Yellow Card)",
-            "51' Mason Greenwood (Goal)"
+            "51' Mason Greenwood (Goal)",
+            "67' Archie Brown (Yellow Card)"
           ],
           "live": true
         },
@@ -451,7 +452,7 @@
           "away": "Fiorentina",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/109.png",
           "score": "0 - 0",
-          "detail": "CANLI 29'",
+          "detail": "CANLI 31'",
           "venue": "Ennio Tardini",
           "events": [
             "11' Álex Jiménez (Yellow Card)"
