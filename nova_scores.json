@@ -1,5 +1,5 @@
 {
-  "updated_at": "13.12.2026 21:34",
+  "updated_at": "13.12.2026 21:35",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -466,7 +466,7 @@
           "away": "Fiorentina",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/109.png",
           "score": "1 - 0",
-          "detail": "CANLI 78'",
+          "detail": "CANLI 79'",
           "venue": "Ennio Tardini",
           "events": [
             "11' Álex Jiménez (Yellow Card)",
@@ -551,7 +551,7 @@
           "away": "Leverkusen",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/131.png",
           "score": "0 - 0",
-          "detail": "CANLI 3'",
+          "detail": "CANLI 4'",
           "venue": "Weserstadion",
           "events": [],
           "live": true
