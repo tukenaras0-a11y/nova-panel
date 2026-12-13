@@ -1,5 +1,5 @@
 {
-  "updated_at": "13.12.2026 17:33",
+  "updated_at": "13.12.2026 17:34",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -11,12 +11,13 @@
           "away": "Istanbul BB",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/7914.png",
           "score": "2 - 0",
-          "detail": "CANLI 74'",
+          "detail": "CANLI 76'",
           "venue": "Estadio Caykur Didi",
           "events": [
             "30' Tayyib Talha Sanuc (Goal)",
             "45'+2' Moussa Diakité (Yellow Card)",
-            "60' Gennaro Borrelli (Goal)"
+            "60' Gennaro Borrelli (Goal)",
+            "75' Jakub Kaluzinski (Yellow Card)"
           ],
           "live": true
         },
@@ -27,7 +28,7 @@
           "away": "Konyaspor",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/7648.png",
           "score": "2 - 1",
-          "detail": "CANLI 70'",
+          "detail": "CANLI 71'",
           "venue": "Göztepe Gürsel Aksel Stadi",
           "events": [
             "13' Arthur Masuaku (Yellow Card)",
@@ -277,7 +278,7 @@
           "away": "Bournemouth",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/349.png",
           "score": "1 - 1",
-          "detail": "CANLI 33'",
+          "detail": "CANLI 34'",
           "venue": "Emirates Stadium",
           "events": [
             "9' Kai Havertz (Penalty - Scored)",
@@ -292,7 +293,7 @@
           "away": "Everton",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/368.png",
           "score": "1 - 0",
-          "detail": "CANLI 33'",
+          "detail": "CANLI 34'",
           "venue": "American Express Stadium",
           "events": [
             "21' Pascal Gross (Goal)"
@@ -306,7 +307,7 @@
           "away": "Nottm Forest",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/393.png",
           "score": "1 - 0",
-          "detail": "CANLI 33'",
+          "detail": "CANLI 34'",
           "venue": "Stadium of Light",
           "events": [
             "4' Wilson Isidor (Goal)"
@@ -349,7 +350,7 @@
           "away": "Valencia",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/94.png",
           "score": "2 - 2",
-          "detail": "CANLI 70'",
+          "detail": "CANLI 71'",
           "venue": "Riyadh Air Metropolitano",
           "events": [
             "18' Copete (Own Goal)",
@@ -410,7 +411,7 @@
           "away": "Torino",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/239.png",
           "score": "1 - 2",
-          "detail": "CANLI 33'",
+          "detail": "CANLI 34'",
           "venue": "San Siro",
           "events": [
             "8' Ché Adams (Goal)",
@@ -482,7 +483,7 @@
           "away": "Freiburg",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/126.png",
           "score": "1 - 0",
-          "detail": "CANLI 3'",
+          "detail": "CANLI 4'",
           "venue": "MEWA ARENA",
           "events": [
             "1' Ransford-Yeboah Königsdörffer (Goal)"
