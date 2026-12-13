@@ -1,5 +1,5 @@
 {
-  "updated_at": "13.12.2026 16:43",
+  "updated_at": "13.12.2026 16:44",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -11,7 +11,7 @@
           "away": "Istanbul BB",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/7914.png",
           "score": "1 - 0",
-          "detail": "CANLI 44'",
+          "detail": "CANLI 45'",
           "venue": "Estadio Caykur Didi",
           "events": [
             "30' Tayyib Talha Sanuc (Goal)"
@@ -25,7 +25,7 @@
           "away": "Konyaspor",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/7648.png",
           "score": "1 - 0",
-          "detail": "CANLI 42'",
+          "detail": "CANLI 43'",
           "venue": "Göztepe Gürsel Aksel Stadi",
           "events": [
             "13' Arthur Masuaku (Yellow Card)",
@@ -335,7 +335,7 @@
           "away": "Valencia",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/94.png",
           "score": "2 - 1",
-          "detail": "CANLI 42'",
+          "detail": "CANLI 43'",
           "venue": "Riyadh Air Metropolitano",
           "events": [
             "18' Copete (Own Goal)",
