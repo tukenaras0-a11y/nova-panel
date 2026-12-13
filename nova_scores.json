@@ -1,5 +1,5 @@
 {
-  "updated_at": "13.12.2026 21:10",
+  "updated_at": "13.12.2026 21:11",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -287,8 +287,8 @@
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/388.png",
           "away": "Aston Villa",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/362.png",
-          "score": "0 - 3",
-          "detail": "CANLI 78'",
+          "score": "0 - 4",
+          "detail": "CANLI 79'",
           "venue": "Coventry Building Society Arena",
           "events": [
             "13' Nicolas Jackson (Goal)",
@@ -297,7 +297,8 @@
             "49' Nicolas Jackson (Goal)",
             "51' Johan Manzambi (Yellow Card)",
             "52' Victor Lindelöf (Yellow Card)",
-            "68' Gustavo Hamer (Yellow Card)"
+            "68' Gustavo Hamer (Yellow Card)",
+            "78' Alysson (Goal)"
           ],
           "live": true
         },
@@ -386,13 +387,14 @@
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/89.png",
           "away": "Getafe",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/2922.png",
-          "score": "0 - 0",
-          "detail": "CANLI 37'",
+          "score": "1 - 0",
+          "detail": "CANLI 38'",
           "venue": "Reale Arena",
           "events": [
             "17' Aihen Muñoz (Yellow Card)",
             "32' Mamadou Sarr (Yellow Card)",
-            "32' Carlos Soler (Yellow Card)"
+            "32' Carlos Soler (Yellow Card)",
+            "36' Carlos Soler (Goal)"
           ],
           "live": true
         },
@@ -461,7 +463,7 @@
           "away": "Fiorentina",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/109.png",
           "score": "1 - 0",
-          "detail": "CANLI 54'",
+          "detail": "CANLI 55'",
           "venue": "Ennio Tardini",
           "events": [
             "11' Álex Jiménez (Yellow Card)",
@@ -545,7 +547,7 @@
           "away": "Bayern",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/132.png",
           "score": "2 - 1",
-          "detail": "CANLI 82'",
+          "detail": "CANLI 83'",
           "venue": "PreZero Arena",
           "events": [
             "19' Adam Hlozek (Penalty - Scored)",
