@@ -1,5 +1,5 @@
 {
-  "updated_at": "13.12.2026 18:50",
+  "updated_at": "13.12.2026 18:51",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -279,14 +279,15 @@
           "away": "Bournemouth",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/349.png",
           "score": "4 - 1",
-          "detail": "CANLI 90'+3'",
+          "detail": "CANLI 90'+4'",
           "venue": "Emirates Stadium",
           "events": [
             "9' Kai Havertz (Penalty - Scored)",
             "32' James Hill (Goal - Header)",
             "52' Martin Ødegaard (Penalty - Scored)",
             "56' Bruno Guimarães (Goal)",
-            "75' Martin Ødegaard (Goal)"
+            "75' Martin Ødegaard (Goal)",
+            "90'+3' Ryan Christie (Yellow Card)"
           ],
           "live": true
         },
@@ -297,7 +298,7 @@
           "away": "Everton",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/368.png",
           "score": "2 - 1",
-          "detail": "CANLI 90'+1'",
+          "detail": "CANLI 90'+2'",
           "venue": "American Express Stadium",
           "events": [
             "21' Pascal Gross (Goal)",
@@ -316,7 +317,7 @@
           "away": "Nottm Forest",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/393.png",
           "score": "2 - 2",
-          "detail": "CANLI 90'+1'",
+          "detail": "CANLI 90'+2'",
           "venue": "Stadium of Light",
           "events": [
             "4' Wilson Isidor (Goal)",
@@ -366,7 +367,7 @@
           "away": "Athletic",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/93.png",
           "score": "1 - 0",
-          "detail": "CANLI 33'",
+          "detail": "CANLI 34'",
           "venue": "Riazor",
           "events": [
             "19' Bil Nsongo (Goal)"
@@ -442,7 +443,8 @@
             "62' Pietro Comuzzo (Yellow Card)",
             "63'  (Yellow Card)",
             "84' Pietro Comuzzo (Red Card)",
-            "89' Lautaro Martínez (Goal - Header)"
+            "89' Lautaro Martínez (Goal - Header)",
+            "90'+2' Djed Spence (Yellow Card)"
           ],
           "live": true
         },
