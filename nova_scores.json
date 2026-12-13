@@ -1,5 +1,5 @@
 {
-  "updated_at": "13.12.2026 13:32",
+  "updated_at": "13.12.2026 13:33",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -11,7 +11,7 @@
           "away": "Genclerbirli",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/996.png",
           "score": "0 - 0",
-          "detail": "CANLI 1'",
+          "detail": "CANLI 2'",
           "venue": "Yildiz Entegre Kocaeli Stadyumu",
           "events": [],
           "live": true
