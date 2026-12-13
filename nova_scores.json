@@ -1,5 +1,5 @@
 {
-  "updated_at": "13.12.2026 16:29",
+  "updated_at": "13.12.2026 16:30",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -10,10 +10,12 @@
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/7656.png",
           "away": "Istanbul BB",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/7914.png",
-          "score": "0 - 0",
-          "detail": "CANLI 29'",
+          "score": "1 - 0",
+          "detail": "CANLI 31'",
           "venue": "Estadio Caykur Didi",
-          "events": [],
+          "events": [
+            "30' Tayyib Talha Sanuc (Goal)"
+          ],
           "live": true
         },
         {
@@ -23,7 +25,7 @@
           "away": "Konyaspor",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/7648.png",
           "score": "1 - 0",
-          "detail": "CANLI 28'",
+          "detail": "CANLI 29'",
           "venue": "Göztepe Gürsel Aksel Stadi",
           "events": [
             "13' Arthur Masuaku (Yellow Card)",
@@ -333,7 +335,7 @@
           "away": "Valencia",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/94.png",
           "score": "1 - 0",
-          "detail": "CANLI 28'",
+          "detail": "CANLI 29'",
           "venue": "Riyadh Air Metropolitano",
           "events": [
             "18' Copete (Own Goal)"
@@ -388,7 +390,7 @@
           "away": "AS Roma",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/104.png",
           "score": "2 - 1",
-          "detail": "CANLI 90'+4'",
+          "detail": "FT",
           "venue": "Olimpico",
           "events": [
             "4' Tijjani Noslin (Goal)",
@@ -402,9 +404,10 @@
             "73' Mattia Zaccagni (Penalty - Scored)",
             "80' Mario Hermoso (Yellow Card)",
             "84' Oliver Provstgaard (Yellow Card)",
-            "90' Nicolò Rovella (Yellow Card)"
+            "90' Nicolò Rovella (Yellow Card)",
+            "90'+5' Santiago Castro (Yellow Card)"
           ],
-          "live": true
+          "live": false
         },
         {
           "league": "Serie A",
