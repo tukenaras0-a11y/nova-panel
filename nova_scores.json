@@ -1,5 +1,5 @@
 {
-  "updated_at": "13.12.2026 18:52",
+  "updated_at": "13.12.2026 18:53",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -274,31 +274,12 @@
       "matches": [
         {
           "league": "Premier Lig",
-          "home": "Arsenal",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/359.png",
-          "away": "Bournemouth",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/349.png",
-          "score": "4 - 1",
-          "detail": "CANLI 90'+5'",
-          "venue": "Emirates Stadium",
-          "events": [
-            "9' Kai Havertz (Penalty - Scored)",
-            "32' James Hill (Goal - Header)",
-            "52' Martin Ødegaard (Penalty - Scored)",
-            "56' Bruno Guimarães (Goal)",
-            "75' Martin Ødegaard (Goal)",
-            "90'+3' Ryan Christie (Yellow Card)"
-          ],
-          "live": true
-        },
-        {
-          "league": "Premier Lig",
           "home": "Brighton",
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/331.png",
           "away": "Everton",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/368.png",
           "score": "2 - 1",
-          "detail": "CANLI 90'+3'",
+          "detail": "CANLI 90'+4'",
           "venue": "American Express Stadium",
           "events": [
             "21' Pascal Gross (Goal)",
@@ -306,7 +287,8 @@
             "40' Jack Grealish (Yellow Card)",
             "59' Mats Wieffer (Yellow Card)",
             "61' Charalambos Kostoulas (Goal)",
-            "72' Tyler Dibling (Goal)"
+            "72' Tyler Dibling (Goal)",
+            "90'+2' Charly Alcaraz (Yellow Card)"
           ],
           "live": true
         },
@@ -317,7 +299,7 @@
           "away": "Nottm Forest",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/393.png",
           "score": "2 - 2",
-          "detail": "CANLI 90'+3'",
+          "detail": "CANLI 90'+4'",
           "venue": "Stadium of Light",
           "events": [
             "4' Wilson Isidor (Goal)",
@@ -330,6 +312,25 @@
             "86' Nordi Mukiele (Yellow Card)"
           ],
           "live": true
+        },
+        {
+          "league": "Premier Lig",
+          "home": "Arsenal",
+          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/359.png",
+          "away": "Bournemouth",
+          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/349.png",
+          "score": "4 - 1",
+          "detail": "FT",
+          "venue": "Emirates Stadium",
+          "events": [
+            "9' Kai Havertz (Penalty - Scored)",
+            "32' James Hill (Goal - Header)",
+            "52' Martin Ødegaard (Penalty - Scored)",
+            "56' Bruno Guimarães (Goal)",
+            "75' Martin Ødegaard (Goal)",
+            "90'+3' Ryan Christie (Yellow Card)"
+          ],
+          "live": false
         },
         {
           "league": "Premier Lig",
@@ -367,7 +368,7 @@
           "away": "Athletic",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/93.png",
           "score": "1 - 0",
-          "detail": "CANLI 35'",
+          "detail": "CANLI 36'",
           "venue": "Riazor",
           "events": [
             "19' Bil Nsongo (Goal)"
@@ -432,7 +433,7 @@
           "away": "Torino",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/239.png",
           "score": "3 - 3",
-          "detail": "CANLI 90'+4'",
+          "detail": "CANLI 90'+5'",
           "venue": "San Siro",
           "events": [
             "8' Ché Adams (Goal)",
@@ -511,7 +512,7 @@
           "away": "Freiburg",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/126.png",
           "score": "1 - 2",
-          "detail": "CANLI 63'",
+          "detail": "CANLI 64'",
           "venue": "MEWA ARENA",
           "events": [
             "1' Ransford-Yeboah Königsdörffer (Goal)",
