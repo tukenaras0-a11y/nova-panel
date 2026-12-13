@@ -1,5 +1,5 @@
 {
-  "updated_at": "13.12.2026 22:21",
+  "updated_at": "13.12.2026 22:22",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -288,7 +288,7 @@
           "away": "Man Utd",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/360.png",
           "score": "0 - 0",
-          "detail": "CANLI 21'",
+          "detail": "CANLI 22'",
           "venue": "Selhurst Park",
           "events": [
             "14' Yéremy Pino (Yellow Card)"
@@ -392,7 +392,7 @@
           "away": "Getafe",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/2922.png",
           "score": "2 - 0",
-          "detail": "CANLI 87'",
+          "detail": "CANLI 88'",
           "venue": "Reale Arena",
           "events": [
             "17' Aihen Muñoz (Yellow Card)",
@@ -403,7 +403,8 @@
             "53' Jon Gorrotxategi (Yellow Card)",
             "58'  (Yellow Card)",
             "62' Zaid Romero (Yellow Card)",
-            "63' Mikel Oyarzabal (Penalty - Scored)"
+            "63' Mikel Oyarzabal (Penalty - Scored)",
+            "86' Davinchi (Yellow Card)"
           ],
           "live": true
         },
