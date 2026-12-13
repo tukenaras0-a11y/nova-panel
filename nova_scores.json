@@ -1,5 +1,5 @@
 {
-  "updated_at": "13.12.2026 14:36",
+  "updated_at": "13.12.2026 14:37",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -11,14 +11,14 @@
           "away": "Genclerbirli",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/996.png",
           "score": "2 - 1",
-          "detail": "CANLI 45'+4'",
+          "detail": "CANLI 46'",
           "venue": "Yildiz Entegre Kocaeli Stadyumu",
           "events": [
             "3' Makana Baku (Goal)",
             "18' Ousmane Diabate (Yellow Card)",
             "31' Franco Tongya (Penalty - Scored)",
-            "37' Florian Ayé (Goal)",
-            "35'  (Yellow Card)"
+            "35'  (Yellow Card)",
+            "37' Florian Ayé (Goal)"
           ],
           "live": true
         },
@@ -376,8 +376,8 @@
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/112.png",
           "away": "AS Roma",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/104.png",
-          "score": "0 - 0",
-          "detail": "CANLI 4'",
+          "score": "1 - 0",
+          "detail": "CANLI 5'",
           "venue": "Olimpico",
           "events": [
             "4' Tijjani Noslin (Goal)"
