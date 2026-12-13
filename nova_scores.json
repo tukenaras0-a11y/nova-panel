@@ -1,5 +1,5 @@
 {
-  "updated_at": "13.12.2026 23:37",
+  "updated_at": "13.12.2026 23:38",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -287,14 +287,15 @@
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/384.png",
           "away": "Man Utd",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/360.png",
-          "score": "2 - 0",
-          "detail": "CANLI 80'",
+          "score": "2 - 1",
+          "detail": "CANLI 81'",
           "venue": "Selhurst Park",
           "events": [
             "14' Yéremy Pino (Yellow Card)",
             "35' Jean-Philippe Mateta (Goal)",
             "59' Jean-Philippe Mateta (Goal)",
-            "61' Bryan Mbeumo (Yellow Card)"
+            "61' Bryan Mbeumo (Yellow Card)",
+            "81' Bryan Mbeumo (Goal)"
           ],
           "live": true
         },
@@ -395,7 +396,7 @@
           "away": "Osasuna",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/97.png",
           "score": "1 - 0",
-          "detail": "CANLI 35'",
+          "detail": "CANLI 36'",
           "venue": "Santiago Bernabéu",
           "events": [
             "20' Raúl Moro (Yellow Card)",
