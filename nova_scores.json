@@ -1,5 +1,5 @@
 {
-  "updated_at": "13.12.2026 18:41",
+  "updated_at": "13.12.2026 18:42",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -279,7 +279,7 @@
           "away": "Bournemouth",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/349.png",
           "score": "4 - 1",
-          "detail": "CANLI 84'",
+          "detail": "CANLI 85'",
           "venue": "Emirates Stadium",
           "events": [
             "9' Kai Havertz (Penalty - Scored)",
@@ -297,7 +297,7 @@
           "away": "Everton",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/368.png",
           "score": "2 - 1",
-          "detail": "CANLI 82'",
+          "detail": "CANLI 83'",
           "venue": "American Express Stadium",
           "events": [
             "21' Pascal Gross (Goal)",
@@ -316,7 +316,7 @@
           "away": "Nottm Forest",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/393.png",
           "score": "2 - 2",
-          "detail": "CANLI 82'",
+          "detail": "CANLI 83'",
           "venue": "Stadium of Light",
           "events": [
             "4' Wilson Isidor (Goal)",
@@ -324,7 +324,8 @@
             "52' Liam Delap (Goal)",
             "56' Luke O'Nien (Yellow Card)",
             "61' Luke O'Nien (Goal)",
-            "71' Ousmane Diomande (Yellow Card)"
+            "71' Ousmane Diomande (Yellow Card)",
+            "81' Murillo (Yellow Card)"
           ],
           "live": true
         },
@@ -364,7 +365,7 @@
           "away": "Athletic",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/93.png",
           "score": "1 - 0",
-          "detail": "CANLI 24'",
+          "detail": "CANLI 25'",
           "venue": "Riazor",
           "events": [
             "19' Bil Nsongo (Goal)"
@@ -429,7 +430,7 @@
           "away": "Torino",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/239.png",
           "score": "2 - 3",
-          "detail": "CANLI 83'",
+          "detail": "CANLI 84'",
           "venue": "San Siro",
           "events": [
             "8' Ché Adams (Goal)",
@@ -505,7 +506,7 @@
           "away": "Freiburg",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/126.png",
           "score": "1 - 2",
-          "detail": "CANLI 52'",
+          "detail": "CANLI 53'",
           "venue": "MEWA ARENA",
           "events": [
             "1' Ransford-Yeboah Königsdörffer (Goal)",
