@@ -1,5 +1,5 @@
 {
-  "updated_at": "13.12.2026 17:01",
+  "updated_at": "13.12.2026 17:02",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -272,7 +272,7 @@
           "away": "Bournemouth",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/349.png",
           "score": "0 - 0",
-          "detail": "CANLI 1'",
+          "detail": "CANLI 2'",
           "venue": "Emirates Stadium",
           "events": [],
           "live": true
@@ -284,7 +284,7 @@
           "away": "Everton",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/368.png",
           "score": "0 - 0",
-          "detail": "CANLI 1'",
+          "detail": "CANLI 2'",
           "venue": "American Express Stadium",
           "events": [],
           "live": true
@@ -296,7 +296,7 @@
           "away": "Nottm Forest",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/393.png",
           "score": "0 - 0",
-          "detail": "CANLI 1'",
+          "detail": "CANLI 2'",
           "venue": "Stadium of Light",
           "events": [],
           "live": true
@@ -398,7 +398,7 @@
           "away": "Torino",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/239.png",
           "score": "0 - 0",
-          "detail": "CANLI 1'",
+          "detail": "CANLI 2'",
           "venue": "San Siro",
           "events": [],
           "live": true
