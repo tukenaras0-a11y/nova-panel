@@ -1,5 +1,5 @@
 {
-  "updated_at": "13.12.2026 22:15",
+  "updated_at": "13.12.2026 22:16",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -392,7 +392,7 @@
           "away": "Getafe",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/2922.png",
           "score": "2 - 0",
-          "detail": "CANLI 81'",
+          "detail": "CANLI 82'",
           "venue": "Reale Arena",
           "events": [
             "17' Aihen Muñoz (Yellow Card)",
@@ -560,11 +560,12 @@
           "away": "Leverkusen",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/131.png",
           "score": "0 - 1",
-          "detail": "CANLI 44'",
+          "detail": "CANLI 45'",
           "venue": "Weserstadion",
           "events": [
             "24' Aleix García (Yellow Card)",
-            "26' Christian Kofane (Goal)"
+            "26' Christian Kofane (Goal)",
+            "44' Marco Friedl (Yellow Card)"
           ],
           "live": true
         },
