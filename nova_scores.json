@@ -1,5 +1,5 @@
 {
-  "updated_at": "13.12.2026 14:58",
+  "updated_at": "13.12.2026 14:59",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -18,7 +18,8 @@
             "18' Ousmane Diabate (Yellow Card)",
             "31' Franco Tongya (Penalty - Scored)",
             "35'  (Yellow Card)",
-            "37' Florian Ayé (Goal)"
+            "37' Florian Ayé (Goal)",
+            "67' Cheikh Niasse (Yellow Card)"
           ],
           "live": true
         },
@@ -377,7 +378,7 @@
           "away": "AS Roma",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/104.png",
           "score": "1 - 0",
-          "detail": "CANLI 26'",
+          "detail": "CANLI 27'",
           "venue": "Olimpico",
           "events": [
             "4' Tijjani Noslin (Goal)"
