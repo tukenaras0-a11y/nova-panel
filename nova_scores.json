@@ -1,5 +1,5 @@
 {
-  "updated_at": "13.12.2026 19:07",
+  "updated_at": "13.12.2026 19:08",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -11,7 +11,7 @@
           "away": "Trabzonspor",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/997.png",
           "score": "0 - 0",
-          "detail": "CANLI 5'",
+          "detail": "CANLI 6'",
           "venue": "Şükrü Saracoğlu Stadium",
           "events": [],
           "live": true
@@ -513,8 +513,8 @@
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/2950.png",
           "away": "Freiburg",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/126.png",
-          "score": "1 - 2",
-          "detail": "CANLI 78'",
+          "score": "1 - 3",
+          "detail": "CANLI 80'",
           "venue": "MEWA ARENA",
           "events": [
             "1' Ransford-Yeboah Königsdörffer (Goal)",
@@ -524,7 +524,8 @@
             "39' Nadiem Amiri (Yellow Card)",
             "42' Silvan Widmer (Yellow Card)",
             "48' Fabio Gruber (Yellow Card)",
-            "77' Anthony Caci (Yellow Card)"
+            "77' Anthony Caci (Yellow Card)",
+            "79' Niklas Beste (Goal - Free-kick)"
           ],
           "live": true
         },
