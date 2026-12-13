@@ -1,5 +1,5 @@
 {
-  "updated_at": "13.12.2026 20:10",
+  "updated_at": "13.12.2026 20:11",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -284,7 +284,7 @@
           "away": "Aston Villa",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/362.png",
           "score": "0 - 2",
-          "detail": "CANLI 40'",
+          "detail": "CANLI 41'",
           "venue": "Coventry Building Society Arena",
           "events": [
             "13' Nicolas Jackson (Goal)",
@@ -373,25 +373,6 @@
       "matches": [
         {
           "league": "La Liga",
-          "home": "Deportivo",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/90.png",
-          "away": "Athletic",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/93.png",
-          "score": "1 - 1",
-          "detail": "CANLI 90'+4'",
-          "venue": "Riazor",
-          "events": [
-            "19' Bil Nsongo (Goal)",
-            "56' Aitor Paredes (Yellow Card)",
-            "79'  (Yellow Card)",
-            "82' José María Giménez (Yellow Card)",
-            "85' Diego Villares (Own Goal)",
-            "87' Luismi Cruz (Yellow Card)"
-          ],
-          "live": true
-        },
-        {
-          "league": "La Liga",
           "home": "Atlético",
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/1068.png",
           "away": "Valencia",
@@ -409,6 +390,25 @@
             "45'+1' Giuliano Simeone (Yellow Card)",
             "87' Hugo Duro (Red Card)",
             "90'+1' Jonathan David (Yellow Card)"
+          ],
+          "live": false
+        },
+        {
+          "league": "La Liga",
+          "home": "Deportivo",
+          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/90.png",
+          "away": "Athletic",
+          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/93.png",
+          "score": "1 - 1",
+          "detail": "FT",
+          "venue": "Riazor",
+          "events": [
+            "19' Bil Nsongo (Goal)",
+            "56' Aitor Paredes (Yellow Card)",
+            "79'  (Yellow Card)",
+            "82' José María Giménez (Yellow Card)",
+            "85' Diego Villares (Own Goal)",
+            "87' Luismi Cruz (Yellow Card)"
           ],
           "live": false
         },
@@ -527,7 +527,7 @@
           "away": "Bayern",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/132.png",
           "score": "1 - 1",
-          "detail": "CANLI 41'",
+          "detail": "CANLI 42'",
           "venue": "PreZero Arena",
           "events": [
             "19' Adam Hlozek (Penalty - Scored)",
