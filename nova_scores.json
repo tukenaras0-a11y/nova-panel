@@ -1,5 +1,5 @@
 {
-  "updated_at": "13.12.2026 22:28",
+  "updated_at": "13.12.2026 22:29",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -288,7 +288,7 @@
           "away": "Man Utd",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/360.png",
           "score": "0 - 0",
-          "detail": "CANLI 28'",
+          "detail": "CANLI 29'",
           "venue": "Selhurst Park",
           "events": [
             "14' Yéremy Pino (Yellow Card)"
@@ -387,31 +387,6 @@
       "matches": [
         {
           "league": "La Liga",
-          "home": "Real Sociedad",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/89.png",
-          "away": "Getafe",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/2922.png",
-          "score": "2 - 0",
-          "detail": "CANLI 90'+4'",
-          "venue": "Reale Arena",
-          "events": [
-            "17' Aihen Muñoz (Yellow Card)",
-            "32' Mamadou Sarr (Yellow Card)",
-            "32' Carlos Soler (Yellow Card)",
-            "36' Carlos Soler (Goal)",
-            "45'+4' Martín Satriano (Yellow Card)",
-            "53' Jon Gorrotxategi (Yellow Card)",
-            "58'  (Yellow Card)",
-            "62' Zaid Romero (Yellow Card)",
-            "63' Mikel Oyarzabal (Penalty - Scored)",
-            "88' Davinchi (Red Card)",
-            "90'+2' Luka Sucic (Yellow Card)",
-            "90'+2' Nemanja Gudelj (Yellow Card)"
-          ],
-          "live": true
-        },
-        {
-          "league": "La Liga",
           "home": "Atlético",
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/1068.png",
           "away": "Valencia",
@@ -448,6 +423,31 @@
             "82' José María Giménez (Yellow Card)",
             "85' Diego Villares (Own Goal)",
             "87' Luismi Cruz (Yellow Card)"
+          ],
+          "live": false
+        },
+        {
+          "league": "La Liga",
+          "home": "Real Sociedad",
+          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/89.png",
+          "away": "Getafe",
+          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/2922.png",
+          "score": "2 - 0",
+          "detail": "FT",
+          "venue": "Reale Arena",
+          "events": [
+            "17' Aihen Muñoz (Yellow Card)",
+            "32' Mamadou Sarr (Yellow Card)",
+            "32' Carlos Soler (Yellow Card)",
+            "36' Carlos Soler (Goal)",
+            "45'+4' Martín Satriano (Yellow Card)",
+            "53' Jon Gorrotxategi (Yellow Card)",
+            "58'  (Yellow Card)",
+            "62' Zaid Romero (Yellow Card)",
+            "63' Mikel Oyarzabal (Penalty - Scored)",
+            "88' Davinchi (Red Card)",
+            "90'+2' Luka Sucic (Yellow Card)",
+            "90'+2' Nemanja Gudelj (Yellow Card)"
           ],
           "live": false
         },
