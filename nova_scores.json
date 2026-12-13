@@ -1,30 +1,9 @@
 {
-  "updated_at": "13.12.2026 20:58",
+  "updated_at": "13.12.2026 20:59",
   "leagues": [
     {
       "name": "Süper Lig",
       "matches": [
-        {
-          "league": "Süper Lig",
-          "home": "Fenerbahce",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/436.png",
-          "away": "Trabzonspor",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/997.png",
-          "score": "3 - 1",
-          "detail": "CANLI 90'+6'",
-          "venue": "Şükrü Saracoğlu Stadium",
-          "events": [
-            "10' Mohamed Salah (Goal)",
-            "27' Stefan Savic (Yellow Card)",
-            "44' Milan Skriniar (Goal)",
-            "46' Vedat Muriqi (Goal)",
-            "49' Fabinho (Yellow Card)",
-            "51' Mason Greenwood (Goal)",
-            "67' Archie Brown (Yellow Card)",
-            "70' Mason Greenwood (Yellow Card)"
-          ],
-          "live": true
-        },
         {
           "league": "Süper Lig",
           "home": "Kocaelispor",
@@ -84,6 +63,27 @@
             "62' Deniz Turuc (Yellow Card)",
             "67' Arif Bosluk (Red Card)",
             "77' Juan (Goal)"
+          ],
+          "live": false
+        },
+        {
+          "league": "Süper Lig",
+          "home": "Fenerbahce",
+          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/436.png",
+          "away": "Trabzonspor",
+          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/997.png",
+          "score": "3 - 1",
+          "detail": "FT",
+          "venue": "Şükrü Saracoğlu Stadium",
+          "events": [
+            "10' Mohamed Salah (Goal)",
+            "27' Stefan Savic (Yellow Card)",
+            "44' Milan Skriniar (Goal)",
+            "46' Vedat Muriqi (Goal)",
+            "49' Fabinho (Yellow Card)",
+            "51' Mason Greenwood (Goal)",
+            "67' Archie Brown (Yellow Card)",
+            "70' Mason Greenwood (Yellow Card)"
           ],
           "live": false
         }
@@ -288,7 +288,7 @@
           "away": "Aston Villa",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/362.png",
           "score": "0 - 3",
-          "detail": "CANLI 66'",
+          "detail": "CANLI 67'",
           "venue": "Coventry Building Society Arena",
           "events": [
             "13' Nicolas Jackson (Goal)",
@@ -386,7 +386,7 @@
           "away": "Getafe",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/2922.png",
           "score": "0 - 0",
-          "detail": "CANLI 25'",
+          "detail": "CANLI 26'",
           "venue": "Reale Arena",
           "events": [
             "17' Aihen Muñoz (Yellow Card)"
@@ -542,7 +542,7 @@
           "away": "Bayern",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/132.png",
           "score": "2 - 1",
-          "detail": "CANLI 70'",
+          "detail": "CANLI 71'",
           "venue": "PreZero Arena",
           "events": [
             "19' Adam Hlozek (Penalty - Scored)",
