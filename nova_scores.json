@@ -1,5 +1,5 @@
 {
-  "updated_at": "13.12.2026 18:53",
+  "updated_at": "13.12.2026 18:54",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -279,7 +279,7 @@
           "away": "Everton",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/368.png",
           "score": "2 - 1",
-          "detail": "CANLI 90'+4'",
+          "detail": "CANLI 90'+5'",
           "venue": "American Express Stadium",
           "events": [
             "21' Pascal Gross (Goal)",
@@ -299,7 +299,7 @@
           "away": "Nottm Forest",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/393.png",
           "score": "2 - 2",
-          "detail": "CANLI 90'+4'",
+          "detail": "CANLI 90'+5'",
           "venue": "Stadium of Light",
           "events": [
             "4' Wilson Isidor (Goal)",
@@ -368,7 +368,7 @@
           "away": "Athletic",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/93.png",
           "score": "1 - 0",
-          "detail": "CANLI 36'",
+          "detail": "CANLI 37'",
           "venue": "Riazor",
           "events": [
             "19' Bil Nsongo (Goal)"
@@ -428,29 +428,6 @@
       "matches": [
         {
           "league": "Serie A",
-          "home": "Inter Milan",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/110.png",
-          "away": "Torino",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/239.png",
-          "score": "3 - 3",
-          "detail": "CANLI 90'+5'",
-          "venue": "San Siro",
-          "events": [
-            "8' Ché Adams (Goal)",
-            "14' Nicolò Barella (Goal - Header)",
-            "29' Rolando Mandragora (Goal)",
-            "50' Lautaro Martínez (Goal)",
-            "60' Giovanni Simeone (Goal - Header)",
-            "62' Pietro Comuzzo (Yellow Card)",
-            "63'  (Yellow Card)",
-            "84' Pietro Comuzzo (Red Card)",
-            "89' Lautaro Martínez (Goal - Header)",
-            "90'+2' Djed Spence (Yellow Card)"
-          ],
-          "live": true
-        },
-        {
-          "league": "Serie A",
           "home": "Lazio",
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/112.png",
           "away": "AS Roma",
@@ -473,6 +450,29 @@
             "90' Nicolò Rovella (Yellow Card)",
             "90'+4' Santiago Castro (Yellow Card)",
             "90'+4' Luca Pellegrini (Yellow Card)"
+          ],
+          "live": false
+        },
+        {
+          "league": "Serie A",
+          "home": "Inter Milan",
+          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/110.png",
+          "away": "Torino",
+          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/239.png",
+          "score": "3 - 3",
+          "detail": "FT",
+          "venue": "San Siro",
+          "events": [
+            "8' Ché Adams (Goal)",
+            "14' Nicolò Barella (Goal - Header)",
+            "29' Rolando Mandragora (Goal)",
+            "50' Lautaro Martínez (Goal)",
+            "60' Giovanni Simeone (Goal - Header)",
+            "62' Pietro Comuzzo (Yellow Card)",
+            "63'  (Yellow Card)",
+            "84' Pietro Comuzzo (Red Card)",
+            "89' Lautaro Martínez (Goal - Header)",
+            "90'+2' Djed Spence (Yellow Card)"
           ],
           "live": false
         },
@@ -512,7 +512,7 @@
           "away": "Freiburg",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/126.png",
           "score": "1 - 2",
-          "detail": "CANLI 64'",
+          "detail": "CANLI 65'",
           "venue": "MEWA ARENA",
           "events": [
             "1' Ransford-Yeboah Königsdörffer (Goal)",
