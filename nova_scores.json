@@ -1,5 +1,5 @@
 {
-  "updated_at": "13.12.2026 17:53",
+  "updated_at": "13.12.2026 17:54",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -11,7 +11,7 @@
           "away": "Konyaspor",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/7648.png",
           "score": "3 - 1",
-          "detail": "CANLI 89'",
+          "detail": "CANLI 90'+1'",
           "venue": "Göztepe Gürsel Aksel Stadi",
           "events": [
             "13' Arthur Masuaku (Yellow Card)",
@@ -354,7 +354,7 @@
           "away": "Valencia",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/94.png",
           "score": "2 - 2",
-          "detail": "CANLI 90'+1'",
+          "detail": "CANLI 90'+2'",
           "venue": "Riyadh Air Metropolitano",
           "events": [
             "18' Copete (Own Goal)",
@@ -364,7 +364,8 @@
             "42' Pablo Barrios (Yellow Card)",
             "44' Arnaut Danjuma (Goal)",
             "45'+1' Giuliano Simeone (Yellow Card)",
-            "87' Hugo Duro (Red Card)"
+            "87' Hugo Duro (Red Card)",
+            "90'+1' Jonathan David (Yellow Card)"
           ],
           "live": true
         },
@@ -488,7 +489,7 @@
           "away": "Freiburg",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/126.png",
           "score": "1 - 1",
-          "detail": "CANLI 23'",
+          "detail": "CANLI 24'",
           "venue": "MEWA ARENA",
           "events": [
             "1' Ransford-Yeboah Königsdörffer (Goal)",
