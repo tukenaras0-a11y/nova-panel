@@ -1,5 +1,5 @@
 {
-  "updated_at": "13.12.2026 18:14",
+  "updated_at": "13.12.2026 18:15",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -278,13 +278,14 @@
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/359.png",
           "away": "Bournemouth",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/349.png",
-          "score": "2 - 1",
-          "detail": "CANLI 57'",
+          "score": "3 - 1",
+          "detail": "CANLI 58'",
           "venue": "Emirates Stadium",
           "events": [
             "9' Kai Havertz (Penalty - Scored)",
             "32' James Hill (Goal - Header)",
-            "52' Martin Ødegaard (Penalty - Scored)"
+            "52' Martin Ødegaard (Penalty - Scored)",
+            "56' Bruno Guimarães (Goal)"
           ],
           "live": true
         },
@@ -295,7 +296,7 @@
           "away": "Everton",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/368.png",
           "score": "1 - 0",
-          "detail": "CANLI 55'",
+          "detail": "CANLI 56'",
           "venue": "American Express Stadium",
           "events": [
             "21' Pascal Gross (Goal)",
@@ -311,7 +312,7 @@
           "away": "Nottm Forest",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/393.png",
           "score": "1 - 2",
-          "detail": "CANLI 55'",
+          "detail": "CANLI 56'",
           "venue": "Stadium of Light",
           "events": [
             "4' Wilson Isidor (Goal)",
@@ -419,7 +420,7 @@
           "away": "Torino",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/239.png",
           "score": "2 - 2",
-          "detail": "CANLI 56'",
+          "detail": "CANLI 58'",
           "venue": "San Siro",
           "events": [
             "8' Ché Adams (Goal)",
@@ -492,7 +493,7 @@
           "away": "Freiburg",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/126.png",
           "score": "1 - 2",
-          "detail": "CANLI 44'",
+          "detail": "CANLI 45'",
           "venue": "MEWA ARENA",
           "events": [
             "1' Ransford-Yeboah Königsdörffer (Goal)",
