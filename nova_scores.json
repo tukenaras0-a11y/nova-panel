@@ -1,5 +1,5 @@
 {
-  "updated_at": "13.12.2026 14:09",
+  "updated_at": "13.12.2026 14:10",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -11,13 +11,14 @@
           "away": "Genclerbirli",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/996.png",
           "score": "2 - 1",
-          "detail": "CANLI 38'",
+          "detail": "CANLI 39'",
           "venue": "Yildiz Entegre Kocaeli Stadyumu",
           "events": [
             "3' Makana Baku (Goal)",
             "18' Ousmane Diabate (Yellow Card)",
             "31' Franco Tongya (Penalty - Scored)",
-            "37' Florian Ayé (Goal)"
+            "37' Florian Ayé (Goal)",
+            "38'  (Yellow Card)"
           ],
           "live": true
         },
