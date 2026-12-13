@@ -1,5 +1,5 @@
 {
-  "updated_at": "14.12.2026 00:49",
+  "updated_at": "14.12.2026 00:50",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -396,8 +396,8 @@
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/86.png",
           "away": "Osasuna",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/97.png",
-          "score": "4 - 0",
-          "detail": "CANLI 89'",
+          "score": "5 - 0",
+          "detail": "CANLI 90'",
           "venue": "Santiago Bernabéu",
           "events": [
             "20' Raúl Moro (Yellow Card)",
@@ -407,7 +407,8 @@
             "65'  (Yellow Card)",
             "69' Arda Güler (Goal)",
             "73' Álvaro Carreras (Yellow Card)",
-            "77' Vinícius Júnior (Goal)"
+            "77' Vinícius Júnior (Goal)",
+            "87' Carlos Espí (Goal)"
           ],
           "live": true
         },
