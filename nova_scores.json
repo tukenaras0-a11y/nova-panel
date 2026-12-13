@@ -1,5 +1,5 @@
 {
-  "updated_at": "13.12.2026 17:30",
+  "updated_at": "13.12.2026 17:31",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -27,7 +27,7 @@
           "away": "Konyaspor",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/7648.png",
           "score": "2 - 1",
-          "detail": "CANLI 67'",
+          "detail": "CANLI 68'",
           "venue": "Göztepe Gürsel Aksel Stadi",
           "events": [
             "13' Arthur Masuaku (Yellow Card)",
@@ -35,7 +35,8 @@
             "43' Rhaldney (Yellow Card)",
             "46' Marko Jevtovic (Goal)",
             "61' André Henrique (Goal)",
-            "62' Deniz Turuc (Yellow Card)"
+            "62' Deniz Turuc (Yellow Card)",
+            "67' Arif Bosluk (Red Card)"
           ],
           "live": true
         },
@@ -479,11 +480,11 @@
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/2950.png",
           "away": "Freiburg",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/126.png",
-          "score": "VS",
-          "detail": "Scheduled",
+          "score": "0 - 0",
+          "detail": "CANLI 1'",
           "venue": "MEWA ARENA",
           "events": [],
-          "live": false
+          "live": true
         },
         {
           "league": "Bundesliga",
