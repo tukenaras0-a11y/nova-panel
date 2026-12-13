@@ -1,5 +1,5 @@
 {
-  "updated_at": "13.12.2026 19:29",
+  "updated_at": "13.12.2026 19:30",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -11,10 +11,11 @@
           "away": "Trabzonspor",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/997.png",
           "score": "0 - 1",
-          "detail": "CANLI 27'",
+          "detail": "CANLI 29'",
           "venue": "Şükrü Saracoğlu Stadium",
           "events": [
-            "10' Mohamed Salah (Goal)"
+            "10' Mohamed Salah (Goal)",
+            "27' Stefan Savic (Yellow Card)"
           ],
           "live": true
         },
@@ -372,7 +373,7 @@
           "away": "Athletic",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/93.png",
           "score": "1 - 0",
-          "detail": "CANLI 53'",
+          "detail": "CANLI 54'",
           "venue": "Riazor",
           "events": [
             "19' Bil Nsongo (Goal)"
@@ -511,6 +512,18 @@
       "matches": [
         {
           "league": "Bundesliga",
+          "home": "Hoffenheim",
+          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/7911.png",
+          "away": "Bayern",
+          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/132.png",
+          "score": "0 - 0",
+          "detail": "CANLI 1'",
+          "venue": "PreZero Arena",
+          "events": [],
+          "live": true
+        },
+        {
+          "league": "Bundesliga",
           "home": "Mainz",
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/2950.png",
           "away": "Freiburg",
@@ -530,18 +543,6 @@
             "79' Niklas Beste (Goal - Free-kick)",
             "86' Yuito Suzuki (Goal)"
           ],
-          "live": false
-        },
-        {
-          "league": "Bundesliga",
-          "home": "Hoffenheim",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/7911.png",
-          "away": "Bayern",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/132.png",
-          "score": "VS",
-          "detail": "Scheduled",
-          "venue": "PreZero Arena",
-          "events": [],
           "live": false
         },
         {
