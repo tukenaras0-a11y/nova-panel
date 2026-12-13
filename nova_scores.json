@@ -1,5 +1,5 @@
 {
-  "updated_at": "13.12.2026 18:18",
+  "updated_at": "13.12.2026 18:19",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -279,7 +279,7 @@
           "away": "Bournemouth",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/349.png",
           "score": "3 - 1",
-          "detail": "CANLI 61'",
+          "detail": "CANLI 62'",
           "venue": "Emirates Stadium",
           "events": [
             "9' Kai Havertz (Penalty - Scored)",
@@ -296,12 +296,13 @@
           "away": "Everton",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/368.png",
           "score": "1 - 0",
-          "detail": "CANLI 59'",
+          "detail": "CANLI 60'",
           "venue": "American Express Stadium",
           "events": [
             "21' Pascal Gross (Goal)",
             "39' Pascal Struijk (Yellow Card)",
-            "40' Jack Grealish (Yellow Card)"
+            "40' Jack Grealish (Yellow Card)",
+            "59' Mats Wieffer (Yellow Card)"
           ],
           "live": true
         },
@@ -312,12 +313,12 @@
           "away": "Nottm Forest",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/393.png",
           "score": "1 - 2",
-          "detail": "CANLI 59'",
+          "detail": "CANLI 60'",
           "venue": "Stadium of Light",
           "events": [
             "4' Wilson Isidor (Goal)",
             "45'+2' Dan Ndoye (Goal)",
-            "52' Liam Delap (Goal - Volley)",
+            "52' Liam Delap (Goal)",
             "56' Luke O'Nien (Yellow Card)"
           ],
           "live": true
@@ -358,7 +359,7 @@
           "away": "Athletic",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/93.png",
           "score": "0 - 0",
-          "detail": "CANLI 1'",
+          "detail": "CANLI 2'",
           "venue": "Riazor",
           "events": [],
           "live": true
@@ -420,14 +421,15 @@
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/110.png",
           "away": "Torino",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/239.png",
-          "score": "2 - 2",
-          "detail": "CANLI 60'",
+          "score": "2 - 3",
+          "detail": "CANLI 61'",
           "venue": "San Siro",
           "events": [
             "8' Ché Adams (Goal)",
             "14' Nicolò Barella (Goal - Header)",
             "29' Rolando Mandragora (Goal)",
-            "50' Lautaro Martínez (Goal)"
+            "50' Lautaro Martínez (Goal)",
+            "60' Giovanni Simeone (Goal - Header)"
           ],
           "live": true
         },
