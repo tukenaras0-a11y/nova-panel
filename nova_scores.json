@@ -1,5 +1,5 @@
 {
-  "updated_at": "13.12.2026 16:02",
+  "updated_at": "13.12.2026 16:03",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -11,8 +11,20 @@
           "away": "Istanbul BB",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/7914.png",
           "score": "0 - 0",
-          "detail": "CANLI 2'",
+          "detail": "CANLI 3'",
           "venue": "Estadio Caykur Didi",
+          "events": [],
+          "live": true
+        },
+        {
+          "league": "Süper Lig",
+          "home": "Goztepe",
+          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/789.png",
+          "away": "Konyaspor",
+          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/7648.png",
+          "score": "0 - 0",
+          "detail": "CANLI 1'",
+          "venue": "Göztepe Gürsel Aksel Stadi",
           "events": [],
           "live": true
         },
@@ -38,18 +50,6 @@
             "89' Ogulcan Ülgün (Yellow Card)",
             "90'+2' Pedro Pereira (Yellow Card)"
           ],
-          "live": false
-        },
-        {
-          "league": "Süper Lig",
-          "home": "Goztepe",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/789.png",
-          "away": "Konyaspor",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/7648.png",
-          "score": "VS",
-          "detail": "Scheduled",
-          "venue": "Göztepe Gürsel Aksel Stadi",
-          "events": [],
           "live": false
         },
         {
@@ -329,11 +329,11 @@
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/1068.png",
           "away": "Valencia",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/94.png",
-          "score": "VS",
-          "detail": "Scheduled",
+          "score": "0 - 0",
+          "detail": "CANLI 1'",
           "venue": "Riyadh Air Metropolitano",
           "events": [],
-          "live": false
+          "live": true
         },
         {
           "league": "La Liga",
@@ -383,7 +383,7 @@
           "away": "AS Roma",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/104.png",
           "score": "1 - 1",
-          "detail": "CANLI 67'",
+          "detail": "CANLI 68'",
           "venue": "Olimpico",
           "events": [
             "4' Tijjani Noslin (Goal)",
