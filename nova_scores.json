@@ -1,5 +1,5 @@
 {
-  "updated_at": "13.12.2026 16:30",
+  "updated_at": "13.12.2026 16:31",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -25,7 +25,7 @@
           "away": "Konyaspor",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/7648.png",
           "score": "1 - 0",
-          "detail": "CANLI 29'",
+          "detail": "CANLI 30'",
           "venue": "Göztepe Gürsel Aksel Stadi",
           "events": [
             "13' Arthur Masuaku (Yellow Card)",
@@ -334,8 +334,8 @@
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/1068.png",
           "away": "Valencia",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/94.png",
-          "score": "1 - 0",
-          "detail": "CANLI 29'",
+          "score": "1 - 1",
+          "detail": "CANLI 30'",
           "venue": "Riyadh Air Metropolitano",
           "events": [
             "18' Copete (Own Goal)"
@@ -405,7 +405,8 @@
             "80' Mario Hermoso (Yellow Card)",
             "84' Oliver Provstgaard (Yellow Card)",
             "90' Nicolò Rovella (Yellow Card)",
-            "90'+5' Santiago Castro (Yellow Card)"
+            "90'+4' Santiago Castro (Yellow Card)",
+            "90'+4' Luca Pellegrini (Yellow Card)"
           ],
           "live": false
         },
