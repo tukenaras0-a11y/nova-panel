@@ -1,5 +1,5 @@
 {
-  "updated_at": "14.12.2026 00:27",
+  "updated_at": "14.12.2026 00:28",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -397,14 +397,14 @@
           "away": "Osasuna",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/97.png",
           "score": "2 - 0",
-          "detail": "CANLI 67'",
+          "detail": "CANLI 68'",
           "venue": "Santiago Bernabéu",
           "events": [
             "20' Raúl Moro (Yellow Card)",
             "23' Kylian Mbappé (Penalty - Scored)",
             "27' Valentin Rosier (Yellow Card)",
             "51' Bernardo Silva (Goal)",
-            "66'  (Yellow Card)"
+            "65'  (Yellow Card)"
           ],
           "live": true
         },
@@ -486,7 +486,7 @@
           "away": "Milan",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/103.png",
           "score": "1 - 1",
-          "detail": "CANLI 84'",
+          "detail": "CANLI 85'",
           "venue": "Stadio Diego Armando Maradona",
           "events": [
             "46' Christian Pulisic (Goal)",
