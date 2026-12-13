@@ -1,5 +1,5 @@
 {
-  "updated_at": "13.12.2026 23:53",
+  "updated_at": "13.12.2026 23:54",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -283,24 +283,6 @@
       "matches": [
         {
           "league": "Premier Lig",
-          "home": "C Palace",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/384.png",
-          "away": "Man Utd",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/360.png",
-          "score": "2 - 1",
-          "detail": "CANLI 90'+7'",
-          "venue": "Selhurst Park",
-          "events": [
-            "14' Yéremy Pino (Yellow Card)",
-            "35' Jean-Philippe Mateta (Goal)",
-            "59' Jean-Philippe Mateta (Goal)",
-            "61' Bryan Mbeumo (Yellow Card)",
-            "81' Bryan Mbeumo (Goal)"
-          ],
-          "live": true
-        },
-        {
-          "league": "Premier Lig",
           "home": "Arsenal",
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/359.png",
           "away": "Bournemouth",
@@ -381,6 +363,25 @@
             "78' Alysson (Goal)",
             "80' Alysson (Goal)",
             "89' Nicolas Jackson (Goal)"
+          ],
+          "live": false
+        },
+        {
+          "league": "Premier Lig",
+          "home": "C Palace",
+          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/384.png",
+          "away": "Man Utd",
+          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/360.png",
+          "score": "2 - 1",
+          "detail": "FT",
+          "venue": "Selhurst Park",
+          "events": [
+            "14' Yéremy Pino (Yellow Card)",
+            "35' Jean-Philippe Mateta (Goal)",
+            "59' Jean-Philippe Mateta (Goal)",
+            "61' Bryan Mbeumo (Yellow Card)",
+            "81' Bryan Mbeumo (Goal)",
+            "90'+6' Daichi Kamada (Yellow Card)"
           ],
           "live": false
         }
@@ -483,7 +484,7 @@
           "away": "Milan",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/103.png",
           "score": "0 - 1",
-          "detail": "CANLI 50'",
+          "detail": "CANLI 51'",
           "venue": "Stadio Diego Armando Maradona",
           "events": [
             "46' Christian Pulisic (Goal - Volley)"
