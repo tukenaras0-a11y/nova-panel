@@ -1,5 +1,5 @@
 {
-  "updated_at": "13.12.2026 18:09",
+  "updated_at": "13.12.2026 18:10",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -278,12 +278,13 @@
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/359.png",
           "away": "Bournemouth",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/349.png",
-          "score": "1 - 1",
-          "detail": "CANLI 52'",
+          "score": "2 - 1",
+          "detail": "CANLI 53'",
           "venue": "Emirates Stadium",
           "events": [
             "9' Kai Havertz (Penalty - Scored)",
-            "32' James Hill (Goal - Header)"
+            "32' James Hill (Goal - Header)",
+            "52' Martin Ødegaard (Penalty - Scored)"
           ],
           "live": true
         },
@@ -294,7 +295,7 @@
           "away": "Everton",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/368.png",
           "score": "1 - 0",
-          "detail": "CANLI 50'",
+          "detail": "CANLI 51'",
           "venue": "American Express Stadium",
           "events": [
             "21' Pascal Gross (Goal)",
@@ -310,7 +311,7 @@
           "away": "Nottm Forest",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/393.png",
           "score": "1 - 1",
-          "detail": "CANLI 50'",
+          "detail": "CANLI 51'",
           "venue": "Stadium of Light",
           "events": [
             "4' Wilson Isidor (Goal)",
@@ -417,7 +418,7 @@
           "away": "Torino",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/239.png",
           "score": "2 - 2",
-          "detail": "CANLI 51'",
+          "detail": "CANLI 53'",
           "venue": "San Siro",
           "events": [
             "8' Ché Adams (Goal)",
@@ -490,13 +491,14 @@
           "away": "Freiburg",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/126.png",
           "score": "1 - 2",
-          "detail": "CANLI 39'",
+          "detail": "CANLI 40'",
           "venue": "MEWA ARENA",
           "events": [
             "1' Ransford-Yeboah Königsdörffer (Goal)",
             "8' Igor Matanovic (Goal - Header)",
             "35' Igor Matanovic (Goal)",
-            "37' Philipp Lienhart (Yellow Card)"
+            "37' Philipp Lienhart (Yellow Card)",
+            "39' Nadiem Amiri (Yellow Card)"
           ],
           "live": true
         },
