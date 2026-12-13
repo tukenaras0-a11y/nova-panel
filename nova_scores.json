@@ -1,5 +1,5 @@
 {
-  "updated_at": "13.12.2026 20:51",
+  "updated_at": "13.12.2026 20:52",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -11,7 +11,7 @@
           "away": "Trabzonspor",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/997.png",
           "score": "3 - 1",
-          "detail": "CANLI 88'",
+          "detail": "CANLI 89'",
           "venue": "Şükrü Saracoğlu Stadium",
           "events": [
             "10' Mohamed Salah (Goal)",
@@ -288,7 +288,7 @@
           "away": "Aston Villa",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/362.png",
           "score": "0 - 3",
-          "detail": "CANLI 59'",
+          "detail": "CANLI 60'",
           "venue": "Coventry Building Society Arena",
           "events": [
             "13' Nicolas Jackson (Goal)",
@@ -386,9 +386,11 @@
           "away": "Getafe",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/2922.png",
           "score": "0 - 0",
-          "detail": "CANLI 18'",
+          "detail": "CANLI 19'",
           "venue": "Reale Arena",
-          "events": [],
+          "events": [
+            "17' Aihen Muñoz (Yellow Card)"
+          ],
           "live": true
         },
         {
@@ -540,7 +542,7 @@
           "away": "Bayern",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/132.png",
           "score": "1 - 1",
-          "detail": "CANLI 63'",
+          "detail": "CANLI 64'",
           "venue": "PreZero Arena",
           "events": [
             "19' Adam Hlozek (Penalty - Scored)",
