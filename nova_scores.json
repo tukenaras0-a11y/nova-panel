@@ -1,5 +1,5 @@
 {
-  "updated_at": "13.12.2026 16:25",
+  "updated_at": "13.12.2026 16:26",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -11,7 +11,7 @@
           "away": "Istanbul BB",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/7914.png",
           "score": "0 - 0",
-          "detail": "CANLI 25'",
+          "detail": "CANLI 26'",
           "venue": "Estadio Caykur Didi",
           "events": [],
           "live": true
@@ -23,10 +23,11 @@
           "away": "Konyaspor",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/7648.png",
           "score": "0 - 0",
-          "detail": "CANLI 23'",
+          "detail": "CANLI 24'",
           "venue": "Göztepe Gürsel Aksel Stadi",
           "events": [
-            "13' Arthur Masuaku (Yellow Card)"
+            "13' Arthur Masuaku (Yellow Card)",
+            "24' Juan (Goal)"
           ],
           "live": true
         },
@@ -332,7 +333,7 @@
           "away": "Valencia",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/94.png",
           "score": "1 - 0",
-          "detail": "CANLI 24'",
+          "detail": "CANLI 25'",
           "venue": "Riyadh Air Metropolitano",
           "events": [
             "18' Copete (Own Goal)"
@@ -387,7 +388,7 @@
           "away": "AS Roma",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/104.png",
           "score": "2 - 1",
-          "detail": "CANLI 90'",
+          "detail": "CANLI 90'+1'",
           "venue": "Olimpico",
           "events": [
             "4' Tijjani Noslin (Goal)",
@@ -400,7 +401,8 @@
             "71' Mile Svilar (Yellow Card)",
             "73' Mattia Zaccagni (Penalty - Scored)",
             "80' Mario Hermoso (Yellow Card)",
-            "84' Oliver Provstgaard (Yellow Card)"
+            "84' Oliver Provstgaard (Yellow Card)",
+            "90' Nicolò Rovella (Yellow Card)"
           ],
           "live": true
         },
