@@ -1,5 +1,5 @@
 {
-  "updated_at": "14.12.2026 23:05",
+  "updated_at": "14.12.2026 23:06",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -225,7 +225,7 @@
           "away": "Spurs",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/367.png",
           "score": "0 - 0",
-          "detail": "CANLI 4'",
+          "detail": "CANLI 5'",
           "venue": "The MKM Stadium",
           "events": [],
           "live": true
@@ -242,7 +242,7 @@
           "away": "Celta Vigo",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/85.png",
           "score": "0 - 0",
-          "detail": "CANLI 3'",
+          "detail": "CANLI 4'",
           "venue": "RCDE Stadium",
           "events": [],
           "live": true
