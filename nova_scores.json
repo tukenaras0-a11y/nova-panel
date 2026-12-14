@@ -1,5 +1,5 @@
 {
-  "updated_at": "14.12.2026 20:29",
+  "updated_at": "14.12.2026 20:30",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -11,9 +11,11 @@
           "away": "Besiktas",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/1895.png",
           "score": "0 - 0",
-          "detail": "CANLI 27'",
+          "detail": "CANLI 28'",
           "venue": "Gaziantep Stadium",
-          "events": [],
+          "events": [
+            "26' Myenty Abena (Yellow Card)"
+          ],
           "live": true
         }
       ]
