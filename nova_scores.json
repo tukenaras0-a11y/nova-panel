@@ -1,5 +1,5 @@
 {
-  "updated_at": "14.12.2026 11:03",
+  "updated_at": "14.12.2026 11:04",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -283,106 +283,14 @@
       "matches": [
         {
           "league": "Premier Lig",
-          "home": "Arsenal",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/359.png",
-          "away": "Bournemouth",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/349.png",
-          "score": "4 - 1",
-          "detail": "FT",
-          "venue": "Emirates Stadium",
-          "events": [
-            "9' Kai Havertz (Penalty - Scored)",
-            "32' James Hill (Goal - Header)",
-            "52' Martin Ødegaard (Penalty - Scored)",
-            "56' Bruno Guimarães (Goal)",
-            "75' Martin Ødegaard (Goal)",
-            "90'+3' Ryan Christie (Yellow Card)"
-          ],
-          "live": false
-        },
-        {
-          "league": "Premier Lig",
-          "home": "Brighton",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/331.png",
-          "away": "Everton",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/368.png",
-          "score": "2 - 1",
-          "detail": "FT",
-          "venue": "American Express Stadium",
-          "events": [
-            "21' Pascal Gross (Goal)",
-            "39' Pascal Struijk (Yellow Card)",
-            "40' Jack Grealish (Yellow Card)",
-            "59' Mats Wieffer (Yellow Card)",
-            "61' Charalambos Kostoulas (Goal)",
-            "72' Tyler Dibling (Goal)",
-            "90'+2' Charly Alcaraz (Yellow Card)",
-            "90'+4'  (Yellow Card)"
-          ],
-          "live": false
-        },
-        {
-          "league": "Premier Lig",
-          "home": "Sunderland",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/366.png",
-          "away": "Nottm Forest",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/393.png",
-          "score": "2 - 2",
-          "detail": "FT",
-          "venue": "Stadium of Light",
-          "events": [
-            "4' Wilson Isidor (Goal)",
-            "45'+2' Dan Ndoye (Goal)",
-            "52' Liam Delap (Goal)",
-            "56' Luke O'Nien (Yellow Card)",
-            "61' Luke O'Nien (Goal)",
-            "71' Ousmane Diomande (Yellow Card)",
-            "81' Murillo (Yellow Card)",
-            "86' Nordi Mukiele (Yellow Card)",
-            "90'+5' Ibrahim Sangaré (Yellow Card)"
-          ],
-          "live": false
-        },
-        {
-          "league": "Premier Lig",
-          "home": "Coventry",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/388.png",
-          "away": "Aston Villa",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/362.png",
-          "score": "0 - 6",
-          "detail": "FT",
-          "venue": "Coventry Building Society Arena",
-          "events": [
-            "13' Nicolas Jackson (Goal)",
-            "18' Johan Manzambi (Goal)",
-            "40' Milan van Ewijk (Yellow Card)",
-            "49' Nicolas Jackson (Goal)",
-            "51' Johan Manzambi (Yellow Card)",
-            "52' Victor Lindelöf (Yellow Card)",
-            "68' Gustavo Hamer (Yellow Card)",
-            "78' Alysson (Goal)",
-            "80' Alysson (Goal)",
-            "89' Nicolas Jackson (Goal)"
-          ],
-          "live": false
-        },
-        {
-          "league": "Premier Lig",
-          "home": "C Palace",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/384.png",
-          "away": "Man Utd",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/360.png",
-          "score": "2 - 1",
-          "detail": "FT",
-          "venue": "Selhurst Park",
-          "events": [
-            "14' Yéremy Pino (Yellow Card)",
-            "35' Jean-Philippe Mateta (Goal)",
-            "59' Jean-Philippe Mateta (Goal)",
-            "61' Bryan Mbeumo (Yellow Card)",
-            "81' Bryan Mbeumo (Goal)",
-            "90'+6' Daichi Kamada (Yellow Card)"
-          ],
+          "home": "Hull",
+          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/306.png",
+          "away": "Spurs",
+          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/367.png",
+          "score": "VS",
+          "detail": "Scheduled",
+          "venue": "The MKM Stadium",
+          "events": [],
           "live": false
         }
       ]
