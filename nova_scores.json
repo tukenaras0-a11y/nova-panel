@@ -1,5 +1,5 @@
 {
-  "updated_at": "14.12.2026 21:50",
+  "updated_at": "14.12.2026 21:51",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -11,13 +11,14 @@
           "away": "Besiktas",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/1895.png",
           "score": "1 - 2",
-          "detail": "CANLI 89'",
+          "detail": "CANLI 90'",
           "venue": "Gaziantep Stadium",
           "events": [
             "26' Myenty Abena (Yellow Card)",
             "74' Oh Hyeon-Gyu (Goal)",
             "78' Oh Hyeon-Gyu (Goal)",
-            "87' Sontje Hansen (Goal)"
+            "87' Sontje Hansen (Goal)",
+            "89' Orkun Kökçü (Yellow Card)"
           ],
           "live": true
         }
