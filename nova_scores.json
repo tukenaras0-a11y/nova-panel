@@ -1,5 +1,5 @@
 {
-  "updated_at": "14.12.2026 22:51",
+  "updated_at": "14.12.2026 22:52",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -259,9 +259,11 @@
           "away": "Monza",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/4007.png",
           "score": "0 - 0",
-          "detail": "CANLI 5'",
+          "detail": "CANLI 6'",
           "venue": "Allianz Stadium",
-          "events": [],
+          "events": [
+            "5' Kerim Alajbegovic (Yellow Card)"
+          ],
           "live": true
         },
         {
