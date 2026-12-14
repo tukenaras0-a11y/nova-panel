@@ -1,5 +1,5 @@
 {
-  "updated_at": "15.12.2026 00:50",
+  "updated_at": "15.12.2026 00:51",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -225,7 +225,7 @@
           "away": "Spurs",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/367.png",
           "score": "2 - 0",
-          "detail": "CANLI 90'",
+          "detail": "CANLI 90'+1'",
           "venue": "The MKM Stadium",
           "events": [
             "10' Antonín Kinsky (Own Goal)",
@@ -234,7 +234,8 @@
             "21' Oliver McBurnie (Yellow Card)",
             "31' John Egan (Yellow Card)",
             "51' Ryan Giles (Yellow Card)",
-            "54' Marcos Senesi (Yellow Card)"
+            "54' Marcos Senesi (Yellow Card)",
+            "90'+1' Rodrigo Bentancur (Yellow Card)"
           ],
           "live": true
         }
