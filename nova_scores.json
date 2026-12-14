@@ -1,5 +1,5 @@
 {
-  "updated_at": "14.12.2026 21:01",
+  "updated_at": "14.12.2026 21:02",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -253,10 +253,11 @@
           "away": "Genoa",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/3263.png",
           "score": "1 - 0",
-          "detail": "CANLI 31'",
+          "detail": "CANLI 32'",
           "venue": "New Balance Arena",
           "events": [
-            "28' Eljif Elmas (Goal - Volley)"
+            "28' Eljif Elmas (Goal - Volley)",
+            "31' Mario Mitaj (Yellow Card)"
           ],
           "live": true
         },
