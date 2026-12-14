@@ -1,5 +1,5 @@
 {
-  "updated_at": "14.12.2026 21:44",
+  "updated_at": "14.12.2026 21:45",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -11,7 +11,7 @@
           "away": "Besiktas",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/1895.png",
           "score": "0 - 2",
-          "detail": "CANLI 83'",
+          "detail": "CANLI 84'",
           "venue": "Gaziantep Stadium",
           "events": [
             "26' Myenty Abena (Yellow Card)",
@@ -254,11 +254,11 @@
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/105.png",
           "away": "Genoa",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/3263.png",
-          "score": "1 - 0",
-          "detail": "CANLI 56'",
+          "score": "2 - 0",
+          "detail": "CANLI 58'",
           "venue": "New Balance Arena",
           "events": [
-            "28' Eljif Elmas (Goal - Volley)",
+            "28' Eljif Elmas (Goal)",
             "31' Mario Mitaj (Yellow Card)",
             "45'+1' Giorgio Scalvini (Yellow Card)",
             "56' Nikola Krstovic (Goal)"
