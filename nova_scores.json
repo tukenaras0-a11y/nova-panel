@@ -1,5 +1,5 @@
 {
-  "updated_at": "15.12.2026 00:59",
+  "updated_at": "15.12.2026 01:00",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -252,7 +252,7 @@
           "away": "Celta Vigo",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/85.png",
           "score": "1 - 1",
-          "detail": "CANLI 90'+9'",
+          "detail": "FT",
           "venue": "RCDE Stadium",
           "events": [
             "16' Javi Hernandez (Goal)",
@@ -263,7 +263,7 @@
             "90'+3' Aleix Febas (Yellow Card)",
             "90'+4' Aleix Febas (Red Card)"
           ],
-          "live": true
+          "live": false
         }
       ]
     },
