@@ -1,5 +1,5 @@
 {
-  "updated_at": "14.12.2026 22:19",
+  "updated_at": "14.12.2026 22:20",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -258,14 +258,15 @@
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/105.png",
           "away": "Genoa",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/3263.png",
-          "score": "2 - 0",
-          "detail": "CANLI 90'+1'",
+          "score": "3 - 0",
+          "detail": "CANLI 90'+3'",
           "venue": "New Balance Arena",
           "events": [
             "28' Eljif Elmas (Goal)",
             "31' Mario Mitaj (Yellow Card)",
             "45'+1' Giorgio Scalvini (Yellow Card)",
-            "56' Nikola Krstovic (Goal)"
+            "56' Nikola Krstovic (Goal)",
+            "90'+1' Gianluca Scamacca (Goal)"
           ],
           "live": true
         },
