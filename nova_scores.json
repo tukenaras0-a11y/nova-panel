@@ -1,5 +1,5 @@
 {
-  "updated_at": "15.12.2026 00:20",
+  "updated_at": "15.12.2026 00:21",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -225,7 +225,7 @@
           "away": "Spurs",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/367.png",
           "score": "2 - 0",
-          "detail": "CANLI 60'",
+          "detail": "CANLI 61'",
           "venue": "The MKM Stadium",
           "events": [
             "10' Antonín Kinsky (Own Goal)",
@@ -270,14 +270,15 @@
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/111.png",
           "away": "Monza",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/4007.png",
-          "score": "1 - 0",
+          "score": "1 - 1",
           "detail": "CANLI 78'",
           "venue": "Allianz Stadium",
           "events": [
             "5' Kerim Alajbegovic (Yellow Card)",
             "15' Jan Ziólkowski (Yellow Card)",
             "35' Nick Woltemade (Goal)",
-            "40' Jay Robinson (Yellow Card)"
+            "40' Jay Robinson (Yellow Card)",
+            "77' Idrissa Touré (Goal)"
           ],
           "live": true
         },
