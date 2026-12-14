@@ -1,5 +1,5 @@
 {
-  "updated_at": "14.12.2026 23:29",
+  "updated_at": "14.12.2026 23:30",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -225,7 +225,7 @@
           "away": "Spurs",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/367.png",
           "score": "2 - 0",
-          "detail": "CANLI 28'",
+          "detail": "CANLI 30'",
           "venue": "The MKM Stadium",
           "events": [
             "10' Antonín Kinsky (Own Goal)",
@@ -247,10 +247,11 @@
           "away": "Celta Vigo",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/85.png",
           "score": "1 - 0",
-          "detail": "CANLI 26'",
+          "detail": "CANLI 28'",
           "venue": "RCDE Stadium",
           "events": [
-            "16' Javi Hernandez (Goal)"
+            "16' Javi Hernandez (Goal)",
+            "25' Javi Rodríguez (Yellow Card)"
           ],
           "live": true
         }
@@ -266,7 +267,7 @@
           "away": "Monza",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/4007.png",
           "score": "1 - 0",
-          "detail": "CANLI 43'",
+          "detail": "CANLI 45'",
           "venue": "Allianz Stadium",
           "events": [
             "5' Kerim Alajbegovic (Yellow Card)",
