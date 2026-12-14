@@ -1,5 +1,5 @@
 {
-  "updated_at": "15.12.2026 00:30",
+  "updated_at": "15.12.2026 00:31",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -250,7 +250,7 @@
           "away": "Celta Vigo",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/85.png",
           "score": "1 - 0",
-          "detail": "CANLI 71'",
+          "detail": "CANLI 72'",
           "venue": "RCDE Stadium",
           "events": [
             "16' Javi Hernandez (Goal)",
@@ -270,8 +270,8 @@
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/111.png",
           "away": "Monza",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/4007.png",
-          "score": "1 - 1",
-          "detail": "CANLI 88'",
+          "score": "1 - 2",
+          "detail": "CANLI 89'",
           "venue": "Allianz Stadium",
           "events": [
             "5' Kerim Alajbegovic (Yellow Card)",
