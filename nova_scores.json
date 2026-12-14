@@ -1,5 +1,5 @@
 {
-  "updated_at": "15.12.2026 00:10",
+  "updated_at": "15.12.2026 00:11",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -225,7 +225,7 @@
           "away": "Spurs",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/367.png",
           "score": "2 - 0",
-          "detail": "CANLI 50'",
+          "detail": "CANLI 51'",
           "venue": "The MKM Stadium",
           "events": [
             "10' Antonín Kinsky (Own Goal)",
@@ -248,7 +248,7 @@
           "away": "Celta Vigo",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/85.png",
           "score": "1 - 0",
-          "detail": "CANLI 51'",
+          "detail": "CANLI 52'",
           "venue": "RCDE Stadium",
           "events": [
             "16' Javi Hernandez (Goal)",
