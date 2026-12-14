@@ -1,90 +1,19 @@
 {
-  "updated_at": "14.12.2026 11:10",
+  "updated_at": "14.12.2026 11:11",
   "leagues": [
     {
       "name": "Süper Lig",
       "matches": [
         {
           "league": "Süper Lig",
-          "home": "Kocaelispor",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/995.png",
-          "away": "Genclerbirli",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/996.png",
-          "score": "2 - 1",
-          "detail": "FT",
-          "venue": "Yildiz Entegre Kocaeli Stadyumu",
-          "events": [
-            "3' Makana Baku (Goal)",
-            "18' Ousmane Diabate (Yellow Card)",
-            "31' Franco Tongya (Penalty - Scored)",
-            "35'  (Yellow Card)",
-            "37' Florian Ayé (Goal)",
-            "67' Cheikh Niasse (Yellow Card)",
-            "80' Berkan Kutlu (Yellow Card)",
-            "87' Adama Traoré (Yellow Card)",
-            "89' Mahamadou Susoho (Yellow Card)",
-            "89' Ogulcan Ülgün (Yellow Card)",
-            "90'+2' Pedro Pereira (Yellow Card)"
-          ],
-          "live": false
-        },
-        {
-          "league": "Süper Lig",
-          "home": "Caykur Rizespor",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/7656.png",
-          "away": "Istanbul BB",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/7914.png",
-          "score": "2 - 0",
-          "detail": "FT",
-          "venue": "Estadio Caykur Didi",
-          "events": [
-            "30' Tayyib Talha Sanuc (Goal)",
-            "45'+2' Moussa Diakité (Yellow Card)",
-            "60' Gennaro Borrelli (Goal)",
-            "75' Jakub Kaluzinski (Yellow Card)"
-          ],
-          "live": false
-        },
-        {
-          "league": "Süper Lig",
-          "home": "Goztepe",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/789.png",
-          "away": "Konyaspor",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/7648.png",
-          "score": "3 - 1",
-          "detail": "FT",
-          "venue": "Göztepe Gürsel Aksel Stadi",
-          "events": [
-            "13' Arthur Masuaku (Yellow Card)",
-            "24' Juan (Goal)",
-            "43' Rhaldney (Yellow Card)",
-            "46' Marko Jevtovic (Goal)",
-            "61' André Henrique (Goal)",
-            "62' Deniz Turuc (Yellow Card)",
-            "67' Arif Bosluk (Red Card)",
-            "77' Juan (Goal)"
-          ],
-          "live": false
-        },
-        {
-          "league": "Süper Lig",
-          "home": "Fenerbahce",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/436.png",
-          "away": "Trabzonspor",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/997.png",
-          "score": "3 - 1",
-          "detail": "FT",
-          "venue": "Şükrü Saracoğlu Stadium",
-          "events": [
-            "10' Mohamed Salah (Goal)",
-            "27' Stefan Savic (Yellow Card)",
-            "44' Milan Skriniar (Goal)",
-            "46' Vedat Muriqi (Goal)",
-            "49' Fabinho (Yellow Card)",
-            "51' Mason Greenwood (Goal)",
-            "67' Archie Brown (Yellow Card)",
-            "70' Mason Greenwood (Yellow Card)"
-          ],
+          "home": "Gaziantep",
+          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/20070.png",
+          "away": "Besiktas",
+          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/1895.png",
+          "score": "VS",
+          "detail": "Scheduled",
+          "venue": "Gaziantep Stadium",
+          "events": [],
           "live": false
         }
       ]
@@ -317,91 +246,26 @@
       "matches": [
         {
           "league": "Serie A",
-          "home": "Lazio",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/112.png",
-          "away": "AS Roma",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/104.png",
-          "score": "2 - 1",
-          "detail": "FT",
-          "venue": "Olimpico",
-          "events": [
-            "4' Tijjani Noslin (Goal)",
-            "31' Donyell Malen (Goal - Header)",
-            "39' Paulo Dybala (Yellow Card)",
-            "42' Diogo Leite (Yellow Card)",
-            "45'+4'  (Red Card)",
-            "45'+6' Leonardo Balerdi (Yellow Card)",
-            "46' Evan Ndicka (Yellow Card)",
-            "71' Mile Svilar (Yellow Card)",
-            "73' Mattia Zaccagni (Penalty - Scored)",
-            "80' Mario Hermoso (Yellow Card)",
-            "84' Oliver Provstgaard (Yellow Card)",
-            "90' Nicolò Rovella (Yellow Card)",
-            "90'+4' Santiago Castro (Yellow Card)",
-            "90'+4' Luca Pellegrini (Yellow Card)"
-          ],
+          "home": "Atalanta",
+          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/105.png",
+          "away": "Genoa",
+          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/3263.png",
+          "score": "VS",
+          "detail": "Scheduled",
+          "venue": "New Balance Arena",
+          "events": [],
           "live": false
         },
         {
           "league": "Serie A",
-          "home": "Inter Milan",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/110.png",
-          "away": "Torino",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/239.png",
-          "score": "3 - 3",
-          "detail": "FT",
-          "venue": "San Siro",
-          "events": [
-            "8' Ché Adams (Goal)",
-            "14' Nicolò Barella (Goal - Header)",
-            "29' Rolando Mandragora (Goal)",
-            "50' Lautaro Martínez (Goal)",
-            "60' Giovanni Simeone (Goal - Header)",
-            "62' Pietro Comuzzo (Yellow Card)",
-            "62'  (Yellow Card)",
-            "84' Pietro Comuzzo (Red Card)",
-            "89' Lautaro Martínez (Goal - Header)",
-            "90'+2' Djed Spence (Yellow Card)"
-          ],
-          "live": false
-        },
-        {
-          "league": "Serie A",
-          "home": "Parma",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/115.png",
-          "away": "Fiorentina",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/109.png",
-          "score": "1 - 0",
-          "detail": "FT",
-          "venue": "Ennio Tardini",
-          "events": [
-            "11' Álex Jiménez (Yellow Card)",
-            "38' Nesta Elphege (Goal - Header)",
-            "43' João Mário (Yellow Card)",
-            "44' Pontus Almqvist (Yellow Card)",
-            "67' Abdoulaye Ndiaye (Yellow Card)",
-            "81' Adrián Bernabé (Yellow Card)",
-            "87' José Romero (Yellow Card)",
-            "90'+1' Emanuele Valeri (Yellow Card)"
-          ],
-          "live": false
-        },
-        {
-          "league": "Serie A",
-          "home": "Napoli",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/114.png",
-          "away": "Milan",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/103.png",
-          "score": "1 - 1",
-          "detail": "FT",
-          "venue": "Stadio Diego Armando Maradona",
-          "events": [
-            "46' Christian Pulisic (Goal)",
-            "52' Scott McTominay (Goal)",
-            "73' Mathías Olivera (Yellow Card)",
-            "90'+2' Luka Modric (Yellow Card)",
-            "90'+4' Gonçalo Ramos (Yellow Card)"
-          ],
+          "home": "Juventus",
+          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/111.png",
+          "away": "Monza",
+          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/4007.png",
+          "score": "VS",
+          "detail": "Scheduled",
+          "venue": "Allianz Stadium",
+          "events": [],
           "live": false
         }
       ]
