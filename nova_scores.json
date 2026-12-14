@@ -1,5 +1,5 @@
 {
-  "updated_at": "14.12.2026 22:22",
+  "updated_at": "14.12.2026 22:23",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -259,7 +259,7 @@
           "away": "Genoa",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/3263.png",
           "score": "3 - 0",
-          "detail": "CANLI 90'+5'",
+          "detail": "FT",
           "venue": "New Balance Arena",
           "events": [
             "28' Eljif Elmas (Goal)",
@@ -268,7 +268,7 @@
             "56' Nikola Krstovic (Goal)",
             "90'+1' Gianluca Scamacca (Goal)"
           ],
-          "live": true
+          "live": false
         },
         {
           "league": "Serie A",
