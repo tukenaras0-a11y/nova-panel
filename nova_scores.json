@@ -1,5 +1,5 @@
 {
-  "updated_at": "14.12.2026 22:46",
+  "updated_at": "14.12.2026 22:47",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -254,6 +254,18 @@
       "matches": [
         {
           "league": "Serie A",
+          "home": "Juventus",
+          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/111.png",
+          "away": "Monza",
+          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/4007.png",
+          "score": "0 - 0",
+          "detail": "CANLI 1'",
+          "venue": "Allianz Stadium",
+          "events": [],
+          "live": true
+        },
+        {
+          "league": "Serie A",
           "home": "Atalanta",
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/105.png",
           "away": "Genoa",
@@ -268,18 +280,6 @@
             "56' Nikola Krstovic (Goal)",
             "90'+1' Gianluca Scamacca (Goal)"
           ],
-          "live": false
-        },
-        {
-          "league": "Serie A",
-          "home": "Juventus",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/111.png",
-          "away": "Monza",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/4007.png",
-          "score": "VS",
-          "detail": "Scheduled",
-          "venue": "Allianz Stadium",
-          "events": [],
           "live": false
         }
       ]
