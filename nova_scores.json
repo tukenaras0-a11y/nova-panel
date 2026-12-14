@@ -1,5 +1,5 @@
 {
-  "updated_at": "14.12.2026 23:21",
+  "updated_at": "14.12.2026 23:22",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -224,12 +224,13 @@
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/306.png",
           "away": "Spurs",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/367.png",
-          "score": "1 - 0",
-          "detail": "CANLI 20'",
+          "score": "2 - 0",
+          "detail": "CANLI 21'",
           "venue": "The MKM Stadium",
           "events": [
             "10' Antonín Kinsky (Own Goal)",
-            "12' Matt Crooks (Yellow Card)"
+            "12' Matt Crooks (Yellow Card)",
+            "21' Oliver McBurnie (Penalty - Scored)"
           ],
           "live": true
         }
@@ -245,7 +246,7 @@
           "away": "Celta Vigo",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/85.png",
           "score": "1 - 0",
-          "detail": "CANLI 18'",
+          "detail": "CANLI 20'",
           "venue": "RCDE Stadium",
           "events": [
             "16' Javi Hernandez (Goal)"
@@ -263,12 +264,13 @@
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/111.png",
           "away": "Monza",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/4007.png",
-          "score": "0 - 0",
-          "detail": "CANLI 35'",
+          "score": "1 - 0",
+          "detail": "CANLI 36'",
           "venue": "Allianz Stadium",
           "events": [
             "5' Kerim Alajbegovic (Yellow Card)",
-            "15' Jan Ziólkowski (Yellow Card)"
+            "15' Jan Ziólkowski (Yellow Card)",
+            "35' Nick Woltemade (Goal)"
           ],
           "live": true
         },
