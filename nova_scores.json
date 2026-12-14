@@ -1,5 +1,5 @@
 {
-  "updated_at": "14.12.2026 21:55",
+  "updated_at": "14.12.2026 21:56",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -11,7 +11,7 @@
           "away": "Besiktas",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/1895.png",
           "score": "1 - 3",
-          "detail": "CANLI 90'+4'",
+          "detail": "CANLI 90'+5'",
           "venue": "Gaziantep Stadium",
           "events": [
             "26' Myenty Abena (Yellow Card)",
@@ -19,7 +19,8 @@
             "78' Oh Hyeon-Gyu (Goal)",
             "87' Sontje Hansen (Goal)",
             "89' Orkun Kökçü (Yellow Card)",
-            "90'+3' Dusan Vlahovic (Goal)"
+            "90'+3' Dusan Vlahovic (Goal)",
+            "90'+4' Sontje Hansen (Yellow Card)"
           ],
           "live": true
         }
@@ -258,7 +259,7 @@
           "away": "Genoa",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/3263.png",
           "score": "2 - 0",
-          "detail": "CANLI 67'",
+          "detail": "CANLI 68'",
           "venue": "New Balance Arena",
           "events": [
             "28' Eljif Elmas (Goal)",
