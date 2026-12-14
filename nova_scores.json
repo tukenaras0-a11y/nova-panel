@@ -1,5 +1,5 @@
 {
-  "updated_at": "15.12.2026 00:14",
+  "updated_at": "15.12.2026 00:15",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -225,7 +225,7 @@
           "away": "Spurs",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/367.png",
           "score": "2 - 0",
-          "detail": "CANLI 54'",
+          "detail": "CANLI 55'",
           "venue": "The MKM Stadium",
           "events": [
             "10' Antonín Kinsky (Own Goal)",
@@ -233,7 +233,8 @@
             "21' Oliver McBurnie (Penalty - Scored)",
             "21' Oliver McBurnie (Yellow Card)",
             "31' John Egan (Yellow Card)",
-            "51' Ryan Giles (Yellow Card)"
+            "51' Ryan Giles (Yellow Card)",
+            "54' Marcos Senesi (Yellow Card)"
           ],
           "live": true
         }
@@ -249,7 +250,7 @@
           "away": "Celta Vigo",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/85.png",
           "score": "1 - 0",
-          "detail": "CANLI 55'",
+          "detail": "CANLI 56'",
           "venue": "RCDE Stadium",
           "events": [
             "16' Javi Hernandez (Goal)",
@@ -270,7 +271,7 @@
           "away": "Monza",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/4007.png",
           "score": "1 - 0",
-          "detail": "CANLI 72'",
+          "detail": "CANLI 73'",
           "venue": "Allianz Stadium",
           "events": [
             "5' Kerim Alajbegovic (Yellow Card)",
