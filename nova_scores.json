@@ -1,5 +1,5 @@
 {
-  "updated_at": "14.12.2026 11:04",
+  "updated_at": "14.12.2026 11:05",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -300,90 +300,14 @@
       "matches": [
         {
           "league": "La Liga",
-          "home": "Atlético",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/1068.png",
-          "away": "Valencia",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/94.png",
-          "score": "2 - 2",
-          "detail": "FT",
-          "venue": "Riyadh Air Metropolitano",
-          "events": [
-            "18' Copete (Own Goal)",
-            "29' Umar Sadiq (Goal)",
-            "33' Guido Rodríguez (Yellow Card)",
-            "34' Alejandro Grimaldo (Goal - Free-kick)",
-            "42' Pablo Barrios (Yellow Card)",
-            "44' Arnaut Danjuma (Goal)",
-            "45'+1' Giuliano Simeone (Yellow Card)",
-            "87' Hugo Duro (Red Card)",
-            "90'+1' Jonathan David (Yellow Card)"
-          ],
-          "live": false
-        },
-        {
-          "league": "La Liga",
-          "home": "Deportivo",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/90.png",
-          "away": "Athletic",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/93.png",
-          "score": "1 - 1",
-          "detail": "FT",
-          "venue": "Riazor",
-          "events": [
-            "19' Bil Nsongo (Goal)",
-            "56' Aitor Paredes (Yellow Card)",
-            "79'  (Yellow Card)",
-            "82' José María Giménez (Yellow Card)",
-            "85' Diego Villares (Own Goal)",
-            "87' Luismi Cruz (Yellow Card)"
-          ],
-          "live": false
-        },
-        {
-          "league": "La Liga",
-          "home": "Real Sociedad",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/89.png",
-          "away": "Getafe",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/2922.png",
-          "score": "2 - 0",
-          "detail": "FT",
-          "venue": "Reale Arena",
-          "events": [
-            "17' Aihen Muñoz (Yellow Card)",
-            "32' Mamadou Sarr (Yellow Card)",
-            "32' Carlos Soler (Yellow Card)",
-            "36' Carlos Soler (Goal)",
-            "45'+4' Martín Satriano (Yellow Card)",
-            "53' Jon Gorrotxategi (Yellow Card)",
-            "58'  (Yellow Card)",
-            "62' Zaid Romero (Yellow Card)",
-            "63' Mikel Oyarzabal (Penalty - Scored)",
-            "88' Davinchi (Red Card)",
-            "90'+2' Luka Sucic (Yellow Card)",
-            "90'+2' Nemanja Gudelj (Yellow Card)"
-          ],
-          "live": false
-        },
-        {
-          "league": "La Liga",
-          "home": "Real Madrid",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/86.png",
-          "away": "Osasuna",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/97.png",
-          "score": "5 - 0",
-          "detail": "FT",
-          "venue": "Santiago Bernabéu",
-          "events": [
-            "20' Raúl Moro (Yellow Card)",
-            "23' Kylian Mbappé (Penalty - Scored)",
-            "27' Valentin Rosier (Yellow Card)",
-            "51' Bernardo Silva (Goal)",
-            "65'  (Yellow Card)",
-            "69' Arda Güler (Goal)",
-            "73' Álvaro Carreras (Yellow Card)",
-            "77' Vinícius Júnior (Goal)",
-            "87' Carlos Espí (Goal)"
-          ],
+          "home": "Espanyol",
+          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/88.png",
+          "away": "Celta Vigo",
+          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/85.png",
+          "score": "VS",
+          "detail": "Scheduled",
+          "venue": "RCDE Stadium",
+          "events": [],
           "live": false
         }
       ]
