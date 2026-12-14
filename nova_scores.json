@@ -1,5 +1,5 @@
 {
-  "updated_at": "14.12.2026 23:09",
+  "updated_at": "14.12.2026 23:10",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -225,7 +225,7 @@
           "away": "Spurs",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/367.png",
           "score": "0 - 0",
-          "detail": "CANLI 8'",
+          "detail": "CANLI 9'",
           "venue": "The MKM Stadium",
           "events": [],
           "live": true
@@ -242,7 +242,7 @@
           "away": "Celta Vigo",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/85.png",
           "score": "0 - 0",
-          "detail": "CANLI 7'",
+          "detail": "CANLI 8'",
           "venue": "RCDE Stadium",
           "events": [],
           "live": true
@@ -259,7 +259,7 @@
           "away": "Monza",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/4007.png",
           "score": "0 - 0",
-          "detail": "CANLI 23'",
+          "detail": "CANLI 25'",
           "venue": "Allianz Stadium",
           "events": [
             "5' Kerim Alajbegovic (Yellow Card)",
