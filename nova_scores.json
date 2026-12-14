@@ -1,5 +1,5 @@
 {
-  "updated_at": "14.12.2026 23:22",
+  "updated_at": "14.12.2026 23:23",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -225,12 +225,13 @@
           "away": "Spurs",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/367.png",
           "score": "2 - 0",
-          "detail": "CANLI 21'",
+          "detail": "CANLI 22'",
           "venue": "The MKM Stadium",
           "events": [
             "10' Antonín Kinsky (Own Goal)",
             "12' Matt Crooks (Yellow Card)",
-            "21' Oliver McBurnie (Penalty - Scored)"
+            "21' Oliver McBurnie (Penalty - Scored)",
+            "21' Oliver McBurnie (Yellow Card)"
           ],
           "live": true
         }
@@ -265,7 +266,7 @@
           "away": "Monza",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/4007.png",
           "score": "1 - 0",
-          "detail": "CANLI 36'",
+          "detail": "CANLI 37'",
           "venue": "Allianz Stadium",
           "events": [
             "5' Kerim Alajbegovic (Yellow Card)",
@@ -296,72 +297,7 @@
     },
     {
       "name": "Bundesliga",
-      "matches": [
-        {
-          "league": "Bundesliga",
-          "home": "Mainz",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/2950.png",
-          "away": "Freiburg",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/126.png",
-          "score": "1 - 4",
-          "detail": "FT",
-          "venue": "MEWA ARENA",
-          "events": [
-            "1' Ransford-Yeboah Königsdörffer (Goal)",
-            "8' Igor Matanovic (Goal - Header)",
-            "35' Igor Matanovic (Goal)",
-            "37' Philipp Lienhart (Yellow Card)",
-            "39' Nadiem Amiri (Yellow Card)",
-            "42' Silvan Widmer (Yellow Card)",
-            "48' Fabio Gruber (Yellow Card)",
-            "77' Anthony Caci (Yellow Card)",
-            "79' Niklas Beste (Goal - Free-kick)",
-            "86' Yuito Suzuki (Goal)"
-          ],
-          "live": false
-        },
-        {
-          "league": "Bundesliga",
-          "home": "Hoffenheim",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/7911.png",
-          "away": "Bayern",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/132.png",
-          "score": "3 - 1",
-          "detail": "FT",
-          "venue": "PreZero Arena",
-          "events": [
-            "19' Adam Hlozek (Penalty - Scored)",
-            "29' Nathaniel Brown (Goal)",
-            "55' Leon Avdullahu (Yellow Card)",
-            "65' Adam Hlozek (Goal)",
-            "81' Tim Lemperle (Yellow Card)",
-            "85' Fisnik Asllani (Goal)",
-            "90'+3' Wouter Burger (Yellow Card)"
-          ],
-          "live": false
-        },
-        {
-          "league": "Bundesliga",
-          "home": "Bremen",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/137.png",
-          "away": "Leverkusen",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/131.png",
-          "score": "0 - 3",
-          "detail": "FT",
-          "venue": "Weserstadion",
-          "events": [
-            "24' Aleix García (Yellow Card)",
-            "26' Christian Kofane (Goal)",
-            "44' Marco Friedl (Yellow Card)",
-            "51' Afonso Moreira (Goal)",
-            "74' Marco Friedl (Red Card)",
-            "78' Senne Lynen (Yellow Card)",
-            "78' Jarell Quansah (Yellow Card)",
-            "88' Malik Tillman (Goal)"
-          ],
-          "live": false
-        }
-      ]
+      "matches": []
     }
   ]
 }
