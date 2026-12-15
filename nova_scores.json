@@ -1,27 +1,31 @@
 {
-  "updated_at": "15.12.2026 08:13",
+  "updated_at": "15.12.2026 08:14",
   "leagues": [
     {
       "name": "Süper Lig",
       "matches": [
         {
           "league": "Süper Lig",
-          "home": "Gaziantep",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/20070.png",
-          "away": "Besiktas",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/1895.png",
-          "score": "1 - 3",
-          "detail": "FT",
-          "venue": "Gaziantep Stadium",
-          "events": [
-            "26' Myenty Abena (Yellow Card)",
-            "74' Oh Hyeon-Gyu (Goal)",
-            "78' Oh Hyeon-Gyu (Goal)",
-            "87' Sontje Hansen (Goal)",
-            "89' Orkun Kökçü (Yellow Card)",
-            "90'+3' Dusan Vlahovic (Goal)",
-            "90'+4' Sontje Hansen (Yellow Card)"
-          ],
+          "home": "Amed SFK",
+          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/132335.png",
+          "away": "Goztepe",
+          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/789.png",
+          "score": "VS",
+          "detail": "Scheduled",
+          "venue": "Diyarbakir Stadyumu",
+          "events": [],
+          "live": false
+        },
+        {
+          "league": "Süper Lig",
+          "home": "Kasimpasa",
+          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/6870.png",
+          "away": "Fenerbahce",
+          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/436.png",
+          "score": "VS",
+          "detail": "Scheduled",
+          "venue": "Recep Tayyip Erdogan Stadium",
+          "events": [],
           "live": false
         }
       ]
