@@ -1,5 +1,5 @@
 {
-  "updated_at": "15.12.2026 17:01",
+  "updated_at": "15.12.2026 17:02",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -273,7 +273,32 @@
     },
     {
       "name": "Serie A",
-      "matches": []
+      "matches": [
+        {
+          "league": "Serie A",
+          "home": "Frosinone",
+          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/4057.png",
+          "away": "Lazio",
+          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/112.png",
+          "score": "VS",
+          "detail": "Scheduled",
+          "venue": "Stadio Benito Stirpe",
+          "events": [],
+          "live": false
+        },
+        {
+          "league": "Serie A",
+          "home": "Lecce",
+          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/113.png",
+          "away": "Inter Milan",
+          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/110.png",
+          "score": "VS",
+          "detail": "Scheduled",
+          "venue": "Via Del Mare",
+          "events": [],
+          "live": false
+        }
+      ]
     },
     {
       "name": "Bundesliga",
