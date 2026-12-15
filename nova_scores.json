@@ -1,34 +1,9 @@
 {
-  "updated_at": "16.12.2026 01:36",
+  "updated_at": "16.12.2026 01:37",
   "leagues": [
     {
       "name": "Süper Lig",
-      "matches": [
-        {
-          "league": "Süper Lig",
-          "home": "Amed SFK",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/132335.png",
-          "away": "Goztepe",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/789.png",
-          "score": "VS",
-          "detail": "Scheduled",
-          "venue": "Diyarbakir Stadyumu",
-          "events": [],
-          "live": false
-        },
-        {
-          "league": "Süper Lig",
-          "home": "Kasimpasa",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/6870.png",
-          "away": "Fenerbahce",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/436.png",
-          "score": "VS",
-          "detail": "Scheduled",
-          "venue": "Recep Tayyip Erdogan Stadium",
-          "events": [],
-          "live": false
-        }
-      ]
+      "matches": []
     },
     {
       "name": "Şampiyonlar Ligi",
