@@ -1,5 +1,5 @@
 {
-  "updated_at": "15.12.2026 08:05",
+  "updated_at": "15.12.2026 08:06",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -272,26 +272,40 @@
       "matches": [
         {
           "league": "Serie A",
-          "home": "Frosinone",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/4057.png",
-          "away": "Lazio",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/112.png",
-          "score": "VS",
-          "detail": "Scheduled",
-          "venue": "Stadio Benito Stirpe",
-          "events": [],
+          "home": "Atalanta",
+          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/105.png",
+          "away": "Genoa",
+          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/3263.png",
+          "score": "3 - 0",
+          "detail": "FT",
+          "venue": "New Balance Arena",
+          "events": [
+            "28' Eljif Elmas (Goal)",
+            "31' Mario Mitaj (Yellow Card)",
+            "45'+1' Giorgio Scalvini (Yellow Card)",
+            "56' Nikola Krstovic (Goal)",
+            "90'+1' Gianluca Scamacca (Goal)"
+          ],
           "live": false
         },
         {
           "league": "Serie A",
-          "home": "Lecce",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/113.png",
-          "away": "Inter Milan",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/110.png",
-          "score": "VS",
-          "detail": "Scheduled",
-          "venue": "Via Del Mare",
-          "events": [],
+          "home": "Juventus",
+          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/111.png",
+          "away": "Monza",
+          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/4007.png",
+          "score": "1 - 2",
+          "detail": "FT",
+          "venue": "Allianz Stadium",
+          "events": [
+            "5' Kerim Alajbegovic (Yellow Card)",
+            "15' Jan Ziólkowski (Yellow Card)",
+            "35' Nick Woltemade (Goal)",
+            "40' Jay Robinson (Yellow Card)",
+            "77' Idrissa Touré (Goal)",
+            "85'  (Yellow Card)",
+            "87' Federico Gatti (Own Goal)"
+          ],
           "live": false
         }
       ]
