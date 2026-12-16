@@ -1,5 +1,5 @@
 {
-  "updated_at": "16.12.2026 22:30",
+  "updated_at": "16.12.2026 22:31",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -286,56 +286,7 @@
     },
     {
       "name": "La Liga",
-      "matches": [
-        {
-          "league": "La Liga",
-          "home": "Sevilla",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/243.png",
-          "away": "Racing",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/87.png",
-          "score": "VS",
-          "detail": "Scheduled",
-          "venue": "Ramón Sánchez Pizjuán Stadium",
-          "events": [],
-          "live": false
-        },
-        {
-          "league": "La Liga",
-          "home": "Valencia",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/94.png",
-          "away": "Espanyol",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/88.png",
-          "score": "VS",
-          "detail": "Scheduled",
-          "venue": "Mestalla Stadium",
-          "events": [],
-          "live": false
-        },
-        {
-          "league": "La Liga",
-          "home": "Osasuna",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/97.png",
-          "away": "Villarreal",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/102.png",
-          "score": "VS",
-          "detail": "Scheduled",
-          "venue": "El Sadar",
-          "events": [],
-          "live": false
-        },
-        {
-          "league": "La Liga",
-          "home": "Barcelona",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/83.png",
-          "away": "Real Sociedad",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/89.png",
-          "score": "VS",
-          "detail": "Scheduled",
-          "venue": "Spotify Camp Nou",
-          "events": [],
-          "live": false
-        }
-      ]
+      "matches": []
     },
     {
       "name": "Serie A",
