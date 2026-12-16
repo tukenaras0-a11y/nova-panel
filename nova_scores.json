@@ -1,5 +1,5 @@
 {
-  "updated_at": "16.12.2026 08:06",
+  "updated_at": "16.12.2026 08:07",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -289,22 +289,50 @@
       "matches": [
         {
           "league": "La Liga",
-          "home": "Espanyol",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/88.png",
-          "away": "Celta Vigo",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/85.png",
-          "score": "1 - 1",
-          "detail": "FT",
-          "venue": "RCDE Stadium",
-          "events": [
-            "16' Javi Hernandez (Goal)",
-            "25' Javi Rodríguez (Yellow Card)",
-            "48' Javi Hernandez (Yellow Card)",
-            "84' Ilaix Moriba (Goal)",
-            "90'+2' Ferran Jutglà (Yellow Card)",
-            "90'+3' Aleix Febas (Yellow Card)",
-            "90'+4' Aleix Febas (Red Card)"
-          ],
+          "home": "Sevilla",
+          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/243.png",
+          "away": "Racing",
+          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/87.png",
+          "score": "VS",
+          "detail": "Scheduled",
+          "venue": "Ramón Sánchez Pizjuán Stadium",
+          "events": [],
+          "live": false
+        },
+        {
+          "league": "La Liga",
+          "home": "Valencia",
+          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/94.png",
+          "away": "Espanyol",
+          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/88.png",
+          "score": "VS",
+          "detail": "Scheduled",
+          "venue": "Mestalla Stadium",
+          "events": [],
+          "live": false
+        },
+        {
+          "league": "La Liga",
+          "home": "Osasuna",
+          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/97.png",
+          "away": "Villarreal",
+          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/102.png",
+          "score": "VS",
+          "detail": "Scheduled",
+          "venue": "El Sadar",
+          "events": [],
+          "live": false
+        },
+        {
+          "league": "La Liga",
+          "home": "Barcelona",
+          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/83.png",
+          "away": "Real Sociedad",
+          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/89.png",
+          "score": "VS",
+          "detail": "Scheduled",
+          "venue": "Spotify Camp Nou",
+          "events": [],
           "live": false
         }
       ]
