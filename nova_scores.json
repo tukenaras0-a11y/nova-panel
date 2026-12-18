@@ -1,5 +1,5 @@
 {
-  "updated_at": "18.12.2026 20:45",
+  "updated_at": "18.12.2026 20:46",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -11,7 +11,7 @@
           "away": "Goztepe",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/789.png",
           "score": "3 - 0",
-          "detail": "CANLI 44'",
+          "detail": "CANLI 45'",
           "venue": "Diyarbakir Stadyumu",
           "events": [
             "4' Gift Orban (Goal)",
@@ -27,7 +27,7 @@
           "away": "Fenerbahce",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/436.png",
           "score": "0 - 0",
-          "detail": "CANLI 43'",
+          "detail": "CANLI 44'",
           "venue": "Recep Tayyip Erdogan Stadium",
           "events": [
             "27' Mason Greenwood (Yellow Card)"
@@ -353,7 +353,7 @@
           "away": "Lazio",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/112.png",
           "score": "0 - 0",
-          "detail": "CANLI 13'",
+          "detail": "CANLI 14'",
           "venue": "Stadio Benito Stirpe",
           "events": [
             "8' Tomas Bobcek (Yellow Card)",
