@@ -1,5 +1,5 @@
 {
-  "updated_at": "18.12.2026 22:07",
+  "updated_at": "18.12.2026 22:08",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -35,7 +35,8 @@
             "27' Mason Greenwood (Yellow Card)",
             "62' Haris Hajradinovic (Yellow Card)",
             "68' Adrian Benedyczak (Yellow Card)",
-            "72' Thiemoko Diarra (Yellow Card)"
+            "72' Thiemoko Diarra (Yellow Card)",
+            "90'+2' Ali Yavuz Kol (Yellow Card)"
           ],
           "live": false
         }
@@ -358,7 +359,7 @@
           "away": "Lazio",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/112.png",
           "score": "0 - 6",
-          "detail": "CANLI 78'",
+          "detail": "CANLI 79'",
           "venue": "Stadio Benito Stirpe",
           "events": [
             "8' Tomas Bobcek (Yellow Card)",
