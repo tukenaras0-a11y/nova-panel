@@ -1,5 +1,5 @@
 {
-  "updated_at": "19.12.2026 00:01",
+  "updated_at": "19.12.2026 00:02",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -407,7 +407,7 @@
           "away": "Bremen",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/137.png",
           "score": "2 - 0",
-          "detail": "CANLI 71'",
+          "detail": "CANLI 72'",
           "venue": "Allianz Arena",
           "events": [
             "13' Luis Díaz (Goal)",
