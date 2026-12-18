@@ -1,5 +1,5 @@
 {
-  "updated_at": "18.12.2026 23:03",
+  "updated_at": "18.12.2026 23:04",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -358,11 +358,12 @@
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/113.png",
           "away": "Inter Milan",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/110.png",
-          "score": "0 - 1",
+          "score": "0 - 2",
           "detail": "CANLI 17'",
           "venue": "Via Del Mare",
           "events": [
-            "15' Pio Esposito (Goal)"
+            "15' Pio Esposito (Goal)",
+            "17' Nicolò Barella (Goal)"
           ],
           "live": true
         },
@@ -404,7 +405,7 @@
           "away": "Bremen",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/137.png",
           "score": "1 - 0",
-          "detail": "CANLI 33'",
+          "detail": "CANLI 34'",
           "venue": "Allianz Arena",
           "events": [
             "13' Luis Díaz (Goal)"
