@@ -1,5 +1,5 @@
 {
-  "updated_at": "19.12.2026 00:38",
+  "updated_at": "19.12.2026 00:39",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -354,26 +354,6 @@
       "matches": [
         {
           "league": "Serie A",
-          "home": "Lecce",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/113.png",
-          "away": "Inter Milan",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/110.png",
-          "score": "1 - 5",
-          "detail": "CANLI 90'+3'",
-          "venue": "Via Del Mare",
-          "events": [
-            "15' Pio Esposito (Goal)",
-            "17' Nicolò Barella (Goal)",
-            "43' Nicolò Barella (Goal)",
-            "55' Willem Geubbels (Goal)",
-            "64' Marcus Thuram (Goal)",
-            "83' Ange-Yoan Bonny (Goal)",
-            "88'  (Yellow Card)"
-          ],
-          "live": true
-        },
-        {
-          "league": "Serie A",
           "home": "Frosinone",
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/4057.png",
           "away": "Lazio",
@@ -395,6 +375,26 @@
             "64' Davide Frattesi (Goal)",
             "82' Antonio Raimondo (Penalty - Scored)",
             "86' Romano Schmid (Goal)"
+          ],
+          "live": false
+        },
+        {
+          "league": "Serie A",
+          "home": "Lecce",
+          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/113.png",
+          "away": "Inter Milan",
+          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/110.png",
+          "score": "1 - 5",
+          "detail": "FT",
+          "venue": "Via Del Mare",
+          "events": [
+            "15' Pio Esposito (Goal)",
+            "17' Nicolò Barella (Goal)",
+            "43' Nicolò Barella (Goal)",
+            "55' Willem Geubbels (Goal)",
+            "64' Marcus Thuram (Goal)",
+            "83' Ange-Yoan Bonny (Goal)",
+            "88'  (Yellow Card)"
           ],
           "live": false
         }
