@@ -1,5 +1,5 @@
 {
-  "updated_at": "18.12.2026 21:24",
+  "updated_at": "18.12.2026 21:25",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -11,12 +11,13 @@
           "away": "Goztepe",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/789.png",
           "score": "3 - 0",
-          "detail": "CANLI 65'",
+          "detail": "CANLI 67'",
           "venue": "Diyarbakir Stadyumu",
           "events": [
             "4' Gift Orban (Goal)",
             "10' Dia Saba (Goal)",
-            "14' Gift Orban (Goal)"
+            "14' Gift Orban (Goal)",
+            "65' Richard Akonnor (Yellow Card)"
           ],
           "live": true
         },
@@ -27,7 +28,7 @@
           "away": "Fenerbahce",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/436.png",
           "score": "0 - 0",
-          "detail": "CANLI 65'",
+          "detail": "CANLI 66'",
           "venue": "Recep Tayyip Erdogan Stadium",
           "events": [
             "27' Mason Greenwood (Yellow Card)",
