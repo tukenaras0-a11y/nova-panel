@@ -1,5 +1,5 @@
 {
-  "updated_at": "19.12.2026 00:09",
+  "updated_at": "19.12.2026 00:10",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -358,14 +358,15 @@
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/113.png",
           "away": "Inter Milan",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/110.png",
-          "score": "1 - 3",
-          "detail": "CANLI 64'",
+          "score": "1 - 4",
+          "detail": "CANLI 66'",
           "venue": "Via Del Mare",
           "events": [
             "15' Pio Esposito (Goal)",
             "17' Nicolò Barella (Goal)",
             "43' Nicolò Barella (Goal)",
-            "55' Willem Geubbels (Goal)"
+            "55' Willem Geubbels (Goal)",
+            "64' Marcus Thuram (Goal)"
           ],
           "live": true
         },
@@ -407,7 +408,7 @@
           "away": "Bremen",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/137.png",
           "score": "2 - 0",
-          "detail": "CANLI 79'",
+          "detail": "CANLI 81'",
           "venue": "Allianz Arena",
           "events": [
             "13' Luis Díaz (Goal)",
