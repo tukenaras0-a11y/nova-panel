@@ -1,27 +1,9 @@
 {
-  "updated_at": "18.12.2026 21:52",
+  "updated_at": "18.12.2026 21:53",
   "leagues": [
     {
       "name": "Süper Lig",
       "matches": [
-        {
-          "league": "Süper Lig",
-          "home": "Amed SFK",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/132335.png",
-          "away": "Goztepe",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/789.png",
-          "score": "3 - 0",
-          "detail": "CANLI 90'+4'",
-          "venue": "Diyarbakir Stadyumu",
-          "events": [
-            "4' Gift Orban (Goal)",
-            "10' Dia Saba (Goal)",
-            "14' Gift Orban (Goal)",
-            "65' Richard Akonnor (Yellow Card)",
-            "72' Alexis Antunes (Yellow Card)"
-          ],
-          "live": true
-        },
         {
           "league": "Süper Lig",
           "home": "Kasimpasa",
@@ -29,7 +11,7 @@
           "away": "Fenerbahce",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/436.png",
           "score": "0 - 0",
-          "detail": "CANLI 90'+3'",
+          "detail": "CANLI 90'+4'",
           "venue": "Recep Tayyip Erdogan Stadium",
           "events": [
             "27' Mason Greenwood (Yellow Card)",
@@ -38,6 +20,24 @@
             "72' Thiemoko Diarra (Yellow Card)"
           ],
           "live": true
+        },
+        {
+          "league": "Süper Lig",
+          "home": "Amed SFK",
+          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/132335.png",
+          "away": "Goztepe",
+          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/789.png",
+          "score": "3 - 0",
+          "detail": "FT",
+          "venue": "Diyarbakir Stadyumu",
+          "events": [
+            "4' Gift Orban (Goal)",
+            "10' Dia Saba (Goal)",
+            "14' Gift Orban (Goal)",
+            "65' Richard Akonnor (Yellow Card)",
+            "72' Alexis Antunes (Yellow Card)"
+          ],
+          "live": false
         }
       ]
     },
@@ -357,8 +357,8 @@
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/4057.png",
           "away": "Lazio",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/112.png",
-          "score": "0 - 4",
-          "detail": "CANLI 63'",
+          "score": "0 - 5",
+          "detail": "CANLI 64'",
           "venue": "Stadio Benito Stirpe",
           "events": [
             "8' Tomas Bobcek (Yellow Card)",
@@ -369,7 +369,8 @@
             "46' Nicolò Rovella (Goal)",
             "55' Nicolò Rovella (Goal)",
             "58' Manuel Lazzari (Yellow Card)",
-            "58' Giorgio Cittadini (Yellow Card)"
+            "58' Giorgio Cittadini (Yellow Card)",
+            "63' Mattia Zaccagni (Goal)"
           ],
           "live": true
         },
