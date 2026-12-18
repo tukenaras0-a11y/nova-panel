@@ -1,5 +1,5 @@
 {
-  "updated_at": "18.12.2026 20:03",
+  "updated_at": "18.12.2026 20:04",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -11,7 +11,7 @@
           "away": "Goztepe",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/789.png",
           "score": "0 - 0",
-          "detail": "CANLI 2'",
+          "detail": "CANLI 3'",
           "venue": "Diyarbakir Stadyumu",
           "events": [],
           "live": true
@@ -23,7 +23,7 @@
           "away": "Fenerbahce",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/436.png",
           "score": "0 - 0",
-          "detail": "CANLI 1'",
+          "detail": "CANLI 2'",
           "venue": "Recep Tayyip Erdogan Stadium",
           "events": [],
           "live": true
