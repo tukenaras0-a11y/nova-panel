@@ -1,5 +1,5 @@
 {
-  "updated_at": "19.12.2026 00:34",
+  "updated_at": "19.12.2026 00:35",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -359,7 +359,7 @@
           "away": "Inter Milan",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/110.png",
           "score": "1 - 5",
-          "detail": "CANLI 89'",
+          "detail": "CANLI 90'+1'",
           "venue": "Via Del Mare",
           "events": [
             "15' Pio Esposito (Goal)",
