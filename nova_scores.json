@@ -1,5 +1,5 @@
 {
-  "updated_at": "18.12.2026 21:16",
+  "updated_at": "18.12.2026 21:17",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -11,7 +11,7 @@
           "away": "Goztepe",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/789.png",
           "score": "3 - 0",
-          "detail": "CANLI 57'",
+          "detail": "CANLI 58'",
           "venue": "Diyarbakir Stadyumu",
           "events": [
             "4' Gift Orban (Goal)",
@@ -27,7 +27,7 @@
           "away": "Fenerbahce",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/436.png",
           "score": "0 - 0",
-          "detail": "CANLI 57'",
+          "detail": "CANLI 58'",
           "venue": "Recep Tayyip Erdogan Stadium",
           "events": [
             "27' Mason Greenwood (Yellow Card)"
@@ -352,14 +352,15 @@
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/4057.png",
           "away": "Lazio",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/112.png",
-          "score": "0 - 1",
-          "detail": "CANLI 44'",
+          "score": "0 - 2",
+          "detail": "CANLI 45'",
           "venue": "Stadio Benito Stirpe",
           "events": [
             "8' Tomas Bobcek (Yellow Card)",
             "10' Mattia Zaccagni (Yellow Card)",
             "29' Fisayo Dele-Bashiru (Goal)",
-            "37' Romano Floriani (Yellow Card)"
+            "37' Romano Floriani (Yellow Card)",
+            "44' Gustav Isaksen (Goal)"
           ],
           "live": true
         },
