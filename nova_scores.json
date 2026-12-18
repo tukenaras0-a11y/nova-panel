@@ -1,5 +1,5 @@
 {
-  "updated_at": "18.12.2026 20:16",
+  "updated_at": "18.12.2026 20:17",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -10,12 +10,13 @@
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/132335.png",
           "away": "Goztepe",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/789.png",
-          "score": "2 - 0",
-          "detail": "CANLI 15'",
+          "score": "3 - 0",
+          "detail": "CANLI 16'",
           "venue": "Diyarbakir Stadyumu",
           "events": [
             "4' Gift Orban (Goal)",
-            "10' Dia Saba (Goal)"
+            "10' Dia Saba (Goal)",
+            "14' Gift Orban (Goal)"
           ],
           "live": true
         },
