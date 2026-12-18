@@ -1,5 +1,5 @@
 {
-  "updated_at": "18.12.2026 22:22",
+  "updated_at": "18.12.2026 22:23",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -359,7 +359,7 @@
           "away": "Lazio",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/112.png",
           "score": "2 - 6",
-          "detail": "CANLI 90'+2'",
+          "detail": "FT",
           "venue": "Stadio Benito Stirpe",
           "events": [
             "8' Tomas Bobcek (Yellow Card)",
@@ -376,7 +376,7 @@
             "82' Antonio Raimondo (Penalty - Scored)",
             "86' Romano Schmid (Goal)"
           ],
-          "live": true
+          "live": false
         },
         {
           "league": "Serie A",
