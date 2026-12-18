@@ -1,5 +1,5 @@
 {
-  "updated_at": "18.12.2026 22:47",
+  "updated_at": "18.12.2026 22:48",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -354,6 +354,18 @@
       "matches": [
         {
           "league": "Serie A",
+          "home": "Lecce",
+          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/113.png",
+          "away": "Inter Milan",
+          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/110.png",
+          "score": "0 - 0",
+          "detail": "CANLI 1'",
+          "venue": "Via Del Mare",
+          "events": [],
+          "live": true
+        },
+        {
+          "league": "Serie A",
           "home": "Frosinone",
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/4057.png",
           "away": "Lazio",
@@ -377,18 +389,6 @@
             "86' Romano Schmid (Goal)"
           ],
           "live": false
-        },
-        {
-          "league": "Serie A",
-          "home": "Lecce",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/113.png",
-          "away": "Inter Milan",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/110.png",
-          "score": "VS",
-          "detail": "Scheduled",
-          "venue": "Via Del Mare",
-          "events": [],
-          "live": false
         }
       ]
     },
@@ -402,7 +402,7 @@
           "away": "Bremen",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/137.png",
           "score": "1 - 0",
-          "detail": "CANLI 17'",
+          "detail": "CANLI 18'",
           "venue": "Allianz Arena",
           "events": [
             "13' Luis Díaz (Goal)"
