@@ -1,12 +1,12 @@
 {
   "version": "1.9.9",
-  "update_url": "https://is.gd",
+  "update_url": "https://github.com/tukenaras0-a11y/nova-panel/releases/download/v1.9.9/app-release.apk",
+  "backup_url": "https://www.mediafire.com/file/k75ql8wsxjjhwnp/app-release+(8).apk/file",
   "announcement": "Nova IPTV v1.9.9 yayinda! 8 dilli uygulama destegi, hizli sabit sunucu baglantisi ve yenilenmis arayuz aktif.",
   "whatsapp": "+1 540 260 7795",
   "telegram": "+62 85143872634",
   "notify_id": "big4_401888219",
   "notify_title": "DEV MAC BASLIYOR",
   "notify_body": "Kasimpasa - Fenerbahce karsilasmasi 15 dk sonra basliyor! Canli TV spor kanallarindan izleyebilirsiniz.",
-  "notify_target": "CANLI TV",
-  "backup_url": "https://www.mediafire.com/file/k75ql8wsxjjhwnp/app-release+(8).apk/file"
+  "notify_target": "CANLI TV"
 }
