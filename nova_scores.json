@@ -1,5 +1,5 @@
 {
-  "updated_at": "18.12.2026 23:57",
+  "updated_at": "18.12.2026 23:58",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -359,7 +359,7 @@
           "away": "Inter Milan",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/110.png",
           "score": "0 - 3",
-          "detail": "CANLI 52'",
+          "detail": "CANLI 53'",
           "venue": "Via Del Mare",
           "events": [
             "15' Pio Esposito (Goal)",
@@ -405,11 +405,12 @@
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/132.png",
           "away": "Bremen",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/137.png",
-          "score": "1 - 0",
-          "detail": "CANLI 67'",
+          "score": "2 - 0",
+          "detail": "CANLI 68'",
           "venue": "Allianz Arena",
           "events": [
-            "13' Luis Díaz (Goal)"
+            "13' Luis Díaz (Goal)",
+            "66' Dayot Upamecano (Goal - Header)"
           ],
           "live": true
         }
