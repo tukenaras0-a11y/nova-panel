@@ -1,5 +1,5 @@
 {
-  "updated_at": "18.12.2026 23:29",
+  "updated_at": "18.12.2026 23:30",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -358,12 +358,13 @@
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/113.png",
           "away": "Inter Milan",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/110.png",
-          "score": "0 - 2",
-          "detail": "CANLI 42'",
+          "score": "0 - 3",
+          "detail": "CANLI 44'",
           "venue": "Via Del Mare",
           "events": [
             "15' Pio Esposito (Goal)",
-            "17' Nicolò Barella (Goal - Volley)"
+            "17' Nicolò Barella (Goal)",
+            "43' Nicolò Barella (Goal)"
           ],
           "live": true
         },
