@@ -1,5 +1,5 @@
 {
-  "updated_at": "18.12.2026 22:15",
+  "updated_at": "18.12.2026 22:16",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -358,8 +358,8 @@
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/4057.png",
           "away": "Lazio",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/112.png",
-          "score": "1 - 6",
-          "detail": "CANLI 86'",
+          "score": "2 - 6",
+          "detail": "CANLI 87'",
           "venue": "Stadio Benito Stirpe",
           "events": [
             "8' Tomas Bobcek (Yellow Card)",
@@ -373,7 +373,8 @@
             "58' Giorgio Cittadini (Yellow Card)",
             "63' Mattia Zaccagni (Goal)",
             "64' Davide Frattesi (Goal)",
-            "82' Antonio Raimondo (Penalty - Scored)"
+            "82' Antonio Raimondo (Penalty - Scored)",
+            "86' Romano Schmid (Goal)"
           ],
           "live": true
         },
