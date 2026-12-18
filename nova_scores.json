@@ -1,5 +1,5 @@
 {
-  "updated_at": "18.12.2026 22:31",
+  "updated_at": "18.12.2026 22:32",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -401,11 +401,11 @@
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/132.png",
           "away": "Bremen",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/137.png",
-          "score": "VS",
-          "detail": "Scheduled",
+          "score": "0 - 0",
+          "detail": "CANLI 1'",
           "venue": "Allianz Arena",
           "events": [],
-          "live": false
+          "live": true
         }
       ]
     }
