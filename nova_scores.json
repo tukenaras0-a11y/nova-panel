@@ -1,5 +1,5 @@
 {
-  "updated_at": "19.12.2026 20:36",
+  "updated_at": "19.12.2026 20:37",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -11,7 +11,7 @@
           "away": "Alanyaspor",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/9078.png",
           "score": "1 - 0",
-          "detail": "CANLI 77'",
+          "detail": "CANLI 78'",
           "venue": "RAMS Park",
           "events": [
             "10' Lucas Torreira (Goal)",
@@ -357,8 +357,8 @@
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/97.png",
           "away": "Villarreal",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/102.png",
-          "score": "0 - 0",
-          "detail": "CANLI 5'",
+          "score": "1 - 0",
+          "detail": "CANLI 6'",
           "venue": "El Sadar",
           "events": [
             "5' Aimar Oroz (Goal)"
@@ -432,7 +432,7 @@
           "away": "Como",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/2572.png",
           "score": "0 - 0",
-          "detail": "CANLI 35'",
+          "detail": "CANLI 36'",
           "venue": "San Siro",
           "events": [],
           "live": true
@@ -487,7 +487,7 @@
           "away": "Dortmund",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/124.png",
           "score": "0 - 0",
-          "detail": "CANLI 6'",
+          "detail": "CANLI 7'",
           "venue": "Red Bull Arena",
           "events": [],
           "live": true
