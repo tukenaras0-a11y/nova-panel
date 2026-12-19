@@ -1,5 +1,5 @@
 {
-  "updated_at": "19.12.2026 15:34",
+  "updated_at": "19.12.2026 15:35",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -244,10 +244,12 @@
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/337.png",
           "away": "Newcastle",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/361.png",
-          "score": "0 - 0",
-          "detail": "CANLI 5'",
+          "score": "1 - 0",
+          "detail": "CANLI 6'",
           "venue": "Gtech Community Stadium",
-          "events": [],
+          "events": [
+            "4' Dango Ouattara (Goal)"
+          ],
           "live": true
         },
         {
