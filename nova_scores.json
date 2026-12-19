@@ -1,5 +1,5 @@
 {
-  "updated_at": "19.12.2026 21:23",
+  "updated_at": "19.12.2026 21:24",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -363,7 +363,7 @@
           "away": "Villarreal",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/102.png",
           "score": "1 - 3",
-          "detail": "CANLI 45'+8'",
+          "detail": "CANLI 45'+9'",
           "venue": "El Sadar",
           "events": [
             "5' Aimar Oroz (Goal)",
@@ -447,7 +447,7 @@
           "away": "Como",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/2572.png",
           "score": "1 - 0",
-          "detail": "CANLI 60'",
+          "detail": "CANLI 61'",
           "venue": "San Siro",
           "events": [
             "40' Christian Pulisic (Goal)"
