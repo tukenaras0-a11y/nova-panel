@@ -1,5 +1,5 @@
 {
-  "updated_at": "19.12.2026 20:48",
+  "updated_at": "19.12.2026 20:49",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -11,13 +11,14 @@
           "away": "Alanyaspor",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/9078.png",
           "score": "1 - 0",
-          "detail": "CANLI 89'",
+          "detail": "CANLI 90'",
           "venue": "RAMS Park",
           "events": [
             "10' Lucas Torreira (Goal)",
             "23' Roland Sallai (Yellow Card)",
             "25' Maestro (Yellow Card)",
-            "81' Fidan Aliti (Yellow Card)"
+            "81' Fidan Aliti (Yellow Card)",
+            "90' Iván Cédric (Goal)"
           ],
           "live": true
         },
@@ -258,7 +259,7 @@
           "away": "Spurs",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/367.png",
           "score": "0 - 0",
-          "detail": "CANLI 18'",
+          "detail": "CANLI 19'",
           "venue": "Anfield",
           "events": [],
           "live": true
@@ -359,7 +360,7 @@
           "away": "Villarreal",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/102.png",
           "score": "1 - 1",
-          "detail": "CANLI 17'",
+          "detail": "CANLI 19'",
           "venue": "El Sadar",
           "events": [
             "5' Aimar Oroz (Goal)",
@@ -434,7 +435,7 @@
           "away": "Como",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/2572.png",
           "score": "1 - 0",
-          "detail": "CANLI 45'+2'",
+          "detail": "CANLI 45'+3'",
           "venue": "San Siro",
           "events": [
             "40' Christian Pulisic (Goal)"
@@ -491,7 +492,7 @@
           "away": "Dortmund",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/124.png",
           "score": "1 - 0",
-          "detail": "CANLI 18'",
+          "detail": "CANLI 19'",
           "venue": "Red Bull Arena",
           "events": [
             "10' Christopher Nkunku (Goal)"
