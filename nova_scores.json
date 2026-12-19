@@ -1,5 +1,5 @@
 {
-  "updated_at": "19.12.2026 19:27",
+  "updated_at": "19.12.2026 19:28",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -11,11 +11,12 @@
           "away": "Alanyaspor",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/9078.png",
           "score": "1 - 0",
-          "detail": "CANLI 27'",
+          "detail": "CANLI 28'",
           "venue": "RAMS Park",
           "events": [
             "10' Lucas Torreira (Goal)",
-            "23' Roland Sallai (Yellow Card)"
+            "23' Roland Sallai (Yellow Card)",
+            "25' Maestro (Yellow Card)"
           ],
           "live": true
         },
@@ -256,7 +257,7 @@
           "away": "Coventry",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/388.png",
           "score": "1 - 0",
-          "detail": "CANLI 71'",
+          "detail": "CANLI 72'",
           "venue": "Vitality Stadium",
           "events": [
             "27' Caleb Yirenkyi (Yellow Card)",
@@ -271,7 +272,7 @@
           "away": "Fulham",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/370.png",
           "score": "0 - 0",
-          "detail": "CANLI 64'",
+          "detail": "CANLI 65'",
           "venue": "Elland Road",
           "events": [
             "9' Nico Elvedi (Yellow Card)",
@@ -289,7 +290,7 @@
           "away": "Hull",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/306.png",
           "score": "1 - 0",
-          "detail": "CANLI 64'",
+          "detail": "CANLI 65'",
           "venue": "Etihad Stadium",
           "events": [
             "35' Sorba Thomas (Yellow Card)",
@@ -346,7 +347,7 @@
           "away": "Espanyol",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/88.png",
           "score": "0 - 2",
-          "detail": "CANLI 50'",
+          "detail": "CANLI 51'",
           "venue": "Mestalla Stadium",
           "events": [
             "9' Roberto Fernández (Goal)",
@@ -546,7 +547,8 @@
             "72' Maximilian Rohr (Yellow Card)",
             "87' Mario Vuskovic (Yellow Card)",
             "90'+2' Otto Stange (Yellow Card)",
-            "90'+4' Zakaria El Ouahdi (Yellow Card)"
+            "90'+4' Zakaria El Ouahdi (Yellow Card)",
+            "90'+5' Tim Boss (Yellow Card)"
           ],
           "live": false
         },
