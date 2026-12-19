@@ -1,5 +1,5 @@
 {
-  "updated_at": "19.12.2026 16:11",
+  "updated_at": "19.12.2026 16:12",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -11,7 +11,7 @@
           "away": "Erzurum",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/19267.png",
           "score": "0 - 1",
-          "detail": "CANLI 11'",
+          "detail": "CANLI 12'",
           "venue": "Basaksehir Fatih Terim Stadium",
           "events": [
             "2' Miguel Cardoso (Goal)",
@@ -250,7 +250,7 @@
           "away": "Newcastle",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/361.png",
           "score": "1 - 1",
-          "detail": "CANLI 41'",
+          "detail": "CANLI 42'",
           "venue": "Gtech Community Stadium",
           "events": [
             "4' Dango Ouattara (Goal)",
@@ -319,7 +319,7 @@
           "away": "Racing",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/87.png",
           "score": "0 - 0",
-          "detail": "CANLI 9'",
+          "detail": "CANLI 11'",
           "venue": "Ramón Sánchez Pizjuán Stadium",
           "events": [],
           "live": true
