@@ -1,9 +1,21 @@
 {
-  "updated_at": "19.12.2026 15:59",
+  "updated_at": "19.12.2026 16:00",
   "leagues": [
     {
       "name": "Süper Lig",
       "matches": [
+        {
+          "league": "Süper Lig",
+          "home": "Istanbul BB",
+          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/7914.png",
+          "away": "Erzurum",
+          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/19267.png",
+          "score": "0 - 0",
+          "detail": "CANLI 1'",
+          "venue": "Basaksehir Fatih Terim Stadium",
+          "events": [],
+          "live": true
+        },
         {
           "league": "Süper Lig",
           "home": "Konyaspor",
@@ -18,18 +30,6 @@
             "41' Melih Ibrahimoglu (Goal)",
             "90' Yhoan Andzouana (Yellow Card)"
           ],
-          "live": false
-        },
-        {
-          "league": "Süper Lig",
-          "home": "Istanbul BB",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/7914.png",
-          "away": "Erzurum",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/19267.png",
-          "score": "VS",
-          "detail": "Scheduled",
-          "venue": "Basaksehir Fatih Terim Stadium",
-          "events": [],
           "live": false
         },
         {
@@ -245,7 +245,7 @@
           "away": "Newcastle",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/361.png",
           "score": "1 - 0",
-          "detail": "CANLI 29'",
+          "detail": "CANLI 31'",
           "venue": "Gtech Community Stadium",
           "events": [
             "4' Dango Ouattara (Goal)"
