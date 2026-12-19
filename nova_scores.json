@@ -1,43 +1,43 @@
 {
-  "updated_at": "19.12.2026 10:59",
+  "updated_at": "19.12.2026 11:00",
   "leagues": [
     {
       "name": "Süper Lig",
       "matches": [
         {
           "league": "Süper Lig",
-          "home": "Amed SFK",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/132335.png",
-          "away": "Goztepe",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/789.png",
-          "score": "3 - 0",
-          "detail": "FT",
-          "venue": "Diyarbakir Stadyumu",
-          "events": [
-            "4' Gift Orban (Goal)",
-            "10' Dia Saba (Goal)",
-            "14' Gift Orban (Goal)",
-            "65' Richard Akonnor (Yellow Card)",
-            "72' Alexis Antunes (Yellow Card)"
-          ],
+          "home": "Konyaspor",
+          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/7648.png",
+          "away": "Eyupspor",
+          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/20729.png",
+          "score": "VS",
+          "detail": "Scheduled",
+          "venue": "Medas Konya Büyüksehir Stadyumu",
+          "events": [],
           "live": false
         },
         {
           "league": "Süper Lig",
-          "home": "Kasimpasa",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/6870.png",
-          "away": "Fenerbahce",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/436.png",
-          "score": "0 - 0",
-          "detail": "FT",
-          "venue": "Recep Tayyip Erdogan Stadium",
-          "events": [
-            "27' Mason Greenwood (Yellow Card)",
-            "62' Haris Hajradinovic (Yellow Card)",
-            "68' Adrian Benedyczak (Yellow Card)",
-            "72' Thiemoko Diarra (Yellow Card)",
-            "90'+2' Ali Yavuz Kol (Yellow Card)"
-          ],
+          "home": "Istanbul BB",
+          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/7914.png",
+          "away": "Erzurum",
+          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/19267.png",
+          "score": "VS",
+          "detail": "Scheduled",
+          "venue": "Basaksehir Fatih Terim Stadium",
+          "events": [],
+          "live": false
+        },
+        {
+          "league": "Süper Lig",
+          "home": "Galatasaray",
+          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/432.png",
+          "away": "Alanyaspor",
+          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/9078.png",
+          "score": "VS",
+          "detail": "Scheduled",
+          "venue": "RAMS Park",
+          "events": [],
           "live": false
         }
       ]
