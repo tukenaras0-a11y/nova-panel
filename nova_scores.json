@@ -1,5 +1,5 @@
 {
-  "updated_at": "19.12.2026 18:58",
+  "updated_at": "19.12.2026 18:59",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -340,7 +340,7 @@
           "away": "Espanyol",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/88.png",
           "score": "0 - 1",
-          "detail": "CANLI 40'",
+          "detail": "CANLI 41'",
           "venue": "Mestalla Stadium",
           "events": [
             "9' Roberto Fernández (Goal)",
@@ -462,7 +462,7 @@
           "away": "Frankfurt",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/125.png",
           "score": "1 - 0",
-          "detail": "CANLI 69'",
+          "detail": "CANLI 70'",
           "venue": "BayArena",
           "events": [
             "11' Afonso Moreira (Goal)",
@@ -479,13 +479,14 @@
           "away": "Paderborn",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/3307.png",
           "score": "1 - 1",
-          "detail": "CANLI 70'",
+          "detail": "CANLI 71'",
           "venue": "WWK Arena",
           "events": [
             "20' Steffen Tigges (Goal)",
             "51' Stefano Marino (Yellow Card)",
             "52' Han-Noah Massengo (Yellow Card)",
-            "62' Michael Gregoritsch (Goal - Header)"
+            "62' Michael Gregoritsch (Goal - Header)",
+            "71' Jano Horst (Own Goal)"
           ],
           "live": true
         },
@@ -496,7 +497,7 @@
           "away": "Cologne",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/122.png",
           "score": "2 - 2",
-          "detail": "CANLI 69'",
+          "detail": "CANLI 70'",
           "venue": "MEWA ARENA",
           "events": [
             "4' Phillip Tietz (Goal)",
@@ -515,7 +516,7 @@
           "away": "Hamburg",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/127.png",
           "score": "1 - 1",
-          "detail": "CANLI 69'",
+          "detail": "CANLI 70'",
           "venue": "URSAPHARM-Arena an der Kaiserlinde",
           "events": [
             "40' Alexander Røssing-Lelesiit (Yellow Card)",
