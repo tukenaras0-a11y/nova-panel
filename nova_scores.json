@@ -1,5 +1,5 @@
 {
-  "updated_at": "19.12.2026 23:03",
+  "updated_at": "19.12.2026 23:04",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -458,10 +458,12 @@
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/104.png",
           "away": "Juventus",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/111.png",
-          "score": "0 - 0",
-          "detail": "CANLI 18'",
+          "score": "0 - 1",
+          "detail": "CANLI 19'",
           "venue": "Olimpico",
-          "events": [],
+          "events": [
+            "18' Randal Kolo Muani (Goal)"
+          ],
           "live": true
         },
         {
