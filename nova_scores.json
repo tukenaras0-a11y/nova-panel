@@ -1,5 +1,5 @@
 {
-  "updated_at": "19.12.2026 17:59",
+  "updated_at": "19.12.2026 18:00",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -248,6 +248,18 @@
       "matches": [
         {
           "league": "Premier Lig",
+          "home": "Leeds",
+          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/357.png",
+          "away": "Fulham",
+          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/370.png",
+          "score": "0 - 0",
+          "detail": "CANLI 1'",
+          "venue": "Elland Road",
+          "events": [],
+          "live": true
+        },
+        {
+          "league": "Premier Lig",
           "home": "Brentford",
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/337.png",
           "away": "Newcastle",
@@ -278,18 +290,6 @@
           "score": "VS",
           "detail": "Scheduled",
           "venue": "Vitality Stadium",
-          "events": [],
-          "live": false
-        },
-        {
-          "league": "Premier Lig",
-          "home": "Leeds",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/357.png",
-          "away": "Fulham",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/370.png",
-          "score": "VS",
-          "detail": "Scheduled",
-          "venue": "Elland Road",
           "events": [],
           "live": false
         },
@@ -436,7 +436,7 @@
           "away": "Frankfurt",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/125.png",
           "score": "1 - 0",
-          "detail": "CANLI 29'",
+          "detail": "CANLI 31'",
           "venue": "BayArena",
           "events": [
             "11' Afonso Moreira (Goal)"
@@ -450,7 +450,7 @@
           "away": "Paderborn",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/3307.png",
           "score": "0 - 1",
-          "detail": "CANLI 29'",
+          "detail": "CANLI 31'",
           "venue": "WWK Arena",
           "events": [
             "20' Steffen Tigges (Goal)"
@@ -464,7 +464,7 @@
           "away": "Cologne",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/122.png",
           "score": "2 - 1",
-          "detail": "CANLI 29'",
+          "detail": "CANLI 31'",
           "venue": "MEWA ARENA",
           "events": [
             "4' Phillip Tietz (Goal)",
@@ -480,7 +480,7 @@
           "away": "Hamburg",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/127.png",
           "score": "0 - 0",
-          "detail": "CANLI 29'",
+          "detail": "CANLI 30'",
           "venue": "URSAPHARM-Arena an der Kaiserlinde",
           "events": [],
           "live": true
