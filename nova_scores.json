@@ -1,5 +1,5 @@
 {
-  "updated_at": "19.12.2026 19:28",
+  "updated_at": "19.12.2026 19:29",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -11,7 +11,7 @@
           "away": "Alanyaspor",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/9078.png",
           "score": "1 - 0",
-          "detail": "CANLI 28'",
+          "detail": "CANLI 29'",
           "venue": "RAMS Park",
           "events": [
             "10' Lucas Torreira (Goal)",
@@ -257,7 +257,7 @@
           "away": "Coventry",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/388.png",
           "score": "1 - 0",
-          "detail": "CANLI 72'",
+          "detail": "CANLI 73'",
           "venue": "Vitality Stadium",
           "events": [
             "27' Caleb Yirenkyi (Yellow Card)",
@@ -272,7 +272,7 @@
           "away": "Fulham",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/370.png",
           "score": "0 - 0",
-          "detail": "CANLI 65'",
+          "detail": "CANLI 66'",
           "venue": "Elland Road",
           "events": [
             "9' Nico Elvedi (Yellow Card)",
@@ -290,13 +290,14 @@
           "away": "Hull",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/306.png",
           "score": "1 - 0",
-          "detail": "CANLI 65'",
+          "detail": "CANLI 66'",
           "venue": "Etihad Stadium",
           "events": [
             "35' Sorba Thomas (Yellow Card)",
             "41' Brooke Norton-Cuffy (Yellow Card)",
             "42' Erling Haaland (Goal - Header)",
-            "55' Konstantinos Tzolakis (Yellow Card)"
+            "55' Konstantinos Tzolakis (Yellow Card)",
+            "65' Rúben Dias (Yellow Card)"
           ],
           "live": true
         },
@@ -347,7 +348,7 @@
           "away": "Espanyol",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/88.png",
           "score": "0 - 2",
-          "detail": "CANLI 51'",
+          "detail": "CANLI 53'",
           "venue": "Mestalla Stadium",
           "events": [
             "9' Roberto Fernández (Goal)",
@@ -355,7 +356,8 @@
             "37' Umar Sadiq (Yellow Card)",
             "45' Luis Rioja (Yellow Card)",
             "45'+1' Copete (Own Goal)",
-            "47' Vanja Drkusic (Yellow Card)"
+            "47' Vanja Drkusic (Yellow Card)",
+            "52' Javi Guerra (Yellow Card)"
           ],
           "live": true
         },
