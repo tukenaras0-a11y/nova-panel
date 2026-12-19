@@ -1,5 +1,5 @@
 {
-  "updated_at": "19.12.2026 16:35",
+  "updated_at": "19.12.2026 16:36",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -10,8 +10,8 @@
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/7914.png",
           "away": "Erzurum",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/19267.png",
-          "score": "0 - 1",
-          "detail": "CANLI 35'",
+          "score": "1 - 1",
+          "detail": "CANLI 36'",
           "venue": "Basaksehir Fatih Terim Stadium",
           "events": [
             "2' Miguel Cardoso (Goal)",
@@ -251,7 +251,7 @@
           "away": "Newcastle",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/361.png",
           "score": "1 - 1",
-          "detail": "CANLI 45'+6'",
+          "detail": "CANLI 46'",
           "venue": "Gtech Community Stadium",
           "events": [
             "4' Dango Ouattara (Goal)",
@@ -320,11 +320,12 @@
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/243.png",
           "away": "Racing",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/87.png",
-          "score": "1 - 0",
-          "detail": "CANLI 34'",
+          "score": "2 - 0",
+          "detail": "CANLI 35'",
           "venue": "Ramón Sánchez Pizjuán Stadium",
           "events": [
-            "14' Robbie Ure (Goal)"
+            "14' Robbie Ure (Goal)",
+            "34' Rubén Vargas (Goal)"
           ],
           "live": true
         },
