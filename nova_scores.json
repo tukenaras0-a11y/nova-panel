@@ -1,5 +1,5 @@
 {
-  "updated_at": "19.12.2026 19:59",
+  "updated_at": "19.12.2026 20:00",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -257,7 +257,7 @@
           "away": "Fulham",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/370.png",
           "score": "3 - 0",
-          "detail": "CANLI 90'+6'",
+          "detail": "CANLI 90'+7'",
           "venue": "Elland Road",
           "events": [
             "9' Nico Elvedi (Yellow Card)",
@@ -270,27 +270,6 @@
             "86' Daniel James (Goal)",
             "90' Sean Longstaff (Yellow Card)",
             "90'+2' Dominic Calvert-Lewin (Goal)"
-          ],
-          "live": true
-        },
-        {
-          "league": "Premier Lig",
-          "home": "Man City",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/382.png",
-          "away": "Hull",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/306.png",
-          "score": "2 - 1",
-          "detail": "CANLI 90'+6'",
-          "venue": "Etihad Stadium",
-          "events": [
-            "35' Sorba Thomas (Yellow Card)",
-            "41' Brooke Norton-Cuffy (Yellow Card)",
-            "42' Erling Haaland (Goal - Header)",
-            "55' Konstantinos Tzolakis (Yellow Card)",
-            "65' Rúben Dias (Yellow Card)",
-            "73' John Egan (Yellow Card)",
-            "76' Erling Haaland (Goal)",
-            "86' Ilyas Ansah (Goal)"
           ],
           "live": true
         },
@@ -336,6 +315,26 @@
         },
         {
           "league": "Premier Lig",
+          "home": "Man City",
+          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/382.png",
+          "away": "Hull",
+          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/306.png",
+          "score": "2 - 1",
+          "detail": "FT",
+          "venue": "Etihad Stadium",
+          "events": [
+            "35' Sorba Thomas (Yellow Card)",
+            "41' Brooke Norton-Cuffy (Yellow Card)",
+            "42' Erling Haaland (Goal - Header)",
+            "55' Konstantinos Tzolakis (Yellow Card)",
+            "65' Rúben Dias (Yellow Card)",
+            "73' John Egan (Yellow Card)",
+            "76' Erling Haaland (Goal)"
+          ],
+          "live": false
+        },
+        {
+          "league": "Premier Lig",
           "home": "Liverpool",
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/364.png",
           "away": "Spurs",
@@ -358,7 +357,7 @@
           "away": "Espanyol",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/88.png",
           "score": "0 - 2",
-          "detail": "CANLI 83'",
+          "detail": "CANLI 84'",
           "venue": "Mestalla Stadium",
           "events": [
             "9' Roberto Fernández (Goal)",
