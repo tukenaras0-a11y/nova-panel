@@ -1,5 +1,5 @@
 {
-  "updated_at": "19.12.2026 19:57",
+  "updated_at": "19.12.2026 19:58",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -257,7 +257,7 @@
           "away": "Fulham",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/370.png",
           "score": "3 - 0",
-          "detail": "CANLI 90'+4'",
+          "detail": "CANLI 90'+5'",
           "venue": "Elland Road",
           "events": [
             "9' Nico Elvedi (Yellow Card)",
@@ -277,7 +277,7 @@
           "away": "Hull",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/306.png",
           "score": "2 - 1",
-          "detail": "CANLI 90'+4'",
+          "detail": "CANLI 90'+6'",
           "venue": "Etihad Stadium",
           "events": [
             "35' Sorba Thomas (Yellow Card)",
@@ -286,8 +286,7 @@
             "55' Konstantinos Tzolakis (Yellow Card)",
             "65' Rúben Dias (Yellow Card)",
             "73' John Egan (Yellow Card)",
-            "76' Erling Haaland (Goal)",
-            "86' Ilyas Ansah (Goal)"
+            "76' Erling Haaland (Goal)"
           ],
           "live": true
         },
@@ -325,9 +324,7 @@
           "venue": "Vitality Stadium",
           "events": [
             "27' Caleb Yirenkyi (Yellow Card)",
-            "45'+1' António Silva (Goal - Header)",
-            "89' Tatsuhiro Sakamoto (Goal - Header)",
-            "90'+1' Lewis Cook (Yellow Card)"
+            "45'+1' António Silva (Goal - Header)"
           ],
           "live": false
         },
@@ -355,7 +352,7 @@
           "away": "Espanyol",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/88.png",
           "score": "0 - 2",
-          "detail": "CANLI 81'",
+          "detail": "CANLI 82'",
           "venue": "Mestalla Stadium",
           "events": [
             "9' Roberto Fernández (Goal)",
