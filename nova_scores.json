@@ -1,5 +1,5 @@
 {
-  "updated_at": "19.12.2026 20:30",
+  "updated_at": "19.12.2026 20:31",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -11,7 +11,7 @@
           "away": "Alanyaspor",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/9078.png",
           "score": "1 - 0",
-          "detail": "CANLI 71'",
+          "detail": "CANLI 72'",
           "venue": "RAMS Park",
           "events": [
             "10' Lucas Torreira (Goal)",
@@ -252,6 +252,18 @@
       "matches": [
         {
           "league": "Premier Lig",
+          "home": "Liverpool",
+          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/364.png",
+          "away": "Spurs",
+          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/367.png",
+          "score": "0 - 0",
+          "detail": "CANLI 1'",
+          "venue": "Anfield",
+          "events": [],
+          "live": true
+        },
+        {
+          "league": "Premier Lig",
           "home": "Brentford",
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/337.png",
           "away": "Newcastle",
@@ -333,24 +345,24 @@
             "86' Ilyas Ansah (Goal)"
           ],
           "live": false
-        },
-        {
-          "league": "Premier Lig",
-          "home": "Liverpool",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/364.png",
-          "away": "Spurs",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/367.png",
-          "score": "VS",
-          "detail": "Scheduled",
-          "venue": "Anfield",
-          "events": [],
-          "live": false
         }
       ]
     },
     {
       "name": "La Liga",
       "matches": [
+        {
+          "league": "La Liga",
+          "home": "Osasuna",
+          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/97.png",
+          "away": "Villarreal",
+          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/102.png",
+          "score": "0 - 0",
+          "detail": "CANLI 1'",
+          "venue": "El Sadar",
+          "events": [],
+          "live": true
+        },
         {
           "league": "La Liga",
           "home": "Sevilla",
@@ -392,18 +404,6 @@
             "51' Javi Guerra (Yellow Card)",
             "66' Arnau Martínez (Yellow Card)"
           ],
-          "live": false
-        },
-        {
-          "league": "La Liga",
-          "home": "Osasuna",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/97.png",
-          "away": "Villarreal",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/102.png",
-          "score": "VS",
-          "detail": "Scheduled",
-          "venue": "El Sadar",
-          "events": [],
           "live": false
         },
         {
