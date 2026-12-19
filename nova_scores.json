@@ -1,5 +1,5 @@
 {
-  "updated_at": "19.12.2026 16:34",
+  "updated_at": "19.12.2026 16:35",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -11,13 +11,14 @@
           "away": "Erzurum",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/19267.png",
           "score": "0 - 1",
-          "detail": "CANLI 34'",
+          "detail": "CANLI 35'",
           "venue": "Basaksehir Fatih Terim Stadium",
           "events": [
             "2' Miguel Cardoso (Goal)",
             "4' Omer Sahiner (Yellow Card)",
             "5' Umut Günes (Yellow Card)",
-            "8' Miguel Cardoso (Yellow Card)"
+            "8' Miguel Cardoso (Yellow Card)",
+            "35' Umut Günes (Goal)"
           ],
           "live": true
         },
@@ -320,7 +321,7 @@
           "away": "Racing",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/87.png",
           "score": "1 - 0",
-          "detail": "CANLI 33'",
+          "detail": "CANLI 34'",
           "venue": "Ramón Sánchez Pizjuán Stadium",
           "events": [
             "14' Robbie Ure (Goal)"
