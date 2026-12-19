@@ -1,5 +1,5 @@
 {
-  "updated_at": "19.12.2026 19:42",
+  "updated_at": "19.12.2026 19:43",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -11,7 +11,7 @@
           "away": "Alanyaspor",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/9078.png",
           "score": "1 - 0",
-          "detail": "CANLI 41'",
+          "detail": "CANLI 43'",
           "venue": "RAMS Park",
           "events": [
             "10' Lucas Torreira (Goal)",
@@ -257,7 +257,7 @@
           "away": "Coventry",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/388.png",
           "score": "1 - 0",
-          "detail": "CANLI 85'",
+          "detail": "CANLI 87'",
           "venue": "Vitality Stadium",
           "events": [
             "27' Caleb Yirenkyi (Yellow Card)",
@@ -272,7 +272,7 @@
           "away": "Fulham",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/370.png",
           "score": "1 - 0",
-          "detail": "CANLI 78'",
+          "detail": "CANLI 80'",
           "venue": "Elland Road",
           "events": [
             "9' Nico Elvedi (Yellow Card)",
@@ -280,7 +280,8 @@
             "45'+3' Antonee Robinson (Red Card)",
             "58'  (Yellow Card)",
             "61' Shea Charles (Yellow Card)",
-            "70' Ethan Ampadu (Yellow Card)"
+            "70' Ethan Ampadu (Yellow Card)",
+            "78' Dominic Calvert-Lewin (Goal)"
           ],
           "live": true
         },
@@ -291,7 +292,7 @@
           "away": "Hull",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/306.png",
           "score": "2 - 0",
-          "detail": "CANLI 79'",
+          "detail": "CANLI 81'",
           "venue": "Etihad Stadium",
           "events": [
             "35' Sorba Thomas (Yellow Card)",
@@ -351,7 +352,7 @@
           "away": "Espanyol",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/88.png",
           "score": "0 - 2",
-          "detail": "CANLI 65'",
+          "detail": "CANLI 67'",
           "venue": "Mestalla Stadium",
           "events": [
             "9' Roberto Fernández (Goal)",
@@ -360,7 +361,8 @@
             "45' Luis Rioja (Yellow Card)",
             "45'+1' Copete (Own Goal)",
             "47' Vanja Drkusic (Yellow Card)",
-            "51' Javi Guerra (Yellow Card)"
+            "51' Javi Guerra (Yellow Card)",
+            "66' Arnau Martínez (Yellow Card)"
           ],
           "live": true
         },
