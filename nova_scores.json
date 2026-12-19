@@ -1,5 +1,5 @@
 {
-  "updated_at": "19.12.2026 13:30",
+  "updated_at": "19.12.2026 13:31",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -10,11 +10,11 @@
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/7648.png",
           "away": "Eyupspor",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/20729.png",
-          "score": "VS",
-          "detail": "Scheduled",
+          "score": "0 - 0",
+          "detail": "CANLI 1'",
           "venue": "Medas Konya Büyüksehir Stadyumu",
           "events": [],
-          "live": false
+          "live": true
         },
         {
           "league": "Süper Lig",
