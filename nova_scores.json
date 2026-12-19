@@ -1,5 +1,5 @@
 {
-  "updated_at": "19.12.2026 19:55",
+  "updated_at": "19.12.2026 19:56",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -252,27 +252,12 @@
       "matches": [
         {
           "league": "Premier Lig",
-          "home": "Bournemouth",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/349.png",
-          "away": "Coventry",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/388.png",
-          "score": "1 - 1",
-          "detail": "CANLI 90'+4'",
-          "venue": "Vitality Stadium",
-          "events": [
-            "27' Caleb Yirenkyi (Yellow Card)",
-            "45'+1' António Silva (Goal - Header)"
-          ],
-          "live": true
-        },
-        {
-          "league": "Premier Lig",
           "home": "Leeds",
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/357.png",
           "away": "Fulham",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/370.png",
           "score": "2 - 0",
-          "detail": "CANLI 88'",
+          "detail": "CANLI 90'+2'",
           "venue": "Elland Road",
           "events": [
             "9' Nico Elvedi (Yellow Card)",
@@ -330,6 +315,23 @@
         },
         {
           "league": "Premier Lig",
+          "home": "Bournemouth",
+          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/349.png",
+          "away": "Coventry",
+          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/388.png",
+          "score": "1 - 1",
+          "detail": "FT",
+          "venue": "Vitality Stadium",
+          "events": [
+            "27' Caleb Yirenkyi (Yellow Card)",
+            "45'+1' António Silva (Goal - Header)",
+            "89' Tatsuhiro Sakamoto (Goal - Header)",
+            "90'+1' Lewis Cook (Yellow Card)"
+          ],
+          "live": false
+        },
+        {
+          "league": "Premier Lig",
           "home": "Liverpool",
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/364.png",
           "away": "Spurs",
@@ -352,7 +354,7 @@
           "away": "Espanyol",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/88.png",
           "score": "0 - 2",
-          "detail": "CANLI 75'",
+          "detail": "CANLI 80'",
           "venue": "Mestalla Stadium",
           "events": [
             "9' Roberto Fernández (Goal)",
