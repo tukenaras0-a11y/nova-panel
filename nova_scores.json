@@ -1,5 +1,5 @@
 {
-  "updated_at": "19.12.2026 17:41",
+  "updated_at": "19.12.2026 17:42",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -11,7 +11,7 @@
           "away": "Erzurum",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/19267.png",
           "score": "1 - 1",
-          "detail": "CANLI 81'",
+          "detail": "CANLI 82'",
           "venue": "Basaksehir Fatih Terim Stadium",
           "events": [
             "2' Miguel Cardoso (Goal)",
@@ -328,7 +328,7 @@
           "away": "Racing",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/87.png",
           "score": "2 - 0",
-          "detail": "CANLI 80'",
+          "detail": "CANLI 81'",
           "venue": "Ramón Sánchez Pizjuán Stadium",
           "events": [
             "14' Robbie Ure (Goal)",
@@ -336,7 +336,8 @@
             "40' Facundo González (Yellow Card)",
             "47' Pedro Felipe (Yellow Card)",
             "61' Iñigo Vicente (Yellow Card)",
-            "72' Lucien Agoumé (Yellow Card)"
+            "72' Lucien Agoumé (Yellow Card)",
+            "80' Isaac Romero (Yellow Card)"
           ],
           "live": true
         },
@@ -388,7 +389,7 @@
           "away": "Parma",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/115.png",
           "score": "0 - 1",
-          "detail": "CANLI 41'",
+          "detail": "CANLI 42'",
           "venue": "Mapei Stadium",
           "events": [
             "29' Pontus Almqvist (Yellow Card)",
@@ -431,10 +432,12 @@
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/131.png",
           "away": "Frankfurt",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/125.png",
-          "score": "0 - 0",
-          "detail": "CANLI 11'",
+          "score": "1 - 0",
+          "detail": "CANLI 12'",
           "venue": "BayArena",
-          "events": [],
+          "events": [
+            "11' Afonso Moreira (Goal)"
+          ],
           "live": true
         },
         {
@@ -444,7 +447,7 @@
           "away": "Paderborn",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/3307.png",
           "score": "0 - 0",
-          "detail": "CANLI 11'",
+          "detail": "CANLI 12'",
           "venue": "WWK Arena",
           "events": [],
           "live": true
@@ -455,11 +458,12 @@
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/2950.png",
           "away": "Cologne",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/122.png",
-          "score": "1 - 0",
-          "detail": "CANLI 11'",
+          "score": "2 - 0",
+          "detail": "CANLI 12'",
           "venue": "MEWA ARENA",
           "events": [
-            "4' Phillip Tietz (Goal)"
+            "4' Phillip Tietz (Goal)",
+            "11' Stefan Posch (Goal)"
           ],
           "live": true
         },
@@ -470,7 +474,7 @@
           "away": "Hamburg",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/127.png",
           "score": "0 - 0",
-          "detail": "CANLI 10'",
+          "detail": "CANLI 11'",
           "venue": "URSAPHARM-Arena an der Kaiserlinde",
           "events": [],
           "live": true
