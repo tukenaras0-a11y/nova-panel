@@ -1,5 +1,5 @@
 {
-  "updated_at": "19.12.2026 17:30",
+  "updated_at": "19.12.2026 17:31",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -387,9 +387,11 @@
           "away": "Parma",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/115.png",
           "score": "0 - 0",
-          "detail": "CANLI 30'",
+          "detail": "CANLI 31'",
           "venue": "Mapei Stadium",
-          "events": [],
+          "events": [
+            "29' Pontus Almqvist (Yellow Card)"
+          ],
           "live": true
         },
         {
@@ -423,27 +425,15 @@
       "matches": [
         {
           "league": "Bundesliga",
-          "home": "Mainz",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/2950.png",
-          "away": "Cologne",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/122.png",
-          "score": "0 - 0",
-          "detail": "CANLI 1'",
-          "venue": "MEWA ARENA",
-          "events": [],
-          "live": true
-        },
-        {
-          "league": "Bundesliga",
           "home": "Leverkusen",
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/131.png",
           "away": "Frankfurt",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/125.png",
-          "score": "VS",
-          "detail": "Scheduled",
+          "score": "0 - 0",
+          "detail": "CANLI 1'",
           "venue": "BayArena",
           "events": [],
-          "live": false
+          "live": true
         },
         {
           "league": "Bundesliga",
@@ -451,11 +441,23 @@
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/3841.png",
           "away": "Paderborn",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/3307.png",
-          "score": "VS",
-          "detail": "Scheduled",
+          "score": "0 - 0",
+          "detail": "CANLI 1'",
           "venue": "WWK Arena",
           "events": [],
-          "live": false
+          "live": true
+        },
+        {
+          "league": "Bundesliga",
+          "home": "Mainz",
+          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/2950.png",
+          "away": "Cologne",
+          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/122.png",
+          "score": "0 - 0",
+          "detail": "CANLI 2'",
+          "venue": "MEWA ARENA",
+          "events": [],
+          "live": true
         },
         {
           "league": "Bundesliga",
