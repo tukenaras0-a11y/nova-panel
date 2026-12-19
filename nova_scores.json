@@ -1,5 +1,5 @@
 {
-  "updated_at": "19.12.2026 19:31",
+  "updated_at": "19.12.2026 19:32",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -257,7 +257,7 @@
           "away": "Coventry",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/388.png",
           "score": "1 - 0",
-          "detail": "CANLI 74'",
+          "detail": "CANLI 75'",
           "venue": "Vitality Stadium",
           "events": [
             "27' Caleb Yirenkyi (Yellow Card)",
@@ -290,13 +290,14 @@
           "away": "Hull",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/306.png",
           "score": "1 - 0",
-          "detail": "CANLI 68'",
+          "detail": "CANLI 69'",
           "venue": "Etihad Stadium",
           "events": [
             "35' Sorba Thomas (Yellow Card)",
             "41' Brooke Norton-Cuffy (Yellow Card)",
             "42' Erling Haaland (Goal - Header)",
-            "55' Konstantinos Tzolakis (Yellow Card)"
+            "55' Konstantinos Tzolakis (Yellow Card)",
+            "65' Rúben Dias (Yellow Card)"
           ],
           "live": true
         },
@@ -347,7 +348,7 @@
           "away": "Espanyol",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/88.png",
           "score": "0 - 2",
-          "detail": "CANLI 54'",
+          "detail": "CANLI 55'",
           "venue": "Mestalla Stadium",
           "events": [
             "9' Roberto Fernández (Goal)",
