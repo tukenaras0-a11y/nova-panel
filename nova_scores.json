@@ -1,27 +1,9 @@
 {
-  "updated_at": "19.12.2026 20:54",
+  "updated_at": "19.12.2026 20:55",
   "leagues": [
     {
       "name": "Süper Lig",
       "matches": [
-        {
-          "league": "Süper Lig",
-          "home": "Galatasaray",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/432.png",
-          "away": "Alanyaspor",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/9078.png",
-          "score": "1 - 1",
-          "detail": "CANLI 90'+5'",
-          "venue": "RAMS Park",
-          "events": [
-            "10' Lucas Torreira (Goal)",
-            "23' Roland Sallai (Yellow Card)",
-            "25' Maestro (Yellow Card)",
-            "81' Fidan Aliti (Yellow Card)",
-            "89' Iván Cédric (Goal)"
-          ],
-          "live": true
-        },
         {
           "league": "Süper Lig",
           "home": "Konyaspor",
@@ -55,6 +37,24 @@
             "35' Umut Günes (Goal)",
             "48' Eren Tozlu (Yellow Card)",
             "87' Umut Bozok (Yellow Card)"
+          ],
+          "live": false
+        },
+        {
+          "league": "Süper Lig",
+          "home": "Galatasaray",
+          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/432.png",
+          "away": "Alanyaspor",
+          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/9078.png",
+          "score": "1 - 1",
+          "detail": "FT",
+          "venue": "RAMS Park",
+          "events": [
+            "10' Lucas Torreira (Goal)",
+            "23' Roland Sallai (Yellow Card)",
+            "25' Maestro (Yellow Card)",
+            "81' Fidan Aliti (Yellow Card)",
+            "89' Iván Cédric (Goal)"
           ],
           "live": false
         }
@@ -259,7 +259,7 @@
           "away": "Spurs",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/367.png",
           "score": "0 - 0",
-          "detail": "CANLI 24'",
+          "detail": "CANLI 25'",
           "venue": "Anfield",
           "events": [],
           "live": true
@@ -360,7 +360,7 @@
           "away": "Villarreal",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/102.png",
           "score": "1 - 1",
-          "detail": "CANLI 23'",
+          "detail": "CANLI 24'",
           "venue": "El Sadar",
           "events": [
             "5' Aimar Oroz (Goal)",
@@ -494,7 +494,7 @@
           "away": "Dortmund",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/124.png",
           "score": "1 - 0",
-          "detail": "CANLI 24'",
+          "detail": "CANLI 25'",
           "venue": "Red Bull Arena",
           "events": [
             "10' Christopher Nkunku (Goal)"
