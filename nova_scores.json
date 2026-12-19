@@ -1,5 +1,5 @@
 {
-  "updated_at": "19.12.2026 16:12",
+  "updated_at": "19.12.2026 16:13",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -11,7 +11,7 @@
           "away": "Erzurum",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/19267.png",
           "score": "0 - 1",
-          "detail": "CANLI 12'",
+          "detail": "CANLI 13'",
           "venue": "Basaksehir Fatih Terim Stadium",
           "events": [
             "2' Miguel Cardoso (Goal)",
@@ -250,12 +250,13 @@
           "away": "Newcastle",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/361.png",
           "score": "1 - 1",
-          "detail": "CANLI 42'",
+          "detail": "CANLI 43'",
           "venue": "Gtech Community Stadium",
           "events": [
             "4' Dango Ouattara (Goal)",
             "31' Caoimhín Kelleher (Red Card)",
-            "34' Harvey Barnes (Goal - Free-kick)"
+            "34' Harvey Barnes (Goal - Free-kick)",
+            "42' Joelinton (Yellow Card)"
           ],
           "live": true
         },
