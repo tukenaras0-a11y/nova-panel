@@ -1,5 +1,5 @@
 {
-  "updated_at": "19.12.2026 19:54",
+  "updated_at": "19.12.2026 19:55",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -292,7 +292,7 @@
           "away": "Hull",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/306.png",
           "score": "2 - 1",
-          "detail": "CANLI 90'",
+          "detail": "CANLI 90'+3'",
           "venue": "Etihad Stadium",
           "events": [
             "35' Sorba Thomas (Yellow Card)",
