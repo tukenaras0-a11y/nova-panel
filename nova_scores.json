@@ -1,5 +1,5 @@
 {
-  "updated_at": "19.12.2026 20:40",
+  "updated_at": "19.12.2026 20:41",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -11,12 +11,13 @@
           "away": "Alanyaspor",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/9078.png",
           "score": "1 - 0",
-          "detail": "CANLI 81'",
+          "detail": "CANLI 82'",
           "venue": "RAMS Park",
           "events": [
             "10' Lucas Torreira (Goal)",
             "23' Roland Sallai (Yellow Card)",
-            "25' Maestro (Yellow Card)"
+            "25' Maestro (Yellow Card)",
+            "81' Fidan Aliti (Yellow Card)"
           ],
           "live": true
         },
@@ -257,7 +258,7 @@
           "away": "Spurs",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/367.png",
           "score": "0 - 0",
-          "detail": "CANLI 11'",
+          "detail": "CANLI 12'",
           "venue": "Anfield",
           "events": [],
           "live": true
@@ -358,7 +359,7 @@
           "away": "Villarreal",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/102.png",
           "score": "1 - 1",
-          "detail": "CANLI 10'",
+          "detail": "CANLI 11'",
           "venue": "El Sadar",
           "events": [
             "5' Aimar Oroz (Goal)",
@@ -433,7 +434,7 @@
           "away": "Como",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/2572.png",
           "score": "0 - 0",
-          "detail": "CANLI 39'",
+          "detail": "CANLI 40'",
           "venue": "San Siro",
           "events": [],
           "live": true
@@ -487,10 +488,12 @@
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/11420.png",
           "away": "Dortmund",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/124.png",
-          "score": "0 - 0",
-          "detail": "CANLI 10'",
+          "score": "1 - 0",
+          "detail": "CANLI 11'",
           "venue": "Red Bull Arena",
-          "events": [],
+          "events": [
+            "10' Christopher Nkunku (Goal)"
+          ],
           "live": true
         },
         {
