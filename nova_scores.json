@@ -1,5 +1,5 @@
 {
-  "updated_at": "19.12.2026 17:37",
+  "updated_at": "19.12.2026 17:38",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -328,7 +328,7 @@
           "away": "Racing",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/87.png",
           "score": "2 - 0",
-          "detail": "CANLI 76'",
+          "detail": "CANLI 77'",
           "venue": "Ramón Sánchez Pizjuán Stadium",
           "events": [
             "14' Robbie Ure (Goal)",
@@ -336,7 +336,7 @@
             "40' Facundo González (Yellow Card)",
             "47' Pedro Felipe (Yellow Card)",
             "61' Iñigo Vicente (Yellow Card)",
-            "73' Lucien Agoumé (Yellow Card)"
+            "72' Lucien Agoumé (Yellow Card)"
           ],
           "live": true
         },
@@ -388,7 +388,7 @@
           "away": "Parma",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/115.png",
           "score": "0 - 0",
-          "detail": "CANLI 37'",
+          "detail": "CANLI 38'",
           "venue": "Mapei Stadium",
           "events": [
             "29' Pontus Almqvist (Yellow Card)"
@@ -431,7 +431,7 @@
           "away": "Frankfurt",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/125.png",
           "score": "0 - 0",
-          "detail": "CANLI 7'",
+          "detail": "CANLI 8'",
           "venue": "BayArena",
           "events": [],
           "live": true
@@ -469,7 +469,7 @@
           "away": "Hamburg",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/127.png",
           "score": "0 - 0",
-          "detail": "CANLI 6'",
+          "detail": "CANLI 7'",
           "venue": "URSAPHARM-Arena an der Kaiserlinde",
           "events": [],
           "live": true
