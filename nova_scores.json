@@ -1,5 +1,5 @@
 {
-  "updated_at": "20.12.2026 00:12",
+  "updated_at": "20.12.2026 00:13",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -371,7 +371,7 @@
           "away": "Real Sociedad",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/89.png",
           "score": "2 - 0",
-          "detail": "CANLI 45'+6'",
+          "detail": "CANLI 47'",
           "venue": "Spotify Camp Nou",
           "events": [
             "1' Raphinha (Goal)",
@@ -463,14 +463,15 @@
           "away": "Juventus",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/111.png",
           "score": "0 - 2",
-          "detail": "CANLI 67'",
+          "detail": "CANLI 68'",
           "venue": "Olimpico",
           "events": [
             "18' Randal Kolo Muani (Goal)",
             "39' Matìas Soulè (Yellow Card)",
             "42' Nick Woltemade (Penalty - Scored)",
             "44' Marten de Roon (Yellow Card)",
-            "63' Evan Ndicka (Yellow Card)"
+            "63' Evan Ndicka (Yellow Card)",
+            "67' Teun Koopmeiners (Yellow Card)"
           ],
           "live": true
         },
