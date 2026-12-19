@@ -1,5 +1,5 @@
 {
-  "updated_at": "19.12.2026 17:48",
+  "updated_at": "19.12.2026 17:49",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -11,7 +11,7 @@
           "away": "Erzurum",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/19267.png",
           "score": "1 - 1",
-          "detail": "CANLI 88'",
+          "detail": "CANLI 89'",
           "venue": "Basaksehir Fatih Terim Stadium",
           "events": [
             "2' Miguel Cardoso (Goal)",
@@ -328,7 +328,7 @@
           "away": "Racing",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/87.png",
           "score": "3 - 0",
-          "detail": "CANLI 87'",
+          "detail": "CANLI 88'",
           "venue": "Ramón Sánchez Pizjuán Stadium",
           "events": [
             "14' Robbie Ure (Goal)",
@@ -434,7 +434,7 @@
           "away": "Frankfurt",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/125.png",
           "score": "1 - 0",
-          "detail": "CANLI 18'",
+          "detail": "CANLI 20'",
           "venue": "BayArena",
           "events": [
             "11' Afonso Moreira (Goal)"
@@ -448,7 +448,7 @@
           "away": "Paderborn",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/3307.png",
           "score": "0 - 0",
-          "detail": "CANLI 18'",
+          "detail": "CANLI 19'",
           "venue": "WWK Arena",
           "events": [],
           "live": true
@@ -460,7 +460,7 @@
           "away": "Cologne",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/122.png",
           "score": "2 - 0",
-          "detail": "CANLI 18'",
+          "detail": "CANLI 20'",
           "venue": "MEWA ARENA",
           "events": [
             "4' Phillip Tietz (Goal)",
@@ -475,7 +475,7 @@
           "away": "Hamburg",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/127.png",
           "score": "0 - 0",
-          "detail": "CANLI 17'",
+          "detail": "CANLI 18'",
           "venue": "URSAPHARM-Arena an der Kaiserlinde",
           "events": [],
           "live": true
