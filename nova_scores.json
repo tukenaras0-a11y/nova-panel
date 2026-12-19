@@ -1,5 +1,5 @@
 {
-  "updated_at": "19.12.2026 20:31",
+  "updated_at": "19.12.2026 20:32",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -11,7 +11,7 @@
           "away": "Alanyaspor",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/9078.png",
           "score": "1 - 0",
-          "detail": "CANLI 72'",
+          "detail": "CANLI 73'",
           "venue": "RAMS Park",
           "events": [
             "10' Lucas Torreira (Goal)",
@@ -257,7 +257,7 @@
           "away": "Spurs",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/367.png",
           "score": "0 - 0",
-          "detail": "CANLI 1'",
+          "detail": "CANLI 2'",
           "venue": "Anfield",
           "events": [],
           "live": true
@@ -430,7 +430,7 @@
           "away": "Como",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/2572.png",
           "score": "0 - 0",
-          "detail": "CANLI 30'",
+          "detail": "CANLI 31'",
           "venue": "San Siro",
           "events": [],
           "live": true
@@ -478,6 +478,18 @@
     {
       "name": "Bundesliga",
       "matches": [
+        {
+          "league": "Bundesliga",
+          "home": "RB Leipzig",
+          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/11420.png",
+          "away": "Dortmund",
+          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/124.png",
+          "score": "0 - 0",
+          "detail": "CANLI 2'",
+          "venue": "Red Bull Arena",
+          "events": [],
+          "live": true
+        },
         {
           "league": "Bundesliga",
           "home": "Leverkusen",
@@ -563,18 +575,6 @@
             "90'+4' Zakaria El Ouahdi (Yellow Card)",
             "90'+5' Tim Boss (Yellow Card)"
           ],
-          "live": false
-        },
-        {
-          "league": "Bundesliga",
-          "home": "RB Leipzig",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/11420.png",
-          "away": "Dortmund",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/124.png",
-          "score": "VS",
-          "detail": "Scheduled",
-          "venue": "Red Bull Arena",
-          "events": [],
           "live": false
         }
       ]
