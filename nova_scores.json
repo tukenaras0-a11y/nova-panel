@@ -1,5 +1,5 @@
 {
-  "updated_at": "19.12.2026 15:33",
+  "updated_at": "19.12.2026 15:34",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -245,7 +245,7 @@
           "away": "Newcastle",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/361.png",
           "score": "0 - 0",
-          "detail": "CANLI 3'",
+          "detail": "CANLI 5'",
           "venue": "Gtech Community Stadium",
           "events": [],
           "live": true
