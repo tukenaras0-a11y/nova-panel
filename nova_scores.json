@@ -1,5 +1,5 @@
 {
-  "updated_at": "19.12.2026 17:15",
+  "updated_at": "19.12.2026 17:16",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -11,7 +11,7 @@
           "away": "Erzurum",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/19267.png",
           "score": "1 - 1",
-          "detail": "CANLI 56'",
+          "detail": "CANLI 57'",
           "venue": "Basaksehir Fatih Terim Stadium",
           "events": [
             "2' Miguel Cardoso (Goal)",
@@ -251,8 +251,8 @@
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/337.png",
           "away": "Newcastle",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/361.png",
-          "score": "1 - 4",
-          "detail": "CANLI 85'",
+          "score": "1 - 5",
+          "detail": "CANLI 86'",
           "venue": "Gtech Community Stadium",
           "events": [
             "4' Dango Ouattara (Goal)",
@@ -263,7 +263,8 @@
             "47' Jacob Ramsey (Yellow Card)",
             "51' Harvey Barnes (Goal)",
             "57' Matias Fernandez-Pardo (Goal)",
-            "62' Nico González (Yellow Card)"
+            "62' Nico González (Yellow Card)",
+            "85' Yoane Wissa (Goal)"
           ],
           "live": true
         },
@@ -327,7 +328,7 @@
           "away": "Racing",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/87.png",
           "score": "2 - 0",
-          "detail": "CANLI 54'",
+          "detail": "CANLI 55'",
           "venue": "Ramón Sánchez Pizjuán Stadium",
           "events": [
             "14' Robbie Ure (Goal)",
@@ -385,7 +386,7 @@
           "away": "Parma",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/115.png",
           "score": "0 - 0",
-          "detail": "CANLI 15'",
+          "detail": "CANLI 16'",
           "venue": "Mapei Stadium",
           "events": [],
           "live": true
