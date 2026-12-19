@@ -1,5 +1,5 @@
 {
-  "updated_at": "19.12.2026 19:36",
+  "updated_at": "19.12.2026 19:37",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -257,7 +257,7 @@
           "away": "Coventry",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/388.png",
           "score": "1 - 0",
-          "detail": "CANLI 79'",
+          "detail": "CANLI 80'",
           "venue": "Vitality Stadium",
           "events": [
             "27' Caleb Yirenkyi (Yellow Card)",
@@ -349,7 +349,7 @@
           "away": "Espanyol",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/88.png",
           "score": "0 - 2",
-          "detail": "CANLI 59'",
+          "detail": "CANLI 60'",
           "venue": "Mestalla Stadium",
           "events": [
             "9' Roberto Fernández (Goal)",
@@ -504,7 +504,7 @@
             "51' Stefano Marino (Yellow Card)",
             "52' Han-Noah Massengo (Yellow Card)",
             "62' Michael Gregoritsch (Goal - Header)",
-            "71' Jano Ter Horst (Own Goal)",
+            "71' Jano Horst (Own Goal)",
             "75' Alexis Claude-Maurice (Goal)",
             "82' Marvin Pieringer (Goal)",
             "85' Hennes Behrens (Yellow Card)",
