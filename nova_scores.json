@@ -1,5 +1,5 @@
 {
-  "updated_at": "19.12.2026 19:24",
+  "updated_at": "19.12.2026 19:25",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -256,7 +256,7 @@
           "away": "Coventry",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/388.png",
           "score": "1 - 0",
-          "detail": "CANLI 67'",
+          "detail": "CANLI 68'",
           "venue": "Vitality Stadium",
           "events": [
             "27' Caleb Yirenkyi (Yellow Card)",
@@ -271,7 +271,7 @@
           "away": "Fulham",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/370.png",
           "score": "0 - 0",
-          "detail": "CANLI 61'",
+          "detail": "CANLI 62'",
           "venue": "Elland Road",
           "events": [
             "9' Nico Elvedi (Yellow Card)",
@@ -288,7 +288,7 @@
           "away": "Hull",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/306.png",
           "score": "1 - 0",
-          "detail": "CANLI 61'",
+          "detail": "CANLI 62'",
           "venue": "Etihad Stadium",
           "events": [
             "35' Sorba Thomas (Yellow Card)",
@@ -345,14 +345,15 @@
           "away": "Espanyol",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/88.png",
           "score": "0 - 2",
-          "detail": "CANLI 47'",
+          "detail": "CANLI 48'",
           "venue": "Mestalla Stadium",
           "events": [
             "9' Roberto Fernández (Goal)",
             "32' César Tárrega (Yellow Card)",
             "37' Umar Sadiq (Yellow Card)",
             "45' Luis Rioja (Yellow Card)",
-            "45'+1' Copete (Own Goal)"
+            "45'+1' Copete (Own Goal)",
+            "47' Vanja Drkusic (Yellow Card)"
           ],
           "live": true
         },
@@ -486,26 +487,6 @@
         },
         {
           "league": "Bundesliga",
-          "home": "Elversberg",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/10388.png",
-          "away": "Hamburg",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/127.png",
-          "score": "1 - 1",
-          "detail": "CANLI 90'+5'",
-          "venue": "URSAPHARM-Arena an der Kaiserlinde",
-          "events": [
-            "40' Alexander Røssing-Lelesiit (Yellow Card)",
-            "49' Albert Grønbaek (Goal)",
-            "52' Francis-Ikechukwu Onyeka (Goal)",
-            "58' David Møller Wolfe (Yellow Card)",
-            "72' Maximilian Rohr (Yellow Card)",
-            "87' Mario Vuskovic (Yellow Card)",
-            "90'+2' Otto Stange (Yellow Card)"
-          ],
-          "live": true
-        },
-        {
-          "league": "Bundesliga",
           "home": "Augsburg",
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/3841.png",
           "away": "Paderborn",
@@ -544,6 +525,26 @@
             "68' Sebastian Sebulonsen (Yellow Card)",
             "80' Jan Thielmann (Yellow Card)",
             "90'  (Yellow Card)"
+          ],
+          "live": false
+        },
+        {
+          "league": "Bundesliga",
+          "home": "Elversberg",
+          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/10388.png",
+          "away": "Hamburg",
+          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/127.png",
+          "score": "1 - 1",
+          "detail": "FT",
+          "venue": "URSAPHARM-Arena an der Kaiserlinde",
+          "events": [
+            "40' Alexander Røssing-Lelesiit (Yellow Card)",
+            "49' Albert Grønbaek (Goal)",
+            "52' Francis-Ikechukwu Onyeka (Goal)",
+            "58' David Møller Wolfe (Yellow Card)",
+            "72' Maximilian Rohr (Yellow Card)",
+            "87' Mario Vuskovic (Yellow Card)",
+            "90'+2' Otto Stange (Yellow Card)"
           ],
           "live": false
         },
