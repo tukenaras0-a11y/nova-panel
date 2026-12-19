@@ -1,5 +1,5 @@
 {
-  "updated_at": "19.12.2026 18:02",
+  "updated_at": "19.12.2026 18:03",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -265,7 +265,7 @@
           "away": "Fulham",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/370.png",
           "score": "0 - 0",
-          "detail": "CANLI 2'",
+          "detail": "CANLI 3'",
           "venue": "Elland Road",
           "events": [],
           "live": true
@@ -277,7 +277,7 @@
           "away": "Hull",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/306.png",
           "score": "0 - 0",
-          "detail": "CANLI 1'",
+          "detail": "CANLI 2'",
           "venue": "Etihad Stadium",
           "events": [],
           "live": true
@@ -480,7 +480,7 @@
           "away": "Hamburg",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/127.png",
           "score": "0 - 0",
-          "detail": "CANLI 31'",
+          "detail": "CANLI 32'",
           "venue": "URSAPHARM-Arena an der Kaiserlinde",
           "events": [],
           "live": true
