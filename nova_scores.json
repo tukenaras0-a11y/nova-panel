@@ -1,5 +1,5 @@
 {
-  "updated_at": "19.12.2026 20:41",
+  "updated_at": "19.12.2026 20:42",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -11,7 +11,7 @@
           "away": "Alanyaspor",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/9078.png",
           "score": "1 - 0",
-          "detail": "CANLI 82'",
+          "detail": "CANLI 83'",
           "venue": "RAMS Park",
           "events": [
             "10' Lucas Torreira (Goal)",
@@ -359,7 +359,7 @@
           "away": "Villarreal",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/102.png",
           "score": "1 - 1",
-          "detail": "CANLI 11'",
+          "detail": "CANLI 12'",
           "venue": "El Sadar",
           "events": [
             "5' Aimar Oroz (Goal)",
@@ -433,10 +433,12 @@
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/103.png",
           "away": "Como",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/2572.png",
-          "score": "0 - 0",
-          "detail": "CANLI 40'",
+          "score": "1 - 0",
+          "detail": "CANLI 41'",
           "venue": "San Siro",
-          "events": [],
+          "events": [
+            "40' Christian Pulisic (Goal)"
+          ],
           "live": true
         },
         {
@@ -489,7 +491,7 @@
           "away": "Dortmund",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/124.png",
           "score": "1 - 0",
-          "detail": "CANLI 11'",
+          "detail": "CANLI 12'",
           "venue": "Red Bull Arena",
           "events": [
             "10' Christopher Nkunku (Goal)"
