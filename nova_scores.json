@@ -1,5 +1,5 @@
 {
-  "updated_at": "19.12.2026 18:56",
+  "updated_at": "19.12.2026 18:57",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -273,7 +273,7 @@
           "events": [
             "9' Nico Elvedi (Yellow Card)",
             "32' Antonee Robinson (Yellow Card)",
-            "45'+4' Antonee Robinson (Red Card)"
+            "45'+3' Antonee Robinson (Red Card)"
           ],
           "live": true
         },
@@ -340,11 +340,12 @@
           "away": "Espanyol",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/88.png",
           "score": "0 - 1",
-          "detail": "CANLI 38'",
+          "detail": "CANLI 39'",
           "venue": "Mestalla Stadium",
           "events": [
             "9' Roberto Fernández (Goal)",
-            "32' César Tárrega (Yellow Card)"
+            "32' César Tárrega (Yellow Card)",
+            "37' Umar Sadiq (Yellow Card)"
           ],
           "live": true
         },
@@ -461,7 +462,7 @@
           "away": "Frankfurt",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/125.png",
           "score": "1 - 0",
-          "detail": "CANLI 67'",
+          "detail": "CANLI 68'",
           "venue": "BayArena",
           "events": [
             "11' Afonso Moreira (Goal)",
@@ -478,7 +479,7 @@
           "away": "Paderborn",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/3307.png",
           "score": "1 - 1",
-          "detail": "CANLI 68'",
+          "detail": "CANLI 69'",
           "venue": "WWK Arena",
           "events": [
             "20' Steffen Tigges (Goal)",
@@ -495,7 +496,7 @@
           "away": "Cologne",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/122.png",
           "score": "2 - 2",
-          "detail": "CANLI 67'",
+          "detail": "CANLI 68'",
           "venue": "MEWA ARENA",
           "events": [
             "4' Phillip Tietz (Goal)",
@@ -513,7 +514,7 @@
           "away": "Hamburg",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/127.png",
           "score": "1 - 1",
-          "detail": "CANLI 67'",
+          "detail": "CANLI 68'",
           "venue": "URSAPHARM-Arena an der Kaiserlinde",
           "events": [
             "40' Alexander Røssing-Lelesiit (Yellow Card)",
