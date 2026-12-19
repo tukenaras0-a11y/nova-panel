@@ -1,5 +1,5 @@
 {
-  "updated_at": "19.12.2026 17:50",
+  "updated_at": "19.12.2026 17:51",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -11,7 +11,7 @@
           "away": "Erzurum",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/19267.png",
           "score": "1 - 1",
-          "detail": "CANLI 90'+1'",
+          "detail": "CANLI 90'+2'",
           "venue": "Basaksehir Fatih Terim Stadium",
           "events": [
             "2' Miguel Cardoso (Goal)",
@@ -329,7 +329,7 @@
           "away": "Racing",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/87.png",
           "score": "3 - 0",
-          "detail": "CANLI 89'",
+          "detail": "CANLI 90'",
           "venue": "Ramón Sánchez Pizjuán Stadium",
           "events": [
             "14' Robbie Ure (Goal)",
@@ -435,7 +435,7 @@
           "away": "Frankfurt",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/125.png",
           "score": "1 - 0",
-          "detail": "CANLI 21'",
+          "detail": "CANLI 22'",
           "venue": "BayArena",
           "events": [
             "11' Afonso Moreira (Goal)"
@@ -449,7 +449,7 @@
           "away": "Paderborn",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/3307.png",
           "score": "0 - 1",
-          "detail": "CANLI 21'",
+          "detail": "CANLI 22'",
           "venue": "WWK Arena",
           "events": [
             "20' Steffen Tigges (Goal)"
@@ -462,12 +462,13 @@
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/2950.png",
           "away": "Cologne",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/122.png",
-          "score": "2 - 0",
-          "detail": "CANLI 21'",
+          "score": "2 - 1",
+          "detail": "CANLI 22'",
           "venue": "MEWA ARENA",
           "events": [
             "4' Phillip Tietz (Goal)",
-            "11' Stefan Posch (Goal)"
+            "11' Stefan Posch (Goal)",
+            "21' Said El Mala (Goal)"
           ],
           "live": true
         },
@@ -478,7 +479,7 @@
           "away": "Hamburg",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/127.png",
           "score": "0 - 0",
-          "detail": "CANLI 20'",
+          "detail": "CANLI 21'",
           "venue": "URSAPHARM-Arena an der Kaiserlinde",
           "events": [],
           "live": true
