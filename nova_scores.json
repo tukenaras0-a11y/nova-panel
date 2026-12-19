@@ -1,5 +1,5 @@
 {
-  "updated_at": "19.12.2026 17:27",
+  "updated_at": "19.12.2026 17:28",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -252,7 +252,7 @@
           "away": "Newcastle",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/361.png",
           "score": "1 - 4",
-          "detail": "CANLI 90'+7'",
+          "detail": "FT",
           "venue": "Gtech Community Stadium",
           "events": [
             "4' Dango Ouattara (Goal)",
@@ -266,7 +266,7 @@
             "62' Nico González (Yellow Card)",
             "85' Yoane Wissa (Yellow Card)"
           ],
-          "live": true
+          "live": false
         },
         {
           "league": "Premier Lig",
@@ -387,7 +387,7 @@
           "away": "Parma",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/115.png",
           "score": "0 - 0",
-          "detail": "CANLI 27'",
+          "detail": "CANLI 28'",
           "venue": "Mapei Stadium",
           "events": [],
           "live": true
