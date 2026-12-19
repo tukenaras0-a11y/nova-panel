@@ -1,5 +1,5 @@
 {
-  "updated_at": "19.12.2026 17:51",
+  "updated_at": "19.12.2026 17:52",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -329,7 +329,7 @@
           "away": "Racing",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/87.png",
           "score": "3 - 0",
-          "detail": "CANLI 90'",
+          "detail": "CANLI 90'+1'",
           "venue": "Ramón Sánchez Pizjuán Stadium",
           "events": [
             "14' Robbie Ure (Goal)",
@@ -339,7 +339,8 @@
             "61' Iñigo Vicente (Yellow Card)",
             "72' Lucien Agoumé (Yellow Card)",
             "80' Isaac Romero (Yellow Card)",
-            "83' Giorgi Kochorashvili (Goal)"
+            "83' Giorgi Kochorashvili (Goal)",
+            "90' Marc Scuri Martí (Goal)"
           ],
           "live": true
         },
