@@ -1,5 +1,5 @@
 {
-  "updated_at": "19.12.2026 19:49",
+  "updated_at": "19.12.2026 19:50",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -257,11 +257,13 @@
           "away": "Coventry",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/388.png",
           "score": "1 - 1",
-          "detail": "CANLI 90'+2'",
+          "detail": "CANLI 90'+4'",
           "venue": "Vitality Stadium",
           "events": [
             "27' Caleb Yirenkyi (Yellow Card)",
-            "45'+1' António Silva (Goal - Header)"
+            "45'+1' António Silva (Goal - Header)",
+            "89' Tatsuhiro Sakamoto (Goal - Header)",
+            "90'+1' Lewis Cook (Yellow Card)"
           ],
           "live": true
         },
@@ -271,8 +273,8 @@
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/357.png",
           "away": "Fulham",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/370.png",
-          "score": "1 - 0",
-          "detail": "CANLI 86'",
+          "score": "2 - 0",
+          "detail": "CANLI 87'",
           "venue": "Elland Road",
           "events": [
             "9' Nico Elvedi (Yellow Card)",
@@ -281,7 +283,8 @@
             "58'  (Yellow Card)",
             "61' Shea Charles (Yellow Card)",
             "70' Ethan Ampadu (Yellow Card)",
-            "78' Dominic Calvert-Lewin (Goal)"
+            "78' Dominic Calvert-Lewin (Goal)",
+            "86' Daniel James (Goal)"
           ],
           "live": true
         },
@@ -292,7 +295,7 @@
           "away": "Hull",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/306.png",
           "score": "2 - 1",
-          "detail": "CANLI 87'",
+          "detail": "CANLI 88'",
           "venue": "Etihad Stadium",
           "events": [
             "35' Sorba Thomas (Yellow Card)",
@@ -301,7 +304,8 @@
             "55' Konstantinos Tzolakis (Yellow Card)",
             "65' Rúben Dias (Yellow Card)",
             "73' John Egan (Yellow Card)",
-            "76' Erling Haaland (Goal)"
+            "76' Erling Haaland (Goal)",
+            "86' Ilyas Ansah (Goal)"
           ],
           "live": true
         },
@@ -352,7 +356,7 @@
           "away": "Espanyol",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/88.png",
           "score": "0 - 2",
-          "detail": "CANLI 73'",
+          "detail": "CANLI 74'",
           "venue": "Mestalla Stadium",
           "events": [
             "9' Roberto Fernández (Goal)",
