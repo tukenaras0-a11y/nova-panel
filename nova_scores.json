@@ -1,5 +1,5 @@
 {
-  "updated_at": "19.12.2026 21:21",
+  "updated_at": "19.12.2026 21:22",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -363,7 +363,7 @@
           "away": "Villarreal",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/102.png",
           "score": "1 - 3",
-          "detail": "CANLI 45'+6'",
+          "detail": "CANLI 45'+7'",
           "venue": "El Sadar",
           "events": [
             "5' Aimar Oroz (Goal)",
@@ -373,7 +373,9 @@
             "30' Logan Costa (Yellow Card)",
             "31' Georges Mikautadze (Goal)",
             "35' Georges Mikautadze (Goal)",
-            "45' Aimar Oroz (Yellow Card)"
+            "45' Aimar Oroz (Yellow Card)",
+            "45'+5' Enzo Boyomo (Red Card)",
+            "45'+6'  (Yellow Card)"
           ],
           "live": true
         },
@@ -445,7 +447,7 @@
           "away": "Como",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/2572.png",
           "score": "1 - 0",
-          "detail": "CANLI 58'",
+          "detail": "CANLI 59'",
           "venue": "San Siro",
           "events": [
             "40' Christian Pulisic (Goal)"
