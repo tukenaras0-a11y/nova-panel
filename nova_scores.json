@@ -1,5 +1,5 @@
 {
-  "updated_at": "19.12.2026 20:01",
+  "updated_at": "19.12.2026 20:02",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -252,26 +252,6 @@
       "matches": [
         {
           "league": "Premier Lig",
-          "home": "Leeds",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/357.png",
-          "away": "Fulham",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/370.png",
-          "score": "3 - 0",
-          "detail": "CANLI 90'+8'",
-          "venue": "Elland Road",
-          "events": [
-            "9' Nico Elvedi (Yellow Card)",
-            "32' Antonee Robinson (Yellow Card)",
-            "45'+3' Antonee Robinson (Red Card)",
-            "58'  (Yellow Card)",
-            "61' Shea Charles (Yellow Card)",
-            "70' Ethan Ampadu (Yellow Card)",
-            "78' Dominic Calvert-Lewin (Goal)"
-          ],
-          "live": true
-        },
-        {
-          "league": "Premier Lig",
           "home": "Brentford",
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/337.png",
           "away": "Newcastle",
@@ -304,7 +284,32 @@
           "venue": "Vitality Stadium",
           "events": [
             "27' Caleb Yirenkyi (Yellow Card)",
-            "45'+1' António Silva (Goal - Header)"
+            "45'+1' António Silva (Goal - Header)",
+            "89' Tatsuhiro Sakamoto (Goal - Header)",
+            "90'+1' Lewis Cook (Yellow Card)"
+          ],
+          "live": false
+        },
+        {
+          "league": "Premier Lig",
+          "home": "Leeds",
+          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/357.png",
+          "away": "Fulham",
+          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/370.png",
+          "score": "3 - 0",
+          "detail": "FT",
+          "venue": "Elland Road",
+          "events": [
+            "9' Nico Elvedi (Yellow Card)",
+            "32' Antonee Robinson (Yellow Card)",
+            "45'+3' Antonee Robinson (Red Card)",
+            "58'  (Yellow Card)",
+            "61' Shea Charles (Yellow Card)",
+            "70' Ethan Ampadu (Yellow Card)",
+            "78' Dominic Calvert-Lewin (Goal)",
+            "86' Daniel James (Goal)",
+            "90' Sean Longstaff (Yellow Card)",
+            "90'+2' Dominic Calvert-Lewin (Goal)"
           ],
           "live": false
         },
@@ -324,7 +329,8 @@
             "55' Konstantinos Tzolakis (Yellow Card)",
             "65' Rúben Dias (Yellow Card)",
             "73' John Egan (Yellow Card)",
-            "76' Erling Haaland (Goal)"
+            "76' Erling Haaland (Goal)",
+            "86' Ilyas Ansah (Goal)"
           ],
           "live": false
         },
@@ -352,7 +358,7 @@
           "away": "Espanyol",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/88.png",
           "score": "0 - 2",
-          "detail": "CANLI 85'",
+          "detail": "CANLI 86'",
           "venue": "Mestalla Stadium",
           "events": [
             "9' Roberto Fernández (Goal)",
@@ -419,6 +425,18 @@
       "matches": [
         {
           "league": "Serie A",
+          "home": "Milan",
+          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/103.png",
+          "away": "Como",
+          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/2572.png",
+          "score": "0 - 0",
+          "detail": "CANLI 2'",
+          "venue": "San Siro",
+          "events": [],
+          "live": true
+        },
+        {
+          "league": "Serie A",
           "home": "Sassuolo",
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/3997.png",
           "away": "Parma",
@@ -441,18 +459,6 @@
             "90'+1' Emanuele Valeri (Own Goal)",
             "90'+6' Benjamín Domínguez (Goal)"
           ],
-          "live": false
-        },
-        {
-          "league": "Serie A",
-          "home": "Milan",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/103.png",
-          "away": "Como",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/2572.png",
-          "score": "VS",
-          "detail": "Scheduled",
-          "venue": "San Siro",
-          "events": [],
           "live": false
         },
         {
