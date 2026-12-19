@@ -1,5 +1,5 @@
 {
-  "updated_at": "19.12.2026 19:23",
+  "updated_at": "19.12.2026 19:24",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -11,10 +11,11 @@
           "away": "Alanyaspor",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/9078.png",
           "score": "1 - 0",
-          "detail": "CANLI 23'",
+          "detail": "CANLI 24'",
           "venue": "RAMS Park",
           "events": [
-            "10' Lucas Torreira (Goal)"
+            "10' Lucas Torreira (Goal)",
+            "23' Roland Sallai (Yellow Card)"
           ],
           "live": true
         },
@@ -255,7 +256,7 @@
           "away": "Coventry",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/388.png",
           "score": "1 - 0",
-          "detail": "CANLI 66'",
+          "detail": "CANLI 67'",
           "venue": "Vitality Stadium",
           "events": [
             "27' Caleb Yirenkyi (Yellow Card)",
@@ -270,12 +271,13 @@
           "away": "Fulham",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/370.png",
           "score": "0 - 0",
-          "detail": "CANLI 60'",
+          "detail": "CANLI 61'",
           "venue": "Elland Road",
           "events": [
             "9' Nico Elvedi (Yellow Card)",
             "32' Antonee Robinson (Yellow Card)",
-            "45'+3' Antonee Robinson (Red Card)"
+            "45'+3' Antonee Robinson (Red Card)",
+            "58'  (Yellow Card)"
           ],
           "live": true
         },
@@ -286,7 +288,7 @@
           "away": "Hull",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/306.png",
           "score": "1 - 0",
-          "detail": "CANLI 60'",
+          "detail": "CANLI 61'",
           "venue": "Etihad Stadium",
           "events": [
             "35' Sorba Thomas (Yellow Card)",
@@ -343,7 +345,7 @@
           "away": "Espanyol",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/88.png",
           "score": "0 - 2",
-          "detail": "CANLI 46'",
+          "detail": "CANLI 47'",
           "venue": "Mestalla Stadium",
           "events": [
             "9' Roberto Fernández (Goal)",
@@ -467,7 +469,7 @@
           "away": "Frankfurt",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/125.png",
           "score": "4 - 1",
-          "detail": "CANLI 90'+4'",
+          "detail": "CANLI 90'+5'",
           "venue": "BayArena",
           "events": [
             "11' Afonso Moreira (Goal)",
@@ -484,12 +486,32 @@
         },
         {
           "league": "Bundesliga",
+          "home": "Elversberg",
+          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/10388.png",
+          "away": "Hamburg",
+          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/127.png",
+          "score": "1 - 1",
+          "detail": "CANLI 90'+5'",
+          "venue": "URSAPHARM-Arena an der Kaiserlinde",
+          "events": [
+            "40' Alexander Røssing-Lelesiit (Yellow Card)",
+            "49' Albert Grønbaek (Goal)",
+            "52' Francis-Ikechukwu Onyeka (Goal)",
+            "58' David Møller Wolfe (Yellow Card)",
+            "72' Maximilian Rohr (Yellow Card)",
+            "87' Mario Vuskovic (Yellow Card)",
+            "90'+2' Otto Stange (Yellow Card)"
+          ],
+          "live": true
+        },
+        {
+          "league": "Bundesliga",
           "home": "Augsburg",
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/3841.png",
           "away": "Paderborn",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/3307.png",
           "score": "3 - 2",
-          "detail": "CANLI 90'+5'",
+          "detail": "FT",
           "venue": "WWK Arena",
           "events": [
             "20' Steffen Tigges (Goal)",
@@ -502,26 +524,7 @@
             "85' Hennes Behrens (Yellow Card)",
             "85' Stefano Marino (Red Card)"
           ],
-          "live": true
-        },
-        {
-          "league": "Bundesliga",
-          "home": "Elversberg",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/10388.png",
-          "away": "Hamburg",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/127.png",
-          "score": "1 - 1",
-          "detail": "CANLI 90'+4'",
-          "venue": "URSAPHARM-Arena an der Kaiserlinde",
-          "events": [
-            "40' Alexander Røssing-Lelesiit (Yellow Card)",
-            "49' Albert Grønbaek (Goal)",
-            "52' Francis-Ikechukwu Onyeka (Goal)",
-            "58' David Møller Wolfe (Yellow Card)",
-            "72' Maximilian Rohr (Yellow Card)",
-            "87' Mario Vuskovic (Yellow Card)"
-          ],
-          "live": true
+          "live": false
         },
         {
           "league": "Bundesliga",
@@ -539,7 +542,8 @@
             "37' Fabio Gruber (Yellow Card)",
             "65' Sebastian Sebulonsen (Goal)",
             "68' Sebastian Sebulonsen (Yellow Card)",
-            "80' Jan Thielmann (Yellow Card)"
+            "80' Jan Thielmann (Yellow Card)",
+            "90'  (Yellow Card)"
           ],
           "live": false
         },
