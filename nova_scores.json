@@ -1,5 +1,5 @@
 {
-  "updated_at": "19.12.2026 20:38",
+  "updated_at": "19.12.2026 20:39",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -11,7 +11,7 @@
           "away": "Alanyaspor",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/9078.png",
           "score": "1 - 0",
-          "detail": "CANLI 79'",
+          "detail": "CANLI 80'",
           "venue": "RAMS Park",
           "events": [
             "10' Lucas Torreira (Goal)",
@@ -257,7 +257,7 @@
           "away": "Spurs",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/367.png",
           "score": "0 - 0",
-          "detail": "CANLI 8'",
+          "detail": "CANLI 9'",
           "venue": "Anfield",
           "events": [],
           "live": true
@@ -358,7 +358,7 @@
           "away": "Villarreal",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/102.png",
           "score": "1 - 0",
-          "detail": "CANLI 7'",
+          "detail": "CANLI 8'",
           "venue": "El Sadar",
           "events": [
             "5' Aimar Oroz (Goal)"
@@ -432,7 +432,7 @@
           "away": "Como",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/2572.png",
           "score": "0 - 0",
-          "detail": "CANLI 37'",
+          "detail": "CANLI 38'",
           "venue": "San Siro",
           "events": [],
           "live": true
@@ -487,7 +487,7 @@
           "away": "Dortmund",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/124.png",
           "score": "0 - 0",
-          "detail": "CANLI 8'",
+          "detail": "CANLI 9'",
           "venue": "Red Bull Arena",
           "events": [],
           "live": true
