@@ -1,5 +1,5 @@
 {
-  "updated_at": "20.12.2026 00:08",
+  "updated_at": "20.12.2026 00:09",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -463,13 +463,14 @@
           "away": "Juventus",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/111.png",
           "score": "0 - 2",
-          "detail": "CANLI 63'",
+          "detail": "CANLI 64'",
           "venue": "Olimpico",
           "events": [
             "18' Randal Kolo Muani (Goal)",
             "39' Matìas Soulè (Yellow Card)",
             "42' Nick Woltemade (Penalty - Scored)",
-            "44' Marten de Roon (Yellow Card)"
+            "44' Marten de Roon (Yellow Card)",
+            "63' Evan Ndicka (Yellow Card)"
           ],
           "live": true
         },
