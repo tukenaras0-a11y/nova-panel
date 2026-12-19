@@ -1,5 +1,5 @@
 {
-  "updated_at": "19.12.2026 17:40",
+  "updated_at": "19.12.2026 17:41",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -328,7 +328,7 @@
           "away": "Racing",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/87.png",
           "score": "2 - 0",
-          "detail": "CANLI 79'",
+          "detail": "CANLI 80'",
           "venue": "Ramón Sánchez Pizjuán Stadium",
           "events": [
             "14' Robbie Ure (Goal)",
@@ -387,11 +387,12 @@
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/3997.png",
           "away": "Parma",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/115.png",
-          "score": "0 - 0",
-          "detail": "CANLI 40'",
+          "score": "0 - 1",
+          "detail": "CANLI 41'",
           "venue": "Mapei Stadium",
           "events": [
-            "29' Pontus Almqvist (Yellow Card)"
+            "29' Pontus Almqvist (Yellow Card)",
+            "40' Emanuele Valeri (Goal)"
           ],
           "live": true
         },
