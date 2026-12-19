@@ -1,5 +1,5 @@
 {
-  "updated_at": "19.12.2026 23:02",
+  "updated_at": "19.12.2026 23:03",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -459,7 +459,7 @@
           "away": "Juventus",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/111.png",
           "score": "0 - 0",
-          "detail": "CANLI 17'",
+          "detail": "CANLI 18'",
           "venue": "Olimpico",
           "events": [],
           "live": true
