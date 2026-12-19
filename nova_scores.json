@@ -1,5 +1,5 @@
 {
-  "updated_at": "19.12.2026 19:00",
+  "updated_at": "19.12.2026 19:01",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -462,7 +462,7 @@
           "away": "Frankfurt",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/125.png",
           "score": "1 - 0",
-          "detail": "CANLI 71'",
+          "detail": "CANLI 72'",
           "venue": "BayArena",
           "events": [
             "11' Afonso Moreira (Goal)",
@@ -522,7 +522,8 @@
             "40' Alexander Røssing-Lelesiit (Yellow Card)",
             "49' Albert Grønbaek (Goal)",
             "52' Francis-Ikechukwu Onyeka (Goal)",
-            "58' David Møller Wolfe (Yellow Card)"
+            "58' David Møller Wolfe (Yellow Card)",
+            "72' Maximilian Rohr (Yellow Card)"
           ],
           "live": true
         },
