@@ -1,5 +1,5 @@
 {
-  "updated_at": "19.12.2026 22:04",
+  "updated_at": "19.12.2026 22:05",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -259,7 +259,7 @@
           "away": "Spurs",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/367.png",
           "score": "1 - 1",
-          "detail": "CANLI 78'",
+          "detail": "CANLI 79'",
           "venue": "Anfield",
           "events": [
             "35' Milos Kerkez (Yellow Card)",
@@ -269,7 +269,8 @@
             "59' Mohammed Kudus (Yellow Card)",
             "61' Mateus Fernandes (Yellow Card)",
             "70' Mathys Tel (Yellow Card)",
-            "75' Alisson Becker (Yellow Card)"
+            "76' Alisson Becker (Yellow Card)",
+            "77' Ronald Araujo (Yellow Card)"
           ],
           "live": true
         },
@@ -515,7 +516,7 @@
           "away": "Dortmund",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/124.png",
           "score": "1 - 0",
-          "detail": "CANLI 74'",
+          "detail": "CANLI 75'",
           "venue": "Red Bull Arena",
           "events": [
             "10' Christopher Nkunku (Goal)",
