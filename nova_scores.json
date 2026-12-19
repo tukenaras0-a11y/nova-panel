@@ -1,5 +1,5 @@
 {
-  "updated_at": "19.12.2026 18:30",
+  "updated_at": "19.12.2026 18:31",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -281,7 +281,7 @@
           "away": "Hull",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/306.png",
           "score": "0 - 0",
-          "detail": "CANLI 29'",
+          "detail": "CANLI 30'",
           "venue": "Etihad Stadium",
           "events": [],
           "live": true
@@ -406,7 +406,8 @@
             "51' Domenico Berardi (Yellow Card)",
             "54' Mandela Keita (Yellow Card)",
             "59' Nesta Elphege (Yellow Card)",
-            "68' Sebastiano Esposito (Penalty - Scored)"
+            "68' Sebastiano Esposito (Penalty - Scored)",
+            "72' Adrián Bernabé (Yellow Card)"
           ],
           "live": true
         },
