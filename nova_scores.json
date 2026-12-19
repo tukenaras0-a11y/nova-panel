@@ -1,5 +1,5 @@
 {
-  "updated_at": "19.12.2026 16:01",
+  "updated_at": "19.12.2026 16:02",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -11,7 +11,7 @@
           "away": "Erzurum",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/19267.png",
           "score": "0 - 0",
-          "detail": "CANLI 1'",
+          "detail": "CANLI 2'",
           "venue": "Basaksehir Fatih Terim Stadium",
           "events": [],
           "live": true
@@ -245,10 +245,11 @@
           "away": "Newcastle",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/361.png",
           "score": "1 - 0",
-          "detail": "CANLI 31'",
+          "detail": "CANLI 32'",
           "venue": "Gtech Community Stadium",
           "events": [
-            "4' Dango Ouattara (Goal)"
+            "4' Dango Ouattara (Goal)",
+            "31' Caoimhín Kelleher (Red Card)"
           ],
           "live": true
         },
@@ -311,11 +312,11 @@
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/243.png",
           "away": "Racing",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/87.png",
-          "score": "VS",
-          "detail": "Scheduled",
+          "score": "0 - 0",
+          "detail": "CANLI 1'",
           "venue": "Ramón Sánchez Pizjuán Stadium",
           "events": [],
-          "live": false
+          "live": true
         },
         {
           "league": "La Liga",
