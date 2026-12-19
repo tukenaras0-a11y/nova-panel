@@ -1,5 +1,5 @@
 {
-  "updated_at": "19.12.2026 18:00",
+  "updated_at": "19.12.2026 18:01",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -248,6 +248,18 @@
       "matches": [
         {
           "league": "Premier Lig",
+          "home": "Bournemouth",
+          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/349.png",
+          "away": "Coventry",
+          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/388.png",
+          "score": "0 - 0",
+          "detail": "CANLI 1'",
+          "venue": "Vitality Stadium",
+          "events": [],
+          "live": true
+        },
+        {
+          "league": "Premier Lig",
           "home": "Leeds",
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/357.png",
           "away": "Fulham",
@@ -279,18 +291,6 @@
             "62' Nico González (Yellow Card)",
             "85' Yoane Wissa (Yellow Card)"
           ],
-          "live": false
-        },
-        {
-          "league": "Premier Lig",
-          "home": "Bournemouth",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/349.png",
-          "away": "Coventry",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/388.png",
-          "score": "VS",
-          "detail": "Scheduled",
-          "venue": "Vitality Stadium",
-          "events": [],
           "live": false
         },
         {
