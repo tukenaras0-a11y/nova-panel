@@ -1,5 +1,5 @@
 {
-  "updated_at": "19.12.2026 20:49",
+  "updated_at": "19.12.2026 20:50",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -10,15 +10,15 @@
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/432.png",
           "away": "Alanyaspor",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/9078.png",
-          "score": "1 - 0",
-          "detail": "CANLI 90'",
+          "score": "1 - 1",
+          "detail": "CANLI 90'+1'",
           "venue": "RAMS Park",
           "events": [
             "10' Lucas Torreira (Goal)",
             "23' Roland Sallai (Yellow Card)",
             "25' Maestro (Yellow Card)",
             "81' Fidan Aliti (Yellow Card)",
-            "90' Iván Cédric (Goal)"
+            "89' Iván Cédric (Goal)"
           ],
           "live": true
         },
@@ -259,7 +259,7 @@
           "away": "Spurs",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/367.png",
           "score": "0 - 0",
-          "detail": "CANLI 19'",
+          "detail": "CANLI 20'",
           "venue": "Anfield",
           "events": [],
           "live": true
@@ -360,11 +360,12 @@
           "away": "Villarreal",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/102.png",
           "score": "1 - 1",
-          "detail": "CANLI 19'",
+          "detail": "CANLI 20'",
           "venue": "El Sadar",
           "events": [
             "5' Aimar Oroz (Goal)",
-            "8' Carlos Romero (Goal)"
+            "8' Carlos Romero (Goal)",
+            "18' Ante Budimir (Yellow Card)"
           ],
           "live": true
         },
@@ -435,7 +436,7 @@
           "away": "Como",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/2572.png",
           "score": "1 - 0",
-          "detail": "CANLI 45'+3'",
+          "detail": "CANLI 45'+4'",
           "venue": "San Siro",
           "events": [
             "40' Christian Pulisic (Goal)"
@@ -492,7 +493,7 @@
           "away": "Dortmund",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/124.png",
           "score": "1 - 0",
-          "detail": "CANLI 19'",
+          "detail": "CANLI 20'",
           "venue": "Red Bull Arena",
           "events": [
             "10' Christopher Nkunku (Goal)"
