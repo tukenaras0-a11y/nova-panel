@@ -1,5 +1,5 @@
 {
-  "updated_at": "19.12.2026 23:04",
+  "updated_at": "19.12.2026 23:05",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -366,6 +366,18 @@
       "matches": [
         {
           "league": "La Liga",
+          "home": "Barcelona",
+          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/83.png",
+          "away": "Real Sociedad",
+          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/89.png",
+          "score": "0 - 0",
+          "detail": "CANLI 1'",
+          "venue": "Spotify Camp Nou",
+          "events": [],
+          "live": true
+        },
+        {
+          "league": "La Liga",
           "home": "Sevilla",
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/243.png",
           "away": "Racing",
@@ -434,18 +446,6 @@
             "69' Diego Rico (Yellow Card)"
           ],
           "live": false
-        },
-        {
-          "league": "La Liga",
-          "home": "Barcelona",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/83.png",
-          "away": "Real Sociedad",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/89.png",
-          "score": "VS",
-          "detail": "Scheduled",
-          "venue": "Spotify Camp Nou",
-          "events": [],
-          "live": false
         }
       ]
     },
@@ -459,7 +459,7 @@
           "away": "Juventus",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/111.png",
           "score": "0 - 1",
-          "detail": "CANLI 19'",
+          "detail": "CANLI 20'",
           "venue": "Olimpico",
           "events": [
             "18' Randal Kolo Muani (Goal)"
