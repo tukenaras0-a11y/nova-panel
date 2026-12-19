@@ -1,5 +1,5 @@
 {
-  "updated_at": "19.12.2026 16:33",
+  "updated_at": "19.12.2026 16:34",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -11,7 +11,7 @@
           "away": "Erzurum",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/19267.png",
           "score": "0 - 1",
-          "detail": "CANLI 33'",
+          "detail": "CANLI 34'",
           "venue": "Basaksehir Fatih Terim Stadium",
           "events": [
             "2' Miguel Cardoso (Goal)",
@@ -320,7 +320,7 @@
           "away": "Racing",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/87.png",
           "score": "1 - 0",
-          "detail": "CANLI 32'",
+          "detail": "CANLI 33'",
           "venue": "Ramón Sánchez Pizjuán Stadium",
           "events": [
             "14' Robbie Ure (Goal)"
