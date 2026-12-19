@@ -1,5 +1,5 @@
 {
-  "updated_at": "19.12.2026 19:04",
+  "updated_at": "19.12.2026 19:05",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -11,7 +11,7 @@
           "away": "Alanyaspor",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/9078.png",
           "score": "0 - 0",
-          "detail": "CANLI 4'",
+          "detail": "CANLI 5'",
           "venue": "RAMS Park",
           "events": [],
           "live": true
@@ -253,7 +253,7 @@
           "away": "Coventry",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/388.png",
           "score": "1 - 0",
-          "detail": "CANLI 47'",
+          "detail": "CANLI 48'",
           "venue": "Vitality Stadium",
           "events": [
             "27' Caleb Yirenkyi (Yellow Card)",
@@ -340,12 +340,13 @@
           "away": "Espanyol",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/88.png",
           "score": "0 - 1",
-          "detail": "CANLI 45'+1'",
+          "detail": "CANLI 45'+2'",
           "venue": "Mestalla Stadium",
           "events": [
             "9' Roberto Fernández (Goal)",
             "32' César Tárrega (Yellow Card)",
-            "37' Umar Sadiq (Yellow Card)"
+            "37' Umar Sadiq (Yellow Card)",
+            "45' Luis Rioja (Yellow Card)"
           ],
           "live": true
         },
@@ -462,7 +463,7 @@
           "away": "Frankfurt",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/125.png",
           "score": "1 - 0",
-          "detail": "CANLI 75'",
+          "detail": "CANLI 76'",
           "venue": "BayArena",
           "events": [
             "11' Afonso Moreira (Goal)",
@@ -498,7 +499,7 @@
           "away": "Cologne",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/122.png",
           "score": "2 - 2",
-          "detail": "CANLI 75'",
+          "detail": "CANLI 76'",
           "venue": "MEWA ARENA",
           "events": [
             "4' Phillip Tietz (Goal)",
