@@ -1,5 +1,5 @@
 {
-  "updated_at": "19.12.2026 20:00",
+  "updated_at": "19.12.2026 20:01",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -257,7 +257,7 @@
           "away": "Fulham",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/370.png",
           "score": "3 - 0",
-          "detail": "CANLI 90'+7'",
+          "detail": "CANLI 90'+8'",
           "venue": "Elland Road",
           "events": [
             "9' Nico Elvedi (Yellow Card)",
@@ -266,10 +266,7 @@
             "58'  (Yellow Card)",
             "61' Shea Charles (Yellow Card)",
             "70' Ethan Ampadu (Yellow Card)",
-            "78' Dominic Calvert-Lewin (Goal)",
-            "86' Daniel James (Goal)",
-            "90' Sean Longstaff (Yellow Card)",
-            "90'+2' Dominic Calvert-Lewin (Goal)"
+            "78' Dominic Calvert-Lewin (Goal)"
           ],
           "live": true
         },
@@ -307,9 +304,7 @@
           "venue": "Vitality Stadium",
           "events": [
             "27' Caleb Yirenkyi (Yellow Card)",
-            "45'+1' António Silva (Goal - Header)",
-            "89' Tatsuhiro Sakamoto (Goal - Header)",
-            "90'+1' Lewis Cook (Yellow Card)"
+            "45'+1' António Silva (Goal - Header)"
           ],
           "live": false
         },
@@ -357,7 +352,7 @@
           "away": "Espanyol",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/88.png",
           "score": "0 - 2",
-          "detail": "CANLI 84'",
+          "detail": "CANLI 85'",
           "venue": "Mestalla Stadium",
           "events": [
             "9' Roberto Fernández (Goal)",
