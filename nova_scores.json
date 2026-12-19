@@ -1,43 +1,43 @@
 {
-  "updated_at": "19.12.2026 11:06",
+  "updated_at": "19.12.2026 11:07",
   "leagues": [
     {
       "name": "Süper Lig",
       "matches": [
         {
           "league": "Süper Lig",
-          "home": "Amed SFK",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/132335.png",
-          "away": "Goztepe",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/789.png",
-          "score": "3 - 0",
-          "detail": "FT",
-          "venue": "Diyarbakir Stadyumu",
-          "events": [
-            "4' Gift Orban (Goal)",
-            "10' Dia Saba (Goal)",
-            "14' Gift Orban (Goal)",
-            "65' Richard Akonnor (Yellow Card)",
-            "72' Alexis Antunes (Yellow Card)"
-          ],
+          "home": "Konyaspor",
+          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/7648.png",
+          "away": "Eyupspor",
+          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/20729.png",
+          "score": "VS",
+          "detail": "Scheduled",
+          "venue": "Medas Konya Büyüksehir Stadyumu",
+          "events": [],
           "live": false
         },
         {
           "league": "Süper Lig",
-          "home": "Kasimpasa",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/6870.png",
-          "away": "Fenerbahce",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/436.png",
-          "score": "0 - 0",
-          "detail": "FT",
-          "venue": "Recep Tayyip Erdogan Stadium",
-          "events": [
-            "27' Mason Greenwood (Yellow Card)",
-            "62' Haris Hajradinovic (Yellow Card)",
-            "68' Adrian Benedyczak (Yellow Card)",
-            "72' Thiemoko Diarra (Yellow Card)",
-            "90'+2' Ali Yavuz Kol (Yellow Card)"
-          ],
+          "home": "Istanbul BB",
+          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/7914.png",
+          "away": "Erzurum",
+          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/19267.png",
+          "score": "VS",
+          "detail": "Scheduled",
+          "venue": "Basaksehir Fatih Terim Stadium",
+          "events": [],
+          "live": false
+        },
+        {
+          "league": "Süper Lig",
+          "home": "Galatasaray",
+          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/432.png",
+          "away": "Alanyaspor",
+          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/9078.png",
+          "score": "VS",
+          "detail": "Scheduled",
+          "venue": "RAMS Park",
+          "events": [],
           "live": false
         }
       ]
@@ -354,48 +354,38 @@
       "matches": [
         {
           "league": "Serie A",
-          "home": "Frosinone",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/4057.png",
-          "away": "Lazio",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/112.png",
-          "score": "2 - 6",
-          "detail": "FT",
-          "venue": "Stadio Benito Stirpe",
-          "events": [
-            "8' Tomas Bobcek (Yellow Card)",
-            "10' Mattia Zaccagni (Yellow Card)",
-            "29' Fisayo Dele-Bashiru (Goal)",
-            "37' Romano Floriani (Yellow Card)",
-            "44' Gustav Isaksen (Goal)",
-            "46' Nicolò Rovella (Goal)",
-            "55' Nicolò Rovella (Goal)",
-            "58' Manuel Lazzari (Yellow Card)",
-            "58' Giorgio Cittadini (Yellow Card)",
-            "63' Mattia Zaccagni (Goal)",
-            "64' Davide Frattesi (Goal)",
-            "82' Antonio Raimondo (Penalty - Scored)",
-            "86' Romano Schmid (Goal)"
-          ],
+          "home": "Sassuolo",
+          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/3997.png",
+          "away": "Parma",
+          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/115.png",
+          "score": "VS",
+          "detail": "Scheduled",
+          "venue": "Mapei Stadium",
+          "events": [],
           "live": false
         },
         {
           "league": "Serie A",
-          "home": "Lecce",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/113.png",
-          "away": "Inter Milan",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/110.png",
-          "score": "1 - 5",
-          "detail": "FT",
-          "venue": "Via Del Mare",
-          "events": [
-            "15' Pio Esposito (Goal - Volley)",
-            "17' Nicolò Barella (Goal - Volley)",
-            "43' Nicolò Barella (Goal)",
-            "55' Willem Geubbels (Goal)",
-            "64' Marcus Thuram (Goal)",
-            "83' Ange-Yoan Bonny (Goal)",
-            "88'  (Yellow Card)"
-          ],
+          "home": "Milan",
+          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/103.png",
+          "away": "Como",
+          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/2572.png",
+          "score": "VS",
+          "detail": "Scheduled",
+          "venue": "San Siro",
+          "events": [],
+          "live": false
+        },
+        {
+          "league": "Serie A",
+          "home": "AS Roma",
+          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/104.png",
+          "away": "Juventus",
+          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/111.png",
+          "score": "VS",
+          "detail": "Scheduled",
+          "venue": "Olimpico",
+          "events": [],
           "live": false
         }
       ]
@@ -405,62 +395,17 @@
       "matches": [
         {
           "league": "Bundesliga",
-          "home": "Leverkusen",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/131.png",
-          "away": "Frankfurt",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/125.png",
-          "score": "VS",
-          "detail": "Scheduled",
-          "venue": "BayArena",
-          "events": [],
-          "live": false
-        },
-        {
-          "league": "Bundesliga",
-          "home": "Augsburg",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/3841.png",
-          "away": "Paderborn",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/3307.png",
-          "score": "VS",
-          "detail": "Scheduled",
-          "venue": "WWK Arena",
-          "events": [],
-          "live": false
-        },
-        {
-          "league": "Bundesliga",
-          "home": "Mainz",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/2950.png",
-          "away": "Cologne",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/122.png",
-          "score": "VS",
-          "detail": "Scheduled",
-          "venue": "MEWA ARENA",
-          "events": [],
-          "live": false
-        },
-        {
-          "league": "Bundesliga",
-          "home": "Elversberg",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/10388.png",
-          "away": "Hamburg",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/127.png",
-          "score": "VS",
-          "detail": "Scheduled",
-          "venue": "URSAPHARM-Arena an der Kaiserlinde",
-          "events": [],
-          "live": false
-        },
-        {
-          "league": "Bundesliga",
-          "home": "RB Leipzig",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/11420.png",
-          "away": "Dortmund",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/124.png",
-          "score": "VS",
-          "detail": "Scheduled",
-          "venue": "Red Bull Arena",
-          "events": [],
+          "home": "Bayern",
+          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/132.png",
+          "away": "Bremen",
+          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/137.png",
+          "score": "2 - 0",
+          "detail": "FT",
+          "venue": "Allianz Arena",
+          "events": [
+            "13' Luis Díaz (Goal)",
+            "66' Dayot Upamecano (Goal - Header)"
+          ],
           "live": false
         }
       ]
