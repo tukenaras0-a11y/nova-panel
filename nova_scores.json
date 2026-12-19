@@ -1,5 +1,5 @@
 {
-  "updated_at": "19.12.2026 21:02",
+  "updated_at": "19.12.2026 21:03",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -259,7 +259,7 @@
           "away": "Spurs",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/367.png",
           "score": "0 - 0",
-          "detail": "CANLI 32'",
+          "detail": "CANLI 33'",
           "venue": "Anfield",
           "events": [],
           "live": true
@@ -359,15 +359,16 @@
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/97.png",
           "away": "Villarreal",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/102.png",
-          "score": "1 - 1",
-          "detail": "CANLI 31'",
+          "score": "1 - 2",
+          "detail": "CANLI 32'",
           "venue": "El Sadar",
           "events": [
             "5' Aimar Oroz (Goal)",
             "8' Carlos Romero (Goal)",
             "18' Ante Budimir (Yellow Card)",
             "20' Santi Comesaña (Yellow Card)",
-            "30' Logan Costa (Yellow Card)"
+            "30' Logan Costa (Yellow Card)",
+            "31' Georges Mikautadze (Goal)"
           ],
           "live": true
         },
@@ -495,7 +496,7 @@
           "away": "Dortmund",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/124.png",
           "score": "1 - 0",
-          "detail": "CANLI 32'",
+          "detail": "CANLI 33'",
           "venue": "Red Bull Arena",
           "events": [
             "10' Christopher Nkunku (Goal)"
