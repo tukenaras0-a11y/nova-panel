@@ -1,5 +1,5 @@
 {
-  "updated_at": "19.12.2026 19:22",
+  "updated_at": "19.12.2026 19:23",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -11,7 +11,7 @@
           "away": "Alanyaspor",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/9078.png",
           "score": "1 - 0",
-          "detail": "CANLI 22'",
+          "detail": "CANLI 23'",
           "venue": "RAMS Park",
           "events": [
             "10' Lucas Torreira (Goal)"
@@ -255,7 +255,7 @@
           "away": "Coventry",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/388.png",
           "score": "1 - 0",
-          "detail": "CANLI 65'",
+          "detail": "CANLI 66'",
           "venue": "Vitality Stadium",
           "events": [
             "27' Caleb Yirenkyi (Yellow Card)",
@@ -270,7 +270,7 @@
           "away": "Fulham",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/370.png",
           "score": "0 - 0",
-          "detail": "CANLI 59'",
+          "detail": "CANLI 60'",
           "venue": "Elland Road",
           "events": [
             "9' Nico Elvedi (Yellow Card)",
@@ -286,7 +286,7 @@
           "away": "Hull",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/306.png",
           "score": "1 - 0",
-          "detail": "CANLI 59'",
+          "detail": "CANLI 60'",
           "venue": "Etihad Stadium",
           "events": [
             "35' Sorba Thomas (Yellow Card)",
@@ -343,7 +343,7 @@
           "away": "Espanyol",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/88.png",
           "score": "0 - 2",
-          "detail": "CANLI 45'+4'",
+          "detail": "CANLI 46'",
           "venue": "Mestalla Stadium",
           "events": [
             "9' Roberto Fernández (Goal)",
@@ -466,8 +466,8 @@
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/131.png",
           "away": "Frankfurt",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/125.png",
-          "score": "3 - 1",
-          "detail": "CANLI 90'+3'",
+          "score": "4 - 1",
+          "detail": "CANLI 90'+4'",
           "venue": "BayArena",
           "events": [
             "11' Afonso Moreira (Goal)",
@@ -477,7 +477,8 @@
             "81' Raphael Onyedika (Yellow Card)",
             "83' Patrik Schick (Penalty - Scored)",
             "88' Afonso Moreira (Goal)",
-            "90' Malik Pimpong (Goal)"
+            "90' Malik Pimpong (Goal)",
+            "90'+2' Nathan Tella (Goal)"
           ],
           "live": true
         },
@@ -488,7 +489,7 @@
           "away": "Paderborn",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/3307.png",
           "score": "3 - 2",
-          "detail": "CANLI 90'+4'",
+          "detail": "CANLI 90'+5'",
           "venue": "WWK Arena",
           "events": [
             "20' Steffen Tigges (Goal)",
@@ -505,32 +506,12 @@
         },
         {
           "league": "Bundesliga",
-          "home": "Mainz",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/2950.png",
-          "away": "Cologne",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/122.png",
-          "score": "2 - 2",
-          "detail": "CANLI 90'+3'",
-          "venue": "MEWA ARENA",
-          "events": [
-            "4' Phillip Tietz (Goal)",
-            "11' Stefan Posch (Goal)",
-            "21' Said El Mala (Goal)",
-            "37' Fabio Gruber (Yellow Card)",
-            "65' Sebastian Sebulonsen (Goal)",
-            "68' Sebastian Sebulonsen (Yellow Card)",
-            "80' Jan Thielmann (Yellow Card)"
-          ],
-          "live": true
-        },
-        {
-          "league": "Bundesliga",
           "home": "Elversberg",
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/10388.png",
           "away": "Hamburg",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/127.png",
           "score": "1 - 1",
-          "detail": "CANLI 90'+3'",
+          "detail": "CANLI 90'+4'",
           "venue": "URSAPHARM-Arena an der Kaiserlinde",
           "events": [
             "40' Alexander Røssing-Lelesiit (Yellow Card)",
@@ -541,6 +522,26 @@
             "87' Mario Vuskovic (Yellow Card)"
           ],
           "live": true
+        },
+        {
+          "league": "Bundesliga",
+          "home": "Mainz",
+          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/2950.png",
+          "away": "Cologne",
+          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/122.png",
+          "score": "2 - 2",
+          "detail": "FT",
+          "venue": "MEWA ARENA",
+          "events": [
+            "4' Phillip Tietz (Goal)",
+            "11' Stefan Posch (Goal)",
+            "21' Said El Mala (Goal)",
+            "37' Fabio Gruber (Yellow Card)",
+            "65' Sebastian Sebulonsen (Goal)",
+            "68' Sebastian Sebulonsen (Yellow Card)",
+            "80' Jan Thielmann (Yellow Card)"
+          ],
+          "live": false
         },
         {
           "league": "Bundesliga",
