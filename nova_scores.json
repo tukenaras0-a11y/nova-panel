@@ -1,5 +1,5 @@
 {
-  "updated_at": "20.12.2026 01:02",
+  "updated_at": "20.12.2026 01:03",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -366,24 +366,6 @@
       "matches": [
         {
           "league": "La Liga",
-          "home": "Barcelona",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/83.png",
-          "away": "Real Sociedad",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/89.png",
-          "score": "3 - 0",
-          "detail": "CANLI 90'+5'",
-          "venue": "Spotify Camp Nou",
-          "events": [
-            "1' Raphinha (Goal)",
-            "5' Raphinha (Goal - Free-kick)",
-            "38' Gerard Martín (Red Card)",
-            "51' João Cancelo (Goal)",
-            "67' Jon Martín (Yellow Card)"
-          ],
-          "live": true
-        },
-        {
-          "league": "La Liga",
           "home": "Sevilla",
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/243.png",
           "away": "Racing",
@@ -450,6 +432,24 @@
             "45'+8' Jon Moncayola (Yellow Card)",
             "69' Alex Freeman (Yellow Card)",
             "69' Diego Rico (Yellow Card)"
+          ],
+          "live": false
+        },
+        {
+          "league": "La Liga",
+          "home": "Barcelona",
+          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/83.png",
+          "away": "Real Sociedad",
+          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/89.png",
+          "score": "3 - 0",
+          "detail": "FT",
+          "venue": "Spotify Camp Nou",
+          "events": [
+            "1' Raphinha (Goal)",
+            "5' Raphinha (Goal - Free-kick)",
+            "38' Gerard Martín (Red Card)",
+            "51' João Cancelo (Goal)",
+            "67' Jon Martín (Yellow Card)"
           ],
           "live": false
         }
