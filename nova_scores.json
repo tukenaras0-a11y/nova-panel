@@ -1,5 +1,5 @@
 {
-  "updated_at": "19.12.2026 14:11",
+  "updated_at": "19.12.2026 14:12",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -10,11 +10,12 @@
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/7648.png",
           "away": "Eyupspor",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/20729.png",
-          "score": "0 - 0",
-          "detail": "CANLI 41'",
+          "score": "1 - 0",
+          "detail": "CANLI 42'",
           "venue": "Medas Konya Büyüksehir Stadyumu",
           "events": [
-            "38' Enis Destan (Yellow Card)"
+            "38' Enis Destan (Yellow Card)",
+            "41' Melih Ibrahimoglu (Goal)"
           ],
           "live": true
         },
