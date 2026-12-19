@@ -1,5 +1,5 @@
 {
-  "updated_at": "19.12.2026 21:24",
+  "updated_at": "19.12.2026 21:25",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -375,7 +375,9 @@
             "35' Georges Mikautadze (Goal)",
             "45' Aimar Oroz (Yellow Card)",
             "45'+5' Enzo Boyomo (Red Card)",
-            "45'+5'  (Yellow Card)"
+            "45'+5'  (Yellow Card)",
+            "45'+8' Nicolas Pépé (Yellow Card)",
+            "45'+8' Jon Moncayola (Yellow Card)"
           ],
           "live": true
         },
@@ -446,11 +448,12 @@
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/103.png",
           "away": "Como",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/2572.png",
-          "score": "1 - 0",
-          "detail": "CANLI 61'",
+          "score": "1 - 1",
+          "detail": "CANLI 63'",
           "venue": "San Siro",
           "events": [
-            "40' Christian Pulisic (Goal)"
+            "40' Christian Pulisic (Goal)",
+            "62' Nico Paz (Goal)"
           ],
           "live": true
         },
