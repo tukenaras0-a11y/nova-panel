@@ -1,5 +1,5 @@
 {
-  "updated_at": "19.12.2026 19:29",
+  "updated_at": "19.12.2026 19:30",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -11,7 +11,7 @@
           "away": "Alanyaspor",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/9078.png",
           "score": "1 - 0",
-          "detail": "CANLI 29'",
+          "detail": "CANLI 28'",
           "venue": "RAMS Park",
           "events": [
             "10' Lucas Torreira (Goal)",
@@ -257,7 +257,7 @@
           "away": "Coventry",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/388.png",
           "score": "1 - 0",
-          "detail": "CANLI 73'",
+          "detail": "CANLI 72'",
           "venue": "Vitality Stadium",
           "events": [
             "27' Caleb Yirenkyi (Yellow Card)",
@@ -296,8 +296,7 @@
             "35' Sorba Thomas (Yellow Card)",
             "41' Brooke Norton-Cuffy (Yellow Card)",
             "42' Erling Haaland (Goal - Header)",
-            "55' Konstantinos Tzolakis (Yellow Card)",
-            "65' Rúben Dias (Yellow Card)"
+            "55' Konstantinos Tzolakis (Yellow Card)"
           ],
           "live": true
         },
@@ -348,7 +347,7 @@
           "away": "Espanyol",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/88.png",
           "score": "0 - 2",
-          "detail": "CANLI 53'",
+          "detail": "CANLI 52'",
           "venue": "Mestalla Stadium",
           "events": [
             "9' Roberto Fernández (Goal)",
@@ -356,8 +355,7 @@
             "37' Umar Sadiq (Yellow Card)",
             "45' Luis Rioja (Yellow Card)",
             "45'+1' Copete (Own Goal)",
-            "47' Vanja Drkusic (Yellow Card)",
-            "52' Javi Guerra (Yellow Card)"
+            "47' Vanja Drkusic (Yellow Card)"
           ],
           "live": true
         },
