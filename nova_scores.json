@@ -1,5 +1,5 @@
 {
-  "updated_at": "19.12.2026 23:42",
+  "updated_at": "19.12.2026 23:43",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -371,12 +371,11 @@
           "away": "Real Sociedad",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/89.png",
           "score": "2 - 0",
-          "detail": "CANLI 38'",
+          "detail": "CANLI 39'",
           "venue": "Spotify Camp Nou",
           "events": [
             "1' Raphinha (Goal)",
-            "5' Raphinha (Goal - Free-kick)",
-            "37' Gerard Martín (Yellow Card)"
+            "5' Raphinha (Goal - Free-kick)"
           ],
           "live": true
         },
