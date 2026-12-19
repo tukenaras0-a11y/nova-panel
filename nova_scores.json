@@ -1,5 +1,5 @@
 {
-  "updated_at": "19.12.2026 18:31",
+  "updated_at": "19.12.2026 18:32",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -253,7 +253,7 @@
           "away": "Coventry",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/388.png",
           "score": "0 - 0",
-          "detail": "CANLI 31'",
+          "detail": "CANLI 32'",
           "venue": "Vitality Stadium",
           "events": [
             "27' Caleb Yirenkyi (Yellow Card)"
@@ -267,10 +267,11 @@
           "away": "Fulham",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/370.png",
           "score": "0 - 0",
-          "detail": "CANLI 31'",
+          "detail": "CANLI 32'",
           "venue": "Elland Road",
           "events": [
-            "9' Nico Elvedi (Yellow Card)"
+            "9' Nico Elvedi (Yellow Card)",
+            "32' Antonee Robinson (Yellow Card)"
           ],
           "live": true
         },
@@ -281,7 +282,7 @@
           "away": "Hull",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/306.png",
           "score": "0 - 0",
-          "detail": "CANLI 30'",
+          "detail": "CANLI 31'",
           "venue": "Etihad Stadium",
           "events": [],
           "live": true
@@ -333,7 +334,7 @@
           "away": "Espanyol",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/88.png",
           "score": "0 - 1",
-          "detail": "CANLI 13'",
+          "detail": "CANLI 14'",
           "venue": "Mestalla Stadium",
           "events": [
             "9' Roberto Fernández (Goal)"
@@ -398,7 +399,7 @@
           "away": "Parma",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/115.png",
           "score": "1 - 1",
-          "detail": "CANLI 73'",
+          "detail": "CANLI 74'",
           "venue": "Mapei Stadium",
           "events": [
             "29' Pontus Almqvist (Yellow Card)",
