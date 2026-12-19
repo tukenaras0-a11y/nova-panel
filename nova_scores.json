@@ -1,5 +1,5 @@
 {
-  "updated_at": "19.12.2026 19:46",
+  "updated_at": "19.12.2026 19:47",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -11,7 +11,7 @@
           "away": "Alanyaspor",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/9078.png",
           "score": "1 - 0",
-          "detail": "CANLI 45'",
+          "detail": "CANLI 45'+2'",
           "venue": "RAMS Park",
           "events": [
             "10' Lucas Torreira (Goal)",
@@ -256,8 +256,8 @@
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/349.png",
           "away": "Coventry",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/388.png",
-          "score": "1 - 0",
-          "detail": "CANLI 89'",
+          "score": "1 - 1",
+          "detail": "CANLI 90'",
           "venue": "Vitality Stadium",
           "events": [
             "27' Caleb Yirenkyi (Yellow Card)",
@@ -352,7 +352,7 @@
           "away": "Espanyol",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/88.png",
           "score": "0 - 2",
-          "detail": "CANLI 70'",
+          "detail": "CANLI 71'",
           "venue": "Mestalla Stadium",
           "events": [
             "9' Roberto Fernández (Goal)",
@@ -361,8 +361,7 @@
             "45' Luis Rioja (Yellow Card)",
             "45'+1' Copete (Own Goal)",
             "47' Vanja Drkusic (Yellow Card)",
-            "51' Javi Guerra (Yellow Card)",
-            "66' Arnau Martínez (Yellow Card)"
+            "51' Javi Guerra (Yellow Card)"
           ],
           "live": true
         },
