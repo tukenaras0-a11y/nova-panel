@@ -1,5 +1,5 @@
 {
-  "updated_at": "19.12.2026 20:12",
+  "updated_at": "19.12.2026 20:13",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -11,7 +11,7 @@
           "away": "Alanyaspor",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/9078.png",
           "score": "1 - 0",
-          "detail": "CANLI 52'",
+          "detail": "CANLI 53'",
           "venue": "RAMS Park",
           "events": [
             "10' Lucas Torreira (Goal)",
@@ -329,8 +329,7 @@
             "55' Konstantinos Tzolakis (Yellow Card)",
             "65' Rúben Dias (Yellow Card)",
             "73' John Egan (Yellow Card)",
-            "76' Erling Haaland (Goal)",
-            "86' Ilyas Ansah (Goal)"
+            "76' Erling Haaland (Goal)"
           ],
           "live": false
         },
@@ -430,7 +429,7 @@
           "away": "Como",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/2572.png",
           "score": "0 - 0",
-          "detail": "CANLI 11'",
+          "detail": "CANLI 12'",
           "venue": "San Siro",
           "events": [],
           "live": true
