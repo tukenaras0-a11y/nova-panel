@@ -1,5 +1,5 @@
 {
-  "updated_at": "19.12.2026 21:52",
+  "updated_at": "19.12.2026 21:53",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -259,7 +259,7 @@
           "away": "Spurs",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/367.png",
           "score": "1 - 1",
-          "detail": "CANLI 65'",
+          "detail": "CANLI 66'",
           "venue": "Anfield",
           "events": [
             "35' Milos Kerkez (Yellow Card)",
@@ -453,7 +453,7 @@
           "away": "Como",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/2572.png",
           "score": "1 - 1",
-          "detail": "CANLI 89'",
+          "detail": "CANLI 90'",
           "venue": "San Siro",
           "events": [
             "40' Christian Pulisic (Goal)",
@@ -511,7 +511,7 @@
           "away": "Dortmund",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/124.png",
           "score": "1 - 0",
-          "detail": "CANLI 62'",
+          "detail": "CANLI 63'",
           "venue": "Red Bull Arena",
           "events": [
             "10' Christopher Nkunku (Goal)",
