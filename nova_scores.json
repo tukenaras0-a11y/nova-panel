@@ -1,5 +1,5 @@
 {
-  "updated_at": "19.12.2026 20:10",
+  "updated_at": "19.12.2026 20:11",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -329,7 +329,8 @@
             "55' Konstantinos Tzolakis (Yellow Card)",
             "65' Rúben Dias (Yellow Card)",
             "73' John Egan (Yellow Card)",
-            "76' Erling Haaland (Goal)"
+            "76' Erling Haaland (Goal)",
+            "86' Ilyas Ansah (Goal)"
           ],
           "live": false
         },
@@ -352,27 +353,6 @@
       "matches": [
         {
           "league": "La Liga",
-          "home": "Valencia",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/94.png",
-          "away": "Espanyol",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/88.png",
-          "score": "0 - 2",
-          "detail": "CANLI 90'+4'",
-          "venue": "Mestalla Stadium",
-          "events": [
-            "9' Roberto Fernández (Goal)",
-            "32' César Tárrega (Yellow Card)",
-            "37' Umar Sadiq (Yellow Card)",
-            "45' Luis Rioja (Yellow Card)",
-            "45'+1' Copete (Own Goal)",
-            "47' Vanja Drkusic (Yellow Card)",
-            "51' Javi Guerra (Yellow Card)",
-            "66' Arnau Martínez (Yellow Card)"
-          ],
-          "live": true
-        },
-        {
-          "league": "La Liga",
           "home": "Sevilla",
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/243.png",
           "away": "Racing",
@@ -390,6 +370,27 @@
             "80' Isaac Romero (Yellow Card)",
             "83' Giorgi Kochorashvili (Goal)",
             "90' Marc Scuri (Goal)"
+          ],
+          "live": false
+        },
+        {
+          "league": "La Liga",
+          "home": "Valencia",
+          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/94.png",
+          "away": "Espanyol",
+          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/88.png",
+          "score": "0 - 2",
+          "detail": "FT",
+          "venue": "Mestalla Stadium",
+          "events": [
+            "9' Roberto Fernández (Goal)",
+            "32' César Tárrega (Yellow Card)",
+            "37' Umar Sadiq (Yellow Card)",
+            "45' Luis Rioja (Yellow Card)",
+            "45'+1' Copete (Own Goal)",
+            "47' Vanja Drkusic (Yellow Card)",
+            "51' Javi Guerra (Yellow Card)",
+            "66' Arnau Martínez (Yellow Card)"
           ],
           "live": false
         },
