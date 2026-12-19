@@ -1,5 +1,5 @@
 {
-  "updated_at": "19.12.2026 19:48",
+  "updated_at": "19.12.2026 19:49",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -257,12 +257,11 @@
           "away": "Coventry",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/388.png",
           "score": "1 - 1",
-          "detail": "CANLI 90'+1'",
+          "detail": "CANLI 90'+2'",
           "venue": "Vitality Stadium",
           "events": [
             "27' Caleb Yirenkyi (Yellow Card)",
-            "45'+1' António Silva (Goal - Header)",
-            "89' Tatsuhiro Sakamoto (Goal - Header)"
+            "45'+1' António Silva (Goal - Header)"
           ],
           "live": true
         },
@@ -273,7 +272,7 @@
           "away": "Fulham",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/370.png",
           "score": "1 - 0",
-          "detail": "CANLI 84'",
+          "detail": "CANLI 86'",
           "venue": "Elland Road",
           "events": [
             "9' Nico Elvedi (Yellow Card)",
@@ -292,8 +291,8 @@
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/382.png",
           "away": "Hull",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/306.png",
-          "score": "2 - 0",
-          "detail": "CANLI 85'",
+          "score": "2 - 1",
+          "detail": "CANLI 87'",
           "venue": "Etihad Stadium",
           "events": [
             "35' Sorba Thomas (Yellow Card)",
@@ -353,7 +352,7 @@
           "away": "Espanyol",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/88.png",
           "score": "0 - 2",
-          "detail": "CANLI 71'",
+          "detail": "CANLI 73'",
           "venue": "Mestalla Stadium",
           "events": [
             "9' Roberto Fernández (Goal)",
