@@ -1,5 +1,5 @@
 {
-  "updated_at": "19.12.2026 19:45",
+  "updated_at": "19.12.2026 19:46",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -257,7 +257,7 @@
           "away": "Coventry",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/388.png",
           "score": "1 - 0",
-          "detail": "CANLI 88'",
+          "detail": "CANLI 89'",
           "venue": "Vitality Stadium",
           "events": [
             "27' Caleb Yirenkyi (Yellow Card)",
@@ -272,7 +272,7 @@
           "away": "Fulham",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/370.png",
           "score": "1 - 0",
-          "detail": "CANLI 82'",
+          "detail": "CANLI 83'",
           "venue": "Elland Road",
           "events": [
             "9' Nico Elvedi (Yellow Card)",
@@ -292,7 +292,7 @@
           "away": "Hull",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/306.png",
           "score": "2 - 0",
-          "detail": "CANLI 83'",
+          "detail": "CANLI 84'",
           "venue": "Etihad Stadium",
           "events": [
             "35' Sorba Thomas (Yellow Card)",
@@ -352,7 +352,7 @@
           "away": "Espanyol",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/88.png",
           "score": "0 - 2",
-          "detail": "CANLI 69'",
+          "detail": "CANLI 70'",
           "venue": "Mestalla Stadium",
           "events": [
             "9' Roberto Fernández (Goal)",
@@ -361,7 +361,8 @@
             "45' Luis Rioja (Yellow Card)",
             "45'+1' Copete (Own Goal)",
             "47' Vanja Drkusic (Yellow Card)",
-            "51' Javi Guerra (Yellow Card)"
+            "51' Javi Guerra (Yellow Card)",
+            "66' Arnau Martínez (Yellow Card)"
           ],
           "live": true
         },
