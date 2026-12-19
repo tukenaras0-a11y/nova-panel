@@ -1,5 +1,5 @@
 {
-  "updated_at": "19.12.2026 23:09",
+  "updated_at": "19.12.2026 23:10",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -370,11 +370,12 @@
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/83.png",
           "away": "Real Sociedad",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/89.png",
-          "score": "1 - 0",
-          "detail": "CANLI 5'",
+          "score": "2 - 0",
+          "detail": "CANLI 6'",
           "venue": "Spotify Camp Nou",
           "events": [
-            "1' Raphinha (Goal)"
+            "1' Raphinha (Goal)",
+            "5' Raphinha (Goal - Free-kick)"
           ],
           "live": true
         },
@@ -461,7 +462,7 @@
           "away": "Juventus",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/111.png",
           "score": "0 - 1",
-          "detail": "CANLI 24'",
+          "detail": "CANLI 25'",
           "venue": "Olimpico",
           "events": [
             "18' Randal Kolo Muani (Goal)"
