@@ -1,5 +1,5 @@
 {
-  "updated_at": "19.12.2026 18:27",
+  "updated_at": "19.12.2026 18:28",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -253,7 +253,7 @@
           "away": "Coventry",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/388.png",
           "score": "0 - 0",
-          "detail": "CANLI 27'",
+          "detail": "CANLI 28'",
           "venue": "Vitality Stadium",
           "events": [],
           "live": true
@@ -265,7 +265,7 @@
           "away": "Fulham",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/370.png",
           "score": "0 - 0",
-          "detail": "CANLI 27'",
+          "detail": "CANLI 28'",
           "venue": "Elland Road",
           "events": [
             "9' Nico Elvedi (Yellow Card)"
@@ -279,7 +279,7 @@
           "away": "Hull",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/306.png",
           "score": "0 - 0",
-          "detail": "CANLI 26'",
+          "detail": "CANLI 27'",
           "venue": "Etihad Stadium",
           "events": [],
           "live": true
@@ -330,10 +330,12 @@
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/94.png",
           "away": "Espanyol",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/88.png",
-          "score": "0 - 0",
-          "detail": "CANLI 9'",
+          "score": "0 - 1",
+          "detail": "CANLI 10'",
           "venue": "Mestalla Stadium",
-          "events": [],
+          "events": [
+            "9' Roberto Fernández (Goal)"
+          ],
           "live": true
         },
         {
