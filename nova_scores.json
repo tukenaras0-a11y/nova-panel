@@ -1,5 +1,5 @@
 {
-  "updated_at": "19.12.2026 17:43",
+  "updated_at": "19.12.2026 17:44",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -11,7 +11,7 @@
           "away": "Erzurum",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/19267.png",
           "score": "1 - 1",
-          "detail": "CANLI 83'",
+          "detail": "CANLI 84'",
           "venue": "Basaksehir Fatih Terim Stadium",
           "events": [
             "2' Miguel Cardoso (Goal)",
@@ -328,7 +328,7 @@
           "away": "Racing",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/87.png",
           "score": "2 - 0",
-          "detail": "CANLI 82'",
+          "detail": "CANLI 83'",
           "venue": "Ramón Sánchez Pizjuán Stadium",
           "events": [
             "14' Robbie Ure (Goal)",
@@ -389,7 +389,7 @@
           "away": "Parma",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/115.png",
           "score": "0 - 1",
-          "detail": "CANLI 43'",
+          "detail": "CANLI 44'",
           "venue": "Mapei Stadium",
           "events": [
             "29' Pontus Almqvist (Yellow Card)",
@@ -433,7 +433,7 @@
           "away": "Frankfurt",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/125.png",
           "score": "1 - 0",
-          "detail": "CANLI 13'",
+          "detail": "CANLI 15'",
           "venue": "BayArena",
           "events": [
             "11' Afonso Moreira (Goal)"
@@ -447,7 +447,7 @@
           "away": "Paderborn",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/3307.png",
           "score": "0 - 0",
-          "detail": "CANLI 13'",
+          "detail": "CANLI 15'",
           "venue": "WWK Arena",
           "events": [],
           "live": true
@@ -459,7 +459,7 @@
           "away": "Cologne",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/122.png",
           "score": "2 - 0",
-          "detail": "CANLI 13'",
+          "detail": "CANLI 14'",
           "venue": "MEWA ARENA",
           "events": [
             "4' Phillip Tietz (Goal)",
@@ -474,7 +474,7 @@
           "away": "Hamburg",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/127.png",
           "score": "0 - 0",
-          "detail": "CANLI 12'",
+          "detail": "CANLI 13'",
           "venue": "URSAPHARM-Arena an der Kaiserlinde",
           "events": [],
           "live": true
