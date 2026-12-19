@@ -1,5 +1,5 @@
 {
-  "updated_at": "19.12.2026 22:23",
+  "updated_at": "19.12.2026 22:24",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -254,29 +254,6 @@
       "matches": [
         {
           "league": "Premier Lig",
-          "home": "Liverpool",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/364.png",
-          "away": "Spurs",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/367.png",
-          "score": "2 - 1",
-          "detail": "CANLI 90'+7'",
-          "venue": "Anfield",
-          "events": [
-            "35' Milos Kerkez (Yellow Card)",
-            "37' Cody Gakpo (Goal)",
-            "48' Jérémy Jacquet (Yellow Card)",
-            "55' James Maddison (Goal)",
-            "59' Mohammed Kudus (Yellow Card)",
-            "61' Mateus Fernandes (Yellow Card)",
-            "70' Mathys Tel (Yellow Card)",
-            "76' Alisson Becker (Yellow Card)",
-            "77' Ronald Araujo (Yellow Card)",
-            "83' Cody Gakpo (Goal - Header)"
-          ],
-          "live": true
-        },
-        {
-          "league": "Premier Lig",
           "home": "Brentford",
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/337.png",
           "away": "Newcastle",
@@ -358,6 +335,29 @@
             "86' Ilyas Ansah (Goal)"
           ],
           "live": false
+        },
+        {
+          "league": "Premier Lig",
+          "home": "Liverpool",
+          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/364.png",
+          "away": "Spurs",
+          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/367.png",
+          "score": "2 - 1",
+          "detail": "FT",
+          "venue": "Anfield",
+          "events": [
+            "35' Milos Kerkez (Yellow Card)",
+            "37' Cody Gakpo (Goal)",
+            "48' Jérémy Jacquet (Yellow Card)",
+            "55' James Maddison (Goal)",
+            "59' Mohammed Kudus (Yellow Card)",
+            "61' Mateus Fernandes (Yellow Card)",
+            "70' Mathys Tel (Yellow Card)",
+            "76' Alisson Becker (Yellow Card)",
+            "77' Ronald Araujo (Yellow Card)",
+            "83' Cody Gakpo (Goal - Header)"
+          ],
+          "live": false
         }
       ]
     },
@@ -371,7 +371,7 @@
           "away": "Villarreal",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/102.png",
           "score": "1 - 3",
-          "detail": "CANLI 89'",
+          "detail": "CANLI 90'",
           "venue": "El Sadar",
           "events": [
             "5' Aimar Oroz (Goal)",
@@ -512,26 +512,6 @@
       "matches": [
         {
           "league": "Bundesliga",
-          "home": "RB Leipzig",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/11420.png",
-          "away": "Dortmund",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/124.png",
-          "score": "2 - 0",
-          "detail": "CANLI 90'+2'",
-          "venue": "Red Bull Arena",
-          "events": [
-            "10' Christopher Nkunku (Goal)",
-            "36' Waldemar Anton (Red Card)",
-            "43' Ezechiel Banzuzi (Yellow Card)",
-            "65' Julian Ryerson (Yellow Card)",
-            "67' David Raum (Yellow Card)",
-            "79' Julian Ryerson (Red Card)",
-            "81' Christopher Nkunku (Goal)"
-          ],
-          "live": true
-        },
-        {
-          "league": "Bundesliga",
           "home": "Leverkusen",
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/131.png",
           "away": "Frankfurt",
@@ -614,6 +594,26 @@
             "90'+2' Otto Stange (Yellow Card)",
             "90'+4' Zakaria El Ouahdi (Yellow Card)",
             "90'+5' Tim Boss (Yellow Card)"
+          ],
+          "live": false
+        },
+        {
+          "league": "Bundesliga",
+          "home": "RB Leipzig",
+          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/11420.png",
+          "away": "Dortmund",
+          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/124.png",
+          "score": "2 - 0",
+          "detail": "FT",
+          "venue": "Red Bull Arena",
+          "events": [
+            "10' Christopher Nkunku (Goal)",
+            "36' Waldemar Anton (Red Card)",
+            "43' Ezechiel Banzuzi (Yellow Card)",
+            "65' Julian Ryerson (Yellow Card)",
+            "67' David Raum (Yellow Card)",
+            "79' Julian Ryerson (Red Card)",
+            "81' Christopher Nkunku (Goal)"
           ],
           "live": false
         }
