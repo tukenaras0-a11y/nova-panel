@@ -1,5 +1,5 @@
 {
-  "updated_at": "20.12.2026 00:38",
+  "updated_at": "20.12.2026 00:39",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -371,7 +371,7 @@
           "away": "Real Sociedad",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/89.png",
           "score": "3 - 0",
-          "detail": "CANLI 71'",
+          "detail": "CANLI 72'",
           "venue": "Spotify Camp Nou",
           "events": [
             "1' Raphinha (Goal)",
@@ -460,26 +460,6 @@
       "matches": [
         {
           "league": "Serie A",
-          "home": "AS Roma",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/104.png",
-          "away": "Juventus",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/111.png",
-          "score": "0 - 3",
-          "detail": "CANLI 90'+3'",
-          "venue": "Olimpico",
-          "events": [
-            "18' Randal Kolo Muani (Goal)",
-            "39' Matìas Soulè (Yellow Card)",
-            "42' Nick Woltemade (Penalty - Scored)",
-            "44' Marten de Roon (Yellow Card)",
-            "63' Evan Ndicka (Yellow Card)",
-            "67' Teun Koopmeiners (Yellow Card)",
-            "79' Francisco Conceição (Goal)"
-          ],
-          "live": true
-        },
-        {
-          "league": "Serie A",
           "home": "Sassuolo",
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/3997.png",
           "away": "Parma",
@@ -516,6 +496,26 @@
           "events": [
             "40' Christian Pulisic (Goal)",
             "62' Nico Paz (Goal)"
+          ],
+          "live": false
+        },
+        {
+          "league": "Serie A",
+          "home": "AS Roma",
+          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/104.png",
+          "away": "Juventus",
+          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/111.png",
+          "score": "0 - 3",
+          "detail": "FT",
+          "venue": "Olimpico",
+          "events": [
+            "18' Randal Kolo Muani (Goal)",
+            "39' Matìas Soulè (Yellow Card)",
+            "42' Nick Woltemade (Penalty - Scored)",
+            "44' Marten de Roon (Yellow Card)",
+            "63' Evan Ndicka (Yellow Card)",
+            "67' Teun Koopmeiners (Yellow Card)",
+            "79' Francisco Conceição (Goal)"
           ],
           "live": false
         }
