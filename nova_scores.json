@@ -1,5 +1,5 @@
 {
-  "updated_at": "19.12.2026 16:52",
+  "updated_at": "19.12.2026 16:53",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -251,7 +251,7 @@
           "away": "Newcastle",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/361.png",
           "score": "1 - 4",
-          "detail": "CANLI 62'",
+          "detail": "CANLI 63'",
           "venue": "Gtech Community Stadium",
           "events": [
             "4' Dango Ouattara (Goal)",
@@ -261,7 +261,8 @@
             "47' Joelinton (Goal - Header)",
             "47' Jacob Ramsey (Yellow Card)",
             "51' Harvey Barnes (Goal)",
-            "57' Matias Fernandez-Pardo (Goal)"
+            "57' Matias Fernandez-Pardo (Goal)",
+            "62' Nico González (Yellow Card)"
           ],
           "live": true
         },
