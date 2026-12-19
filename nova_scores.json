@@ -1,5 +1,5 @@
 {
-  "updated_at": "19.12.2026 18:54",
+  "updated_at": "19.12.2026 18:55",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -340,7 +340,7 @@
           "away": "Espanyol",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/88.png",
           "score": "0 - 1",
-          "detail": "CANLI 36'",
+          "detail": "CANLI 37'",
           "venue": "Mestalla Stadium",
           "events": [
             "9' Roberto Fernández (Goal)",
@@ -405,8 +405,8 @@
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/3997.png",
           "away": "Parma",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/115.png",
-          "score": "3 - 1",
-          "detail": "CANLI 90'+6'",
+          "score": "4 - 1",
+          "detail": "CANLI 90'+7'",
           "venue": "Mapei Stadium",
           "events": [
             "29' Pontus Almqvist (Yellow Card)",
@@ -420,7 +420,8 @@
             "79' Benjamín Domínguez (Yellow Card)",
             "81' Vincent Sierro (Yellow Card)",
             "89' Kristian Thorstvedt (Goal)",
-            "90'+1' Emanuele Valeri (Own Goal)"
+            "90'+1' Emanuele Valeri (Own Goal)",
+            "90'+6' Benjamín Domínguez (Goal)"
           ],
           "live": true
         },
@@ -460,7 +461,7 @@
           "away": "Frankfurt",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/125.png",
           "score": "1 - 0",
-          "detail": "CANLI 65'",
+          "detail": "CANLI 66'",
           "venue": "BayArena",
           "events": [
             "11' Afonso Moreira (Goal)",
@@ -477,7 +478,7 @@
           "away": "Paderborn",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/3307.png",
           "score": "1 - 1",
-          "detail": "CANLI 66'",
+          "detail": "CANLI 67'",
           "venue": "WWK Arena",
           "events": [
             "20' Steffen Tigges (Goal)",
@@ -493,14 +494,15 @@
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/2950.png",
           "away": "Cologne",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/122.png",
-          "score": "2 - 1",
-          "detail": "CANLI 65'",
+          "score": "2 - 2",
+          "detail": "CANLI 66'",
           "venue": "MEWA ARENA",
           "events": [
             "4' Phillip Tietz (Goal)",
             "11' Stefan Posch (Goal)",
             "21' Said El Mala (Goal)",
-            "37' Fabio Gruber (Yellow Card)"
+            "37' Fabio Gruber (Yellow Card)",
+            "65' Sebastian Sebulonsen (Goal)"
           ],
           "live": true
         },
@@ -511,7 +513,7 @@
           "away": "Hamburg",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/127.png",
           "score": "1 - 1",
-          "detail": "CANLI 65'",
+          "detail": "CANLI 66'",
           "venue": "URSAPHARM-Arena an der Kaiserlinde",
           "events": [
             "40' Alexander Røssing-Lelesiit (Yellow Card)",
