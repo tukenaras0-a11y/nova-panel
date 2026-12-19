@@ -1,5 +1,5 @@
 {
-  "updated_at": "19.12.2026 19:10",
+  "updated_at": "19.12.2026 19:11",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -11,9 +11,11 @@
           "away": "Alanyaspor",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/9078.png",
           "score": "0 - 0",
-          "detail": "CANLI 10'",
+          "detail": "CANLI 11'",
           "venue": "RAMS Park",
-          "events": [],
+          "events": [
+            "10' Lucas Torreira (Goal)"
+          ],
           "live": true
         },
         {
@@ -253,7 +255,7 @@
           "away": "Coventry",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/388.png",
           "score": "1 - 0",
-          "detail": "CANLI 53'",
+          "detail": "CANLI 54'",
           "venue": "Vitality Stadium",
           "events": [
             "27' Caleb Yirenkyi (Yellow Card)",
@@ -268,7 +270,7 @@
           "away": "Fulham",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/370.png",
           "score": "0 - 0",
-          "detail": "CANLI 47'",
+          "detail": "CANLI 48'",
           "venue": "Elland Road",
           "events": [
             "9' Nico Elvedi (Yellow Card)",
@@ -284,7 +286,7 @@
           "away": "Hull",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/306.png",
           "score": "1 - 0",
-          "detail": "CANLI 48'",
+          "detail": "CANLI 49'",
           "venue": "Etihad Stadium",
           "events": [
             "35' Sorba Thomas (Yellow Card)",
@@ -464,13 +466,14 @@
           "away": "Frankfurt",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/125.png",
           "score": "1 - 0",
-          "detail": "CANLI 81'",
+          "detail": "CANLI 82'",
           "venue": "BayArena",
           "events": [
             "11' Afonso Moreira (Goal)",
             "45'+2' Ezequiel Fernández (Yellow Card)",
             "56' Ritsu Doan (Yellow Card)",
-            "63' Elias Baum (Red Card)"
+            "63' Elias Baum (Red Card)",
+            "81' Raphael Onyedika (Yellow Card)"
           ],
           "live": true
         },
@@ -480,7 +483,7 @@
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/3841.png",
           "away": "Paderborn",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/3307.png",
-          "score": "3 - 1",
+          "score": "3 - 2",
           "detail": "CANLI 83'",
           "venue": "WWK Arena",
           "events": [
@@ -489,7 +492,8 @@
             "52' Han-Noah Massengo (Yellow Card)",
             "62' Michael Gregoritsch (Goal - Header)",
             "71' Jano Horst (Own Goal)",
-            "75' Alexis Claude-Maurice (Goal)"
+            "75' Alexis Claude-Maurice (Goal)",
+            "82' Marvin Pieringer (Goal)"
           ],
           "live": true
         },
@@ -500,7 +504,7 @@
           "away": "Cologne",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/122.png",
           "score": "2 - 2",
-          "detail": "CANLI 81'",
+          "detail": "CANLI 82'",
           "venue": "MEWA ARENA",
           "events": [
             "4' Phillip Tietz (Goal)",
@@ -520,7 +524,7 @@
           "away": "Hamburg",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/127.png",
           "score": "1 - 1",
-          "detail": "CANLI 81'",
+          "detail": "CANLI 82'",
           "venue": "URSAPHARM-Arena an der Kaiserlinde",
           "events": [
             "40' Alexander Røssing-Lelesiit (Yellow Card)",
