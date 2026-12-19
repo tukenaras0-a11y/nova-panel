@@ -1,5 +1,5 @@
 {
-  "updated_at": "19.12.2026 20:05",
+  "updated_at": "19.12.2026 20:06",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -304,10 +304,7 @@
             "58'  (Yellow Card)",
             "61' Shea Charles (Yellow Card)",
             "70' Ethan Ampadu (Yellow Card)",
-            "78' Dominic Calvert-Lewin (Goal)",
-            "86' Daniel James (Goal)",
-            "90' Sean Longstaff (Yellow Card)",
-            "90'+2' Dominic Calvert-Lewin (Goal)"
+            "78' Dominic Calvert-Lewin (Goal)"
           ],
           "live": false
         },
@@ -355,7 +352,7 @@
           "away": "Espanyol",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/88.png",
           "score": "0 - 2",
-          "detail": "CANLI 89'",
+          "detail": "CANLI 90'",
           "venue": "Mestalla Stadium",
           "events": [
             "9' Roberto Fernández (Goal)",
