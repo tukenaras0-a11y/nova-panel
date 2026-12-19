@@ -1,5 +1,5 @@
 {
-  "updated_at": "19.12.2026 19:25",
+  "updated_at": "19.12.2026 19:26",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -11,7 +11,7 @@
           "away": "Alanyaspor",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/9078.png",
           "score": "1 - 0",
-          "detail": "CANLI 24'",
+          "detail": "CANLI 25'",
           "venue": "RAMS Park",
           "events": [
             "10' Lucas Torreira (Goal)",
@@ -256,7 +256,7 @@
           "away": "Coventry",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/388.png",
           "score": "1 - 0",
-          "detail": "CANLI 68'",
+          "detail": "CANLI 69'",
           "venue": "Vitality Stadium",
           "events": [
             "27' Caleb Yirenkyi (Yellow Card)",
@@ -277,7 +277,8 @@
             "9' Nico Elvedi (Yellow Card)",
             "32' Antonee Robinson (Yellow Card)",
             "45'+3' Antonee Robinson (Red Card)",
-            "58'  (Yellow Card)"
+            "58'  (Yellow Card)",
+            "61' Shea Charles (Yellow Card)"
           ],
           "live": true
         },
@@ -288,7 +289,7 @@
           "away": "Hull",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/306.png",
           "score": "1 - 0",
-          "detail": "CANLI 62'",
+          "detail": "CANLI 63'",
           "venue": "Etihad Stadium",
           "events": [
             "35' Sorba Thomas (Yellow Card)",
@@ -345,7 +346,7 @@
           "away": "Espanyol",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/88.png",
           "score": "0 - 2",
-          "detail": "CANLI 48'",
+          "detail": "CANLI 49'",
           "venue": "Mestalla Stadium",
           "events": [
             "9' Roberto Fernández (Goal)",
@@ -470,7 +471,7 @@
           "away": "Frankfurt",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/125.png",
           "score": "4 - 1",
-          "detail": "CANLI 90'+5'",
+          "detail": "CANLI 90'+7'",
           "venue": "BayArena",
           "events": [
             "11' Afonso Moreira (Goal)",
@@ -544,7 +545,8 @@
             "58' David Møller Wolfe (Yellow Card)",
             "72' Maximilian Rohr (Yellow Card)",
             "87' Mario Vuskovic (Yellow Card)",
-            "90'+2' Otto Stange (Yellow Card)"
+            "90'+2' Otto Stange (Yellow Card)",
+            "90'+4' Zakaria El Ouahdi (Yellow Card)"
           ],
           "live": false
         },
