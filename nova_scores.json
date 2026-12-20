@@ -1,5 +1,5 @@
 {
-  "updated_at": "20.12.2026 17:03",
+  "updated_at": "20.12.2026 17:05",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -256,7 +256,7 @@
           "away": "Ipswich",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/373.png",
           "score": "0 - 0",
-          "detail": "CANLI 3'",
+          "detail": "CANLI 5'",
           "venue": "American Express Stadium",
           "events": [],
           "live": true
@@ -268,7 +268,7 @@
           "away": "Everton",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/368.png",
           "score": "0 - 0",
-          "detail": "CANLI 3'",
+          "detail": "CANLI 6'",
           "venue": "The City Ground",
           "events": [],
           "live": true
@@ -280,7 +280,7 @@
           "away": "C Palace",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/384.png",
           "score": "0 - 0",
-          "detail": "CANLI 3'",
+          "detail": "CANLI 6'",
           "venue": "Stadium of Light",
           "events": [],
           "live": true
@@ -381,7 +381,7 @@
           "away": "Cagliari",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/2925.png",
           "score": "0 - 0",
-          "detail": "CANLI 2'",
+          "detail": "CANLI 4'",
           "venue": "Stadio Olimpico Grande Torino",
           "events": [],
           "live": true
@@ -393,7 +393,7 @@
           "away": "Monza",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/4007.png",
           "score": "0 - 0",
-          "detail": "CANLI 2'",
+          "detail": "CANLI 4'",
           "venue": "Stadio Pier Luigi Penzo",
           "events": [],
           "live": true
