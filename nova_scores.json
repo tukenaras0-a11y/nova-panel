@@ -1,5 +1,5 @@
 {
-  "updated_at": "20.12.2026 14:32",
+  "updated_at": "20.12.2026 14:33",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -365,11 +365,11 @@
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/109.png",
           "away": "Bologna",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/107.png",
-          "score": "VS",
-          "detail": "Scheduled",
+          "score": "0 - 0",
+          "detail": "CANLI 1'",
           "venue": "Stadio Artemio Franchi",
           "events": [],
-          "live": false
+          "live": true
         },
         {
           "league": "Serie A",
