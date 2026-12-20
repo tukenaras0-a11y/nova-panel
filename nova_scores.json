@@ -1,5 +1,5 @@
 {
-  "updated_at": "20.12.2026 20:32",
+  "updated_at": "20.12.2026 20:33",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -10,15 +10,16 @@
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/1895.png",
           "away": "Caykur Rizespor",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/7656.png",
-          "score": "2 - 0",
-          "detail": "CANLI 74'",
+          "score": "3 - 0",
+          "detail": "CANLI 75'",
           "venue": "Vodafone Park",
           "events": [
             "12' Gennaro Borrelli (Yellow Card)",
             "44' Václav Cerný (Goal)",
             "45'+1' Taylan Antalyali (Yellow Card)",
             "50' Junior Olaitan (Goal)",
-            "61' Ridvan Yilmaz (Yellow Card)"
+            "61' Ridvan Yilmaz (Yellow Card)",
+            "74' Dusan Vlahovic (Goal)"
           ],
           "live": true
         },
@@ -354,8 +355,20 @@
           "away": "Elche",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/3751.png",
           "score": "0 - 0",
-          "detail": "CANLI 1'",
+          "detail": "CANLI 2'",
           "venue": "Mendizorrotza",
+          "events": [],
+          "live": true
+        },
+        {
+          "league": "La Liga",
+          "home": "Getafe",
+          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/2922.png",
+          "away": "Levante",
+          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/1538.png",
+          "score": "0 - 0",
+          "detail": "CANLI 1'",
+          "venue": "Estadio Coliseum",
           "events": [],
           "live": true
         },
@@ -404,18 +417,6 @@
         },
         {
           "league": "La Liga",
-          "home": "Getafe",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/2922.png",
-          "away": "Levante",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/1538.png",
-          "score": "VS",
-          "detail": "Scheduled",
-          "venue": "Estadio Coliseum",
-          "events": [],
-          "live": false
-        },
-        {
-          "league": "La Liga",
           "home": "Deportivo",
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/90.png",
           "away": "Real Madrid",
@@ -438,7 +439,7 @@
           "away": "Udinese",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/118.png",
           "score": "0 - 0",
-          "detail": "CANLI 31'",
+          "detail": "CANLI 32'",
           "venue": "Stadio Luigi Ferraris",
           "events": [
             "24'  (Yellow Card)"
