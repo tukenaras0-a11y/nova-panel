@@ -1,5 +1,5 @@
 {
-  "updated_at": "21.12.2026 00:46",
+  "updated_at": "21.12.2026 00:47",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -362,14 +362,16 @@
           "away": "Real Madrid",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/86.png",
           "score": "0 - 3",
-          "detail": "CANLI 88'",
+          "detail": "CANLI 89'",
           "venue": "Riazor",
           "events": [
             "13' Eduardo Camavinga (Yellow Card)",
             "20' Kylian Mbappé (Penalty - Scored)",
             "65' Kylian Mbappé (Goal)",
             "78' Jude Bellingham (Goal)",
-            "84' Miguel Loureiro (Yellow Card)"
+            "84' Miguel Loureiro (Yellow Card)",
+            "87' Kylian Mbappé (Yellow Card)",
+            "87' Marc Casadó (Yellow Card)"
           ],
           "live": true
         },
