@@ -1,5 +1,5 @@
 {
-  "updated_at": "20.12.2026 20:06",
+  "updated_at": "20.12.2026 20:07",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -11,7 +11,7 @@
           "away": "Caykur Rizespor",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/7656.png",
           "score": "1 - 0",
-          "detail": "CANLI 48'",
+          "detail": "CANLI 49'",
           "venue": "Vodafone Park",
           "events": [
             "12' Gennaro Borrelli (Yellow Card)",
@@ -265,11 +265,12 @@
           "away": "Man Utd",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/360.png",
           "score": "2 - 0",
-          "detail": "CANLI 37'",
+          "detail": "CANLI 38'",
           "venue": "Emirates Stadium",
           "events": [
             "7' Christos Tzolis (Goal)",
-            "32' Piero Hincapié (Goal - Header)"
+            "32' Piero Hincapié (Goal - Header)",
+            "35' Mason Mount (Yellow Card)"
           ],
           "live": true
         },
@@ -343,26 +344,6 @@
       "matches": [
         {
           "league": "La Liga",
-          "home": "Celta Vigo",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/85.png",
-          "away": "Atlético",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/1068.png",
-          "score": "0 - 2",
-          "detail": "CANLI 90'+2'",
-          "venue": "Balaidos",
-          "events": [
-            "33' Hugo Burcio (Yellow Card)",
-            "42' Ilaix Moriba (Yellow Card)",
-            "45'+2' Marcos Llorente (Goal)",
-            "71' Cristian Romero (Yellow Card)",
-            "73' Dávid Hancko (Yellow Card)",
-            "84' Dávid Hancko (Goal)",
-            "90'+1' Johnny Cardoso (Yellow Card)"
-          ],
-          "live": true
-        },
-        {
-          "league": "La Liga",
           "home": "Rayo",
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/101.png",
           "away": "Málaga",
@@ -381,6 +362,26 @@
             "52' Jorge de Frutos (Goal)",
             "82' Adrián Niño (Goal)",
             "90'+3' Pathé Ciss (Yellow Card)"
+          ],
+          "live": false
+        },
+        {
+          "league": "La Liga",
+          "home": "Celta Vigo",
+          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/85.png",
+          "away": "Atlético",
+          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/1068.png",
+          "score": "0 - 2",
+          "detail": "FT",
+          "venue": "Balaidos",
+          "events": [
+            "33' Hugo Burcio (Yellow Card)",
+            "42' Ilaix Moriba (Yellow Card)",
+            "45'+2' Marcos Llorente (Goal)",
+            "71' Cristian Romero (Yellow Card)",
+            "73' Dávid Hancko (Yellow Card)",
+            "84' Dávid Hancko (Goal)",
+            "90'+1' Johnny Cardoso (Yellow Card)"
           ],
           "live": false
         },
@@ -432,7 +433,7 @@
           "away": "Udinese",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/118.png",
           "score": "0 - 0",
-          "detail": "CANLI 6'",
+          "detail": "CANLI 7'",
           "venue": "Stadio Luigi Ferraris",
           "events": [],
           "live": true
@@ -528,7 +529,7 @@
           "away": "Hoffenheim",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/7911.png",
           "score": "0 - 2",
-          "detail": "CANLI 36'",
+          "detail": "CANLI 38'",
           "venue": "Stadion An der Alten Försterei",
           "events": [
             "6' Adam Daghim (Goal)",
