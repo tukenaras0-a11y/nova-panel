@@ -1,5 +1,5 @@
 {
-  "updated_at": "20.12.2026 21:32",
+  "updated_at": "20.12.2026 21:33",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -452,7 +452,7 @@
           "away": "Udinese",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/118.png",
           "score": "0 - 1",
-          "detail": "CANLI 75'",
+          "detail": "CANLI 76'",
           "venue": "Stadio Luigi Ferraris",
           "events": [
             "24'  (Yellow Card)",
@@ -551,7 +551,7 @@
           "away": "Gladbach",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/268.png",
           "score": "0 - 0",
-          "detail": "CANLI 2'",
+          "detail": "CANLI 3'",
           "venue": "Veltins Arena",
           "events": [],
           "live": true
