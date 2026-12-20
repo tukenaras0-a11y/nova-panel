@@ -1,5 +1,5 @@
 {
-  "updated_at": "21.12.2026 00:24",
+  "updated_at": "21.12.2026 00:25",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -361,12 +361,13 @@
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/90.png",
           "away": "Real Madrid",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/86.png",
-          "score": "0 - 1",
-          "detail": "CANLI 66'",
+          "score": "0 - 2",
+          "detail": "CANLI 67'",
           "venue": "Riazor",
           "events": [
             "13' Eduardo Camavinga (Yellow Card)",
-            "20' Kylian Mbappé (Penalty - Scored)"
+            "20' Kylian Mbappé (Penalty - Scored)",
+            "65' Kylian Mbappé (Goal)"
           ],
           "live": true
         },
@@ -467,7 +468,7 @@
           "away": "Napoli",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/114.png",
           "score": "2 - 2",
-          "detail": "CANLI 79'",
+          "detail": "CANLI 80'",
           "venue": "New Balance Arena",
           "events": [
             "15' Rasmus Højlund (Goal)",
