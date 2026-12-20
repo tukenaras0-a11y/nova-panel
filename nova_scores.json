@@ -1,5 +1,5 @@
 {
-  "updated_at": "20.12.2026 19:02",
+  "updated_at": "20.12.2026 19:03",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -11,7 +11,7 @@
           "away": "Caykur Rizespor",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/7656.png",
           "score": "0 - 0",
-          "detail": "CANLI 2'",
+          "detail": "CANLI 3'",
           "venue": "Vodafone Park",
           "events": [],
           "live": true
@@ -341,11 +341,12 @@
           "away": "Atlético",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/1068.png",
           "score": "0 - 0",
-          "detail": "CANLI 45'+2'",
+          "detail": "CANLI 45'+3'",
           "venue": "Balaidos",
           "events": [
             "33' Hugo Burcio (Yellow Card)",
-            "42' Ilaix Moriba (Yellow Card)"
+            "42' Ilaix Moriba (Yellow Card)",
+            "45'+2' Marcos Llorente (Goal)"
           ],
           "live": true
         },
@@ -516,7 +517,7 @@
           "away": "Stuttgart",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/134.png",
           "score": "1 - 1",
-          "detail": "CANLI 72'",
+          "detail": "CANLI 73'",
           "venue": "Europa-Park Stadion",
           "events": [
             "16' Yuito Suzuki (Goal)",
