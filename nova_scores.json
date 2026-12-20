@@ -1,5 +1,5 @@
 {
-  "updated_at": "20.12.2026 21:17",
+  "updated_at": "20.12.2026 21:18",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -270,7 +270,7 @@
           "away": "Man Utd",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/360.png",
           "score": "3 - 2",
-          "detail": "CANLI 87'",
+          "detail": "CANLI 88'",
           "venue": "Emirates Stadium",
           "events": [
             "7' Christos Tzolis (Goal)",
@@ -362,9 +362,11 @@
           "away": "Elche",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/3751.png",
           "score": "0 - 0",
-          "detail": "CANLI 45'+1'",
+          "detail": "CANLI 45'+2'",
           "venue": "Mendizorrotza",
-          "events": [],
+          "events": [
+            "44' Ángel Pérez (Yellow Card)"
+          ],
           "live": true
         },
         {
@@ -374,7 +376,7 @@
           "away": "Levante",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/1538.png",
           "score": "0 - 0",
-          "detail": "CANLI 45'",
+          "detail": "CANLI 45'+2'",
           "venue": "Estadio Coliseum",
           "events": [
             "2' Johan Mojica (Yellow Card)",
@@ -450,7 +452,7 @@
           "away": "Udinese",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/118.png",
           "score": "0 - 0",
-          "detail": "CANLI 60'",
+          "detail": "CANLI 61'",
           "venue": "Stadio Luigi Ferraris",
           "events": [
             "24'  (Yellow Card)"
@@ -548,7 +550,7 @@
           "away": "Hoffenheim",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/7911.png",
           "score": "1 - 4",
-          "detail": "CANLI 88'",
+          "detail": "CANLI 89'",
           "venue": "Stadion An der Alten Försterei",
           "events": [
             "6' Adam Daghim (Goal)",
