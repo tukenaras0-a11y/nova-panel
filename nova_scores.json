@@ -1,5 +1,5 @@
 {
-  "updated_at": "20.12.2026 14:59",
+  "updated_at": "20.12.2026 15:01",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -11,7 +11,7 @@
           "away": "Çorum FK",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/132334.png",
           "score": "2 - 1",
-          "detail": "CANLI 68'",
+          "detail": "CANLI 70'",
           "venue": "Eryaman Stadium",
           "events": [
             "15' Thalisson Kelven (Yellow Card)",
@@ -21,7 +21,8 @@
             "31' Mohammed Diomande (Yellow Card)",
             "36' Adama Traoré (Yellow Card)",
             "48' Franco Tongya (Yellow Card)",
-            "54' Salih Ucan (Goal)"
+            "54' Salih Ucan (Goal)",
+            "68' Goktan Gurpuz (Yellow Card)"
           ],
           "live": true
         },
@@ -368,7 +369,7 @@
           "away": "Bologna",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/107.png",
           "score": "1 - 0",
-          "detail": "CANLI 27'",
+          "detail": "CANLI 30'",
           "venue": "Stadio Artemio Franchi",
           "events": [
             "12' Mateo Pellegrino (Goal)",
