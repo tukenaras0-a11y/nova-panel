@@ -1,5 +1,5 @@
 {
-  "updated_at": "20.12.2026 21:29",
+  "updated_at": "20.12.2026 21:31",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -452,7 +452,7 @@
           "away": "Udinese",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/118.png",
           "score": "0 - 1",
-          "detail": "CANLI 72'",
+          "detail": "CANLI 74'",
           "venue": "Stadio Luigi Ferraris",
           "events": [
             "24'  (Yellow Card)",
@@ -546,6 +546,18 @@
       "matches": [
         {
           "league": "Bundesliga",
+          "home": "Schalke",
+          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/133.png",
+          "away": "Gladbach",
+          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/268.png",
+          "score": "0 - 0",
+          "detail": "CANLI 1'",
+          "venue": "Veltins Arena",
+          "events": [],
+          "live": true
+        },
+        {
+          "league": "Bundesliga",
           "home": "Freiburg",
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/126.png",
           "away": "Stuttgart",
@@ -584,18 +596,6 @@
             "79' Leopold Querfeld (Goal - Header)",
             "90' Valentin Lässig (Goal)"
           ],
-          "live": false
-        },
-        {
-          "league": "Bundesliga",
-          "home": "Schalke",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/133.png",
-          "away": "Gladbach",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/268.png",
-          "score": "VS",
-          "detail": "Scheduled",
-          "venue": "Veltins Arena",
-          "events": [],
           "live": false
         }
       ]
