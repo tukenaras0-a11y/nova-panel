@@ -1,9 +1,21 @@
 {
-  "updated_at": "20.12.2026 19:00",
+  "updated_at": "20.12.2026 19:01",
   "leagues": [
     {
       "name": "Süper Lig",
       "matches": [
+        {
+          "league": "Süper Lig",
+          "home": "Besiktas",
+          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/1895.png",
+          "away": "Caykur Rizespor",
+          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/7656.png",
+          "score": "0 - 0",
+          "detail": "CANLI 1'",
+          "venue": "Vodafone Park",
+          "events": [],
+          "live": true
+        },
         {
           "league": "Süper Lig",
           "home": "Genclerbirli",
@@ -46,18 +58,6 @@
             "89' Myenty Abena (Goal)",
             "90'+2' Abakar Sylla (Yellow Card)"
           ],
-          "live": false
-        },
-        {
-          "league": "Süper Lig",
-          "home": "Besiktas",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/1895.png",
-          "away": "Caykur Rizespor",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/7656.png",
-          "score": "VS",
-          "detail": "Scheduled",
-          "venue": "Vodafone Park",
-          "events": [],
           "live": false
         }
       ]
