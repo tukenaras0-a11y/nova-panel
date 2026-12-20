@@ -1,5 +1,5 @@
 {
-  "updated_at": "20.12.2026 22:21",
+  "updated_at": "20.12.2026 22:22",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -362,7 +362,7 @@
           "away": "Elche",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/3751.png",
           "score": "2 - 0",
-          "detail": "CANLI 90'+3'",
+          "detail": "CANLI 90'+4'",
           "venue": "Mendizorrotza",
           "events": [
             "44' Ángel Pérez (Yellow Card)",
@@ -370,7 +370,8 @@
             "66' Nahuel Tenaglia (Yellow Card)",
             "66' Toni Martínez (Yellow Card)",
             "69' Abde Rebbach (Yellow Card)",
-            "71' Lucas Boyé (Goal - Header)"
+            "71' Lucas Boyé (Goal - Header)",
+            "90'+2' Ezequiel Ponce (Yellow Card)"
           ],
           "live": true
         },
@@ -380,7 +381,7 @@
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/2922.png",
           "away": "Levante",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/1538.png",
-          "score": "0 - 0",
+          "score": "1 - 0",
           "detail": "CANLI 90'+1'",
           "venue": "Estadio Coliseum",
           "events": [
@@ -388,7 +389,8 @@
             "26' Dani Carvajal (Yellow Card)",
             "43' Nacho Pérez (Yellow Card)",
             "58' Andrés García (Yellow Card)",
-            "59' Iván Romero (Yellow Card)"
+            "59' Iván Romero (Yellow Card)",
+            "90'+1' Enes Ünal (Penalty - Scored)"
           ],
           "live": true
         },
