@@ -1,5 +1,5 @@
 {
-  "updated_at": "20.12.2026 21:08",
+  "updated_at": "20.12.2026 21:09",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -361,7 +361,7 @@
           "away": "Elche",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/3751.png",
           "score": "0 - 0",
-          "detail": "CANLI 37'",
+          "detail": "CANLI 38'",
           "venue": "Mendizorrotza",
           "events": [],
           "live": true
@@ -373,7 +373,7 @@
           "away": "Levante",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/1538.png",
           "score": "0 - 0",
-          "detail": "CANLI 37'",
+          "detail": "CANLI 38'",
           "venue": "Estadio Coliseum",
           "events": [
             "2' Johan Mojica (Yellow Card)",
@@ -545,8 +545,8 @@
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/598.png",
           "away": "Hoffenheim",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/7911.png",
-          "score": "0 - 4",
-          "detail": "CANLI 79'",
+          "score": "1 - 4",
+          "detail": "CANLI 80'",
           "venue": "Stadion An der Alten Försterei",
           "events": [
             "6' Adam Daghim (Goal)",
@@ -557,7 +557,8 @@
             "63' András Schäfer (Yellow Card)",
             "64' Vladimír Coufal (Goal - Free-kick)",
             "69' Christopher Trimmel (Yellow Card)",
-            "74' Koki Machida (Yellow Card)"
+            "74' Koki Machida (Yellow Card)",
+            "79' Leopold Querfeld (Goal - Header)"
           ],
           "live": true
         },
