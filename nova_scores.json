@@ -1,5 +1,5 @@
 {
-  "updated_at": "21.12.2026 00:51",
+  "updated_at": "21.12.2026 00:52",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -357,27 +357,6 @@
       "matches": [
         {
           "league": "La Liga",
-          "home": "Deportivo",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/90.png",
-          "away": "Real Madrid",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/86.png",
-          "score": "0 - 3",
-          "detail": "CANLI 90'+3'",
-          "venue": "Riazor",
-          "events": [
-            "13' Eduardo Camavinga (Yellow Card)",
-            "20' Kylian Mbappé (Penalty - Scored)",
-            "65' Kylian Mbappé (Goal)",
-            "78' Jude Bellingham (Goal)",
-            "84' Miguel Loureiro (Yellow Card)",
-            "87' Kylian Mbappé (Yellow Card)",
-            "87' Marc Casadó (Yellow Card)",
-            "89' Adrià Altimira (Yellow Card)"
-          ],
-          "live": true
-        },
-        {
-          "league": "La Liga",
           "home": "Rayo",
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/101.png",
           "away": "Málaga",
@@ -458,6 +437,27 @@
             "90'+2' Nacho Pérez (Red Card)",
             "90'+6' Yanis Kasonga Musuayi (Yellow Card)",
             "90'+7' Ramón Terrats (Yellow Card)"
+          ],
+          "live": false
+        },
+        {
+          "league": "La Liga",
+          "home": "Deportivo",
+          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/90.png",
+          "away": "Real Madrid",
+          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/86.png",
+          "score": "0 - 3",
+          "detail": "FT",
+          "venue": "Riazor",
+          "events": [
+            "13' Eduardo Camavinga (Yellow Card)",
+            "20' Kylian Mbappé (Penalty - Scored)",
+            "65' Kylian Mbappé (Goal)",
+            "78' Jude Bellingham (Goal)",
+            "84' Miguel Loureiro (Yellow Card)",
+            "87' Kylian Mbappé (Yellow Card)",
+            "87' Marc Casadó (Yellow Card)",
+            "89' Adrià Altimira (Yellow Card)"
           ],
           "live": false
         }
