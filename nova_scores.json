@@ -1,5 +1,5 @@
 {
-  "updated_at": "20.12.2026 21:19",
+  "updated_at": "20.12.2026 21:20",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -270,7 +270,7 @@
           "away": "Man Utd",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/360.png",
           "score": "3 - 2",
-          "detail": "CANLI 89'",
+          "detail": "CANLI 90'+1'",
           "venue": "Emirates Stadium",
           "events": [
             "7' Christos Tzolis (Goal)",
@@ -452,7 +452,7 @@
           "away": "Udinese",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/118.png",
           "score": "0 - 0",
-          "detail": "CANLI 62'",
+          "detail": "CANLI 63'",
           "venue": "Stadio Luigi Ferraris",
           "events": [
             "24'  (Yellow Card)"
@@ -549,8 +549,8 @@
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/598.png",
           "away": "Hoffenheim",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/7911.png",
-          "score": "1 - 4",
-          "detail": "CANLI 90'",
+          "score": "1 - 5",
+          "detail": "CANLI 90'+1'",
           "venue": "Stadion An der Alten Försterei",
           "events": [
             "6' Adam Daghim (Goal)",
@@ -562,7 +562,8 @@
             "64' Vladimír Coufal (Goal - Free-kick)",
             "69' Christopher Trimmel (Yellow Card)",
             "74' Koki Machida (Yellow Card)",
-            "79' Leopold Querfeld (Goal - Header)"
+            "79' Leopold Querfeld (Goal - Header)",
+            "90' Valentin Lässig (Goal)"
           ],
           "live": true
         },
