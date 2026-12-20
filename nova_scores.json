@@ -1,5 +1,5 @@
 {
-  "updated_at": "20.12.2026 19:36",
+  "updated_at": "20.12.2026 19:37",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -11,7 +11,7 @@
           "away": "Caykur Rizespor",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/7656.png",
           "score": "0 - 0",
-          "detail": "CANLI 36'",
+          "detail": "CANLI 37'",
           "venue": "Vodafone Park",
           "events": [
             "12' Gennaro Borrelli (Yellow Card)"
@@ -262,10 +262,12 @@
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/359.png",
           "away": "Man Utd",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/360.png",
-          "score": "0 - 0",
-          "detail": "CANLI 6'",
+          "score": "1 - 0",
+          "detail": "CANLI 8'",
           "venue": "Emirates Stadium",
-          "events": [],
+          "events": [
+            "7' Christos Tzolis (Goal)"
+          ],
           "live": true
         },
         {
@@ -343,7 +345,7 @@
           "away": "Atlético",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/1068.png",
           "score": "0 - 1",
-          "detail": "CANLI 63'",
+          "detail": "CANLI 64'",
           "venue": "Balaidos",
           "events": [
             "33' Hugo Burcio (Yellow Card)",
@@ -518,10 +520,12 @@
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/598.png",
           "away": "Hoffenheim",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/7911.png",
-          "score": "0 - 0",
-          "detail": "CANLI 6'",
+          "score": "0 - 1",
+          "detail": "CANLI 7'",
           "venue": "Stadion An der Alten Försterei",
-          "events": [],
+          "events": [
+            "6' Adam Daghim (Goal)"
+          ],
           "live": true
         },
         {
