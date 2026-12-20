@@ -1,5 +1,5 @@
 {
-  "updated_at": "20.12.2026 20:25",
+  "updated_at": "20.12.2026 20:26",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -11,7 +11,7 @@
           "away": "Caykur Rizespor",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/7656.png",
           "score": "2 - 0",
-          "detail": "CANLI 67'",
+          "detail": "CANLI 68'",
           "venue": "Vodafone Park",
           "events": [
             "12' Gennaro Borrelli (Yellow Card)",
@@ -438,7 +438,7 @@
           "away": "Udinese",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/118.png",
           "score": "0 - 0",
-          "detail": "CANLI 25'",
+          "detail": "CANLI 26'",
           "venue": "Stadio Luigi Ferraris",
           "events": [],
           "live": true
