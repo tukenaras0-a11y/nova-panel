@@ -1,5 +1,5 @@
 {
-  "updated_at": "20.12.2026 21:48",
+  "updated_at": "20.12.2026 21:51",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -361,8 +361,8 @@
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/96.png",
           "away": "Elche",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/3751.png",
-          "score": "0 - 0",
-          "detail": "CANLI 60'",
+          "score": "1 - 0",
+          "detail": "CANLI 63'",
           "venue": "Mendizorrotza",
           "events": [
             "44' Ángel Pérez (Yellow Card)",
@@ -377,12 +377,14 @@
           "away": "Levante",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/1538.png",
           "score": "0 - 0",
-          "detail": "CANLI 57'",
+          "detail": "CANLI 60'",
           "venue": "Estadio Coliseum",
           "events": [
             "2' Johan Mojica (Yellow Card)",
             "26' Dani Carvajal (Yellow Card)",
-            "43' Nacho Pérez (Yellow Card)"
+            "43' Nacho Pérez (Yellow Card)",
+            "58' Andrés García (Yellow Card)",
+            "59' Iván Romero (Yellow Card)"
           ],
           "live": true
         },
@@ -453,7 +455,7 @@
           "away": "Udinese",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/118.png",
           "score": "0 - 2",
-          "detail": "CANLI 90'+1'",
+          "detail": "CANLI 90'+4'",
           "venue": "Stadio Luigi Ferraris",
           "events": [
             "24'  (Yellow Card)",
@@ -554,7 +556,7 @@
           "away": "Gladbach",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/268.png",
           "score": "0 - 0",
-          "detail": "CANLI 18'",
+          "detail": "CANLI 21'",
           "venue": "Veltins Arena",
           "events": [
             "17' Florian Neuhaus (Yellow Card)"
