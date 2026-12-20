@@ -1,5 +1,5 @@
 {
-  "updated_at": "20.12.2026 22:44",
+  "updated_at": "20.12.2026 22:45",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -459,6 +459,18 @@
       "matches": [
         {
           "league": "Serie A",
+          "home": "Atalanta",
+          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/105.png",
+          "away": "Napoli",
+          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/114.png",
+          "score": "0 - 0",
+          "detail": "CANLI 1'",
+          "venue": "New Balance Arena",
+          "events": [],
+          "live": true
+        },
+        {
+          "league": "Serie A",
           "home": "Fiorentina",
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/109.png",
           "away": "Bologna",
@@ -542,18 +554,6 @@
             "90'+4' Vitinha (Yellow Card)"
           ],
           "live": false
-        },
-        {
-          "league": "Serie A",
-          "home": "Atalanta",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/105.png",
-          "away": "Napoli",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/114.png",
-          "score": "VS",
-          "detail": "Scheduled",
-          "venue": "New Balance Arena",
-          "events": [],
-          "live": false
         }
       ]
     },
@@ -567,13 +567,14 @@
           "away": "Gladbach",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/268.png",
           "score": "1 - 1",
-          "detail": "CANLI 56'",
+          "detail": "CANLI 58'",
           "venue": "Veltins Arena",
           "events": [
             "17' Florian Neuhaus (Yellow Card)",
             "30' Hwang Hee-Chan (Goal)",
             "33' Adrian Gantenbein (Yellow Card)",
-            "50' Tim Kleindienst (Goal)"
+            "50' Tim Kleindienst (Goal)",
+            "56' Zento Uno (Yellow Card)"
           ],
           "live": true
         },
