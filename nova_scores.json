@@ -1,5 +1,5 @@
 {
-  "updated_at": "20.12.2026 18:47",
+  "updated_at": "20.12.2026 18:48",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -261,7 +261,7 @@
           "away": "Ipswich",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/373.png",
           "score": "4 - 0",
-          "detail": "CANLI 88'",
+          "detail": "CANLI 89'",
           "venue": "American Express Stadium",
           "events": [
             "7' Jacob Greaves (Yellow Card)",
@@ -281,7 +281,7 @@
           "away": "Everton",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/368.png",
           "score": "2 - 1",
-          "detail": "CANLI 83'",
+          "detail": "CANLI 84'",
           "venue": "The City Ground",
           "events": [
             "35' James Garner (Yellow Card)",
@@ -301,7 +301,7 @@
           "away": "C Palace",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/384.png",
           "score": "1 - 2",
-          "detail": "CANLI 87'",
+          "detail": "CANLI 88'",
           "venue": "Stadium of Light",
           "events": [
             "18' Darío Osorio (Goal - Header)",
@@ -339,7 +339,7 @@
           "away": "Atlético",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/1068.png",
           "score": "0 - 0",
-          "detail": "CANLI 32'",
+          "detail": "CANLI 33'",
           "venue": "Balaidos",
           "events": [],
           "live": true
@@ -415,13 +415,14 @@
           "away": "Cagliari",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/2925.png",
           "score": "1 - 0",
-          "detail": "CANLI 87'",
+          "detail": "CANLI 88'",
           "venue": "Stadio Olimpico Grande Torino",
           "events": [
             "11' Nathan Patterson (Yellow Card)",
             "30' Yerry Mina (Yellow Card)",
             "31' Rolando Mandragora (Penalty - Scored)",
-            "83' Cesare Casadei (Yellow Card)"
+            "83' Cesare Casadei (Yellow Card)",
+            "86'  (Yellow Card)"
           ],
           "live": true
         },
@@ -432,7 +433,7 @@
           "away": "Monza",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/4007.png",
           "score": "1 - 2",
-          "detail": "CANLI 89'",
+          "detail": "CANLI 90'",
           "venue": "Stadio Pier Luigi Penzo",
           "events": [
             "21' Akor Adams (Goal)",
