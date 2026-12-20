@@ -1,5 +1,5 @@
 {
-  "updated_at": "20.12.2026 18:56",
+  "updated_at": "20.12.2026 18:57",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -261,7 +261,7 @@
           "away": "Everton",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/368.png",
           "score": "2 - 1",
-          "detail": "CANLI 90'+2'",
+          "detail": "CANLI 90'+3'",
           "venue": "The City Ground",
           "events": [
             "35' James Garner (Yellow Card)",
@@ -271,28 +271,6 @@
             "63' Harrison Armstrong (Yellow Card)",
             "68' Ousmane Diomande (Yellow Card)",
             "75' Harrison Armstrong (Goal - Header)"
-          ],
-          "live": true
-        },
-        {
-          "league": "Premier Lig",
-          "home": "Sunderland",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/366.png",
-          "away": "C Palace",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/384.png",
-          "score": "2 - 2",
-          "detail": "CANLI 90'+6'",
-          "venue": "Stadium of Light",
-          "events": [
-            "18' Darío Osorio (Goal - Header)",
-            "39' Darío Osorio (Yellow Card)",
-            "41'  (Yellow Card)",
-            "45'+1' Jules Ahoka (Yellow Card)",
-            "45'+3' Darío Osorio (Goal)",
-            "54' Nordi Mukiele (Goal - Header)",
-            "61' Nilson Angulo (Yellow Card)",
-            "69' Daichi Kamada (Yellow Card)",
-            "90'+5' Kevin Danso (Goal - Header)"
           ],
           "live": true
         },
@@ -313,6 +291,28 @@
             "68' Pascal Gross (Goal)",
             "82' Yankuba Minteh (Goal - Header)",
             "86' Christian Walton (Yellow Card)"
+          ],
+          "live": false
+        },
+        {
+          "league": "Premier Lig",
+          "home": "Sunderland",
+          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/366.png",
+          "away": "C Palace",
+          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/384.png",
+          "score": "2 - 2",
+          "detail": "FT",
+          "venue": "Stadium of Light",
+          "events": [
+            "18' Darío Osorio (Goal - Header)",
+            "39' Darío Osorio (Yellow Card)",
+            "41'  (Yellow Card)",
+            "45'+1' Jules Ahoka (Yellow Card)",
+            "45'+3' Darío Osorio (Goal)",
+            "54' Nordi Mukiele (Goal - Header)",
+            "61' Nilson Angulo (Yellow Card)",
+            "69' Daichi Kamada (Yellow Card)",
+            "90'+5' Kevin Danso (Goal - Header)"
           ],
           "live": false
         },
@@ -340,7 +340,7 @@
           "away": "Atlético",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/1068.png",
           "score": "0 - 0",
-          "detail": "CANLI 41'",
+          "detail": "CANLI 42'",
           "venue": "Balaidos",
           "events": [
             "33' Hugo Burcio (Yellow Card)"
@@ -514,7 +514,7 @@
           "away": "Stuttgart",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/134.png",
           "score": "1 - 1",
-          "detail": "CANLI 66'",
+          "detail": "CANLI 67'",
           "venue": "Europa-Park Stadion",
           "events": [
             "16' Yuito Suzuki (Goal)",
