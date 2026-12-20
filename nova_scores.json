@@ -1,5 +1,5 @@
 {
-  "updated_at": "20.12.2026 17:56",
+  "updated_at": "20.12.2026 17:57",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -327,7 +327,7 @@
           "away": "Málaga",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/99.png",
           "score": "3 - 2",
-          "detail": "CANLI 90'+6'",
+          "detail": "FT",
           "venue": "Estadio de Vallecas",
           "events": [
             "3' Adrián Niño (Goal)",
@@ -341,7 +341,7 @@
             "82' Adrián Niño (Goal)",
             "90'+3' Pathé Ciss (Yellow Card)"
           ],
-          "live": true
+          "live": false
         },
         {
           "league": "La Liga",
@@ -491,7 +491,7 @@
           "away": "Stuttgart",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/134.png",
           "score": "1 - 0",
-          "detail": "CANLI 26'",
+          "detail": "CANLI 27'",
           "venue": "Europa-Park Stadion",
           "events": [
             "16' Yuito Suzuki (Goal)"
