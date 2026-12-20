@@ -1,5 +1,5 @@
 {
-  "updated_at": "20.12.2026 22:23",
+  "updated_at": "20.12.2026 22:24",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -362,7 +362,7 @@
           "away": "Levante",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/1538.png",
           "score": "1 - 0",
-          "detail": "CANLI 90'+3'",
+          "detail": "CANLI 90'+4'",
           "venue": "Estadio Coliseum",
           "events": [
             "2' Johan Mojica (Yellow Card)",
@@ -370,7 +370,8 @@
             "43' Nacho Pérez (Yellow Card)",
             "58' Andrés García (Yellow Card)",
             "59' Iván Romero (Yellow Card)",
-            "90'+1' Enes Ünal (Penalty - Scored)"
+            "90'+1' Enes Ünal (Penalty - Scored)",
+            "90'+2' Nacho Pérez (Red Card)"
           ],
           "live": true
         },
