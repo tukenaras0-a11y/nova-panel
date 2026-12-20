@@ -1,5 +1,5 @@
 {
-  "updated_at": "20.12.2026 19:20",
+  "updated_at": "20.12.2026 19:21",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -11,7 +11,7 @@
           "away": "Caykur Rizespor",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/7656.png",
           "score": "0 - 0",
-          "detail": "CANLI 20'",
+          "detail": "CANLI 21'",
           "venue": "Vodafone Park",
           "events": [
             "12' Gennaro Borrelli (Yellow Card)"
@@ -519,12 +519,13 @@
           "away": "Stuttgart",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/134.png",
           "score": "1 - 1",
-          "detail": "CANLI 90'",
+          "detail": "CANLI 90'+1'",
           "venue": "Europa-Park Stadion",
           "events": [
             "16' Yuito Suzuki (Goal)",
             "36' Angelo Stiller (Yellow Card)",
-            "48' Maximilian Mittelstädt (Goal)"
+            "48' Maximilian Mittelstädt (Goal)",
+            "89' Angelo Stiller (Red Card)"
           ],
           "live": true
         },
