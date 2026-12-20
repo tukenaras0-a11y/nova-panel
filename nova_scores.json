@@ -1,5 +1,5 @@
 {
-  "updated_at": "20.12.2026 17:00",
+  "updated_at": "20.12.2026 17:01",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -251,6 +251,18 @@
       "matches": [
         {
           "league": "Premier Lig",
+          "home": "Brighton",
+          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/331.png",
+          "away": "Ipswich",
+          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/373.png",
+          "score": "0 - 0",
+          "detail": "CANLI 1'",
+          "venue": "American Express Stadium",
+          "events": [],
+          "live": true
+        },
+        {
+          "league": "Premier Lig",
           "home": "Nottm Forest",
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/393.png",
           "away": "Everton",
@@ -272,18 +284,6 @@
           "venue": "Stadium of Light",
           "events": [],
           "live": true
-        },
-        {
-          "league": "Premier Lig",
-          "home": "Brighton",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/331.png",
-          "away": "Ipswich",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/373.png",
-          "score": "VS",
-          "detail": "Scheduled",
-          "venue": "American Express Stadium",
-          "events": [],
-          "live": false
         },
         {
           "league": "Premier Lig",
