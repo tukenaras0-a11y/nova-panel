@@ -1,5 +1,5 @@
 {
-  "updated_at": "20.12.2026 17:49",
+  "updated_at": "20.12.2026 17:50",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -10,15 +10,16 @@
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/11429.png",
           "away": "Gaziantep",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/20070.png",
-          "score": "1 - 0",
-          "detail": "CANLI 89'",
+          "score": "1 - 1",
+          "detail": "CANLI 90'",
           "venue": "Samsun 19 Mayis Stadium",
           "events": [
             "13' Efe Sarikaya (Yellow Card)",
             "29' Afonso Sousa (Goal)",
             "52' Kerim Çalhanoglu (Yellow Card)",
             "76' Haluk Tan (Yellow Card)",
-            "78' Victor Gidado (Yellow Card)"
+            "78' Victor Gidado (Yellow Card)",
+            "89' Myenty Abena (Goal)"
           ],
           "live": true
         },
@@ -274,7 +275,7 @@
           "away": "Everton",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/368.png",
           "score": "1 - 0",
-          "detail": "CANLI 45'+5'",
+          "detail": "CANLI 45'+6'",
           "venue": "The City Ground",
           "events": [
             "35' James Garner (Yellow Card)",
@@ -290,7 +291,7 @@
           "away": "C Palace",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/384.png",
           "score": "0 - 2",
-          "detail": "CANLI 45'+4'",
+          "detail": "CANLI 45'+5'",
           "venue": "Stadium of Light",
           "events": [
             "18' Darío Osorio (Goal - Header)",
@@ -325,7 +326,7 @@
           "away": "Málaga",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/99.png",
           "score": "3 - 2",
-          "detail": "CANLI 89'",
+          "detail": "CANLI 90'",
           "venue": "Estadio de Vallecas",
           "events": [
             "3' Adrián Niño (Goal)",
@@ -488,7 +489,7 @@
           "away": "Stuttgart",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/134.png",
           "score": "1 - 0",
-          "detail": "CANLI 19'",
+          "detail": "CANLI 20'",
           "venue": "Europa-Park Stadion",
           "events": [
             "16' Yuito Suzuki (Goal)"
