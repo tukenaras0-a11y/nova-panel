@@ -1,5 +1,5 @@
 {
-  "updated_at": "20.12.2026 18:23",
+  "updated_at": "20.12.2026 18:24",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -261,7 +261,7 @@
           "away": "Ipswich",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/373.png",
           "score": "2 - 0",
-          "detail": "CANLI 64'",
+          "detail": "CANLI 65'",
           "venue": "American Express Stadium",
           "events": [
             "7' Jacob Greaves (Yellow Card)",
@@ -277,12 +277,13 @@
           "away": "Everton",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/368.png",
           "score": "1 - 0",
-          "detail": "CANLI 59'",
+          "detail": "CANLI 60'",
           "venue": "The City Ground",
           "events": [
             "35' James Garner (Yellow Card)",
             "36' Jordan Pickford (Yellow Card)",
-            "42' Dan Ndoye (Goal)"
+            "42' Dan Ndoye (Goal)",
+            "60' Liam Delap (Goal)"
           ],
           "live": true
         },
@@ -293,7 +294,7 @@
           "away": "C Palace",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/384.png",
           "score": "1 - 2",
-          "detail": "CANLI 63'",
+          "detail": "CANLI 64'",
           "venue": "Stadium of Light",
           "events": [
             "18' Darío Osorio (Goal - Header)",
@@ -330,7 +331,7 @@
           "away": "Atlético",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/1068.png",
           "score": "0 - 0",
-          "detail": "CANLI 8'",
+          "detail": "CANLI 9'",
           "venue": "Balaidos",
           "events": [],
           "live": true
@@ -406,7 +407,7 @@
           "away": "Cagliari",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/2925.png",
           "score": "1 - 0",
-          "detail": "CANLI 63'",
+          "detail": "CANLI 64'",
           "venue": "Stadio Olimpico Grande Torino",
           "events": [
             "11' Nathan Patterson (Yellow Card)",
@@ -422,7 +423,7 @@
           "away": "Monza",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/4007.png",
           "score": "1 - 2",
-          "detail": "CANLI 64'",
+          "detail": "CANLI 65'",
           "venue": "Stadio Pier Luigi Penzo",
           "events": [
             "21' Akor Adams (Goal)",
@@ -430,7 +431,9 @@
             "28' Ebenezer Akinsanmiro (Goal)",
             "35' Leonardo Colombo (Yellow Card)",
             "45' Akor Adams (Yellow Card)",
-            "63' Gustavo Varela (Goal)"
+            "63' Gustavo Varela (Goal)",
+            "63' Gustavo Varela (Yellow Card)",
+            "63' Filip Stankovic (Yellow Card)"
           ],
           "live": true
         },
