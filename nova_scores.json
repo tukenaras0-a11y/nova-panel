@@ -1,5 +1,5 @@
 {
-  "updated_at": "20.12.2026 19:29",
+  "updated_at": "20.12.2026 19:30",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -11,7 +11,7 @@
           "away": "Caykur Rizespor",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/7656.png",
           "score": "0 - 0",
-          "detail": "CANLI 29'",
+          "detail": "CANLI 31'",
           "venue": "Vodafone Park",
           "events": [
             "12' Gennaro Borrelli (Yellow Card)"
@@ -258,6 +258,18 @@
       "matches": [
         {
           "league": "Premier Lig",
+          "home": "Arsenal",
+          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/359.png",
+          "away": "Man Utd",
+          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/360.png",
+          "score": "0 - 0",
+          "detail": "CANLI 1'",
+          "venue": "Emirates Stadium",
+          "events": [],
+          "live": true
+        },
+        {
+          "league": "Premier Lig",
           "home": "Brighton",
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/331.png",
           "away": "Ipswich",
@@ -318,18 +330,6 @@
             "90'+5' Kevin Danso (Goal - Header)"
           ],
           "live": false
-        },
-        {
-          "league": "Premier Lig",
-          "home": "Arsenal",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/359.png",
-          "away": "Man Utd",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/360.png",
-          "score": "VS",
-          "detail": "Scheduled",
-          "venue": "Emirates Stadium",
-          "events": [],
-          "live": false
         }
       ]
     },
@@ -343,7 +343,7 @@
           "away": "Atlético",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/1068.png",
           "score": "0 - 1",
-          "detail": "CANLI 55'",
+          "detail": "CANLI 57'",
           "venue": "Balaidos",
           "events": [
             "33' Hugo Burcio (Yellow Card)",
@@ -514,6 +514,18 @@
       "matches": [
         {
           "league": "Bundesliga",
+          "home": "Union Berlin",
+          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/598.png",
+          "away": "Hoffenheim",
+          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/7911.png",
+          "score": "0 - 0",
+          "detail": "CANLI 1'",
+          "venue": "Stadion An der Alten Försterei",
+          "events": [],
+          "live": true
+        },
+        {
+          "league": "Bundesliga",
           "home": "Freiburg",
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/126.png",
           "away": "Stuttgart",
@@ -528,18 +540,6 @@
             "89' Angelo Stiller (Red Card)",
             "90'+4' Keisuke Goto (Goal - Header)"
           ],
-          "live": false
-        },
-        {
-          "league": "Bundesliga",
-          "home": "Union Berlin",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/598.png",
-          "away": "Hoffenheim",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/7911.png",
-          "score": "VS",
-          "detail": "Scheduled",
-          "venue": "Stadion An der Alten Försterei",
-          "events": [],
           "live": false
         },
         {
