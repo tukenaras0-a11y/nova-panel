@@ -1,5 +1,5 @@
 {
-  "updated_at": "20.12.2026 22:57",
+  "updated_at": "20.12.2026 22:58",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -464,7 +464,7 @@
           "away": "Napoli",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/114.png",
           "score": "0 - 0",
-          "detail": "CANLI 12'",
+          "detail": "CANLI 13'",
           "venue": "New Balance Arena",
           "events": [],
           "live": true
@@ -567,7 +567,7 @@
           "away": "Gladbach",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/268.png",
           "score": "1 - 1",
-          "detail": "CANLI 69'",
+          "detail": "CANLI 70'",
           "venue": "Veltins Arena",
           "events": [
             "17' Florian Neuhaus (Yellow Card)",
