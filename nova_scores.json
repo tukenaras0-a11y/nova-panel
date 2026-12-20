@@ -1,5 +1,5 @@
 {
-  "updated_at": "21.12.2026 00:39",
+  "updated_at": "21.12.2026 00:40",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -362,7 +362,7 @@
           "away": "Real Madrid",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/86.png",
           "score": "0 - 3",
-          "detail": "CANLI 81'",
+          "detail": "CANLI 82'",
           "venue": "Riazor",
           "events": [
             "13' Eduardo Camavinga (Yellow Card)",
@@ -464,24 +464,6 @@
       "matches": [
         {
           "league": "Serie A",
-          "home": "Atalanta",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/105.png",
-          "away": "Napoli",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/114.png",
-          "score": "2 - 2",
-          "detail": "CANLI 90'+4'",
-          "venue": "New Balance Arena",
-          "events": [
-            "15' Rasmus Højlund (Goal)",
-            "40' Franck Kessié (Penalty - Scored)",
-            "45'+1' Scott McTominay (Goal - Header)",
-            "55' Franck Kessié (Yellow Card)",
-            "65' Nikola Krstovic (Goal)"
-          ],
-          "live": true
-        },
-        {
-          "league": "Serie A",
           "home": "Fiorentina",
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/109.png",
           "away": "Bologna",
@@ -563,6 +545,24 @@
             "83' Oier Zarraga (Yellow Card)",
             "90'+4' Enzo Ebosse (Yellow Card)",
             "90'+4' Vitinha (Yellow Card)"
+          ],
+          "live": false
+        },
+        {
+          "league": "Serie A",
+          "home": "Atalanta",
+          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/105.png",
+          "away": "Napoli",
+          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/114.png",
+          "score": "2 - 2",
+          "detail": "FT",
+          "venue": "New Balance Arena",
+          "events": [
+            "15' Rasmus Højlund (Goal)",
+            "40' Franck Kessié (Penalty - Scored)",
+            "45'+1' Scott McTominay (Goal - Header)",
+            "55' Franck Kessié (Yellow Card)",
+            "65' Nikola Krstovic (Goal)"
           ],
           "live": false
         }
