@@ -1,5 +1,5 @@
 {
-  "updated_at": "20.12.2026 17:08",
+  "updated_at": "20.12.2026 17:09",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -11,7 +11,7 @@
           "away": "Gaziantep",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/20070.png",
           "score": "1 - 0",
-          "detail": "CANLI 48'",
+          "detail": "CANLI 49'",
           "venue": "Samsun 19 Mayis Stadium",
           "events": [
             "13' Efe Sarikaya (Yellow Card)",
@@ -256,9 +256,11 @@
           "away": "Ipswich",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/373.png",
           "score": "0 - 0",
-          "detail": "CANLI 8'",
+          "detail": "CANLI 9'",
           "venue": "American Express Stadium",
-          "events": [],
+          "events": [
+            "7' Jacob Greaves (Yellow Card)"
+          ],
           "live": true
         },
         {
@@ -268,7 +270,7 @@
           "away": "Everton",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/368.png",
           "score": "0 - 0",
-          "detail": "CANLI 8'",
+          "detail": "CANLI 9'",
           "venue": "The City Ground",
           "events": [],
           "live": true
@@ -280,7 +282,7 @@
           "away": "C Palace",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/384.png",
           "score": "0 - 0",
-          "detail": "CANLI 8'",
+          "detail": "CANLI 9'",
           "venue": "Stadium of Light",
           "events": [],
           "live": true
@@ -381,7 +383,7 @@
           "away": "Cagliari",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/2925.png",
           "score": "0 - 0",
-          "detail": "CANLI 7'",
+          "detail": "CANLI 8'",
           "venue": "Stadio Olimpico Grande Torino",
           "events": [],
           "live": true
@@ -393,7 +395,7 @@
           "away": "Monza",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/4007.png",
           "score": "0 - 0",
-          "detail": "CANLI 7'",
+          "detail": "CANLI 8'",
           "venue": "Stadio Pier Luigi Penzo",
           "events": [],
           "live": true
