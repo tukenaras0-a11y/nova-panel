@@ -1,5 +1,5 @@
 {
-  "updated_at": "20.12.2026 18:08",
+  "updated_at": "20.12.2026 18:09",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -261,7 +261,7 @@
           "away": "Ipswich",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/373.png",
           "score": "1 - 0",
-          "detail": "CANLI 49'",
+          "detail": "CANLI 50'",
           "venue": "American Express Stadium",
           "events": [
             "7' Jacob Greaves (Yellow Card)",
@@ -292,7 +292,7 @@
           "away": "C Palace",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/384.png",
           "score": "0 - 2",
-          "detail": "CANLI 48'",
+          "detail": "CANLI 49'",
           "venue": "Stadium of Light",
           "events": [
             "18' Darío Osorio (Goal - Header)",
@@ -403,7 +403,7 @@
           "away": "Cagliari",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/2925.png",
           "score": "1 - 0",
-          "detail": "CANLI 48'",
+          "detail": "CANLI 49'",
           "venue": "Stadio Olimpico Grande Torino",
           "events": [
             "11' Nathan Patterson (Yellow Card)",
@@ -491,7 +491,7 @@
           "away": "Stuttgart",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/134.png",
           "score": "1 - 0",
-          "detail": "CANLI 38'",
+          "detail": "CANLI 39'",
           "venue": "Europa-Park Stadion",
           "events": [
             "16' Yuito Suzuki (Goal)",
