@@ -1,5 +1,5 @@
 {
-  "updated_at": "20.12.2026 21:45",
+  "updated_at": "20.12.2026 21:46",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -362,7 +362,7 @@
           "away": "Elche",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/3751.png",
           "score": "0 - 0",
-          "detail": "CANLI 57'",
+          "detail": "CANLI 58'",
           "venue": "Mendizorrotza",
           "events": [
             "44' Ángel Pérez (Yellow Card)"
@@ -376,7 +376,7 @@
           "away": "Levante",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/1538.png",
           "score": "0 - 0",
-          "detail": "CANLI 55'",
+          "detail": "CANLI 56'",
           "venue": "Estadio Coliseum",
           "events": [
             "2' Johan Mojica (Yellow Card)",
@@ -452,12 +452,13 @@
           "away": "Udinese",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/118.png",
           "score": "0 - 2",
-          "detail": "CANLI 88'",
+          "detail": "CANLI 89'",
           "venue": "Stadio Luigi Ferraris",
           "events": [
             "24'  (Yellow Card)",
             "68' Oier Zarraga (Goal)",
-            "77' Idrissa Gueye (Goal)"
+            "77' Idrissa Gueye (Goal)",
+            "83' Oier Zarraga (Yellow Card)"
           ],
           "live": true
         },
