@@ -1,5 +1,5 @@
 {
-  "updated_at": "20.12.2026 18:18",
+  "updated_at": "20.12.2026 18:19",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -260,12 +260,13 @@
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/331.png",
           "away": "Ipswich",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/373.png",
-          "score": "1 - 0",
-          "detail": "CANLI 59'",
+          "score": "2 - 0",
+          "detail": "CANLI 60'",
           "venue": "American Express Stadium",
           "events": [
             "7' Jacob Greaves (Yellow Card)",
-            "36' Diego Gómez (Goal)"
+            "36' Diego Gómez (Goal)",
+            "59' Diego Gómez (Goal)"
           ],
           "live": true
         },
@@ -276,7 +277,7 @@
           "away": "Everton",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/368.png",
           "score": "1 - 0",
-          "detail": "CANLI 54'",
+          "detail": "CANLI 55'",
           "venue": "The City Ground",
           "events": [
             "35' James Garner (Yellow Card)",
@@ -292,7 +293,7 @@
           "away": "C Palace",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/384.png",
           "score": "1 - 2",
-          "detail": "CANLI 58'",
+          "detail": "CANLI 59'",
           "venue": "Stadium of Light",
           "events": [
             "18' Darío Osorio (Goal - Header)",
@@ -328,7 +329,7 @@
           "away": "Atlético",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/1068.png",
           "score": "0 - 0",
-          "detail": "CANLI 3'",
+          "detail": "CANLI 4'",
           "venue": "Balaidos",
           "events": [],
           "live": true
@@ -403,13 +404,14 @@
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/239.png",
           "away": "Cagliari",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/2925.png",
-          "score": "1 - 0",
-          "detail": "CANLI 58'",
+          "score": "2 - 0",
+          "detail": "CANLI 59'",
           "venue": "Stadio Olimpico Grande Torino",
           "events": [
             "11' Nathan Patterson (Yellow Card)",
             "30' Yerry Mina (Yellow Card)",
-            "31' Rolando Mandragora (Penalty - Scored)"
+            "31' Rolando Mandragora (Penalty - Scored)",
+            "57' Giovanni Simeone (Goal)"
           ],
           "live": true
         },
@@ -420,7 +422,7 @@
           "away": "Monza",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/4007.png",
           "score": "1 - 1",
-          "detail": "CANLI 59'",
+          "detail": "CANLI 60'",
           "venue": "Stadio Pier Luigi Penzo",
           "events": [
             "21' Akor Adams (Goal)",
