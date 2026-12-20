@@ -1,5 +1,5 @@
 {
-  "updated_at": "20.12.2026 23:22",
+  "updated_at": "20.12.2026 23:23",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -362,7 +362,7 @@
           "away": "Real Madrid",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/86.png",
           "score": "0 - 1",
-          "detail": "CANLI 22'",
+          "detail": "CANLI 23'",
           "venue": "Riazor",
           "events": [
             "13' Eduardo Camavinga (Yellow Card)",
@@ -467,7 +467,7 @@
           "away": "Napoli",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/114.png",
           "score": "0 - 1",
-          "detail": "CANLI 37'",
+          "detail": "CANLI 38'",
           "venue": "New Balance Arena",
           "events": [
             "15' Rasmus Højlund (Goal)"
@@ -567,26 +567,6 @@
       "matches": [
         {
           "league": "Bundesliga",
-          "home": "Schalke",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/133.png",
-          "away": "Gladbach",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/268.png",
-          "score": "2 - 1",
-          "detail": "CANLI 90'+4'",
-          "venue": "Veltins Arena",
-          "events": [
-            "17' Florian Neuhaus (Yellow Card)",
-            "30' Hwang Hee-Chan (Goal)",
-            "33' Adrian Gantenbein (Yellow Card)",
-            "50' Tim Kleindienst (Goal)",
-            "56' Zento Uno (Yellow Card)",
-            "90'+2' Mert Can Ayhan (Yellow Card)",
-            "90'+4' Mert Can Ayhan (Goal - Header)"
-          ],
-          "live": true
-        },
-        {
-          "league": "Bundesliga",
           "home": "Freiburg",
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/126.png",
           "away": "Stuttgart",
@@ -624,6 +604,26 @@
             "74' Koki Machida (Yellow Card)",
             "79' Leopold Querfeld (Goal - Header)",
             "90' Valentin Lässig (Goal)"
+          ],
+          "live": false
+        },
+        {
+          "league": "Bundesliga",
+          "home": "Schalke",
+          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/133.png",
+          "away": "Gladbach",
+          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/268.png",
+          "score": "2 - 1",
+          "detail": "FT",
+          "venue": "Veltins Arena",
+          "events": [
+            "17' Florian Neuhaus (Yellow Card)",
+            "30' Hwang Hee-Chan (Goal)",
+            "33' Adrian Gantenbein (Yellow Card)",
+            "50' Tim Kleindienst (Goal)",
+            "56' Zento Uno (Yellow Card)",
+            "90'+2' Mert Can Ayhan (Yellow Card)",
+            "90'+4' Mert Can Ayhan (Goal - Header)"
           ],
           "live": false
         }
