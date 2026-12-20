@@ -1,5 +1,5 @@
 {
-  "updated_at": "21.12.2026 00:12",
+  "updated_at": "21.12.2026 00:13",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -362,7 +362,7 @@
           "away": "Real Madrid",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/86.png",
           "score": "0 - 1",
-          "detail": "CANLI 54'",
+          "detail": "CANLI 55'",
           "venue": "Riazor",
           "events": [
             "13' Eduardo Camavinga (Yellow Card)",
@@ -466,14 +466,15 @@
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/105.png",
           "away": "Napoli",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/114.png",
-          "score": "1 - 2",
-          "detail": "CANLI 67'",
+          "score": "2 - 2",
+          "detail": "CANLI 68'",
           "venue": "New Balance Arena",
           "events": [
             "15' Rasmus Højlund (Goal)",
             "40' Franck Kessié (Penalty - Scored)",
             "45'+1' Scott McTominay (Goal - Header)",
-            "55' Franck Kessié (Yellow Card)"
+            "55' Franck Kessié (Yellow Card)",
+            "65' Nikola Krstovic (Goal)"
           ],
           "live": true
         },
