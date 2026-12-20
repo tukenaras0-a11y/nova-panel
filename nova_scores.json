@@ -1,5 +1,5 @@
 {
-  "updated_at": "20.12.2026 13:47",
+  "updated_at": "20.12.2026 13:48",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -11,9 +11,11 @@
           "away": "Çorum FK",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/132334.png",
           "score": "0 - 0",
-          "detail": "CANLI 15'",
+          "detail": "CANLI 16'",
           "venue": "Eryaman Stadium",
-          "events": [],
+          "events": [
+            "15' Thalisson Kelven (Yellow Card)"
+          ],
           "live": true
         },
         {
