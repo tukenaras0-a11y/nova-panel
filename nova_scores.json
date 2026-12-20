@@ -1,5 +1,5 @@
 {
-  "updated_at": "21.12.2026 00:01",
+  "updated_at": "21.12.2026 00:02",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -467,12 +467,13 @@
           "away": "Napoli",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/114.png",
           "score": "1 - 2",
-          "detail": "CANLI 56'",
+          "detail": "CANLI 57'",
           "venue": "New Balance Arena",
           "events": [
             "15' Rasmus Højlund (Goal)",
             "40' Franck Kessié (Penalty - Scored)",
-            "45'+1' Scott McTominay (Goal - Header)"
+            "45'+1' Scott McTominay (Goal - Header)",
+            "55' Franck Kessié (Yellow Card)"
           ],
           "live": true
         },
