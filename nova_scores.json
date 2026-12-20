@@ -1,5 +1,5 @@
 {
-  "updated_at": "20.12.2026 16:59",
+  "updated_at": "20.12.2026 17:00",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -251,27 +251,15 @@
       "matches": [
         {
           "league": "Premier Lig",
-          "home": "Brighton",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/331.png",
-          "away": "Ipswich",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/373.png",
-          "score": "VS",
-          "detail": "Scheduled",
-          "venue": "American Express Stadium",
-          "events": [],
-          "live": false
-        },
-        {
-          "league": "Premier Lig",
           "home": "Nottm Forest",
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/393.png",
           "away": "Everton",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/368.png",
-          "score": "VS",
-          "detail": "Scheduled",
+          "score": "0 - 0",
+          "detail": "CANLI 1'",
           "venue": "The City Ground",
           "events": [],
-          "live": false
+          "live": true
         },
         {
           "league": "Premier Lig",
@@ -279,9 +267,21 @@
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/366.png",
           "away": "C Palace",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/384.png",
+          "score": "0 - 0",
+          "detail": "CANLI 1'",
+          "venue": "Stadium of Light",
+          "events": [],
+          "live": true
+        },
+        {
+          "league": "Premier Lig",
+          "home": "Brighton",
+          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/331.png",
+          "away": "Ipswich",
+          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/373.png",
           "score": "VS",
           "detail": "Scheduled",
-          "venue": "Stadium of Light",
+          "venue": "American Express Stadium",
           "events": [],
           "live": false
         },
