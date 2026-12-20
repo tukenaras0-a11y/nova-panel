@@ -1,5 +1,5 @@
 {
-  "updated_at": "20.12.2026 22:38",
+  "updated_at": "20.12.2026 22:39",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -572,7 +572,8 @@
           "events": [
             "17' Florian Neuhaus (Yellow Card)",
             "30' Hwang Hee-Chan (Goal)",
-            "33' Adrian Gantenbein (Yellow Card)"
+            "33' Adrian Gantenbein (Yellow Card)",
+            "50' Tim Kleindienst (Goal)"
           ],
           "live": true
         },
