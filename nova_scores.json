@@ -1,5 +1,5 @@
 {
-  "updated_at": "20.12.2026 18:55",
+  "updated_at": "20.12.2026 18:56",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -261,7 +261,7 @@
           "away": "Everton",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/368.png",
           "score": "2 - 1",
-          "detail": "CANLI 90'+1'",
+          "detail": "CANLI 90'+2'",
           "venue": "The City Ground",
           "events": [
             "35' James Garner (Yellow Card)",
@@ -281,7 +281,7 @@
           "away": "C Palace",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/384.png",
           "score": "2 - 2",
-          "detail": "CANLI 90'+5'",
+          "detail": "CANLI 90'+6'",
           "venue": "Stadium of Light",
           "events": [
             "18' Darío Osorio (Goal - Header)",
@@ -340,7 +340,7 @@
           "away": "Atlético",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/1068.png",
           "score": "0 - 0",
-          "detail": "CANLI 40'",
+          "detail": "CANLI 41'",
           "venue": "Balaidos",
           "events": [
             "33' Hugo Burcio (Yellow Card)"
@@ -413,26 +413,6 @@
       "matches": [
         {
           "league": "Serie A",
-          "home": "Torino",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/239.png",
-          "away": "Cagliari",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/2925.png",
-          "score": "1 - 0",
-          "detail": "CANLI 90'+5'",
-          "venue": "Stadio Olimpico Grande Torino",
-          "events": [
-            "11' Nathan Patterson (Yellow Card)",
-            "30' Yerry Mina (Yellow Card)",
-            "31' Rolando Mandragora (Penalty - Scored)",
-            "83' Cesare Casadei (Yellow Card)",
-            "86'  (Yellow Card)",
-            "88' Zakaria Aboukhlal (Yellow Card)",
-            "90'+1' Lucas Perri (Yellow Card)"
-          ],
-          "live": true
-        },
-        {
-          "league": "Serie A",
           "home": "Fiorentina",
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/109.png",
           "away": "Bologna",
@@ -453,6 +433,26 @@
             "66' Roberto Piccoli (Penalty - Scored)",
             "79' Juan Miranda (Yellow Card)",
             "87' Jens Odgaard (Goal)"
+          ],
+          "live": false
+        },
+        {
+          "league": "Serie A",
+          "home": "Torino",
+          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/239.png",
+          "away": "Cagliari",
+          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/2925.png",
+          "score": "1 - 0",
+          "detail": "FT",
+          "venue": "Stadio Olimpico Grande Torino",
+          "events": [
+            "11' Nathan Patterson (Yellow Card)",
+            "30' Yerry Mina (Yellow Card)",
+            "31' Rolando Mandragora (Penalty - Scored)",
+            "83' Cesare Casadei (Yellow Card)",
+            "86'  (Yellow Card)",
+            "88' Zakaria Aboukhlal (Yellow Card)",
+            "90'+1' Lucas Perri (Yellow Card)"
           ],
           "live": false
         },
@@ -514,7 +514,7 @@
           "away": "Stuttgart",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/134.png",
           "score": "1 - 1",
-          "detail": "CANLI 65'",
+          "detail": "CANLI 66'",
           "venue": "Europa-Park Stadion",
           "events": [
             "16' Yuito Suzuki (Goal)",
