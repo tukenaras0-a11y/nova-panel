@@ -1,5 +1,5 @@
 {
-  "updated_at": "20.12.2026 19:59",
+  "updated_at": "20.12.2026 20:00",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -265,7 +265,7 @@
           "away": "Man Utd",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/360.png",
           "score": "1 - 0",
-          "detail": "CANLI 29'",
+          "detail": "CANLI 31'",
           "venue": "Emirates Stadium",
           "events": [
             "7' Christos Tzolis (Goal)"
@@ -347,7 +347,7 @@
           "away": "Atlético",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/1068.png",
           "score": "0 - 2",
-          "detail": "CANLI 86'",
+          "detail": "CANLI 87'",
           "venue": "Balaidos",
           "events": [
             "33' Hugo Burcio (Yellow Card)",
@@ -526,7 +526,7 @@
           "away": "Hoffenheim",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/7911.png",
           "score": "0 - 2",
-          "detail": "CANLI 29'",
+          "detail": "CANLI 31'",
           "venue": "Stadion An der Alten Försterei",
           "events": [
             "6' Adam Daghim (Goal)",
