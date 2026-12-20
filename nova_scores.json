@@ -1,5 +1,5 @@
 {
-  "updated_at": "20.12.2026 20:01",
+  "updated_at": "20.12.2026 20:02",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -264,11 +264,12 @@
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/359.png",
           "away": "Man Utd",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/360.png",
-          "score": "1 - 0",
-          "detail": "CANLI 31'",
+          "score": "2 - 0",
+          "detail": "CANLI 32'",
           "venue": "Emirates Stadium",
           "events": [
-            "7' Christos Tzolis (Goal)"
+            "7' Christos Tzolis (Goal)",
+            "32' Piero Hincapié (Goal - Header)"
           ],
           "live": true
         },
@@ -347,7 +348,7 @@
           "away": "Atlético",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/1068.png",
           "score": "0 - 2",
-          "detail": "CANLI 88'",
+          "detail": "CANLI 89'",
           "venue": "Balaidos",
           "events": [
             "33' Hugo Burcio (Yellow Card)",
@@ -425,6 +426,18 @@
       "matches": [
         {
           "league": "Serie A",
+          "home": "Genoa",
+          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/3263.png",
+          "away": "Udinese",
+          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/118.png",
+          "score": "0 - 0",
+          "detail": "CANLI 2'",
+          "venue": "Stadio Luigi Ferraris",
+          "events": [],
+          "live": true
+        },
+        {
+          "league": "Serie A",
           "home": "Fiorentina",
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/109.png",
           "away": "Bologna",
@@ -492,18 +505,6 @@
         },
         {
           "league": "Serie A",
-          "home": "Genoa",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/3263.png",
-          "away": "Udinese",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/118.png",
-          "score": "VS",
-          "detail": "Scheduled",
-          "venue": "Stadio Luigi Ferraris",
-          "events": [],
-          "live": false
-        },
-        {
-          "league": "Serie A",
           "home": "Atalanta",
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/105.png",
           "away": "Napoli",
@@ -526,7 +527,7 @@
           "away": "Hoffenheim",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/7911.png",
           "score": "0 - 2",
-          "detail": "CANLI 31'",
+          "detail": "CANLI 32'",
           "venue": "Stadion An der Alten Försterei",
           "events": [
             "6' Adam Daghim (Goal)",
