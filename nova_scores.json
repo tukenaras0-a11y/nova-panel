@@ -1,5 +1,5 @@
 {
-  "updated_at": "20.12.2026 22:29",
+  "updated_at": "20.12.2026 22:30",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -357,28 +357,6 @@
       "matches": [
         {
           "league": "La Liga",
-          "home": "Getafe",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/2922.png",
-          "away": "Levante",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/1538.png",
-          "score": "1 - 0",
-          "detail": "CANLI 90'+8'",
-          "venue": "Estadio Coliseum",
-          "events": [
-            "2' Johan Mojica (Yellow Card)",
-            "26' Dani Carvajal (Yellow Card)",
-            "43' Nacho Pérez (Yellow Card)",
-            "58' Andrés García (Yellow Card)",
-            "59' Iván Romero (Yellow Card)",
-            "90'+1' Enes Ünal (Penalty - Scored)",
-            "90'+2' Nacho Pérez (Red Card)",
-            "90'+6' Yanis Kasonga Musuayi (Yellow Card)",
-            "90'+7' Ramón Terrats (Yellow Card)"
-          ],
-          "live": true
-        },
-        {
-          "league": "La Liga",
           "home": "Rayo",
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/101.png",
           "away": "Málaga",
@@ -437,6 +415,28 @@
             "69' Abde Rebbach (Yellow Card)",
             "71' Lucas Boyé (Goal - Header)",
             "90'+2' Ezequiel Ponce (Yellow Card)"
+          ],
+          "live": false
+        },
+        {
+          "league": "La Liga",
+          "home": "Getafe",
+          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/2922.png",
+          "away": "Levante",
+          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/1538.png",
+          "score": "1 - 0",
+          "detail": "FT",
+          "venue": "Estadio Coliseum",
+          "events": [
+            "2' Johan Mojica (Yellow Card)",
+            "26' Dani Carvajal (Yellow Card)",
+            "43' Nacho Pérez (Yellow Card)",
+            "58' Andrés García (Yellow Card)",
+            "59' Iván Romero (Yellow Card)",
+            "90'+1' Enes Ünal (Penalty - Scored)",
+            "90'+2' Nacho Pérez (Red Card)",
+            "90'+6' Yanis Kasonga Musuayi (Yellow Card)",
+            "90'+7' Ramón Terrats (Yellow Card)"
           ],
           "live": false
         },
