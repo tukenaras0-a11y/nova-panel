@@ -1,5 +1,5 @@
 {
-  "updated_at": "20.12.2026 21:23",
+  "updated_at": "20.12.2026 21:24",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -452,7 +452,7 @@
           "away": "Udinese",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/118.png",
           "score": "0 - 0",
-          "detail": "CANLI 66'",
+          "detail": "CANLI 67'",
           "venue": "Stadio Luigi Ferraris",
           "events": [
             "24'  (Yellow Card)"
@@ -545,30 +545,6 @@
       "matches": [
         {
           "league": "Bundesliga",
-          "home": "Union Berlin",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/598.png",
-          "away": "Hoffenheim",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/7911.png",
-          "score": "1 - 5",
-          "detail": "CANLI 90'+4'",
-          "venue": "Stadion An der Alten Försterei",
-          "events": [
-            "6' Adam Daghim (Goal)",
-            "14' Adam Hlozek (Goal)",
-            "43' Adam Daghim (Goal)",
-            "47' Bambasé Conté (Yellow Card)",
-            "52' Zeno Van Den Bosch (Yellow Card)",
-            "63' András Schäfer (Yellow Card)",
-            "64' Vladimír Coufal (Goal - Free-kick)",
-            "69' Christopher Trimmel (Yellow Card)",
-            "74' Koki Machida (Yellow Card)",
-            "79' Leopold Querfeld (Goal - Header)",
-            "90' Valentin Lässig (Goal)"
-          ],
-          "live": true
-        },
-        {
-          "league": "Bundesliga",
           "home": "Freiburg",
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/126.png",
           "away": "Stuttgart",
@@ -582,6 +558,30 @@
             "48' Maximilian Mittelstädt (Goal)",
             "89' Angelo Stiller (Red Card)",
             "90'+4' Keisuke Goto (Goal - Header)"
+          ],
+          "live": false
+        },
+        {
+          "league": "Bundesliga",
+          "home": "Union Berlin",
+          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/598.png",
+          "away": "Hoffenheim",
+          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/7911.png",
+          "score": "1 - 5",
+          "detail": "FT",
+          "venue": "Stadion An der Alten Försterei",
+          "events": [
+            "6' Adam Daghim (Goal)",
+            "14' Adam Hlozek (Goal)",
+            "43' Adam Daghim (Goal)",
+            "47' Bambasé Conté (Yellow Card)",
+            "52' Zeno Van Den Bosch (Yellow Card)",
+            "63' András Schäfer (Yellow Card)",
+            "64' Vladimír Coufal (Goal - Free-kick)",
+            "69' Christopher Trimmel (Yellow Card)",
+            "74' Koki Machida (Yellow Card)",
+            "79' Leopold Querfeld (Goal - Header)",
+            "90' Valentin Lässig (Goal)"
           ],
           "live": false
         },
