@@ -1,5 +1,5 @@
 {
-  "updated_at": "20.12.2026 20:39",
+  "updated_at": "20.12.2026 20:40",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -11,7 +11,7 @@
           "away": "Caykur Rizespor",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/7656.png",
           "score": "3 - 0",
-          "detail": "CANLI 81'",
+          "detail": "CANLI 82'",
           "venue": "Vodafone Park",
           "events": [
             "12' Gennaro Borrelli (Yellow Card)",
@@ -267,8 +267,8 @@
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/359.png",
           "away": "Man Utd",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/360.png",
-          "score": "2 - 1",
-          "detail": "CANLI 49'",
+          "score": "3 - 1",
+          "detail": "CANLI 51'",
           "venue": "Emirates Stadium",
           "events": [
             "7' Christos Tzolis (Goal)",
@@ -277,7 +277,7 @@
             "45'+1' Christos Tzolis (Yellow Card)",
             "45'+2' Gabriel Magalhães (Yellow Card)",
             "45'+4' Bruno Fernandes (Penalty - Scored)",
-            "49' Kai Havertz (Goal)"
+            "49' Kai Havertz (Goal - Volley)"
           ],
           "live": true
         },
@@ -356,7 +356,7 @@
           "away": "Elche",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/3751.png",
           "score": "0 - 0",
-          "detail": "CANLI 7'",
+          "detail": "CANLI 9'",
           "venue": "Mendizorrotza",
           "events": [],
           "live": true
@@ -368,7 +368,7 @@
           "away": "Levante",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/1538.png",
           "score": "0 - 0",
-          "detail": "CANLI 7'",
+          "detail": "CANLI 9'",
           "venue": "Estadio Coliseum",
           "events": [
             "2' Johan Mojica (Yellow Card)"
@@ -442,7 +442,7 @@
           "away": "Udinese",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/118.png",
           "score": "0 - 0",
-          "detail": "CANLI 38'",
+          "detail": "CANLI 40'",
           "venue": "Stadio Luigi Ferraris",
           "events": [
             "24'  (Yellow Card)"
@@ -540,7 +540,7 @@
           "away": "Hoffenheim",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/7911.png",
           "score": "0 - 3",
-          "detail": "CANLI 50'",
+          "detail": "CANLI 51'",
           "venue": "Stadion An der Alten Försterei",
           "events": [
             "6' Adam Daghim (Goal)",
