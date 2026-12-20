@@ -1,5 +1,5 @@
 {
-  "updated_at": "20.12.2026 23:21",
+  "updated_at": "20.12.2026 23:22",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -362,7 +362,7 @@
           "away": "Real Madrid",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/86.png",
           "score": "0 - 1",
-          "detail": "CANLI 21'",
+          "detail": "CANLI 22'",
           "venue": "Riazor",
           "events": [
             "13' Eduardo Camavinga (Yellow Card)",
@@ -467,7 +467,7 @@
           "away": "Napoli",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/114.png",
           "score": "0 - 1",
-          "detail": "CANLI 36'",
+          "detail": "CANLI 37'",
           "venue": "New Balance Arena",
           "events": [
             "15' Rasmus Højlund (Goal)"
@@ -571,8 +571,8 @@
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/133.png",
           "away": "Gladbach",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/268.png",
-          "score": "1 - 1",
-          "detail": "CANLI 90'+3'",
+          "score": "2 - 1",
+          "detail": "CANLI 90'+4'",
           "venue": "Veltins Arena",
           "events": [
             "17' Florian Neuhaus (Yellow Card)",
@@ -580,7 +580,8 @@
             "33' Adrian Gantenbein (Yellow Card)",
             "50' Tim Kleindienst (Goal)",
             "56' Zento Uno (Yellow Card)",
-            "90'+2' Mert Can Ayhan (Yellow Card)"
+            "90'+2' Mert Can Ayhan (Yellow Card)",
+            "90'+4' Mert Can Ayhan (Goal - Header)"
           ],
           "live": true
         },
