@@ -1,5 +1,5 @@
 {
-  "updated_at": "20.12.2026 23:16",
+  "updated_at": "20.12.2026 23:18",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -362,7 +362,7 @@
           "away": "Real Madrid",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/86.png",
           "score": "0 - 0",
-          "detail": "CANLI 16'",
+          "detail": "CANLI 18'",
           "venue": "Riazor",
           "events": [
             "13' Eduardo Camavinga (Yellow Card)"
@@ -466,7 +466,7 @@
           "away": "Napoli",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/114.png",
           "score": "0 - 1",
-          "detail": "CANLI 31'",
+          "detail": "CANLI 33'",
           "venue": "New Balance Arena",
           "events": [
             "15' Rasmus Højlund (Goal)"
@@ -571,7 +571,7 @@
           "away": "Gladbach",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/268.png",
           "score": "1 - 1",
-          "detail": "CANLI 88'",
+          "detail": "CANLI 90'",
           "venue": "Veltins Arena",
           "events": [
             "17' Florian Neuhaus (Yellow Card)",
