@@ -1,5 +1,5 @@
 {
-  "updated_at": "20.12.2026 18:57",
+  "updated_at": "20.12.2026 18:58",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -261,7 +261,7 @@
           "away": "Everton",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/368.png",
           "score": "2 - 1",
-          "detail": "CANLI 90'+3'",
+          "detail": "CANLI 90'+4'",
           "venue": "The City Ground",
           "events": [
             "35' James Garner (Yellow Card)",
@@ -270,7 +270,8 @@
             "60' Liam Delap (Goal)",
             "63' Harrison Armstrong (Yellow Card)",
             "68' Ousmane Diomande (Yellow Card)",
-            "75' Harrison Armstrong (Goal - Header)"
+            "75' Harrison Armstrong (Goal - Header)",
+            "90'+2' Callum Hudson-Odoi (Yellow Card)"
           ],
           "live": true
         },
@@ -340,10 +341,11 @@
           "away": "Atlético",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/1068.png",
           "score": "0 - 0",
-          "detail": "CANLI 42'",
+          "detail": "CANLI 43'",
           "venue": "Balaidos",
           "events": [
-            "33' Hugo Burcio (Yellow Card)"
+            "33' Hugo Burcio (Yellow Card)",
+            "42' Ilaix Moriba (Yellow Card)"
           ],
           "live": true
         },
@@ -514,7 +516,7 @@
           "away": "Stuttgart",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/134.png",
           "score": "1 - 1",
-          "detail": "CANLI 67'",
+          "detail": "CANLI 68'",
           "venue": "Europa-Park Stadion",
           "events": [
             "16' Yuito Suzuki (Goal)",
