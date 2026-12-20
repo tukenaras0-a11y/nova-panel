@@ -1,5 +1,5 @@
 {
-  "updated_at": "20.12.2026 20:54",
+  "updated_at": "20.12.2026 20:55",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -270,7 +270,7 @@
           "away": "Man Utd",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/360.png",
           "score": "3 - 2",
-          "detail": "CANLI 65'",
+          "detail": "CANLI 66'",
           "venue": "Emirates Stadium",
           "events": [
             "7' Christos Tzolis (Goal)",
@@ -360,7 +360,7 @@
           "away": "Elche",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/3751.png",
           "score": "0 - 0",
-          "detail": "CANLI 23'",
+          "detail": "CANLI 24'",
           "venue": "Mendizorrotza",
           "events": [],
           "live": true
@@ -372,7 +372,7 @@
           "away": "Levante",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/1538.png",
           "score": "0 - 0",
-          "detail": "CANLI 23'",
+          "detail": "CANLI 24'",
           "venue": "Estadio Coliseum",
           "events": [
             "2' Johan Mojica (Yellow Card)"
@@ -543,8 +543,8 @@
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/598.png",
           "away": "Hoffenheim",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/7911.png",
-          "score": "0 - 3",
-          "detail": "CANLI 65'",
+          "score": "0 - 4",
+          "detail": "CANLI 66'",
           "venue": "Stadion An der Alten Försterei",
           "events": [
             "6' Adam Daghim (Goal)",
@@ -552,7 +552,8 @@
             "43' Adam Daghim (Goal)",
             "47' Bambasé Conté (Yellow Card)",
             "52' Zeno Van Den Bosch (Yellow Card)",
-            "63' András Schäfer (Yellow Card)"
+            "63' András Schäfer (Yellow Card)",
+            "64' Vladimír Coufal (Goal - Free-kick)"
           ],
           "live": true
         },
