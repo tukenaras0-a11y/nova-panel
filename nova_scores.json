@@ -1,5 +1,5 @@
 {
-  "updated_at": "20.12.2026 19:58",
+  "updated_at": "20.12.2026 19:59",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -265,7 +265,7 @@
           "away": "Man Utd",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/360.png",
           "score": "1 - 0",
-          "detail": "CANLI 28'",
+          "detail": "CANLI 29'",
           "venue": "Emirates Stadium",
           "events": [
             "7' Christos Tzolis (Goal)"
@@ -346,15 +346,16 @@
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/85.png",
           "away": "Atlético",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/1068.png",
-          "score": "0 - 1",
-          "detail": "CANLI 85'",
+          "score": "0 - 2",
+          "detail": "CANLI 86'",
           "venue": "Balaidos",
           "events": [
             "33' Hugo Burcio (Yellow Card)",
             "42' Ilaix Moriba (Yellow Card)",
             "45'+2' Marcos Llorente (Goal)",
             "71' Cristian Romero (Yellow Card)",
-            "73' Dávid Hancko (Yellow Card)"
+            "73' Dávid Hancko (Yellow Card)",
+            "84' Dávid Hancko (Goal)"
           ],
           "live": true
         },
@@ -525,7 +526,7 @@
           "away": "Hoffenheim",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/7911.png",
           "score": "0 - 2",
-          "detail": "CANLI 28'",
+          "detail": "CANLI 29'",
           "venue": "Stadion An der Alten Försterei",
           "events": [
             "6' Adam Daghim (Goal)",
