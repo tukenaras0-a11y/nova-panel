@@ -1,5 +1,5 @@
 {
-  "updated_at": "20.12.2026 20:33",
+  "updated_at": "20.12.2026 20:34",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -11,7 +11,7 @@
           "away": "Caykur Rizespor",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/7656.png",
           "score": "3 - 0",
-          "detail": "CANLI 75'",
+          "detail": "CANLI 76'",
           "venue": "Vodafone Park",
           "events": [
             "12' Gennaro Borrelli (Yellow Card)",
@@ -355,7 +355,7 @@
           "away": "Elche",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/3751.png",
           "score": "0 - 0",
-          "detail": "CANLI 2'",
+          "detail": "CANLI 3'",
           "venue": "Mendizorrotza",
           "events": [],
           "live": true
@@ -367,9 +367,11 @@
           "away": "Levante",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/1538.png",
           "score": "0 - 0",
-          "detail": "CANLI 1'",
+          "detail": "CANLI 2'",
           "venue": "Estadio Coliseum",
-          "events": [],
+          "events": [
+            "2' Johan Mojica (Yellow Card)"
+          ],
           "live": true
         },
         {
@@ -439,7 +441,7 @@
           "away": "Udinese",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/118.png",
           "score": "0 - 0",
-          "detail": "CANLI 32'",
+          "detail": "CANLI 33'",
           "venue": "Stadio Luigi Ferraris",
           "events": [
             "24'  (Yellow Card)"
