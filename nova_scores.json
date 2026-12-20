@@ -1,5 +1,5 @@
 {
-  "updated_at": "20.12.2026 18:40",
+  "updated_at": "20.12.2026 18:41",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -261,7 +261,7 @@
           "away": "Ipswich",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/373.png",
           "score": "3 - 0",
-          "detail": "CANLI 81'",
+          "detail": "CANLI 82'",
           "venue": "American Express Stadium",
           "events": [
             "7' Jacob Greaves (Yellow Card)",
@@ -278,7 +278,7 @@
           "away": "Everton",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/368.png",
           "score": "2 - 1",
-          "detail": "CANLI 76'",
+          "detail": "CANLI 77'",
           "venue": "The City Ground",
           "events": [
             "35' James Garner (Yellow Card)",
@@ -412,7 +412,7 @@
           "away": "Cagliari",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/2925.png",
           "score": "1 - 0",
-          "detail": "CANLI 80'",
+          "detail": "CANLI 81'",
           "venue": "Stadio Olimpico Grande Torino",
           "events": [
             "11' Nathan Patterson (Yellow Card)",
@@ -428,7 +428,7 @@
           "away": "Monza",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/4007.png",
           "score": "1 - 2",
-          "detail": "CANLI 82'",
+          "detail": "CANLI 83'",
           "venue": "Stadio Pier Luigi Penzo",
           "events": [
             "21' Akor Adams (Goal)",
@@ -503,7 +503,7 @@
           "away": "Stuttgart",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/134.png",
           "score": "1 - 1",
-          "detail": "CANLI 50'",
+          "detail": "CANLI 51'",
           "venue": "Europa-Park Stadion",
           "events": [
             "16' Yuito Suzuki (Goal)",
