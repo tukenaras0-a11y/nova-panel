@@ -1,5 +1,5 @@
 {
-  "updated_at": "20.12.2026 19:24",
+  "updated_at": "20.12.2026 19:25",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -11,7 +11,7 @@
           "away": "Caykur Rizespor",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/7656.png",
           "score": "0 - 0",
-          "detail": "CANLI 24'",
+          "detail": "CANLI 25'",
           "venue": "Vodafone Park",
           "events": [
             "12' Gennaro Borrelli (Yellow Card)"
@@ -343,7 +343,7 @@
           "away": "Atlético",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/1068.png",
           "score": "0 - 1",
-          "detail": "CANLI 50'",
+          "detail": "CANLI 52'",
           "venue": "Balaidos",
           "events": [
             "33' Hugo Burcio (Yellow Card)",
@@ -518,14 +518,15 @@
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/126.png",
           "away": "Stuttgart",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/134.png",
-          "score": "1 - 1",
-          "detail": "CANLI 90'+4'",
+          "score": "2 - 1",
+          "detail": "CANLI 90'+5'",
           "venue": "Europa-Park Stadion",
           "events": [
             "16' Yuito Suzuki (Goal)",
             "36' Angelo Stiller (Yellow Card)",
             "48' Maximilian Mittelstädt (Goal)",
-            "89' Angelo Stiller (Red Card)"
+            "89' Angelo Stiller (Red Card)",
+            "90'+4' Keisuke Goto (Goal - Header)"
           ],
           "live": true
         },
