@@ -1,5 +1,5 @@
 {
-  "updated_at": "20.12.2026 13:55",
+  "updated_at": "20.12.2026 13:56",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -10,12 +10,13 @@
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/996.png",
           "away": "Çorum FK",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/132334.png",
-          "score": "1 - 0",
-          "detail": "CANLI 23'",
+          "score": "1 - 1",
+          "detail": "CANLI 24'",
           "venue": "Eryaman Stadium",
           "events": [
             "15' Thalisson Kelven (Yellow Card)",
-            "19' Sekou Koita (Goal)"
+            "19' Sekou Koita (Goal)",
+            "22' Alexandros Kyziridis (Goal)"
           ],
           "live": true
         },
