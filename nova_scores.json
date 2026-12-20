@@ -1,5 +1,5 @@
 {
-  "updated_at": "20.12.2026 22:59",
+  "updated_at": "20.12.2026 23:02",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -357,6 +357,18 @@
       "matches": [
         {
           "league": "La Liga",
+          "home": "Deportivo",
+          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/90.png",
+          "away": "Real Madrid",
+          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/86.png",
+          "score": "0 - 0",
+          "detail": "CANLI 2'",
+          "venue": "Riazor",
+          "events": [],
+          "live": true
+        },
+        {
+          "league": "La Liga",
           "home": "Rayo",
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/101.png",
           "away": "Málaga",
@@ -439,18 +451,6 @@
             "90'+7' Ramón Terrats (Yellow Card)"
           ],
           "live": false
-        },
-        {
-          "league": "La Liga",
-          "home": "Deportivo",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/90.png",
-          "away": "Real Madrid",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/86.png",
-          "score": "VS",
-          "detail": "Scheduled",
-          "venue": "Riazor",
-          "events": [],
-          "live": false
         }
       ]
     },
@@ -463,10 +463,12 @@
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/105.png",
           "away": "Napoli",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/114.png",
-          "score": "0 - 0",
-          "detail": "CANLI 14'",
+          "score": "0 - 1",
+          "detail": "CANLI 17'",
           "venue": "New Balance Arena",
-          "events": [],
+          "events": [
+            "15' Rasmus Højlund (Goal)"
+          ],
           "live": true
         },
         {
@@ -567,7 +569,7 @@
           "away": "Gladbach",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/268.png",
           "score": "1 - 1",
-          "detail": "CANLI 71'",
+          "detail": "CANLI 74'",
           "venue": "Veltins Arena",
           "events": [
             "17' Florian Neuhaus (Yellow Card)",
