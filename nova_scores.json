@@ -1,5 +1,5 @@
 {
-  "updated_at": "20.12.2026 21:03",
+  "updated_at": "20.12.2026 21:04",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -270,7 +270,7 @@
           "away": "Man Utd",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/360.png",
           "score": "3 - 2",
-          "detail": "CANLI 73'",
+          "detail": "CANLI 75'",
           "venue": "Emirates Stadium",
           "events": [
             "7' Christos Tzolis (Goal)",
@@ -360,7 +360,7 @@
           "away": "Elche",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/3751.png",
           "score": "0 - 0",
-          "detail": "CANLI 32'",
+          "detail": "CANLI 33'",
           "venue": "Mendizorrotza",
           "events": [],
           "live": true
@@ -372,7 +372,7 @@
           "away": "Levante",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/1538.png",
           "score": "0 - 0",
-          "detail": "CANLI 32'",
+          "detail": "CANLI 33'",
           "venue": "Estadio Coliseum",
           "events": [
             "2' Johan Mojica (Yellow Card)",
@@ -447,7 +447,7 @@
           "away": "Udinese",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/118.png",
           "score": "0 - 0",
-          "detail": "CANLI 46'",
+          "detail": "CANLI 47'",
           "venue": "Stadio Luigi Ferraris",
           "events": [
             "24'  (Yellow Card)"
@@ -545,7 +545,7 @@
           "away": "Hoffenheim",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/7911.png",
           "score": "0 - 4",
-          "detail": "CANLI 74'",
+          "detail": "CANLI 75'",
           "venue": "Stadion An der Alten Försterei",
           "events": [
             "6' Adam Daghim (Goal)",
@@ -555,7 +555,8 @@
             "52' Zeno Van Den Bosch (Yellow Card)",
             "63' András Schäfer (Yellow Card)",
             "64' Vladimír Coufal (Goal - Free-kick)",
-            "69' Christopher Trimmel (Yellow Card)"
+            "69' Christopher Trimmel (Yellow Card)",
+            "74' Koki Machida (Yellow Card)"
           ],
           "live": true
         },
