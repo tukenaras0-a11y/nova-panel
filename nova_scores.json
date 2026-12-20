@@ -1,5 +1,5 @@
 {
-  "updated_at": "20.12.2026 18:54",
+  "updated_at": "20.12.2026 18:55",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -261,7 +261,7 @@
           "away": "Everton",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/368.png",
           "score": "2 - 1",
-          "detail": "CANLI 90'",
+          "detail": "CANLI 90'+1'",
           "venue": "The City Ground",
           "events": [
             "35' James Garner (Yellow Card)",
@@ -280,8 +280,8 @@
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/366.png",
           "away": "C Palace",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/384.png",
-          "score": "1 - 2",
-          "detail": "CANLI 90'+4'",
+          "score": "2 - 2",
+          "detail": "CANLI 90'+5'",
           "venue": "Stadium of Light",
           "events": [
             "18' Darío Osorio (Goal - Header)",
@@ -291,7 +291,8 @@
             "45'+3' Darío Osorio (Goal)",
             "54' Nordi Mukiele (Goal - Header)",
             "61' Nilson Angulo (Yellow Card)",
-            "69' Daichi Kamada (Yellow Card)"
+            "69' Daichi Kamada (Yellow Card)",
+            "90'+5' Kevin Danso (Goal - Header)"
           ],
           "live": true
         },
@@ -339,7 +340,7 @@
           "away": "Atlético",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/1068.png",
           "score": "0 - 0",
-          "detail": "CANLI 39'",
+          "detail": "CANLI 40'",
           "venue": "Balaidos",
           "events": [
             "33' Hugo Burcio (Yellow Card)"
@@ -417,7 +418,7 @@
           "away": "Cagliari",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/2925.png",
           "score": "1 - 0",
-          "detail": "CANLI 90'+4'",
+          "detail": "CANLI 90'+5'",
           "venue": "Stadio Olimpico Grande Torino",
           "events": [
             "11' Nathan Patterson (Yellow Card)",
@@ -513,7 +514,7 @@
           "away": "Stuttgart",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/134.png",
           "score": "1 - 1",
-          "detail": "CANLI 64'",
+          "detail": "CANLI 65'",
           "venue": "Europa-Park Stadion",
           "events": [
             "16' Yuito Suzuki (Goal)",
