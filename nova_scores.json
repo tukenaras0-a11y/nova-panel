@@ -1,5 +1,5 @@
 {
-  "updated_at": "20.12.2026 18:27",
+  "updated_at": "20.12.2026 18:28",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -260,13 +260,14 @@
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/331.png",
           "away": "Ipswich",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/373.png",
-          "score": "2 - 0",
-          "detail": "CANLI 68'",
+          "score": "3 - 0",
+          "detail": "CANLI 69'",
           "venue": "American Express Stadium",
           "events": [
             "7' Jacob Greaves (Yellow Card)",
             "36' Diego Gómez (Goal)",
-            "59' Diego Gómez (Goal)"
+            "59' Diego Gómez (Goal)",
+            "68' Pascal Gross (Goal)"
           ],
           "live": true
         },
@@ -277,13 +278,14 @@
           "away": "Everton",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/368.png",
           "score": "2 - 0",
-          "detail": "CANLI 63'",
+          "detail": "CANLI 64'",
           "venue": "The City Ground",
           "events": [
             "35' James Garner (Yellow Card)",
             "36' Jordan Pickford (Yellow Card)",
             "42' Dan Ndoye (Goal)",
-            "60' Liam Delap (Goal)"
+            "60' Liam Delap (Goal)",
+            "63' Harrison Armstrong (Yellow Card)"
           ],
           "live": true
         },
@@ -294,7 +296,7 @@
           "away": "C Palace",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/384.png",
           "score": "1 - 2",
-          "detail": "CANLI 67'",
+          "detail": "CANLI 68'",
           "venue": "Stadium of Light",
           "events": [
             "18' Darío Osorio (Goal - Header)",
@@ -331,7 +333,7 @@
           "away": "Atlético",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/1068.png",
           "score": "0 - 0",
-          "detail": "CANLI 12'",
+          "detail": "CANLI 13'",
           "venue": "Balaidos",
           "events": [],
           "live": true
@@ -407,7 +409,7 @@
           "away": "Cagliari",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/2925.png",
           "score": "1 - 0",
-          "detail": "CANLI 67'",
+          "detail": "CANLI 69'",
           "venue": "Stadio Olimpico Grande Torino",
           "events": [
             "11' Nathan Patterson (Yellow Card)",
@@ -423,7 +425,7 @@
           "away": "Monza",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/4007.png",
           "score": "1 - 2",
-          "detail": "CANLI 68'",
+          "detail": "CANLI 70'",
           "venue": "Stadio Pier Luigi Penzo",
           "events": [
             "21' Akor Adams (Goal)",
