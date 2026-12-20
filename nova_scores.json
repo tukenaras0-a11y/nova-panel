@@ -1,5 +1,5 @@
 {
-  "updated_at": "20.12.2026 20:47",
+  "updated_at": "20.12.2026 20:48",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -11,7 +11,7 @@
           "away": "Caykur Rizespor",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/7656.png",
           "score": "3 - 0",
-          "detail": "CANLI 89'",
+          "detail": "CANLI 90'",
           "venue": "Vodafone Park",
           "events": [
             "12' Gennaro Borrelli (Yellow Card)",
@@ -20,7 +20,8 @@
             "50' Junior Olaitan (Goal)",
             "61' Ridvan Yilmaz (Yellow Card)",
             "74' Dusan Vlahovic (Goal)",
-            "81' Ahmed Kutucu (Yellow Card)"
+            "81' Ahmed Kutucu (Yellow Card)",
+            "89' Kartal Kayra Yilmaz (Yellow Card)"
           ],
           "live": true
         },
@@ -269,7 +270,7 @@
           "away": "Man Utd",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/360.png",
           "score": "3 - 2",
-          "detail": "CANLI 57'",
+          "detail": "CANLI 58'",
           "venue": "Emirates Stadium",
           "events": [
             "7' Christos Tzolis (Goal)",
@@ -358,7 +359,7 @@
           "away": "Elche",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/3751.png",
           "score": "0 - 0",
-          "detail": "CANLI 16'",
+          "detail": "CANLI 17'",
           "venue": "Mendizorrotza",
           "events": [],
           "live": true
@@ -370,7 +371,7 @@
           "away": "Levante",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/1538.png",
           "score": "0 - 0",
-          "detail": "CANLI 15'",
+          "detail": "CANLI 17'",
           "venue": "Estadio Coliseum",
           "events": [
             "2' Johan Mojica (Yellow Card)"
@@ -542,7 +543,7 @@
           "away": "Hoffenheim",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/7911.png",
           "score": "0 - 3",
-          "detail": "CANLI 58'",
+          "detail": "CANLI 59'",
           "venue": "Stadion An der Alten Försterei",
           "events": [
             "6' Adam Daghim (Goal)",
