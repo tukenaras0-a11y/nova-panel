@@ -1,5 +1,5 @@
 {
-  "updated_at": "20.12.2026 13:32",
+  "updated_at": "20.12.2026 13:33",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -10,11 +10,11 @@
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/996.png",
           "away": "Çorum FK",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/132334.png",
-          "score": "VS",
-          "detail": "Scheduled",
+          "score": "0 - 0",
+          "detail": "CANLI 1'",
           "venue": "Eryaman Stadium",
           "events": [],
-          "live": false
+          "live": true
         },
         {
           "league": "Süper Lig",
