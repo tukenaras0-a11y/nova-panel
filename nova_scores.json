@@ -1,5 +1,5 @@
 {
-  "updated_at": "20.12.2026 16:17",
+  "updated_at": "20.12.2026 16:18",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -11,7 +11,7 @@
           "away": "Gaziantep",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/20070.png",
           "score": "0 - 0",
-          "detail": "CANLI 17'",
+          "detail": "CANLI 18'",
           "venue": "Samsun 19 Mayis Stadium",
           "events": [
             "13' Efe Sarikaya (Yellow Card)"
@@ -308,7 +308,7 @@
           "away": "Málaga",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/99.png",
           "score": "0 - 1",
-          "detail": "CANLI 16'",
+          "detail": "CANLI 17'",
           "venue": "Estadio de Vallecas",
           "events": [
             "3' Adrián Niño (Goal - Volley)"
@@ -375,7 +375,7 @@
           "away": "Bologna",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/107.png",
           "score": "1 - 2",
-          "detail": "CANLI 84'",
+          "detail": "CANLI 85'",
           "venue": "Stadio Artemio Franchi",
           "events": [
             "12' Mateo Pellegrino (Goal)",
