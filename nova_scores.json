@@ -1,9 +1,21 @@
 {
-  "updated_at": "20.12.2026 15:59",
+  "updated_at": "20.12.2026 16:00",
   "leagues": [
     {
       "name": "Süper Lig",
       "matches": [
+        {
+          "league": "Süper Lig",
+          "home": "Samsunspor",
+          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/11429.png",
+          "away": "Gaziantep",
+          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/20070.png",
+          "score": "0 - 0",
+          "detail": "CANLI 1'",
+          "venue": "Samsun 19 Mayis Stadium",
+          "events": [],
+          "live": true
+        },
         {
           "league": "Süper Lig",
           "home": "Genclerbirli",
@@ -26,18 +38,6 @@
             "73' Sekou Koita (Yellow Card)",
             "90'+1' Huseyin Bulut (Yellow Card)"
           ],
-          "live": false
-        },
-        {
-          "league": "Süper Lig",
-          "home": "Samsunspor",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/11429.png",
-          "away": "Gaziantep",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/20070.png",
-          "score": "VS",
-          "detail": "Scheduled",
-          "venue": "Samsun 19 Mayis Stadium",
-          "events": [],
           "live": false
         },
         {
@@ -370,8 +370,8 @@
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/109.png",
           "away": "Bologna",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/107.png",
-          "score": "1 - 1",
-          "detail": "CANLI 66'",
+          "score": "1 - 2",
+          "detail": "CANLI 67'",
           "venue": "Stadio Artemio Franchi",
           "events": [
             "12' Mateo Pellegrino (Goal)",
@@ -382,7 +382,8 @@
             "45' Christ Inao Oulaï (Yellow Card)",
             "51' Matteo Darmian (Goal)",
             "54' Christ Inao Oulaï (Red Card)",
-            "59' Matteo Darmian (Yellow Card)"
+            "59' Matteo Darmian (Yellow Card)",
+            "66' Roberto Piccoli (Penalty - Scored)"
           ],
           "live": true
         },
