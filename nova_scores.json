@@ -1,5 +1,5 @@
 {
-  "updated_at": "20.12.2026 15:18",
+  "updated_at": "20.12.2026 15:19",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -11,7 +11,7 @@
           "away": "Çorum FK",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/132334.png",
           "score": "2 - 1",
-          "detail": "CANLI 87'",
+          "detail": "CANLI 88'",
           "venue": "Eryaman Stadium",
           "events": [
             "15' Thalisson Kelven (Yellow Card)",
@@ -370,14 +370,15 @@
           "away": "Bologna",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/107.png",
           "score": "1 - 0",
-          "detail": "CANLI 45'+2'",
+          "detail": "CANLI 45'+3'",
           "venue": "Stadio Artemio Franchi",
           "events": [
             "12' Mateo Pellegrino (Goal)",
             "19' Radu Dragusin (Yellow Card)",
             "34' Oussama El Azzouzi (Yellow Card)",
             "37' Viery (Yellow Card)",
-            "41' Nadir Zortea (Yellow Card)"
+            "41' Nadir Zortea (Yellow Card)",
+            "45' Christ Inao Oulaï (Yellow Card)"
           ],
           "live": true
         },
