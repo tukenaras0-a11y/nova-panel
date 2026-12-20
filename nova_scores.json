@@ -1,5 +1,5 @@
 {
-  "updated_at": "20.12.2026 17:51",
+  "updated_at": "20.12.2026 17:52",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -11,7 +11,7 @@
           "away": "Gaziantep",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/20070.png",
           "score": "1 - 1",
-          "detail": "CANLI 90'+1'",
+          "detail": "CANLI 90'+2'",
           "venue": "Samsun 19 Mayis Stadium",
           "events": [
             "13' Efe Sarikaya (Yellow Card)",
@@ -19,7 +19,8 @@
             "52' Kerim Çalhanoglu (Yellow Card)",
             "76' Haluk Tan (Yellow Card)",
             "78' Victor Gidado (Yellow Card)",
-            "89' Myenty Abena (Goal)"
+            "89' Myenty Abena (Goal)",
+            "90'+2' Abakar Sylla (Yellow Card)"
           ],
           "live": true
         },
@@ -275,7 +276,7 @@
           "away": "Everton",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/368.png",
           "score": "1 - 0",
-          "detail": "CANLI 45'+6'",
+          "detail": "CANLI 45'+7'",
           "venue": "The City Ground",
           "events": [
             "35' James Garner (Yellow Card)",
@@ -326,7 +327,7 @@
           "away": "Málaga",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/99.png",
           "score": "3 - 2",
-          "detail": "CANLI 90'+1'",
+          "detail": "CANLI 90'+2'",
           "venue": "Estadio de Vallecas",
           "events": [
             "3' Adrián Niño (Goal)",
@@ -489,7 +490,7 @@
           "away": "Stuttgart",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/134.png",
           "score": "1 - 0",
-          "detail": "CANLI 21'",
+          "detail": "CANLI 22'",
           "venue": "Europa-Park Stadion",
           "events": [
             "16' Yuito Suzuki (Goal)"
