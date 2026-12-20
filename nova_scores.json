@@ -1,5 +1,5 @@
 {
-  "updated_at": "20.12.2026 20:53",
+  "updated_at": "20.12.2026 20:54",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -270,7 +270,7 @@
           "away": "Man Utd",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/360.png",
           "score": "3 - 2",
-          "detail": "CANLI 64'",
+          "detail": "CANLI 65'",
           "venue": "Emirates Stadium",
           "events": [
             "7' Christos Tzolis (Goal)",
@@ -280,7 +280,8 @@
             "45'+2' Gabriel Magalhães (Yellow Card)",
             "45'+4' Bruno Fernandes (Penalty - Scored)",
             "49' Kai Havertz (Goal)",
-            "52' Bruno Fernandes (Goal - Header)"
+            "52' Bruno Fernandes (Goal - Header)",
+            "64' Andrey Santos (Yellow Card)"
           ],
           "live": true
         },
@@ -359,7 +360,7 @@
           "away": "Elche",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/3751.png",
           "score": "0 - 0",
-          "detail": "CANLI 22'",
+          "detail": "CANLI 23'",
           "venue": "Mendizorrotza",
           "events": [],
           "live": true
@@ -371,7 +372,7 @@
           "away": "Levante",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/1538.png",
           "score": "0 - 0",
-          "detail": "CANLI 22'",
+          "detail": "CANLI 23'",
           "venue": "Estadio Coliseum",
           "events": [
             "2' Johan Mojica (Yellow Card)"
@@ -543,14 +544,15 @@
           "away": "Hoffenheim",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/7911.png",
           "score": "0 - 3",
-          "detail": "CANLI 64'",
+          "detail": "CANLI 65'",
           "venue": "Stadion An der Alten Försterei",
           "events": [
             "6' Adam Daghim (Goal)",
             "14' Adam Hlozek (Goal)",
             "43' Adam Daghim (Goal)",
             "47' Bambasé Conté (Yellow Card)",
-            "52' Zeno Van Den Bosch (Yellow Card)"
+            "52' Zeno Van Den Bosch (Yellow Card)",
+            "63' András Schäfer (Yellow Card)"
           ],
           "live": true
         },
