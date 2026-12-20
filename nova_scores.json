@@ -1,5 +1,5 @@
 {
-  "updated_at": "20.12.2026 15:53",
+  "updated_at": "20.12.2026 15:54",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -371,7 +371,7 @@
           "away": "Bologna",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/107.png",
           "score": "1 - 1",
-          "detail": "CANLI 60'",
+          "detail": "CANLI 61'",
           "venue": "Stadio Artemio Franchi",
           "events": [
             "12' Mateo Pellegrino (Goal)",
@@ -381,7 +381,8 @@
             "41' Nadir Zortea (Yellow Card)",
             "45' Christ Inao Oulaï (Yellow Card)",
             "51' Matteo Darmian (Goal)",
-            "54' Christ Inao Oulaï (Red Card)"
+            "54' Christ Inao Oulaï (Red Card)",
+            "59' Matteo Darmian (Yellow Card)"
           ],
           "live": true
         },
