@@ -1,5 +1,5 @@
 {
-  "updated_at": "20.12.2026 17:16",
+  "updated_at": "20.12.2026 17:18",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -10,8 +10,8 @@
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/11429.png",
           "away": "Gaziantep",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/20070.png",
-          "score": "1 - 0",
-          "detail": "CANLI 56'",
+          "score": "2 - 0",
+          "detail": "CANLI 58'",
           "venue": "Samsun 19 Mayis Stadium",
           "events": [
             "13' Efe Sarikaya (Yellow Card)",
@@ -258,7 +258,7 @@
           "away": "Ipswich",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/373.png",
           "score": "0 - 0",
-          "detail": "CANLI 16'",
+          "detail": "CANLI 18'",
           "venue": "American Express Stadium",
           "events": [
             "7' Jacob Greaves (Yellow Card)"
@@ -272,7 +272,7 @@
           "away": "Everton",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/368.png",
           "score": "0 - 0",
-          "detail": "CANLI 16'",
+          "detail": "CANLI 18'",
           "venue": "The City Ground",
           "events": [],
           "live": true
@@ -283,8 +283,8 @@
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/366.png",
           "away": "C Palace",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/384.png",
-          "score": "0 - 0",
-          "detail": "CANLI 16'",
+          "score": "0 - 1",
+          "detail": "CANLI 19'",
           "venue": "Stadium of Light",
           "events": [],
           "live": true
@@ -313,7 +313,7 @@
           "away": "Málaga",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/99.png",
           "score": "3 - 1",
-          "detail": "CANLI 56'",
+          "detail": "CANLI 58'",
           "venue": "Estadio de Vallecas",
           "events": [
             "3' Adrián Niño (Goal)",
@@ -387,7 +387,7 @@
           "away": "Cagliari",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/2925.png",
           "score": "0 - 0",
-          "detail": "CANLI 15'",
+          "detail": "CANLI 17'",
           "venue": "Stadio Olimpico Grande Torino",
           "events": [
             "11' Nathan Patterson (Yellow Card)"
@@ -401,7 +401,7 @@
           "away": "Monza",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/4007.png",
           "score": "0 - 0",
-          "detail": "CANLI 15'",
+          "detail": "CANLI 17'",
           "venue": "Stadio Pier Luigi Penzo",
           "events": [],
           "live": true
