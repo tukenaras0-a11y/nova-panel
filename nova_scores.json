@@ -1,5 +1,5 @@
 {
-  "updated_at": "20.12.2026 21:24",
+  "updated_at": "20.12.2026 21:25",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -265,30 +265,6 @@
       "matches": [
         {
           "league": "Premier Lig",
-          "home": "Arsenal",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/359.png",
-          "away": "Man Utd",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/360.png",
-          "score": "3 - 2",
-          "detail": "CANLI 90'+4'",
-          "venue": "Emirates Stadium",
-          "events": [
-            "7' Christos Tzolis (Goal)",
-            "32' Piero Hincapié (Goal - Header)",
-            "35' Mason Mount (Yellow Card)",
-            "45'+1' Christos Tzolis (Yellow Card)",
-            "45'+2' Gabriel Magalhães (Yellow Card)",
-            "45'+4' Bruno Fernandes (Penalty - Scored)",
-            "49' Kai Havertz (Goal)",
-            "52' Bruno Fernandes (Goal - Header)",
-            "64' Andrey Santos (Yellow Card)",
-            "74' Marcus Rashford (Yellow Card)",
-            "83' Noussair Mazraoui (Yellow Card)"
-          ],
-          "live": true
-        },
-        {
-          "league": "Premier Lig",
           "home": "Brighton",
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/331.png",
           "away": "Ipswich",
@@ -347,6 +323,30 @@
             "61' Nilson Angulo (Yellow Card)",
             "69' Daichi Kamada (Yellow Card)",
             "90'+5' Kevin Danso (Goal - Header)"
+          ],
+          "live": false
+        },
+        {
+          "league": "Premier Lig",
+          "home": "Arsenal",
+          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/359.png",
+          "away": "Man Utd",
+          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/360.png",
+          "score": "3 - 2",
+          "detail": "FT",
+          "venue": "Emirates Stadium",
+          "events": [
+            "7' Christos Tzolis (Goal)",
+            "32' Piero Hincapié (Goal - Header)",
+            "35' Mason Mount (Yellow Card)",
+            "45'+1' Christos Tzolis (Yellow Card)",
+            "45'+2' Gabriel Magalhães (Yellow Card)",
+            "45'+4' Bruno Fernandes (Penalty - Scored)",
+            "49' Kai Havertz (Goal)",
+            "52' Bruno Fernandes (Goal - Header)",
+            "64' Andrey Santos (Yellow Card)",
+            "74' Marcus Rashford (Yellow Card)",
+            "83' Noussair Mazraoui (Yellow Card)"
           ],
           "live": false
         }
@@ -452,7 +452,7 @@
           "away": "Udinese",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/118.png",
           "score": "0 - 0",
-          "detail": "CANLI 67'",
+          "detail": "CANLI 68'",
           "venue": "Stadio Luigi Ferraris",
           "events": [
             "24'  (Yellow Card)"
