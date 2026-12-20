@@ -1,5 +1,5 @@
 {
-  "updated_at": "20.12.2026 17:01",
+  "updated_at": "20.12.2026 17:02",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -256,7 +256,7 @@
           "away": "Ipswich",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/373.png",
           "score": "0 - 0",
-          "detail": "CANLI 1'",
+          "detail": "CANLI 2'",
           "venue": "American Express Stadium",
           "events": [],
           "live": true
@@ -268,7 +268,7 @@
           "away": "Everton",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/368.png",
           "score": "0 - 0",
-          "detail": "CANLI 1'",
+          "detail": "CANLI 3'",
           "venue": "The City Ground",
           "events": [],
           "live": true
@@ -280,7 +280,7 @@
           "away": "C Palace",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/384.png",
           "score": "0 - 0",
-          "detail": "CANLI 1'",
+          "detail": "CANLI 2'",
           "venue": "Stadium of Light",
           "events": [],
           "live": true
@@ -376,6 +376,18 @@
       "matches": [
         {
           "league": "Serie A",
+          "home": "Venezia",
+          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/17530.png",
+          "away": "Monza",
+          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/4007.png",
+          "score": "0 - 0",
+          "detail": "CANLI 1'",
+          "venue": "Stadio Pier Luigi Penzo",
+          "events": [],
+          "live": true
+        },
+        {
+          "league": "Serie A",
           "home": "Fiorentina",
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/109.png",
           "away": "Bologna",
@@ -408,18 +420,6 @@
           "score": "VS",
           "detail": "Scheduled",
           "venue": "Stadio Olimpico Grande Torino",
-          "events": [],
-          "live": false
-        },
-        {
-          "league": "Serie A",
-          "home": "Venezia",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/17530.png",
-          "away": "Monza",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/4007.png",
-          "score": "VS",
-          "detail": "Scheduled",
-          "venue": "Stadio Pier Luigi Penzo",
           "events": [],
           "live": false
         },
