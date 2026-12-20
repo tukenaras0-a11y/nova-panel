@@ -1,5 +1,5 @@
 {
-  "updated_at": "20.12.2026 18:43",
+  "updated_at": "20.12.2026 18:44",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -261,7 +261,7 @@
           "away": "Ipswich",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/373.png",
           "score": "4 - 0",
-          "detail": "CANLI 84'",
+          "detail": "CANLI 85'",
           "venue": "American Express Stadium",
           "events": [
             "7' Jacob Greaves (Yellow Card)",
@@ -279,7 +279,7 @@
           "away": "Everton",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/368.png",
           "score": "2 - 1",
-          "detail": "CANLI 79'",
+          "detail": "CANLI 80'",
           "venue": "The City Ground",
           "events": [
             "35' James Garner (Yellow Card)",
@@ -299,7 +299,7 @@
           "away": "C Palace",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/384.png",
           "score": "1 - 2",
-          "detail": "CANLI 83'",
+          "detail": "CANLI 84'",
           "venue": "Stadium of Light",
           "events": [
             "18' Darío Osorio (Goal - Header)",
@@ -337,7 +337,7 @@
           "away": "Atlético",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/1068.png",
           "score": "0 - 0",
-          "detail": "CANLI 28'",
+          "detail": "CANLI 29'",
           "venue": "Balaidos",
           "events": [],
           "live": true
@@ -413,7 +413,7 @@
           "away": "Cagliari",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/2925.png",
           "score": "1 - 0",
-          "detail": "CANLI 83'",
+          "detail": "CANLI 84'",
           "venue": "Stadio Olimpico Grande Torino",
           "events": [
             "11' Nathan Patterson (Yellow Card)",
@@ -429,7 +429,7 @@
           "away": "Monza",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/4007.png",
           "score": "1 - 2",
-          "detail": "CANLI 85'",
+          "detail": "CANLI 86'",
           "venue": "Stadio Pier Luigi Penzo",
           "events": [
             "21' Akor Adams (Goal)",
@@ -505,7 +505,7 @@
           "away": "Stuttgart",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/134.png",
           "score": "1 - 1",
-          "detail": "CANLI 53'",
+          "detail": "CANLI 54'",
           "venue": "Europa-Park Stadion",
           "events": [
             "16' Yuito Suzuki (Goal)",
