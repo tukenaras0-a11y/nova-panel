@@ -1,5 +1,5 @@
 {
-  "updated_at": "20.12.2026 15:26",
+  "updated_at": "20.12.2026 15:27",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -11,7 +11,7 @@
           "away": "Çorum FK",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/132334.png",
           "score": "2 - 1",
-          "detail": "CANLI 90'+5'",
+          "detail": "FT",
           "venue": "Eryaman Stadium",
           "events": [
             "15' Thalisson Kelven (Yellow Card)",
@@ -26,7 +26,7 @@
             "73' Sekou Koita (Yellow Card)",
             "90'+1' Huseyin Bulut (Yellow Card)"
           ],
-          "live": true
+          "live": false
         },
         {
           "league": "Süper Lig",
