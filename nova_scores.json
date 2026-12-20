@@ -1,5 +1,5 @@
 {
-  "updated_at": "20.12.2026 18:59",
+  "updated_at": "20.12.2026 19:00",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -256,27 +256,6 @@
       "matches": [
         {
           "league": "Premier Lig",
-          "home": "Nottm Forest",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/393.png",
-          "away": "Everton",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/368.png",
-          "score": "2 - 1",
-          "detail": "CANLI 90'+5'",
-          "venue": "The City Ground",
-          "events": [
-            "35' James Garner (Yellow Card)",
-            "36' Jordan Pickford (Yellow Card)",
-            "42' Dan Ndoye (Goal)",
-            "60' Liam Delap (Goal)",
-            "63' Harrison Armstrong (Yellow Card)",
-            "68' Ousmane Diomande (Yellow Card)",
-            "75' Harrison Armstrong (Goal - Header)",
-            "90'+2' Callum Hudson-Odoi (Yellow Card)"
-          ],
-          "live": true
-        },
-        {
-          "league": "Premier Lig",
           "home": "Brighton",
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/331.png",
           "away": "Ipswich",
@@ -292,6 +271,27 @@
             "68' Pascal Gross (Goal)",
             "82' Yankuba Minteh (Goal - Header)",
             "86' Christian Walton (Yellow Card)"
+          ],
+          "live": false
+        },
+        {
+          "league": "Premier Lig",
+          "home": "Nottm Forest",
+          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/393.png",
+          "away": "Everton",
+          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/368.png",
+          "score": "2 - 1",
+          "detail": "FT",
+          "venue": "The City Ground",
+          "events": [
+            "35' James Garner (Yellow Card)",
+            "36' Jordan Pickford (Yellow Card)",
+            "42' Dan Ndoye (Goal)",
+            "60' Liam Delap (Goal)",
+            "63' Harrison Armstrong (Yellow Card)",
+            "68' Ousmane Diomande (Yellow Card)",
+            "75' Harrison Armstrong (Goal - Header)",
+            "90'+2' Callum Hudson-Odoi (Yellow Card)"
           ],
           "live": false
         },
@@ -341,7 +341,7 @@
           "away": "Atlético",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/1068.png",
           "score": "0 - 0",
-          "detail": "CANLI 44'",
+          "detail": "CANLI 45'+1'",
           "venue": "Balaidos",
           "events": [
             "33' Hugo Burcio (Yellow Card)",
@@ -516,7 +516,7 @@
           "away": "Stuttgart",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/134.png",
           "score": "1 - 1",
-          "detail": "CANLI 69'",
+          "detail": "CANLI 71'",
           "venue": "Europa-Park Stadion",
           "events": [
             "16' Yuito Suzuki (Goal)",
