@@ -1,5 +1,5 @@
 {
-  "updated_at": "20.12.2026 20:16",
+  "updated_at": "20.12.2026 20:17",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -11,7 +11,7 @@
           "away": "Caykur Rizespor",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/7656.png",
           "score": "2 - 0",
-          "detail": "CANLI 58'",
+          "detail": "CANLI 59'",
           "venue": "Vodafone Park",
           "events": [
             "12' Gennaro Borrelli (Yellow Card)",
@@ -271,7 +271,9 @@
           "events": [
             "7' Christos Tzolis (Goal)",
             "32' Piero Hincapié (Goal - Header)",
-            "35' Mason Mount (Yellow Card)"
+            "35' Mason Mount (Yellow Card)",
+            "45'+1' Christos Tzolis (Yellow Card)",
+            "45'+2' Gabriel Magalhães (Yellow Card)"
           ],
           "live": true
         },
@@ -530,7 +532,7 @@
           "away": "Hoffenheim",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/7911.png",
           "score": "0 - 3",
-          "detail": "CANLI 45'+1'",
+          "detail": "CANLI 45'+2'",
           "venue": "Stadion An der Alten Försterei",
           "events": [
             "6' Adam Daghim (Goal)",
