@@ -1,5 +1,5 @@
 {
-  "updated_at": "22.12.2026 00:26",
+  "updated_at": "22.12.2026 00:27",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -223,7 +223,7 @@
           "away": "Aston Villa",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/362.png",
           "score": "0 - 2",
-          "detail": "CANLI 68'",
+          "detail": "CANLI 69'",
           "venue": "Stamford Bridge",
           "events": [
             "9' Alysson (Goal - Header)",
@@ -232,8 +232,7 @@
             "36' Zion Suzuki (Yellow Card)",
             "37' Alysson (Goal)",
             "42' João Gomes (Yellow Card)",
-            "55' João Gomes (Red Card)",
-            "64' Alysson (Red Card)"
+            "55' João Gomes (Red Card)"
           ],
           "live": true
         }
@@ -249,7 +248,7 @@
           "away": "Betis",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/244.png",
           "score": "1 - 1",
-          "detail": "CANLI 63'",
+          "detail": "CANLI 64'",
           "venue": "San Mamés",
           "events": [
             "10' Nelson Deossa (Goal)",
