@@ -250,7 +250,7 @@
           "away": "Betis",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/244.png",
           "score": "2 - 1",
-          "detail": "CANLI 90'+7'",
+          "detail": "CANLI 90'+8'",
           "venue": "San Mamés",
           "events": [
             "10' Nelson Deossa (Goal)",
@@ -258,7 +258,9 @@
             "45'+4' Aymeric Laporte (Yellow Card)",
             "49' Robert Navarro (Goal)",
             "51' Junior Firpo (Yellow Card)",
-            "66' Nico Williams (Goal - Free-kick)"
+            "66' Nico Williams (Goal - Free-kick)",
+            "90'+7' Natan (Yellow Card)",
+            "90'+7' Nelson Deossa (Yellow Card)"
           ],
           "live": true
         }
