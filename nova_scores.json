@@ -1,5 +1,5 @@
 {
-  "updated_at": "21.12.2026 22:59",
+  "updated_at": "21.12.2026 23:01",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -222,11 +222,11 @@
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/363.png",
           "away": "Aston Villa",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/362.png",
-          "score": "VS",
-          "detail": "Scheduled",
+          "score": "0 - 0",
+          "detail": "CANLI 1'",
           "venue": "Stamford Bridge",
           "events": [],
-          "live": false
+          "live": true
         }
       ]
     },
