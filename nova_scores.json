@@ -1,5 +1,5 @@
 {
-  "updated_at": "22.12.2026 01:01",
+  "updated_at": "22.12.2026 01:02",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -250,7 +250,7 @@
           "away": "Betis",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/244.png",
           "score": "2 - 1",
-          "detail": "CANLI 90'+8'",
+          "detail": "FT",
           "venue": "San Mamés",
           "events": [
             "10' Nelson Deossa (Goal)",
@@ -262,7 +262,7 @@
             "90'+7' Natan (Yellow Card)",
             "90'+7' Nelson Deossa (Yellow Card)"
           ],
-          "live": true
+          "live": false
         }
       ]
     },
