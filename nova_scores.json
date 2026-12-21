@@ -1,5 +1,5 @@
 {
-  "updated_at": "21.12.2026 23:21",
+  "updated_at": "21.12.2026 23:22",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -223,10 +223,11 @@
           "away": "Aston Villa",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/362.png",
           "score": "0 - 1",
-          "detail": "CANLI 21'",
+          "detail": "CANLI 22'",
           "venue": "Stamford Bridge",
           "events": [
-            "9' Alysson (Goal - Header)"
+            "9' Alysson (Goal - Header)",
+            "21' John McGinn (Yellow Card)"
           ],
           "live": true
         }
@@ -242,7 +243,7 @@
           "away": "Betis",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/244.png",
           "score": "0 - 1",
-          "detail": "CANLI 20'",
+          "detail": "CANLI 21'",
           "venue": "San Mamés",
           "events": [
             "10' Nelson Deossa (Goal)"
