@@ -1,5 +1,5 @@
 {
-  "updated_at": "21.12.2026 11:10",
+  "updated_at": "21.12.2026 11:11",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -212,89 +212,14 @@
       "matches": [
         {
           "league": "Premier Lig",
-          "home": "Brighton",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/331.png",
-          "away": "Ipswich",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/373.png",
-          "score": "4 - 0",
-          "detail": "FT",
-          "venue": "American Express Stadium",
-          "events": [
-            "7' Jacob Greaves (Yellow Card)",
-            "36' Diego Gómez (Goal)",
-            "49' Jack Hinshelwood (Yellow Card)",
-            "59' Diego Gómez (Goal)",
-            "68' Pascal Gross (Goal)",
-            "82' Yankuba Minteh (Goal - Header)",
-            "86' Christian Walton (Yellow Card)"
-          ],
-          "live": false
-        },
-        {
-          "league": "Premier Lig",
-          "home": "Nottm Forest",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/393.png",
-          "away": "Everton",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/368.png",
-          "score": "2 - 1",
-          "detail": "FT",
-          "venue": "The City Ground",
-          "events": [
-            "35' James Garner (Yellow Card)",
-            "36' Jordan Pickford (Yellow Card)",
-            "42' Dan Ndoye (Goal)",
-            "60' Liam Delap (Goal)",
-            "63' Harrison Armstrong (Yellow Card)",
-            "68' Ousmane Diomande (Yellow Card)",
-            "75' Harrison Armstrong (Goal - Header)",
-            "90'+2' Callum Hudson-Odoi (Yellow Card)"
-          ],
-          "live": false
-        },
-        {
-          "league": "Premier Lig",
-          "home": "Sunderland",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/366.png",
-          "away": "C Palace",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/384.png",
-          "score": "2 - 2",
-          "detail": "FT",
-          "venue": "Stadium of Light",
-          "events": [
-            "18' Darío Osorio (Goal - Header)",
-            "39' Darío Osorio (Yellow Card)",
-            "41'  (Yellow Card)",
-            "45'+1' Jules Ahoka (Yellow Card)",
-            "45'+3' Darío Osorio (Goal)",
-            "54' Nordi Mukiele (Goal - Header)",
-            "61' Nilson Angulo (Yellow Card)",
-            "69' Daichi Kamada (Yellow Card)",
-            "90'+5' Kevin Danso (Goal - Header)"
-          ],
-          "live": false
-        },
-        {
-          "league": "Premier Lig",
-          "home": "Arsenal",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/359.png",
-          "away": "Man Utd",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/360.png",
-          "score": "3 - 2",
-          "detail": "FT",
-          "venue": "Emirates Stadium",
-          "events": [
-            "7' Christos Tzolis (Goal)",
-            "32' Piero Hincapié (Goal - Header)",
-            "35' Mason Mount (Yellow Card)",
-            "45'+1' Christos Tzolis (Yellow Card)",
-            "45'+2' Gabriel Magalhães (Yellow Card)",
-            "45'+4' Bruno Fernandes (Penalty - Scored)",
-            "49' Kai Havertz (Goal)",
-            "52' Bruno Fernandes (Goal - Header)",
-            "64' Andrey Santos (Yellow Card)",
-            "74' Marcus Rashford (Yellow Card)",
-            "83' Noussair Mazraoui (Yellow Card)"
-          ],
+          "home": "Chelsea",
+          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/363.png",
+          "away": "Aston Villa",
+          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/362.png",
+          "score": "VS",
+          "detail": "Scheduled",
+          "venue": "Stamford Bridge",
+          "events": [],
           "live": false
         }
       ]
