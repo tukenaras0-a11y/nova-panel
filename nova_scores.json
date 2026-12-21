@@ -1,5 +1,5 @@
 {
-  "updated_at": "21.12.2026 11:03",
+  "updated_at": "21.12.2026 11:04",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -265,89 +265,14 @@
       "matches": [
         {
           "league": "Premier Lig",
-          "home": "Brighton",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/331.png",
-          "away": "Ipswich",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/373.png",
-          "score": "4 - 0",
-          "detail": "FT",
-          "venue": "American Express Stadium",
-          "events": [
-            "7' Jacob Greaves (Yellow Card)",
-            "36' Diego Gómez (Goal)",
-            "49' Jack Hinshelwood (Yellow Card)",
-            "59' Diego Gómez (Goal)",
-            "68' Pascal Gross (Goal)",
-            "82' Yankuba Minteh (Goal - Header)",
-            "86' Christian Walton (Yellow Card)"
-          ],
-          "live": false
-        },
-        {
-          "league": "Premier Lig",
-          "home": "Nottm Forest",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/393.png",
-          "away": "Everton",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/368.png",
-          "score": "2 - 1",
-          "detail": "FT",
-          "venue": "The City Ground",
-          "events": [
-            "35' James Garner (Yellow Card)",
-            "36' Jordan Pickford (Yellow Card)",
-            "42' Dan Ndoye (Goal)",
-            "60' Liam Delap (Goal)",
-            "63' Harrison Armstrong (Yellow Card)",
-            "68' Ousmane Diomande (Yellow Card)",
-            "75' Harrison Armstrong (Goal - Header)",
-            "90'+2' Callum Hudson-Odoi (Yellow Card)"
-          ],
-          "live": false
-        },
-        {
-          "league": "Premier Lig",
-          "home": "Sunderland",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/366.png",
-          "away": "C Palace",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/384.png",
-          "score": "2 - 2",
-          "detail": "FT",
-          "venue": "Stadium of Light",
-          "events": [
-            "18' Darío Osorio (Goal - Header)",
-            "39' Darío Osorio (Yellow Card)",
-            "41'  (Yellow Card)",
-            "45'+1' Jules Ahoka (Yellow Card)",
-            "45'+3' Darío Osorio (Goal)",
-            "54' Nordi Mukiele (Goal - Header)",
-            "61' Nilson Angulo (Yellow Card)",
-            "69' Daichi Kamada (Yellow Card)",
-            "90'+5' Kevin Danso (Goal - Header)"
-          ],
-          "live": false
-        },
-        {
-          "league": "Premier Lig",
-          "home": "Arsenal",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/359.png",
-          "away": "Man Utd",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/360.png",
-          "score": "3 - 2",
-          "detail": "FT",
-          "venue": "Emirates Stadium",
-          "events": [
-            "7' Christos Tzolis (Goal)",
-            "32' Piero Hincapié (Goal - Header)",
-            "35' Mason Mount (Yellow Card)",
-            "45'+1' Christos Tzolis (Yellow Card)",
-            "45'+2' Gabriel Magalhães (Yellow Card)",
-            "45'+4' Bruno Fernandes (Penalty - Scored)",
-            "49' Kai Havertz (Goal)",
-            "52' Bruno Fernandes (Goal - Header)",
-            "64' Andrey Santos (Yellow Card)",
-            "74' Marcus Rashford (Yellow Card)",
-            "83' Noussair Mazraoui (Yellow Card)"
-          ],
+          "home": "Chelsea",
+          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/363.png",
+          "away": "Aston Villa",
+          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/362.png",
+          "score": "VS",
+          "detail": "Scheduled",
+          "venue": "Stamford Bridge",
+          "events": [],
           "live": false
         }
       ]
@@ -357,108 +282,14 @@
       "matches": [
         {
           "league": "La Liga",
-          "home": "Rayo",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/101.png",
-          "away": "Málaga",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/99.png",
-          "score": "3 - 2",
-          "detail": "FT",
-          "venue": "Estadio de Vallecas",
-          "events": [
-            "3' Adrián Niño (Goal)",
-            "23' Alfonso Herrero (Own Goal)",
-            "25' Óscar González (Yellow Card)",
-            "29' Andrei Ratiu (Yellow Card)",
-            "32' Mujaid Sadick (Yellow Card)",
-            "38' Rafa Rodríguez (Yellow Card)",
-            "50' Adrià Pedrosa (Goal)",
-            "52' Jorge de Frutos (Goal)",
-            "82' Adrián Niño (Goal)",
-            "90'+3' Pathé Ciss (Yellow Card)"
-          ],
-          "live": false
-        },
-        {
-          "league": "La Liga",
-          "home": "Celta Vigo",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/85.png",
-          "away": "Atlético",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/1068.png",
-          "score": "0 - 2",
-          "detail": "FT",
-          "venue": "Balaidos",
-          "events": [
-            "33' Hugo Burcio (Yellow Card)",
-            "42' Ilaix Moriba (Yellow Card)",
-            "45'+2' Marcos Llorente (Goal)",
-            "71' Cristian Romero (Yellow Card)",
-            "73' Dávid Hancko (Yellow Card)",
-            "84' Dávid Hancko (Goal)",
-            "90'+1' Johnny Cardoso (Yellow Card)"
-          ],
-          "live": false
-        },
-        {
-          "league": "La Liga",
-          "home": "Alavés",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/96.png",
-          "away": "Elche",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/3751.png",
-          "score": "2 - 0",
-          "detail": "FT",
-          "venue": "Mendizorrotza",
-          "events": [
-            "44' Ángel Pérez (Yellow Card)",
-            "59' Toni Martínez (Goal)",
-            "66' Nahuel Tenaglia (Yellow Card)",
-            "66' Toni Martínez (Yellow Card)",
-            "69' Abde Rebbach (Yellow Card)",
-            "71' Lucas Boyé (Goal - Header)",
-            "90'+2' Ezequiel Ponce (Yellow Card)"
-          ],
-          "live": false
-        },
-        {
-          "league": "La Liga",
-          "home": "Getafe",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/2922.png",
-          "away": "Levante",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/1538.png",
-          "score": "1 - 0",
-          "detail": "FT",
-          "venue": "Estadio Coliseum",
-          "events": [
-            "2' Johan Mojica (Yellow Card)",
-            "26' Dani Carvajal (Yellow Card)",
-            "43' Nacho Pérez (Yellow Card)",
-            "58' Andrés García (Yellow Card)",
-            "59' Iván Romero (Yellow Card)",
-            "90'+1' Enes Ünal (Penalty - Scored)",
-            "90'+2' Nacho Pérez (Red Card)",
-            "90'+6' Yanis Kasonga Musuayi (Yellow Card)",
-            "90'+7' Ramón Terrats (Yellow Card)"
-          ],
-          "live": false
-        },
-        {
-          "league": "La Liga",
-          "home": "Deportivo",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/90.png",
-          "away": "Real Madrid",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/86.png",
-          "score": "0 - 3",
-          "detail": "FT",
-          "venue": "Riazor",
-          "events": [
-            "13' Eduardo Camavinga (Yellow Card)",
-            "20' Kylian Mbappé (Penalty - Scored)",
-            "65' Kylian Mbappé (Goal)",
-            "78' Jude Bellingham (Goal)",
-            "84' Miguel Loureiro (Yellow Card)",
-            "87' Kylian Mbappé (Yellow Card)",
-            "87' Marc Casadó (Yellow Card)",
-            "89' Adrià Altimira (Yellow Card)"
-          ],
+          "home": "Athletic",
+          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/93.png",
+          "away": "Betis",
+          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/244.png",
+          "score": "VS",
+          "detail": "Scheduled",
+          "venue": "San Mamés",
+          "events": [],
           "live": false
         }
       ]
