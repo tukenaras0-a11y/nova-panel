@@ -1,5 +1,5 @@
 {
-  "updated_at": "22.12.2026 00:40",
+  "updated_at": "22.12.2026 00:41",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -223,7 +223,7 @@
           "away": "Aston Villa",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/362.png",
           "score": "0 - 2",
-          "detail": "CANLI 82'",
+          "detail": "CANLI 83'",
           "venue": "Stamford Bridge",
           "events": [
             "9' Alysson (Goal - Header)",
@@ -249,7 +249,7 @@
           "away": "Betis",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/244.png",
           "score": "2 - 1",
-          "detail": "CANLI 77'",
+          "detail": "CANLI 78'",
           "venue": "San Mamés",
           "events": [
             "10' Nelson Deossa (Goal)",
