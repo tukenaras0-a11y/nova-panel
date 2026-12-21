@@ -1,72 +1,19 @@
 {
-  "updated_at": "21.12.2026 11:09",
+  "updated_at": "21.12.2026 11:10",
   "leagues": [
     {
       "name": "Süper Lig",
       "matches": [
         {
           "league": "Süper Lig",
-          "home": "Genclerbirli",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/996.png",
-          "away": "Çorum FK",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/132334.png",
-          "score": "2 - 1",
-          "detail": "FT",
-          "venue": "Eryaman Stadium",
-          "events": [
-            "15' Thalisson Kelven (Yellow Card)",
-            "19' Sekou Koita (Goal)",
-            "22' Alexandros Kyziridis (Goal)",
-            "27' Gokhan Sazdagi (Yellow Card)",
-            "31' Mohammed Diomande (Yellow Card)",
-            "36' Adama Traoré (Yellow Card)",
-            "48' Franco Tongya (Yellow Card)",
-            "54' Salih Ucan (Goal)",
-            "68' Goktan Gurpuz (Yellow Card)",
-            "73' Sekou Koita (Yellow Card)",
-            "90'+1' Huseyin Bulut (Yellow Card)"
-          ],
-          "live": false
-        },
-        {
-          "league": "Süper Lig",
-          "home": "Samsunspor",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/11429.png",
-          "away": "Gaziantep",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/20070.png",
-          "score": "1 - 1",
-          "detail": "FT",
-          "venue": "Samsun 19 Mayis Stadium",
-          "events": [
-            "13' Efe Sarikaya (Yellow Card)",
-            "29' Afonso Sousa (Goal)",
-            "52' Kerim Çalhanoglu (Yellow Card)",
-            "76' Haluk Tan (Yellow Card)",
-            "78' Victor Gidado (Yellow Card)",
-            "89' Myenty Abena (Goal)",
-            "90'+2' Abakar Sylla (Yellow Card)"
-          ],
-          "live": false
-        },
-        {
-          "league": "Süper Lig",
-          "home": "Besiktas",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/1895.png",
-          "away": "Caykur Rizespor",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/7656.png",
-          "score": "3 - 0",
-          "detail": "FT",
-          "venue": "Vodafone Park",
-          "events": [
-            "12' Gennaro Borrelli (Yellow Card)",
-            "44' Václav Cerný (Goal)",
-            "45'+1' Taylan Antalyali (Yellow Card)",
-            "50' Junior Olaitan (Goal)",
-            "61' Ridvan Yilmaz (Yellow Card)",
-            "74' Dusan Vlahovic (Goal)",
-            "81' Ahmed Kutucu (Yellow Card)",
-            "89' Kartal Kayra Yilmaz (Yellow Card)"
-          ],
+          "home": "Trabzonspor",
+          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/997.png",
+          "away": "Kocaelispor",
+          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/995.png",
+          "score": "VS",
+          "detail": "Scheduled",
+          "venue": "Papara Park",
+          "events": [],
           "live": false
         }
       ]
@@ -265,14 +212,89 @@
       "matches": [
         {
           "league": "Premier Lig",
-          "home": "Chelsea",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/363.png",
-          "away": "Aston Villa",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/362.png",
-          "score": "VS",
-          "detail": "Scheduled",
-          "venue": "Stamford Bridge",
-          "events": [],
+          "home": "Brighton",
+          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/331.png",
+          "away": "Ipswich",
+          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/373.png",
+          "score": "4 - 0",
+          "detail": "FT",
+          "venue": "American Express Stadium",
+          "events": [
+            "7' Jacob Greaves (Yellow Card)",
+            "36' Diego Gómez (Goal)",
+            "49' Jack Hinshelwood (Yellow Card)",
+            "59' Diego Gómez (Goal)",
+            "68' Pascal Gross (Goal)",
+            "82' Yankuba Minteh (Goal - Header)",
+            "86' Christian Walton (Yellow Card)"
+          ],
+          "live": false
+        },
+        {
+          "league": "Premier Lig",
+          "home": "Nottm Forest",
+          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/393.png",
+          "away": "Everton",
+          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/368.png",
+          "score": "2 - 1",
+          "detail": "FT",
+          "venue": "The City Ground",
+          "events": [
+            "35' James Garner (Yellow Card)",
+            "36' Jordan Pickford (Yellow Card)",
+            "42' Dan Ndoye (Goal)",
+            "60' Liam Delap (Goal)",
+            "63' Harrison Armstrong (Yellow Card)",
+            "68' Ousmane Diomande (Yellow Card)",
+            "75' Harrison Armstrong (Goal - Header)",
+            "90'+2' Callum Hudson-Odoi (Yellow Card)"
+          ],
+          "live": false
+        },
+        {
+          "league": "Premier Lig",
+          "home": "Sunderland",
+          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/366.png",
+          "away": "C Palace",
+          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/384.png",
+          "score": "2 - 2",
+          "detail": "FT",
+          "venue": "Stadium of Light",
+          "events": [
+            "18' Darío Osorio (Goal - Header)",
+            "39' Darío Osorio (Yellow Card)",
+            "41'  (Yellow Card)",
+            "45'+1' Jules Ahoka (Yellow Card)",
+            "45'+3' Darío Osorio (Goal)",
+            "54' Nordi Mukiele (Goal - Header)",
+            "61' Nilson Angulo (Yellow Card)",
+            "69' Daichi Kamada (Yellow Card)",
+            "90'+5' Kevin Danso (Goal - Header)"
+          ],
+          "live": false
+        },
+        {
+          "league": "Premier Lig",
+          "home": "Arsenal",
+          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/359.png",
+          "away": "Man Utd",
+          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/360.png",
+          "score": "3 - 2",
+          "detail": "FT",
+          "venue": "Emirates Stadium",
+          "events": [
+            "7' Christos Tzolis (Goal)",
+            "32' Piero Hincapié (Goal - Header)",
+            "35' Mason Mount (Yellow Card)",
+            "45'+1' Christos Tzolis (Yellow Card)",
+            "45'+2' Gabriel Magalhães (Yellow Card)",
+            "45'+4' Bruno Fernandes (Penalty - Scored)",
+            "49' Kai Havertz (Goal)",
+            "52' Bruno Fernandes (Goal - Header)",
+            "64' Andrey Santos (Yellow Card)",
+            "74' Marcus Rashford (Yellow Card)",
+            "83' Noussair Mazraoui (Yellow Card)"
+          ],
           "live": false
         }
       ]
