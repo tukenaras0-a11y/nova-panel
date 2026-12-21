@@ -1,5 +1,5 @@
 {
-  "updated_at": "21.12.2026 21:14",
+  "updated_at": "21.12.2026 21:15",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -11,10 +11,11 @@
           "away": "Kocaelispor",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/995.png",
           "score": "0 - 0",
-          "detail": "CANLI 58'",
+          "detail": "CANLI 59'",
           "venue": "Papara Park",
           "events": [
-            "36' Sidny Lopes Cabral (Yellow Card)"
+            "36' Sidny Lopes Cabral (Yellow Card)",
+            "58' Tayfur Bingöl (Yellow Card)"
           ],
           "live": true
         }
