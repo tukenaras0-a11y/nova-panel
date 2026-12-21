@@ -1,5 +1,5 @@
 {
-  "updated_at": "22.12.2026 00:07",
+  "updated_at": "22.12.2026 00:08",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -222,8 +222,8 @@
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/363.png",
           "away": "Aston Villa",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/362.png",
-          "score": "0 - 2",
-          "detail": "CANLI 49'",
+          "score": "1 - 2",
+          "detail": "CANLI 50'",
           "venue": "Stamford Bridge",
           "events": [
             "9' Alysson (Goal - Header)",
