@@ -1,5 +1,5 @@
 {
-  "updated_at": "25.12.2026 17:54",
+  "updated_at": "25.12.2026 17:55",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -330,7 +330,112 @@
     },
     {
       "name": "Serie A",
-      "matches": []
+      "matches": [
+        {
+          "league": "Serie A",
+          "home": "Fiorentina",
+          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/109.png",
+          "away": "Bologna",
+          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/107.png",
+          "score": "1 - 3",
+          "detail": "FT",
+          "venue": "Stadio Artemio Franchi",
+          "events": [
+            "12' Mateo Pellegrino (Goal)",
+            "19' Radu Dragusin (Yellow Card)",
+            "34' Oussama El Azzouzi (Yellow Card)",
+            "37' Viery (Yellow Card)",
+            "41' Nadir Zortea (Yellow Card)",
+            "45' Christ Inao Oulaï (Yellow Card)",
+            "51' Matteo Darmian (Goal)",
+            "54' Christ Inao Oulaï (Red Card)",
+            "59' Matteo Darmian (Yellow Card)",
+            "66' Roberto Piccoli (Penalty - Scored)",
+            "79' Juan Miranda (Yellow Card)",
+            "87' Jens Odgaard (Goal)"
+          ],
+          "live": false
+        },
+        {
+          "league": "Serie A",
+          "home": "Torino",
+          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/239.png",
+          "away": "Cagliari",
+          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/2925.png",
+          "score": "1 - 0",
+          "detail": "FT",
+          "venue": "Stadio Olimpico Grande Torino",
+          "events": [
+            "11' Nathan Patterson (Yellow Card)",
+            "30' Yerry Mina (Yellow Card)",
+            "31' Rolando Mandragora (Penalty - Scored)",
+            "83' Cesare Casadei (Yellow Card)",
+            "86'  (Yellow Card)",
+            "88' Zakaria Aboukhlal (Yellow Card)",
+            "90'+1' Lucas Perri (Yellow Card)"
+          ],
+          "live": false
+        },
+        {
+          "league": "Serie A",
+          "home": "Venezia",
+          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/17530.png",
+          "away": "Monza",
+          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/4007.png",
+          "score": "1 - 2",
+          "detail": "FT",
+          "venue": "Stadio Pier Luigi Penzo",
+          "events": [
+            "21' Akor Adams (Goal)",
+            "27' Antoine Hainaut (Yellow Card)",
+            "28' Ebenezer Akinsanmiro (Goal)",
+            "35' Leonardo Colombo (Yellow Card)",
+            "45' Akor Adams (Yellow Card)",
+            "63' Gustavo Varela (Goal)",
+            "63' Gustavo Varela (Yellow Card)",
+            "63' Filip Stankovic (Yellow Card)",
+            "81' Juan Jesus (Yellow Card)"
+          ],
+          "live": false
+        },
+        {
+          "league": "Serie A",
+          "home": "Genoa",
+          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/3263.png",
+          "away": "Udinese",
+          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/118.png",
+          "score": "0 - 2",
+          "detail": "FT",
+          "venue": "Stadio Luigi Ferraris",
+          "events": [
+            "24'  (Yellow Card)",
+            "68' Oier Zarraga (Goal)",
+            "77' Idrissa Gueye (Goal)",
+            "83' Oier Zarraga (Yellow Card)",
+            "90'+4' Enzo Ebosse (Yellow Card)",
+            "90'+4' Vitinha (Yellow Card)"
+          ],
+          "live": false
+        },
+        {
+          "league": "Serie A",
+          "home": "Atalanta",
+          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/105.png",
+          "away": "Napoli",
+          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/114.png",
+          "score": "2 - 2",
+          "detail": "FT",
+          "venue": "New Balance Arena",
+          "events": [
+            "15' Rasmus Højlund (Goal)",
+            "40' Franck Kessié (Penalty - Scored)",
+            "45'+1' Scott McTominay (Goal - Header)",
+            "55' Franck Kessié (Yellow Card)",
+            "65' Nikola Krstovic (Goal)"
+          ],
+          "live": false
+        }
+      ]
     },
     {
       "name": "Bundesliga",
