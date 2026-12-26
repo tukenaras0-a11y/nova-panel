@@ -1,5 +1,5 @@
 {
-  "updated_at": "26.12.2026 18:37",
+  "updated_at": "26.12.2026 18:38",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -223,10 +223,11 @@
           "away": "Sunderland",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/366.png",
           "score": "0 - 0",
-          "detail": "CANLI 37'",
+          "detail": "CANLI 38'",
           "venue": "Hill Dickinson Stadium",
           "events": [
-            "31' Jack Grealish (Yellow Card)"
+            "31' Jack Grealish (Yellow Card)",
+            "38' Nilson Angulo (Yellow Card)"
           ],
           "live": true
         },
@@ -237,7 +238,7 @@
           "away": "Brighton",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/331.png",
           "score": "0 - 1",
-          "detail": "CANLI 37'",
+          "detail": "CANLI 38'",
           "venue": "Craven Cottage",
           "events": [
             "6' Jack Hinshelwood (Goal)",
@@ -253,7 +254,7 @@
           "away": "Brentford",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/337.png",
           "score": "0 - 0",
-          "detail": "CANLI 37'",
+          "detail": "CANLI 38'",
           "venue": "Portman Road",
           "events": [
             "3' Leif Davis (Yellow Card)"
@@ -267,7 +268,7 @@
           "away": "Bournemouth",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/349.png",
           "score": "1 - 0",
-          "detail": "CANLI 37'",
+          "detail": "CANLI 38'",
           "venue": "Tottenham Hotspur Stadium",
           "events": [
             "12' James Maddison (Goal)",
