@@ -1,5 +1,5 @@
 {
-  "updated_at": "26.12.2026 23:42",
+  "updated_at": "26.12.2026 23:43",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -222,11 +222,12 @@
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/361.png",
           "away": "Man City",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/382.png",
-          "score": "0 - 1",
-          "detail": "CANLI 42'",
+          "score": "1 - 1",
+          "detail": "CANLI 43'",
           "venue": "St. James' Park",
           "events": [
-            "17' Erling Haaland (Goal)"
+            "17' Erling Haaland (Goal)",
+            "41' Jacob Murphy (Goal)"
           ],
           "live": true
         },
