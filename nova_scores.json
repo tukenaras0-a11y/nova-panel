@@ -1,5 +1,5 @@
 {
-  "updated_at": "26.12.2026 19:53",
+  "updated_at": "26.12.2026 19:54",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -218,56 +218,15 @@
       "matches": [
         {
           "league": "Premier Lig",
-          "home": "Fulham",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/370.png",
-          "away": "Brighton",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/331.png",
-          "score": "0 - 4",
-          "detail": "CANLI 90'+5'",
-          "venue": "Craven Cottage",
-          "events": [
-            "6' Jack Hinshelwood (Goal)",
-            "33' Diego Gómez (Yellow Card)",
-            "35' Rodrigo Muniz (Yellow Card)",
-            "50' Jack Hinshelwood (Goal)",
-            "57' Charalambos Kostoulas (Goal)",
-            "70' Chema Andrés (Yellow Card)",
-            "83' Mats Wieffer (Yellow Card)",
-            "85' Gonzalo García (Yellow Card)",
-            "90' Yasin Ayari (Goal)",
-            "90'+3' Calvin Bassey (Yellow Card)"
-          ],
-          "live": true
-        },
-        {
-          "league": "Premier Lig",
           "home": "Ipswich",
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/373.png",
           "away": "Brentford",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/337.png",
           "score": "0 - 0",
-          "detail": "CANLI 90'+5'",
+          "detail": "CANLI 90'+6'",
           "venue": "Portman Road",
           "events": [
             "3' Leif Davis (Yellow Card)"
-          ],
-          "live": true
-        },
-        {
-          "league": "Premier Lig",
-          "home": "Spurs",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/367.png",
-          "away": "Bournemouth",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/349.png",
-          "score": "1 - 0",
-          "detail": "CANLI 90'+6'",
-          "venue": "Tottenham Hotspur Stadium",
-          "events": [
-            "12' James Maddison (Goal)",
-            "35' Sandro Tonali (Yellow Card)",
-            "61' Adrien Truffert (Yellow Card)",
-            "77' Amine Adli (Yellow Card)",
-            "83' Pedro Porro (Yellow Card)"
           ],
           "live": true
         },
@@ -308,6 +267,47 @@
             "62' Jake O'Brien (Yellow Card)",
             "70' Noah Sadiki (Goal)",
             "90'+1' James Tarkowski (Yellow Card)"
+          ],
+          "live": false
+        },
+        {
+          "league": "Premier Lig",
+          "home": "Fulham",
+          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/370.png",
+          "away": "Brighton",
+          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/331.png",
+          "score": "0 - 4",
+          "detail": "FT",
+          "venue": "Craven Cottage",
+          "events": [
+            "6' Jack Hinshelwood (Goal)",
+            "33' Diego Gómez (Yellow Card)",
+            "35' Rodrigo Muniz (Yellow Card)",
+            "50' Jack Hinshelwood (Goal)",
+            "57' Charalambos Kostoulas (Goal)",
+            "70' Chema Andrés (Yellow Card)",
+            "83' Mats Wieffer (Yellow Card)",
+            "85' Gonzalo García (Yellow Card)",
+            "90' Yasin Ayari (Goal)",
+            "90'+3' Calvin Bassey (Yellow Card)"
+          ],
+          "live": false
+        },
+        {
+          "league": "Premier Lig",
+          "home": "Spurs",
+          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/367.png",
+          "away": "Bournemouth",
+          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/349.png",
+          "score": "1 - 0",
+          "detail": "FT",
+          "venue": "Tottenham Hotspur Stadium",
+          "events": [
+            "12' James Maddison (Goal)",
+            "35' Sandro Tonali (Yellow Card)",
+            "61' Adrien Truffert (Yellow Card)",
+            "77' Amine Adli (Yellow Card)",
+            "83' Pedro Porro (Yellow Card)"
           ],
           "live": false
         },
