@@ -1,5 +1,5 @@
 {
-  "updated_at": "26.12.2026 15:54",
+  "updated_at": "26.12.2026 15:55",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -223,10 +223,11 @@
           "away": "Leeds",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/357.png",
           "score": "1 - 0",
-          "detail": "CANLI 23'",
+          "detail": "CANLI 24'",
           "venue": "Villa Park",
           "events": [
-            "16' Nicolas Jackson (Goal)"
+            "16' Nicolas Jackson (Goal)",
+            "23' Melvin Bard (Yellow Card)"
           ],
           "live": true
         },
