@@ -1,5 +1,5 @@
 {
-  "updated_at": "26.12.2026 19:52",
+  "updated_at": "26.12.2026 19:53",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -218,32 +218,12 @@
       "matches": [
         {
           "league": "Premier Lig",
-          "home": "Everton",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/368.png",
-          "away": "Sunderland",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/366.png",
-          "score": "0 - 2",
-          "detail": "CANLI 90'+3'",
-          "venue": "Hill Dickinson Stadium",
-          "events": [
-            "31' Jack Grealish (Yellow Card)",
-            "37' Nilson Angulo (Yellow Card)",
-            "41' Nilson Angulo (Goal)",
-            "58' Trai Hume (Yellow Card)",
-            "62' Jake O'Brien (Yellow Card)",
-            "70' Noah Sadiki (Goal)",
-            "90'+1' James Tarkowski (Yellow Card)"
-          ],
-          "live": true
-        },
-        {
-          "league": "Premier Lig",
           "home": "Fulham",
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/370.png",
           "away": "Brighton",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/331.png",
           "score": "0 - 4",
-          "detail": "CANLI 90'+4'",
+          "detail": "CANLI 90'+5'",
           "venue": "Craven Cottage",
           "events": [
             "6' Jack Hinshelwood (Goal)",
@@ -266,7 +246,7 @@
           "away": "Brentford",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/337.png",
           "score": "0 - 0",
-          "detail": "CANLI 90'+4'",
+          "detail": "CANLI 90'+5'",
           "venue": "Portman Road",
           "events": [
             "3' Leif Davis (Yellow Card)"
@@ -280,7 +260,7 @@
           "away": "Bournemouth",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/349.png",
           "score": "1 - 0",
-          "detail": "CANLI 90'+5'",
+          "detail": "CANLI 90'+6'",
           "venue": "Tottenham Hotspur Stadium",
           "events": [
             "12' James Maddison (Goal)",
@@ -308,6 +288,26 @@
             "59' Boubacar Kamara (Yellow Card)",
             "75' Ross Barkley (Yellow Card)",
             "78' Noah Okafor (Yellow Card)"
+          ],
+          "live": false
+        },
+        {
+          "league": "Premier Lig",
+          "home": "Everton",
+          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/368.png",
+          "away": "Sunderland",
+          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/366.png",
+          "score": "0 - 2",
+          "detail": "FT",
+          "venue": "Hill Dickinson Stadium",
+          "events": [
+            "31' Jack Grealish (Yellow Card)",
+            "37' Nilson Angulo (Yellow Card)",
+            "41' Nilson Angulo (Goal)",
+            "58' Trai Hume (Yellow Card)",
+            "62' Jake O'Brien (Yellow Card)",
+            "70' Noah Sadiki (Goal)",
+            "90'+1' James Tarkowski (Yellow Card)"
           ],
           "live": false
         },
