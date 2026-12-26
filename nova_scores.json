@@ -1,5 +1,5 @@
 {
-  "updated_at": "26.12.2026 05:41",
+  "updated_at": "26.12.2026 05:42",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -215,92 +215,7 @@
     },
     {
       "name": "Premier Lig",
-      "matches": [
-        {
-          "league": "Premier Lig",
-          "home": "Aston Villa",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/362.png",
-          "away": "Leeds",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/357.png",
-          "score": "VS",
-          "detail": "Scheduled",
-          "venue": "Villa Park",
-          "events": [],
-          "live": false
-        },
-        {
-          "league": "Premier Lig",
-          "home": "Everton",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/368.png",
-          "away": "Sunderland",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/366.png",
-          "score": "VS",
-          "detail": "Scheduled",
-          "venue": "Hill Dickinson Stadium",
-          "events": [],
-          "live": false
-        },
-        {
-          "league": "Premier Lig",
-          "home": "Fulham",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/370.png",
-          "away": "Brighton",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/331.png",
-          "score": "VS",
-          "detail": "Scheduled",
-          "venue": "Craven Cottage",
-          "events": [],
-          "live": false
-        },
-        {
-          "league": "Premier Lig",
-          "home": "Ipswich",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/373.png",
-          "away": "Brentford",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/337.png",
-          "score": "VS",
-          "detail": "Scheduled",
-          "venue": "Portman Road",
-          "events": [],
-          "live": false
-        },
-        {
-          "league": "Premier Lig",
-          "home": "Spurs",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/367.png",
-          "away": "Bournemouth",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/349.png",
-          "score": "VS",
-          "detail": "Scheduled",
-          "venue": "Tottenham Hotspur Stadium",
-          "events": [],
-          "live": false
-        },
-        {
-          "league": "Premier Lig",
-          "home": "Hull",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/306.png",
-          "away": "Liverpool",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/364.png",
-          "score": "VS",
-          "detail": "Scheduled",
-          "venue": "The MKM Stadium",
-          "events": [],
-          "live": false
-        },
-        {
-          "league": "Premier Lig",
-          "home": "Newcastle",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/361.png",
-          "away": "Man City",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/382.png",
-          "score": "VS",
-          "detail": "Scheduled",
-          "venue": "St. James' Park",
-          "events": [],
-          "live": false
-        }
-      ]
+      "matches": []
     },
     {
       "name": "La Liga",
