@@ -1,5 +1,5 @@
 {
-  "updated_at": "26.12.2026 18:01",
+  "updated_at": "26.12.2026 18:02",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -223,7 +223,7 @@
           "away": "Sunderland",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/366.png",
           "score": "0 - 0",
-          "detail": "CANLI 1'",
+          "detail": "CANLI 2'",
           "venue": "Hill Dickinson Stadium",
           "events": [],
           "live": true
@@ -235,7 +235,7 @@
           "away": "Brighton",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/331.png",
           "score": "0 - 0",
-          "detail": "CANLI 1'",
+          "detail": "CANLI 2'",
           "venue": "Craven Cottage",
           "events": [],
           "live": true
@@ -247,8 +247,20 @@
           "away": "Brentford",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/337.png",
           "score": "0 - 0",
-          "detail": "CANLI 1'",
+          "detail": "CANLI 2'",
           "venue": "Portman Road",
+          "events": [],
+          "live": true
+        },
+        {
+          "league": "Premier Lig",
+          "home": "Spurs",
+          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/367.png",
+          "away": "Bournemouth",
+          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/349.png",
+          "score": "0 - 0",
+          "detail": "CANLI 2'",
+          "venue": "Tottenham Hotspur Stadium",
           "events": [],
           "live": true
         },
@@ -270,18 +282,6 @@
             "75' Ross Barkley (Yellow Card)",
             "78' Noah Okafor (Yellow Card)"
           ],
-          "live": false
-        },
-        {
-          "league": "Premier Lig",
-          "home": "Spurs",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/367.png",
-          "away": "Bournemouth",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/349.png",
-          "score": "VS",
-          "detail": "Scheduled",
-          "venue": "Tottenham Hotspur Stadium",
-          "events": [],
           "live": false
         },
         {
