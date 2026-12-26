@@ -1,5 +1,5 @@
 {
-  "updated_at": "27.12.2026 00:58",
+  "updated_at": "27.12.2026 00:59",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -218,22 +218,6 @@
       "matches": [
         {
           "league": "Premier Lig",
-          "home": "Newcastle",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/361.png",
-          "away": "Man City",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/382.png",
-          "score": "1 - 2",
-          "detail": "CANLI 90'+9'",
-          "venue": "St. James' Park",
-          "events": [
-            "17' Erling Haaland (Goal)",
-            "41' Jacob Murphy (Goal)",
-            "44' Jérémy Doku (Goal)"
-          ],
-          "live": true
-        },
-        {
-          "league": "Premier Lig",
           "home": "Aston Villa",
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/362.png",
           "away": "Leeds",
@@ -343,6 +327,23 @@
             "77' Regan Slater (Yellow Card)",
             "82' Milos Kerkez (Yellow Card)",
             "90'+2' Lucas Gourna-Douath (Yellow Card)"
+          ],
+          "live": false
+        },
+        {
+          "league": "Premier Lig",
+          "home": "Newcastle",
+          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/361.png",
+          "away": "Man City",
+          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/382.png",
+          "score": "1 - 2",
+          "detail": "FT",
+          "venue": "St. James' Park",
+          "events": [
+            "17' Erling Haaland (Goal)",
+            "41' Jacob Murphy (Goal)",
+            "44' Jérémy Doku (Goal)",
+            "90'+8' Rayan Cherki (Yellow Card)"
           ],
           "live": false
         }
