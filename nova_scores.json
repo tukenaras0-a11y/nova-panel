@@ -1,5 +1,5 @@
 {
-  "updated_at": "26.12.2026 22:59",
+  "updated_at": "26.12.2026 23:01",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -218,6 +218,18 @@
       "matches": [
         {
           "league": "Premier Lig",
+          "home": "Newcastle",
+          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/361.png",
+          "away": "Man City",
+          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/382.png",
+          "score": "0 - 0",
+          "detail": "CANLI 1'",
+          "venue": "St. James' Park",
+          "events": [],
+          "live": true
+        },
+        {
+          "league": "Premier Lig",
           "home": "Aston Villa",
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/362.png",
           "away": "Leeds",
@@ -328,18 +340,6 @@
             "82' Milos Kerkez (Yellow Card)",
             "90'+2' Lucas Gourna-Douath (Yellow Card)"
           ],
-          "live": false
-        },
-        {
-          "league": "Premier Lig",
-          "home": "Newcastle",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/361.png",
-          "away": "Man City",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/382.png",
-          "score": "VS",
-          "detail": "Scheduled",
-          "venue": "St. James' Park",
-          "events": [],
           "live": false
         }
       ]
