@@ -1,5 +1,5 @@
 {
-  "updated_at": "26.12.2026 22:05",
+  "updated_at": "26.12.2026 22:06",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -223,12 +223,13 @@
           "away": "Liverpool",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/364.png",
           "score": "1 - 1",
-          "detail": "CANLI 77'",
+          "detail": "CANLI 78'",
           "venue": "The MKM Stadium",
           "events": [
             "38' Brooke Norton-Cuffy (Yellow Card)",
             "45'+1' Alexis Mac Allister (Goal - Header)",
-            "60' John Egan (Goal - Volley)"
+            "60' John Egan (Goal - Volley)",
+            "77' Regan Slater (Yellow Card)"
           ],
           "live": true
         },
