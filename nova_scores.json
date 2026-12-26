@@ -1,5 +1,5 @@
 {
-  "updated_at": "26.12.2026 20:34",
+  "updated_at": "26.12.2026 20:35",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -223,7 +223,7 @@
           "away": "Liverpool",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/364.png",
           "score": "0 - 0",
-          "detail": "CANLI 4'",
+          "detail": "CANLI 6'",
           "venue": "The MKM Stadium",
           "events": [],
           "live": true
