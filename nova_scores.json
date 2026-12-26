@@ -1,5 +1,5 @@
 {
-  "updated_at": "26.12.2026 19:29",
+  "updated_at": "26.12.2026 19:30",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -222,15 +222,16 @@
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/368.png",
           "away": "Sunderland",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/366.png",
-          "score": "0 - 1",
-          "detail": "CANLI 70'",
+          "score": "0 - 2",
+          "detail": "CANLI 71'",
           "venue": "Hill Dickinson Stadium",
           "events": [
             "31' Jack Grealish (Yellow Card)",
             "37' Nilson Angulo (Yellow Card)",
             "41' Nilson Angulo (Goal)",
             "58' Trai Hume (Yellow Card)",
-            "62' Jake O'Brien (Yellow Card)"
+            "62' Jake O'Brien (Yellow Card)",
+            "70' Noah Sadiki (Goal)"
           ],
           "live": true
         },
@@ -241,14 +242,15 @@
           "away": "Brighton",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/331.png",
           "score": "0 - 3",
-          "detail": "CANLI 71'",
+          "detail": "CANLI 72'",
           "venue": "Craven Cottage",
           "events": [
             "6' Jack Hinshelwood (Goal)",
             "33' Diego Gómez (Yellow Card)",
             "35' Rodrigo Muniz (Yellow Card)",
             "50' Jack Hinshelwood (Goal)",
-            "57' Charalambos Kostoulas (Goal - Volley)"
+            "57' Charalambos Kostoulas (Goal - Volley)",
+            "70' Chema Andrés (Yellow Card)"
           ],
           "live": true
         },
@@ -259,7 +261,7 @@
           "away": "Brentford",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/337.png",
           "score": "0 - 0",
-          "detail": "CANLI 71'",
+          "detail": "CANLI 72'",
           "venue": "Portman Road",
           "events": [
             "3' Leif Davis (Yellow Card)"
@@ -273,7 +275,7 @@
           "away": "Bournemouth",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/349.png",
           "score": "1 - 0",
-          "detail": "CANLI 72'",
+          "detail": "CANLI 73'",
           "venue": "Tottenham Hotspur Stadium",
           "events": [
             "12' James Maddison (Goal)",
