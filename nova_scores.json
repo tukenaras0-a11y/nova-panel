@@ -1,5 +1,5 @@
 {
-  "updated_at": "26.12.2026 22:23",
+  "updated_at": "26.12.2026 22:24",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -218,25 +218,6 @@
       "matches": [
         {
           "league": "Premier Lig",
-          "home": "Hull",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/306.png",
-          "away": "Liverpool",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/364.png",
-          "score": "1 - 1",
-          "detail": "CANLI 90'+5'",
-          "venue": "The MKM Stadium",
-          "events": [
-            "38' Brooke Norton-Cuffy (Yellow Card)",
-            "45'+1' Alexis Mac Allister (Goal - Header)",
-            "60' John Egan (Goal - Volley)",
-            "77' Regan Slater (Yellow Card)",
-            "82' Milos Kerkez (Yellow Card)",
-            "90'+2' Lucas Gourna-Douath (Yellow Card)"
-          ],
-          "live": true
-        },
-        {
-          "league": "Premier Lig",
           "home": "Aston Villa",
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/362.png",
           "away": "Leeds",
@@ -327,6 +308,25 @@
             "61' Adrien Truffert (Yellow Card)",
             "77' Amine Adli (Yellow Card)",
             "83' Pedro Porro (Yellow Card)"
+          ],
+          "live": false
+        },
+        {
+          "league": "Premier Lig",
+          "home": "Hull",
+          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/306.png",
+          "away": "Liverpool",
+          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/364.png",
+          "score": "1 - 1",
+          "detail": "FT",
+          "venue": "The MKM Stadium",
+          "events": [
+            "38' Brooke Norton-Cuffy (Yellow Card)",
+            "45'+1' Alexis Mac Allister (Goal - Header)",
+            "60' John Egan (Goal - Volley)",
+            "77' Regan Slater (Yellow Card)",
+            "82' Milos Kerkez (Yellow Card)",
+            "90'+2' Lucas Gourna-Douath (Yellow Card)"
           ],
           "live": false
         },
