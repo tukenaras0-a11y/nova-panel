@@ -1,5 +1,5 @@
 {
-  "updated_at": "26.12.2026 17:06",
+  "updated_at": "26.12.2026 17:07",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -223,7 +223,7 @@
           "away": "Leeds",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/357.png",
           "score": "2 - 0",
-          "detail": "CANLI 78'",
+          "detail": "CANLI 79'",
           "venue": "Villa Park",
           "events": [
             "16' Nicolas Jackson (Goal)",
@@ -231,7 +231,8 @@
             "28' Ilia Gruev (Own Goal)",
             "31' Matty Cash (Yellow Card)",
             "59' Boubacar Kamara (Yellow Card)",
-            "75' Ross Barkley (Yellow Card)"
+            "75' Ross Barkley (Yellow Card)",
+            "78' Noah Okafor (Yellow Card)"
           ],
           "live": true
         },
