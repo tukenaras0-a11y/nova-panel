@@ -230,6 +230,18 @@
         },
         {
           "league": "Premier Lig",
+          "home": "Fulham",
+          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/370.png",
+          "away": "Brighton",
+          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/331.png",
+          "score": "0 - 0",
+          "detail": "CANLI 1'",
+          "venue": "Craven Cottage",
+          "events": [],
+          "live": true
+        },
+        {
+          "league": "Premier Lig",
           "home": "Ipswich",
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/373.png",
           "away": "Brentford",
@@ -258,18 +270,6 @@
             "75' Ross Barkley (Yellow Card)",
             "78' Noah Okafor (Yellow Card)"
           ],
-          "live": false
-        },
-        {
-          "league": "Premier Lig",
-          "home": "Fulham",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/370.png",
-          "away": "Brighton",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/331.png",
-          "score": "VS",
-          "detail": "Scheduled",
-          "venue": "Craven Cottage",
-          "events": [],
           "live": false
         },
         {
