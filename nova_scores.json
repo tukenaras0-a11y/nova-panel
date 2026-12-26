@@ -1,5 +1,5 @@
 {
-  "updated_at": "26.12.2026 15:49",
+  "updated_at": "26.12.2026 15:50",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -223,7 +223,7 @@
           "away": "Leeds",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/357.png",
           "score": "1 - 0",
-          "detail": "CANLI 18'",
+          "detail": "CANLI 20'",
           "venue": "Villa Park",
           "events": [
             "16' Nicolas Jackson (Goal)"
