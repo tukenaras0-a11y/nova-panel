@@ -1,5 +1,5 @@
 {
-  "updated_at": "26.12.2026 19:34",
+  "updated_at": "26.12.2026 19:35",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -223,7 +223,7 @@
           "away": "Sunderland",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/366.png",
           "score": "0 - 2",
-          "detail": "CANLI 75'",
+          "detail": "CANLI 76'",
           "venue": "Hill Dickinson Stadium",
           "events": [
             "31' Jack Grealish (Yellow Card)",
@@ -242,7 +242,7 @@
           "away": "Brighton",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/331.png",
           "score": "0 - 3",
-          "detail": "CANLI 76'",
+          "detail": "CANLI 77'",
           "venue": "Craven Cottage",
           "events": [
             "6' Jack Hinshelwood (Goal)",
@@ -261,7 +261,7 @@
           "away": "Brentford",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/337.png",
           "score": "0 - 0",
-          "detail": "CANLI 76'",
+          "detail": "CANLI 77'",
           "venue": "Portman Road",
           "events": [
             "3' Leif Davis (Yellow Card)"
@@ -275,12 +275,13 @@
           "away": "Bournemouth",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/349.png",
           "score": "1 - 0",
-          "detail": "CANLI 77'",
+          "detail": "CANLI 78'",
           "venue": "Tottenham Hotspur Stadium",
           "events": [
             "12' James Maddison (Goal)",
             "35' Sandro Tonali (Yellow Card)",
-            "61' Adrien Truffert (Yellow Card)"
+            "61' Adrien Truffert (Yellow Card)",
+            "77' Amine Adli (Yellow Card)"
           ],
           "live": true
         },
