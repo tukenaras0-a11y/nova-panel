@@ -1,5 +1,5 @@
 {
-  "updated_at": "26.12.2026 16:02",
+  "updated_at": "26.12.2026 16:03",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -223,12 +223,13 @@
           "away": "Leeds",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/357.png",
           "score": "2 - 0",
-          "detail": "CANLI 32'",
+          "detail": "CANLI 33'",
           "venue": "Villa Park",
           "events": [
             "16' Nicolas Jackson (Goal)",
             "23' Melvin Bard (Yellow Card)",
-            "28' Ilia Gruev (Own Goal)"
+            "28' Ilia Gruev (Own Goal)",
+            "31' Matty Cash (Yellow Card)"
           ],
           "live": true
         },
