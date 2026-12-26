@@ -1,5 +1,5 @@
 {
-  "updated_at": "26.12.2026 17:21",
+  "updated_at": "26.12.2026 17:22",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -223,7 +223,7 @@
           "away": "Leeds",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/357.png",
           "score": "2 - 0",
-          "detail": "CANLI 90'+3'",
+          "detail": "FT",
           "venue": "Villa Park",
           "events": [
             "16' Nicolas Jackson (Goal)",
@@ -234,7 +234,7 @@
             "75' Ross Barkley (Yellow Card)",
             "78' Noah Okafor (Yellow Card)"
           ],
-          "live": true
+          "live": false
         },
         {
           "league": "Premier Lig",
