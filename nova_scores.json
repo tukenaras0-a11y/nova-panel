@@ -1,5 +1,5 @@
 {
-  "updated_at": "26.12.2026 23:17",
+  "updated_at": "26.12.2026 23:18",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -225,7 +225,9 @@
           "score": "0 - 0",
           "detail": "CANLI 17'",
           "venue": "St. James' Park",
-          "events": [],
+          "events": [
+            "17' Erling Haaland (Goal)"
+          ],
           "live": true
         },
         {
