@@ -1,5 +1,5 @@
 {
-  "updated_at": "27.12.2026 19:49",
+  "updated_at": "27.12.2026 19:50",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -223,7 +223,7 @@
           "away": "Nottm Forest",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/393.png",
           "score": "0 - 0",
-          "detail": "CANLI 19'",
+          "detail": "CANLI 20'",
           "venue": "Old Trafford",
           "events": [],
           "live": true
