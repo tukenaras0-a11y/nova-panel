@@ -1,5 +1,5 @@
 {
-  "updated_at": "27.12.2026 08:03",
+  "updated_at": "27.12.2026 08:04",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -354,23 +354,50 @@
       "matches": [
         {
           "league": "La Liga",
-          "home": "Athletic",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/93.png",
-          "away": "Betis",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/244.png",
-          "score": "2 - 1",
-          "detail": "FT",
-          "venue": "San Mamés",
-          "events": [
-            "10' Nelson Deossa (Goal)",
-            "44' Iñaki Williams (Red Card)",
-            "45'+4' Aymeric Laporte (Yellow Card)",
-            "49' Robert Navarro (Goal)",
-            "51' Junior Firpo (Yellow Card)",
-            "66' Nico Williams (Goal - Free-kick)",
-            "90'+7' Natan (Yellow Card)",
-            "90'+7' Nelson Deossa (Yellow Card)"
-          ],
+          "home": "Rayo",
+          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/101.png",
+          "away": "Atlético",
+          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/1068.png",
+          "score": "VS",
+          "detail": "Scheduled",
+          "venue": "Estadio de Vallecas",
+          "events": [],
+          "live": false
+        },
+        {
+          "league": "La Liga",
+          "home": "Levante",
+          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/1538.png",
+          "away": "Valencia",
+          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/94.png",
+          "score": "VS",
+          "detail": "Scheduled",
+          "venue": "Estadi Ciutat de València",
+          "events": [],
+          "live": false
+        },
+        {
+          "league": "La Liga",
+          "home": "Real Sociedad",
+          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/89.png",
+          "away": "Osasuna",
+          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/97.png",
+          "score": "VS",
+          "detail": "Scheduled",
+          "venue": "Reale Arena",
+          "events": [],
+          "live": false
+        },
+        {
+          "league": "La Liga",
+          "home": "Espanyol",
+          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/88.png",
+          "away": "Barcelona",
+          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/83.png",
+          "score": "VS",
+          "detail": "Scheduled",
+          "venue": "RCDE Stadium",
+          "events": [],
           "live": false
         }
       ]
