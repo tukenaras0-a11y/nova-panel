@@ -1,5 +1,5 @@
 {
-  "updated_at": "27.12.2026 23:37",
+  "updated_at": "27.12.2026 23:38",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -222,8 +222,8 @@
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/384.png",
           "away": "Arsenal",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/359.png",
-          "score": "0 - 1",
-          "detail": "CANLI 80'",
+          "score": "1 - 1",
+          "detail": "CANLI 81'",
           "venue": "Selhurst Park",
           "events": [
             "9' Chris Richards (Yellow Card)",
@@ -231,7 +231,8 @@
             "48' Ben White (Yellow Card)",
             "50' Riccardo Calafiori (Yellow Card)",
             "54' Max Dowman (Yellow Card)",
-            "71' Kai Havertz (Goal)"
+            "71' Kai Havertz (Goal)",
+            "80' Axel Disasi (Goal - Header)"
           ],
           "live": true
         },
