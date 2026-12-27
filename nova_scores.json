@@ -1,5 +1,5 @@
 {
-  "updated_at": "27.12.2026 20:39",
+  "updated_at": "27.12.2026 20:40",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -222,13 +222,14 @@
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/360.png",
           "away": "Nottm Forest",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/393.png",
-          "score": "1 - 0",
-          "detail": "CANLI 51'",
+          "score": "2 - 0",
+          "detail": "CANLI 53'",
           "venue": "Old Trafford",
           "events": [
             "28' Bruno Fernandes (Yellow Card)",
             "47' Youri Tielemans (Goal)",
-            "49' Liam Delap (Yellow Card)"
+            "49' Liam Delap (Yellow Card)",
+            "51' Marcus Rashford (Goal)"
           ],
           "live": true
         },
