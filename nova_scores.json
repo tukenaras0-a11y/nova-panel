@@ -1,5 +1,5 @@
 {
-  "updated_at": "27.12.2026 11:01",
+  "updated_at": "27.12.2026 11:02",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -218,133 +218,38 @@
       "matches": [
         {
           "league": "Premier Lig",
-          "home": "Aston Villa",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/362.png",
-          "away": "Leeds",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/357.png",
-          "score": "2 - 0",
-          "detail": "FT",
-          "venue": "Villa Park",
-          "events": [
-            "16' Nicolas Jackson (Goal)",
-            "23' Melvin Bard (Yellow Card)",
-            "28' Ilia Gruev (Own Goal)",
-            "31' Matty Cash (Yellow Card)",
-            "59' Boubacar Kamara (Yellow Card)",
-            "75' Ross Barkley (Yellow Card)",
-            "78' Noah Okafor (Yellow Card)"
-          ],
+          "home": "Coventry",
+          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/388.png",
+          "away": "Chelsea",
+          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/363.png",
+          "score": "VS",
+          "detail": "Scheduled",
+          "venue": "Coventry Building Society Arena",
+          "events": [],
           "live": false
         },
         {
           "league": "Premier Lig",
-          "home": "Everton",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/368.png",
-          "away": "Sunderland",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/366.png",
-          "score": "0 - 2",
-          "detail": "FT",
-          "venue": "Hill Dickinson Stadium",
-          "events": [
-            "31' Jack Grealish (Yellow Card)",
-            "37' Nilson Angulo (Yellow Card)",
-            "41' Nilson Angulo (Goal)",
-            "58' Trai Hume (Yellow Card)",
-            "62' Jake O'Brien (Yellow Card)",
-            "70' Noah Sadiki (Goal)",
-            "90'+1' James Tarkowski (Yellow Card)"
-          ],
+          "home": "Man Utd",
+          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/360.png",
+          "away": "Nottm Forest",
+          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/393.png",
+          "score": "VS",
+          "detail": "Scheduled",
+          "venue": "Old Trafford",
+          "events": [],
           "live": false
         },
         {
           "league": "Premier Lig",
-          "home": "Fulham",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/370.png",
-          "away": "Brighton",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/331.png",
-          "score": "0 - 4",
-          "detail": "FT",
-          "venue": "Craven Cottage",
-          "events": [
-            "6' Jack Hinshelwood (Goal)",
-            "33' Diego Gómez (Yellow Card)",
-            "35' Rodrigo Muniz (Yellow Card)",
-            "50' Jack Hinshelwood (Goal - Volley)",
-            "57' Charalambos Kostoulas (Goal - Volley)",
-            "70' Chema Andrés (Yellow Card)",
-            "83' Mats Wieffer (Yellow Card)",
-            "85' Gonzalo García (Yellow Card)",
-            "90' Yasin Ayari (Goal)",
-            "90'+3' Calvin Bassey (Yellow Card)"
-          ],
-          "live": false
-        },
-        {
-          "league": "Premier Lig",
-          "home": "Ipswich",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/373.png",
-          "away": "Brentford",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/337.png",
-          "score": "0 - 0",
-          "detail": "FT",
-          "venue": "Portman Road",
-          "events": [
-            "3' Leif Davis (Yellow Card)"
-          ],
-          "live": false
-        },
-        {
-          "league": "Premier Lig",
-          "home": "Spurs",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/367.png",
-          "away": "Bournemouth",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/349.png",
-          "score": "1 - 0",
-          "detail": "FT",
-          "venue": "Tottenham Hotspur Stadium",
-          "events": [
-            "12' James Maddison (Goal)",
-            "35' Sandro Tonali (Yellow Card)",
-            "61' Adrien Truffert (Yellow Card)",
-            "77' Amine Adli (Yellow Card)",
-            "83' Pedro Porro (Yellow Card)"
-          ],
-          "live": false
-        },
-        {
-          "league": "Premier Lig",
-          "home": "Hull",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/306.png",
-          "away": "Liverpool",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/364.png",
-          "score": "1 - 1",
-          "detail": "FT",
-          "venue": "The MKM Stadium",
-          "events": [
-            "38' Brooke Norton-Cuffy (Yellow Card)",
-            "45'+1' Alexis Mac Allister (Goal - Header)",
-            "60' John Egan (Goal - Volley)",
-            "77' Regan Slater (Yellow Card)",
-            "82' Milos Kerkez (Yellow Card)",
-            "90'+2' Lucas Gourna-Douath (Yellow Card)"
-          ],
-          "live": false
-        },
-        {
-          "league": "Premier Lig",
-          "home": "Newcastle",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/361.png",
-          "away": "Man City",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/382.png",
-          "score": "1 - 2",
-          "detail": "FT",
-          "venue": "St. James' Park",
-          "events": [
-            "17' Erling Haaland (Goal)",
-            "41' Jacob Murphy (Goal)",
-            "44' Jérémy Doku (Goal)",
-            "90'+8' Rayan Cherki (Yellow Card)"
-          ],
+          "home": "C Palace",
+          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/384.png",
+          "away": "Arsenal",
+          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/359.png",
+          "score": "VS",
+          "detail": "Scheduled",
+          "venue": "Selhurst Park",
+          "events": [],
           "live": false
         }
       ]
