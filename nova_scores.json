@@ -1,5 +1,5 @@
 {
-  "updated_at": "27.12.2026 19:30",
+  "updated_at": "27.12.2026 19:31",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -218,6 +218,18 @@
       "matches": [
         {
           "league": "Premier Lig",
+          "home": "Man Utd",
+          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/360.png",
+          "away": "Nottm Forest",
+          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/393.png",
+          "score": "0 - 0",
+          "detail": "CANLI 1'",
+          "venue": "Old Trafford",
+          "events": [],
+          "live": true
+        },
+        {
+          "league": "Premier Lig",
           "home": "Coventry",
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/388.png",
           "away": "Chelsea",
@@ -236,18 +248,6 @@
             "90'+1' Romeo Lavia (Yellow Card)",
             "90'+7' Caleb Yirenkyi (Yellow Card)"
           ],
-          "live": false
-        },
-        {
-          "league": "Premier Lig",
-          "home": "Man Utd",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/360.png",
-          "away": "Nottm Forest",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/393.png",
-          "score": "VS",
-          "detail": "Scheduled",
-          "venue": "Old Trafford",
-          "events": [],
           "live": false
         },
         {
