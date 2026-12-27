@@ -1,5 +1,5 @@
 {
-  "updated_at": "27.12.2026 21:03",
+  "updated_at": "27.12.2026 21:04",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -223,7 +223,7 @@
           "away": "Nottm Forest",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/393.png",
           "score": "2 - 0",
-          "detail": "CANLI 75'",
+          "detail": "CANLI 76'",
           "venue": "Old Trafford",
           "events": [
             "28' Bruno Fernandes (Yellow Card)",
@@ -326,7 +326,68 @@
     },
     {
       "name": "Serie A",
-      "matches": []
+      "matches": [
+        {
+          "league": "Serie A",
+          "home": "Cagliari",
+          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/2925.png",
+          "away": "Genoa",
+          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/3263.png",
+          "score": "VS",
+          "detail": "Scheduled",
+          "venue": "Unipol Domus",
+          "events": [],
+          "live": false
+        },
+        {
+          "league": "Serie A",
+          "home": "Fiorentina",
+          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/109.png",
+          "away": "Lazio",
+          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/112.png",
+          "score": "VS",
+          "detail": "Scheduled",
+          "venue": "Stadio Artemio Franchi",
+          "events": [],
+          "live": false
+        },
+        {
+          "league": "Serie A",
+          "home": "Torino",
+          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/239.png",
+          "away": "Venezia",
+          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/17530.png",
+          "score": "VS",
+          "detail": "Scheduled",
+          "venue": "Stadio Olimpico Grande Torino",
+          "events": [],
+          "live": false
+        },
+        {
+          "league": "Serie A",
+          "home": "AS Roma",
+          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/104.png",
+          "away": "Frosinone",
+          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/4057.png",
+          "score": "VS",
+          "detail": "Scheduled",
+          "venue": "Olimpico",
+          "events": [],
+          "live": false
+        },
+        {
+          "league": "Serie A",
+          "home": "Monza",
+          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/4007.png",
+          "away": "Milan",
+          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/103.png",
+          "score": "VS",
+          "detail": "Scheduled",
+          "venue": "U-Power Stadium",
+          "events": [],
+          "live": false
+        }
+      ]
     },
     {
       "name": "Bundesliga",
