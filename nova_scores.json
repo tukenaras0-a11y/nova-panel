@@ -1,5 +1,5 @@
 {
-  "updated_at": "27.12.2026 18:08",
+  "updated_at": "27.12.2026 18:09",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -223,10 +223,11 @@
           "away": "Chelsea",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/363.png",
           "score": "0 - 1",
-          "detail": "CANLI 51'",
+          "detail": "CANLI 52'",
           "venue": "Coventry Building Society Arena",
           "events": [
-            "7' João Pedro (Goal)"
+            "7' João Pedro (Goal)",
+            "50' Malo Gusto (Yellow Card)"
           ],
           "live": true
         },
