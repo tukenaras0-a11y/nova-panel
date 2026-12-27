@@ -1,5 +1,5 @@
 {
-  "updated_at": "27.12.2026 23:05",
+  "updated_at": "27.12.2026 23:06",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -226,7 +226,8 @@
           "detail": "CANLI 49'",
           "venue": "Selhurst Park",
           "events": [
-            "9' Chris Richards (Yellow Card)"
+            "9' Chris Richards (Yellow Card)",
+            "48' Ben White (Yellow Card)"
           ],
           "live": true
         },
