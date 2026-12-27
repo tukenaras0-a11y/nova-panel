@@ -1,5 +1,5 @@
 {
-  "updated_at": "27.12.2026 21:23",
+  "updated_at": "27.12.2026 21:24",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -218,25 +218,6 @@
       "matches": [
         {
           "league": "Premier Lig",
-          "home": "Man Utd",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/360.png",
-          "away": "Nottm Forest",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/393.png",
-          "score": "2 - 0",
-          "detail": "CANLI 90'+6'",
-          "venue": "Old Trafford",
-          "events": [
-            "28' Bruno Fernandes (Yellow Card)",
-            "47' Youri Tielemans (Goal)",
-            "49' Liam Delap (Yellow Card)",
-            "51' Marcus Rashford (Goal)",
-            "54' Harry Maguire (Yellow Card)",
-            "54' Ousmane Diomande (Yellow Card)"
-          ],
-          "live": true
-        },
-        {
-          "league": "Premier Lig",
           "home": "Coventry",
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/388.png",
           "away": "Chelsea",
@@ -254,6 +235,25 @@
             "82' Gustavo Hamer (Yellow Card)",
             "90'+1' Romeo Lavia (Yellow Card)",
             "90'+7' Caleb Yirenkyi (Yellow Card)"
+          ],
+          "live": false
+        },
+        {
+          "league": "Premier Lig",
+          "home": "Man Utd",
+          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/360.png",
+          "away": "Nottm Forest",
+          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/393.png",
+          "score": "2 - 0",
+          "detail": "FT",
+          "venue": "Old Trafford",
+          "events": [
+            "28' Bruno Fernandes (Yellow Card)",
+            "47' Youri Tielemans (Goal)",
+            "49' Liam Delap (Yellow Card)",
+            "51' Marcus Rashford (Goal)",
+            "54' Harry Maguire (Yellow Card)",
+            "54' Ousmane Diomande (Yellow Card)"
           ],
           "live": false
         },
