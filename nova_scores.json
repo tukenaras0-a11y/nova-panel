@@ -1,5 +1,5 @@
 {
-  "updated_at": "27.12.2026 17:01",
+  "updated_at": "27.12.2026 17:02",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -223,7 +223,7 @@
           "away": "Chelsea",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/363.png",
           "score": "0 - 0",
-          "detail": "CANLI 1'",
+          "detail": "CANLI 2'",
           "venue": "Coventry Building Society Arena",
           "events": [],
           "live": true
