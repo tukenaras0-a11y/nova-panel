@@ -1,5 +1,5 @@
 {
-  "updated_at": "27.12.2026 18:19",
+  "updated_at": "27.12.2026 18:20",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -222,8 +222,8 @@
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/388.png",
           "away": "Chelsea",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/363.png",
-          "score": "0 - 2",
-          "detail": "CANLI 62'",
+          "score": "0 - 3",
+          "detail": "CANLI 63'",
           "venue": "Coventry Building Society Arena",
           "events": [
             "7' João Pedro (Goal)",
