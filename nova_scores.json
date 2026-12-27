@@ -1,5 +1,5 @@
 {
-  "updated_at": "27.12.2026 23:11",
+  "updated_at": "27.12.2026 23:12",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -223,13 +223,14 @@
           "away": "Arsenal",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/359.png",
           "score": "0 - 0",
-          "detail": "CANLI 54'",
+          "detail": "CANLI 55'",
           "venue": "Selhurst Park",
           "events": [
             "9' Chris Richards (Yellow Card)",
             "48' Darío Osorio (Yellow Card)",
             "48' Ben White (Yellow Card)",
-            "50' Riccardo Calafiori (Yellow Card)"
+            "50' Riccardo Calafiori (Yellow Card)",
+            "54' Max Dowman (Yellow Card)"
           ],
           "live": true
         },
