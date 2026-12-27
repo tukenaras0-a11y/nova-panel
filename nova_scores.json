@@ -1,5 +1,5 @@
 {
-  "updated_at": "27.12.2026 08:08",
+  "updated_at": "27.12.2026 08:09",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -354,23 +354,50 @@
       "matches": [
         {
           "league": "La Liga",
-          "home": "Athletic",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/93.png",
-          "away": "Betis",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/244.png",
-          "score": "2 - 1",
-          "detail": "FT",
-          "venue": "San Mamés",
-          "events": [
-            "10' Nelson Deossa (Goal)",
-            "44' Iñaki Williams (Red Card)",
-            "45'+4' Aymeric Laporte (Yellow Card)",
-            "49' Robert Navarro (Goal)",
-            "51' Junior Firpo (Yellow Card)",
-            "66' Nico Williams (Goal - Free-kick)",
-            "90'+7' Natan (Yellow Card)",
-            "90'+7' Nelson Deossa (Yellow Card)"
-          ],
+          "home": "Rayo",
+          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/101.png",
+          "away": "Atlético",
+          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/1068.png",
+          "score": "VS",
+          "detail": "Scheduled",
+          "venue": "Estadio de Vallecas",
+          "events": [],
+          "live": false
+        },
+        {
+          "league": "La Liga",
+          "home": "Levante",
+          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/1538.png",
+          "away": "Valencia",
+          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/94.png",
+          "score": "VS",
+          "detail": "Scheduled",
+          "venue": "Estadi Ciutat de València",
+          "events": [],
+          "live": false
+        },
+        {
+          "league": "La Liga",
+          "home": "Real Sociedad",
+          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/89.png",
+          "away": "Osasuna",
+          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/97.png",
+          "score": "VS",
+          "detail": "Scheduled",
+          "venue": "Reale Arena",
+          "events": [],
+          "live": false
+        },
+        {
+          "league": "La Liga",
+          "home": "Espanyol",
+          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/88.png",
+          "away": "Barcelona",
+          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/83.png",
+          "score": "VS",
+          "detail": "Scheduled",
+          "venue": "RCDE Stadium",
+          "events": [],
           "live": false
         }
       ]
@@ -380,106 +407,62 @@
       "matches": [
         {
           "league": "Serie A",
+          "home": "Cagliari",
+          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/2925.png",
+          "away": "Genoa",
+          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/3263.png",
+          "score": "VS",
+          "detail": "Scheduled",
+          "venue": "Unipol Domus",
+          "events": [],
+          "live": false
+        },
+        {
+          "league": "Serie A",
           "home": "Fiorentina",
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/109.png",
-          "away": "Bologna",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/107.png",
-          "score": "1 - 3",
-          "detail": "FT",
+          "away": "Lazio",
+          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/112.png",
+          "score": "VS",
+          "detail": "Scheduled",
           "venue": "Stadio Artemio Franchi",
-          "events": [
-            "12' Mateo Pellegrino (Goal)",
-            "19' Radu Dragusin (Yellow Card)",
-            "34' Oussama El Azzouzi (Yellow Card)",
-            "37' Viery (Yellow Card)",
-            "41' Nadir Zortea (Yellow Card)",
-            "45' Christ Inao Oulaï (Yellow Card)",
-            "51' Matteo Darmian (Goal)",
-            "54' Christ Inao Oulaï (Red Card)",
-            "59' Matteo Darmian (Yellow Card)",
-            "66' Roberto Piccoli (Penalty - Scored)",
-            "79' Juan Miranda (Yellow Card)",
-            "87' Jens Odgaard (Goal)"
-          ],
+          "events": [],
           "live": false
         },
         {
           "league": "Serie A",
           "home": "Torino",
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/239.png",
-          "away": "Cagliari",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/2925.png",
-          "score": "1 - 0",
-          "detail": "FT",
+          "away": "Venezia",
+          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/17530.png",
+          "score": "VS",
+          "detail": "Scheduled",
           "venue": "Stadio Olimpico Grande Torino",
-          "events": [
-            "11' Nathan Patterson (Yellow Card)",
-            "30' Yerry Mina (Yellow Card)",
-            "31' Rolando Mandragora (Penalty - Scored)",
-            "83' Cesare Casadei (Yellow Card)",
-            "86'  (Yellow Card)",
-            "88' Zakaria Aboukhlal (Yellow Card)",
-            "90'+1' Lucas Perri (Yellow Card)"
-          ],
+          "events": [],
           "live": false
         },
         {
           "league": "Serie A",
-          "home": "Venezia",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/17530.png",
-          "away": "Monza",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/4007.png",
-          "score": "1 - 2",
-          "detail": "FT",
-          "venue": "Stadio Pier Luigi Penzo",
-          "events": [
-            "21' Akor Adams (Goal)",
-            "27' Antoine Hainaut (Yellow Card)",
-            "28' Ebenezer Akinsanmiro (Goal)",
-            "35' Leonardo Colombo (Yellow Card)",
-            "45' Akor Adams (Yellow Card)",
-            "63' Gustavo Varela (Goal)",
-            "63' Gustavo Varela (Yellow Card)",
-            "63' Filip Stankovic (Yellow Card)",
-            "81' Juan Jesus (Yellow Card)"
-          ],
+          "home": "AS Roma",
+          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/104.png",
+          "away": "Frosinone",
+          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/4057.png",
+          "score": "VS",
+          "detail": "Scheduled",
+          "venue": "Olimpico",
+          "events": [],
           "live": false
         },
         {
           "league": "Serie A",
-          "home": "Genoa",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/3263.png",
-          "away": "Udinese",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/118.png",
-          "score": "0 - 2",
-          "detail": "FT",
-          "venue": "Stadio Luigi Ferraris",
-          "events": [
-            "24'  (Yellow Card)",
-            "68' Oier Zarraga (Goal)",
-            "77' Idrissa Gueye (Goal)",
-            "83' Oier Zarraga (Yellow Card)",
-            "90'+4' Enzo Ebosse (Yellow Card)",
-            "90'+4' Vitinha (Yellow Card)"
-          ],
-          "live": false
-        },
-        {
-          "league": "Serie A",
-          "home": "Atalanta",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/105.png",
-          "away": "Napoli",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/114.png",
-          "score": "2 - 2",
-          "detail": "FT",
-          "venue": "New Balance Arena",
-          "events": [
-            "15' Rasmus Højlund (Goal)",
-            "40' Franck Kessié (Penalty - Scored)",
-            "45'+1' Scott McTominay (Goal - Header)",
-            "55' Franck Kessié (Yellow Card)",
-            "65' Nikola Krstovic (Goal)"
-          ],
+          "home": "Monza",
+          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/4007.png",
+          "away": "Milan",
+          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/103.png",
+          "score": "VS",
+          "detail": "Scheduled",
+          "venue": "U-Power Stadium",
+          "events": [],
           "live": false
         }
       ]
