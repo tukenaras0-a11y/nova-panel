@@ -1,5 +1,5 @@
 {
-  "updated_at": "27.12.2026 23:52",
+  "updated_at": "27.12.2026 23:53",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -218,26 +218,6 @@
       "matches": [
         {
           "league": "Premier Lig",
-          "home": "C Palace",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/384.png",
-          "away": "Arsenal",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/359.png",
-          "score": "1 - 1",
-          "detail": "CANLI 90'+5'",
-          "venue": "Selhurst Park",
-          "events": [
-            "9' Chris Richards (Yellow Card)",
-            "48' Darío Osorio (Yellow Card)",
-            "48' Ben White (Yellow Card)",
-            "50' Riccardo Calafiori (Yellow Card)",
-            "54' Max Dowman (Yellow Card)",
-            "71' Kai Havertz (Goal)",
-            "80' Axel Disasi (Goal - Header)"
-          ],
-          "live": true
-        },
-        {
-          "league": "Premier Lig",
           "home": "Coventry",
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/388.png",
           "away": "Chelsea",
@@ -274,6 +254,26 @@
             "51' Marcus Rashford (Goal)",
             "54' Harry Maguire (Yellow Card)",
             "54' Ousmane Diomande (Yellow Card)"
+          ],
+          "live": false
+        },
+        {
+          "league": "Premier Lig",
+          "home": "C Palace",
+          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/384.png",
+          "away": "Arsenal",
+          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/359.png",
+          "score": "1 - 1",
+          "detail": "FT",
+          "venue": "Selhurst Park",
+          "events": [
+            "9' Chris Richards (Yellow Card)",
+            "48' Darío Osorio (Yellow Card)",
+            "48' Ben White (Yellow Card)",
+            "50' Riccardo Calafiori (Yellow Card)",
+            "54' Max Dowman (Yellow Card)",
+            "71' Kai Havertz (Goal)",
+            "80' Axel Disasi (Goal - Header)"
           ],
           "live": false
         }
