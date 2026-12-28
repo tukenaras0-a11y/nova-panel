@@ -1,5 +1,5 @@
 {
-  "updated_at": "28.12.2026 08:04",
+  "updated_at": "28.12.2026 08:05",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -218,63 +218,38 @@
       "matches": [
         {
           "league": "Premier Lig",
-          "home": "Coventry",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/388.png",
-          "away": "Chelsea",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/363.png",
-          "score": "1 - 3",
-          "detail": "FT",
-          "venue": "Coventry Building Society Arena",
-          "events": [
-            "7' João Pedro (Goal)",
-            "50' Malo Gusto (Yellow Card)",
-            "56' João Pedro (Goal)",
-            "62' João Pedro (Goal)",
-            "76' Ephron Mason-Clark (Goal)",
-            "81' Maxence Lacroix (Yellow Card)",
-            "82' Gustavo Hamer (Yellow Card)",
-            "90'+1' Romeo Lavia (Yellow Card)",
-            "90'+7' Caleb Yirenkyi (Yellow Card)"
-          ],
+          "home": "Hull",
+          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/306.png",
+          "away": "Leeds",
+          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/357.png",
+          "score": "VS",
+          "detail": "Scheduled",
+          "venue": "The MKM Stadium",
+          "events": [],
           "live": false
         },
         {
           "league": "Premier Lig",
-          "home": "Man Utd",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/360.png",
-          "away": "Nottm Forest",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/393.png",
-          "score": "2 - 0",
-          "detail": "FT",
-          "venue": "Old Trafford",
-          "events": [
-            "28' Bruno Fernandes (Yellow Card)",
-            "47' Youri Tielemans (Goal)",
-            "49' Liam Delap (Yellow Card)",
-            "51' Marcus Rashford (Goal)",
-            "54' Harry Maguire (Yellow Card)",
-            "54' Ousmane Diomande (Yellow Card)"
-          ],
+          "home": "Spurs",
+          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/367.png",
+          "away": "Brighton",
+          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/331.png",
+          "score": "VS",
+          "detail": "Scheduled",
+          "venue": "Tottenham Hotspur Stadium",
+          "events": [],
           "live": false
         },
         {
           "league": "Premier Lig",
-          "home": "C Palace",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/384.png",
-          "away": "Arsenal",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/359.png",
-          "score": "1 - 1",
-          "detail": "FT",
-          "venue": "Selhurst Park",
-          "events": [
-            "9' Chris Richards (Yellow Card)",
-            "48' Darío Osorio (Yellow Card)",
-            "48' Ben White (Yellow Card)",
-            "50' Riccardo Calafiori (Yellow Card)",
-            "54' Max Dowman (Yellow Card)",
-            "71' Kai Havertz (Goal)",
-            "80' Axel Disasi (Goal - Header)"
-          ],
+          "home": "Everton",
+          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/368.png",
+          "away": "Man City",
+          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/382.png",
+          "score": "VS",
+          "detail": "Scheduled",
+          "venue": "Hill Dickinson Stadium",
+          "events": [],
           "live": false
         }
       ]
