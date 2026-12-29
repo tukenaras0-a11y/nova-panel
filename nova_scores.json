@@ -1,5 +1,5 @@
 {
-  "updated_at": "30.12.2026 00:59",
+  "updated_at": "30.12.2026 01:01",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -223,10 +223,11 @@
           "away": "Man City",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/382.png",
           "score": "0 - 0",
-          "detail": "CANLI 85'",
+          "detail": "CANLI 86'",
           "venue": "Hill Dickinson Stadium",
           "events": [
-            "23' Jérémy Doku (Yellow Card)"
+            "23' Jérémy Doku (Yellow Card)",
+            "84' Enzo Fernández (Yellow Card)"
           ],
           "live": true
         },
