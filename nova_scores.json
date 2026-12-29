@@ -1,5 +1,5 @@
 {
-  "updated_at": "30.12.2026 00:14",
+  "updated_at": "30.12.2026 00:15",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -223,7 +223,7 @@
           "away": "Leeds",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/357.png",
           "score": "0 - 4",
-          "detail": "CANLI 84'",
+          "detail": "CANLI 85'",
           "venue": "The MKM Stadium",
           "events": [
             "5' Dominic Calvert-Lewin (Penalty - Scored)",
@@ -243,7 +243,7 @@
           "away": "Brighton",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/331.png",
           "score": "1 - 1",
-          "detail": "CANLI 88'",
+          "detail": "CANLI 89'",
           "venue": "Tottenham Hotspur Stadium",
           "events": [
             "4' Omar Marmoush (Goal)",
@@ -253,7 +253,8 @@
             "38' Ferdi Kadioglu (Yellow Card)",
             "40' Charalambos Kostoulas (Yellow Card)",
             "52' Diego Gómez (Yellow Card)",
-            "80' James Maddison (Yellow Card)"
+            "80' James Maddison (Yellow Card)",
+            "87' Pedro Porro (Yellow Card)"
           ],
           "live": true
         },
