@@ -1,5 +1,5 @@
 {
-  "updated_at": "30.12.2026 00:23",
+  "updated_at": "30.12.2026 00:24",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -218,12 +218,26 @@
       "matches": [
         {
           "league": "Premier Lig",
+          "home": "Everton",
+          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/368.png",
+          "away": "Man City",
+          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/382.png",
+          "score": "0 - 0",
+          "detail": "CANLI 50'",
+          "venue": "Hill Dickinson Stadium",
+          "events": [
+            "23' Jérémy Doku (Yellow Card)"
+          ],
+          "live": true
+        },
+        {
+          "league": "Premier Lig",
           "home": "Hull",
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/306.png",
           "away": "Leeds",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/357.png",
           "score": "0 - 5",
-          "detail": "CANLI 90'+3'",
+          "detail": "FT",
           "venue": "The MKM Stadium",
           "events": [
             "5' Dominic Calvert-Lewin (Penalty - Scored)",
@@ -235,21 +249,7 @@
             "80' Anton Stach (Goal)",
             "87' Anton Stach (Goal)"
           ],
-          "live": true
-        },
-        {
-          "league": "Premier Lig",
-          "home": "Everton",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/368.png",
-          "away": "Man City",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/382.png",
-          "score": "0 - 0",
-          "detail": "CANLI 49'",
-          "venue": "Hill Dickinson Stadium",
-          "events": [
-            "23' Jérémy Doku (Yellow Card)"
-          ],
-          "live": true
+          "live": false
         },
         {
           "league": "Premier Lig",
