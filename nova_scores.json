@@ -1,5 +1,5 @@
 {
-  "updated_at": "30.12.2026 00:19",
+  "updated_at": "30.12.2026 00:20",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -223,7 +223,7 @@
           "away": "Leeds",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/357.png",
           "score": "0 - 5",
-          "detail": "CANLI 89'",
+          "detail": "CANLI 90'",
           "venue": "The MKM Stadium",
           "events": [
             "5' Dominic Calvert-Lewin (Penalty - Scored)",
@@ -233,7 +233,7 @@
             "50' Semi Ajayi (Yellow Card)",
             "73' Matt Crooks (Yellow Card)",
             "80' Anton Stach (Goal)",
-            "87' Anton Stach (Goal - Volley)"
+            "87' Anton Stach (Goal)"
           ],
           "live": true
         },
@@ -244,7 +244,7 @@
           "away": "Brighton",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/331.png",
           "score": "1 - 1",
-          "detail": "CANLI 90'+3'",
+          "detail": "CANLI 90'+4'",
           "venue": "Tottenham Hotspur Stadium",
           "events": [
             "4' Omar Marmoush (Goal)",
@@ -267,7 +267,7 @@
           "away": "Man City",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/382.png",
           "score": "0 - 0",
-          "detail": "CANLI 45'+3'",
+          "detail": "CANLI 46'",
           "venue": "Hill Dickinson Stadium",
           "events": [
             "23' Jérémy Doku (Yellow Card)"
