@@ -1,5 +1,5 @@
 {
-  "updated_at": "29.12.2026 22:31",
+  "updated_at": "29.12.2026 22:32",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -218,27 +218,27 @@
       "matches": [
         {
           "league": "Premier Lig",
-          "home": "Spurs",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/367.png",
-          "away": "Brighton",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/331.png",
+          "home": "Hull",
+          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/306.png",
+          "away": "Leeds",
+          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/357.png",
           "score": "0 - 0",
-          "detail": "CANLI 1'",
-          "venue": "Tottenham Hotspur Stadium",
+          "detail": "CANLI 2'",
+          "venue": "The MKM Stadium",
           "events": [],
           "live": true
         },
         {
           "league": "Premier Lig",
-          "home": "Hull",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/306.png",
-          "away": "Leeds",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/357.png",
-          "score": "VS",
-          "detail": "Scheduled",
-          "venue": "The MKM Stadium",
+          "home": "Spurs",
+          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/367.png",
+          "away": "Brighton",
+          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/331.png",
+          "score": "0 - 0",
+          "detail": "CANLI 2'",
+          "venue": "Tottenham Hotspur Stadium",
           "events": [],
-          "live": false
+          "live": true
         },
         {
           "league": "Premier Lig",
