@@ -1,5 +1,5 @@
 {
-  "updated_at": "30.12.2026 00:20",
+  "updated_at": "30.12.2026 00:21",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -223,7 +223,7 @@
           "away": "Leeds",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/357.png",
           "score": "0 - 5",
-          "detail": "CANLI 90'",
+          "detail": "CANLI 90'+1'",
           "venue": "The MKM Stadium",
           "events": [
             "5' Dominic Calvert-Lewin (Penalty - Scored)",
@@ -239,12 +239,26 @@
         },
         {
           "league": "Premier Lig",
+          "home": "Everton",
+          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/368.png",
+          "away": "Man City",
+          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/382.png",
+          "score": "0 - 0",
+          "detail": "CANLI 47'",
+          "venue": "Hill Dickinson Stadium",
+          "events": [
+            "23' Jérémy Doku (Yellow Card)"
+          ],
+          "live": true
+        },
+        {
+          "league": "Premier Lig",
           "home": "Spurs",
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/367.png",
           "away": "Brighton",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/331.png",
           "score": "1 - 1",
-          "detail": "CANLI 90'+4'",
+          "detail": "FT",
           "venue": "Tottenham Hotspur Stadium",
           "events": [
             "4' Omar Marmoush (Goal)",
@@ -258,21 +272,7 @@
             "87' Pedro Porro (Yellow Card)",
             "90'+2' Mats Wieffer (Yellow Card)"
           ],
-          "live": true
-        },
-        {
-          "league": "Premier Lig",
-          "home": "Everton",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/368.png",
-          "away": "Man City",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/382.png",
-          "score": "0 - 0",
-          "detail": "CANLI 46'",
-          "venue": "Hill Dickinson Stadium",
-          "events": [
-            "23' Jérémy Doku (Yellow Card)"
-          ],
-          "live": true
+          "live": false
         }
       ]
     },
