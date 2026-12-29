@@ -1,5 +1,5 @@
 {
-  "updated_at": "29.12.2026 23:39",
+  "updated_at": "29.12.2026 23:40",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -223,13 +223,14 @@
           "away": "Leeds",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/357.png",
           "score": "0 - 3",
-          "detail": "CANLI 50'",
+          "detail": "CANLI 51'",
           "venue": "The MKM Stadium",
           "events": [
             "5' Dominic Calvert-Lewin (Penalty - Scored)",
             "25' Sorba Thomas (Yellow Card)",
             "37' James Justin (Goal)",
-            "40' Nico Elvedi (Goal - Header)"
+            "40' Nico Elvedi (Goal - Header)",
+            "50' Semi Ajayi (Yellow Card)"
           ],
           "live": true
         },
@@ -240,7 +241,7 @@
           "away": "Brighton",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/331.png",
           "score": "1 - 1",
-          "detail": "CANLI 53'",
+          "detail": "CANLI 54'",
           "venue": "Tottenham Hotspur Stadium",
           "events": [
             "4' Omar Marmoush (Goal)",
@@ -248,7 +249,8 @@
             "33' Charalambos Kostoulas (Goal - Volley)",
             "38' Omar Marmoush (Yellow Card)",
             "38' Ferdi Kadioglu (Yellow Card)",
-            "40' Charalambos Kostoulas (Yellow Card)"
+            "40' Charalambos Kostoulas (Yellow Card)",
+            "52' Diego Gómez (Yellow Card)"
           ],
           "live": true
         },
@@ -259,9 +261,11 @@
           "away": "Man City",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/382.png",
           "score": "0 - 0",
-          "detail": "CANLI 24'",
+          "detail": "CANLI 25'",
           "venue": "Hill Dickinson Stadium",
-          "events": [],
+          "events": [
+            "23' Jérémy Doku (Yellow Card)"
+          ],
           "live": true
         }
       ]
