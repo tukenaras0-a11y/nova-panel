@@ -1,5 +1,5 @@
 {
-  "updated_at": "29.12.2026 23:49",
+  "updated_at": "29.12.2026 23:50",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -223,7 +223,7 @@
           "away": "Leeds",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/357.png",
           "score": "0 - 3",
-          "detail": "CANLI 59'",
+          "detail": "CANLI 61'",
           "venue": "The MKM Stadium",
           "events": [
             "5' Dominic Calvert-Lewin (Penalty - Scored)",
@@ -241,7 +241,7 @@
           "away": "Brighton",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/331.png",
           "score": "1 - 1",
-          "detail": "CANLI 63'",
+          "detail": "CANLI 64'",
           "venue": "Tottenham Hotspur Stadium",
           "events": [
             "4' Omar Marmoush (Goal)",
@@ -261,7 +261,7 @@
           "away": "Man City",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/382.png",
           "score": "0 - 0",
-          "detail": "CANLI 33'",
+          "detail": "CANLI 35'",
           "venue": "Hill Dickinson Stadium",
           "events": [
             "23' Jérémy Doku (Yellow Card)"
