@@ -1,5 +1,5 @@
 {
-  "updated_at": "29.12.2026 22:34",
+  "updated_at": "29.12.2026 22:35",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -223,7 +223,7 @@
           "away": "Leeds",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/357.png",
           "score": "0 - 0",
-          "detail": "CANLI 4'",
+          "detail": "CANLI 5'",
           "venue": "The MKM Stadium",
           "events": [],
           "live": true
@@ -234,10 +234,12 @@
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/367.png",
           "away": "Brighton",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/331.png",
-          "score": "0 - 0",
-          "detail": "CANLI 4'",
+          "score": "1 - 0",
+          "detail": "CANLI 5'",
           "venue": "Tottenham Hotspur Stadium",
-          "events": [],
+          "events": [
+            "4' Omar Marmoush (Goal)"
+          ],
           "live": true
         },
         {
