@@ -1,5 +1,5 @@
 {
-  "updated_at": "30.12.2026 00:10",
+  "updated_at": "30.12.2026 00:11",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -243,7 +243,7 @@
           "away": "Brighton",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/331.png",
           "score": "1 - 1",
-          "detail": "CANLI 84'",
+          "detail": "CANLI 85'",
           "venue": "Tottenham Hotspur Stadium",
           "events": [
             "4' Omar Marmoush (Goal)",
