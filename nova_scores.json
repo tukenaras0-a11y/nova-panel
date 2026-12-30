@@ -1,5 +1,5 @@
 {
-  "updated_at": "31.12.2026 01:17",
+  "updated_at": "31.12.2026 01:18",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -142,31 +142,6 @@
       "matches": [
         {
           "league": "Premier Lig",
-          "home": "Aston Villa",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/362.png",
-          "away": "Liverpool",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/364.png",
-          "score": "2 - 5",
-          "detail": "CANLI 90'+7'",
-          "venue": "Villa Park",
-          "events": [
-            "21' Pau Torres (Goal)",
-            "26' John McGinn (Penalty - Scored)",
-            "40' Tyrone Mings (Red Card)",
-            "45'+5' Johan Manzambi (Yellow Card)",
-            "45'+8' Trey Nyoni (Goal)",
-            "56' Ronald Araujo (Yellow Card)",
-            "62' Alexis Mac Allister (Goal)",
-            "71' Federico Chiesa (Goal)",
-            "71' Alexis Mac Allister (Yellow Card)",
-            "85' Taylor Harwood-Bellis (Yellow Card)",
-            "87' Lewis Koumas (Goal)",
-            "89' Florian Wirtz (Goal)"
-          ],
-          "live": true
-        },
-        {
-          "league": "Premier Lig",
           "home": "Coventry",
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/388.png",
           "away": "Brentford",
@@ -266,6 +241,31 @@
             "72' Nikola Milenkovic (Yellow Card)",
             "90'+3' Dan Burn (Red Card)",
             "90'+3' Joelinton (Yellow Card)"
+          ],
+          "live": false
+        },
+        {
+          "league": "Premier Lig",
+          "home": "Aston Villa",
+          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/362.png",
+          "away": "Liverpool",
+          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/364.png",
+          "score": "2 - 5",
+          "detail": "FT",
+          "venue": "Villa Park",
+          "events": [
+            "21' Pau Torres (Goal)",
+            "26' John McGinn (Penalty - Scored)",
+            "40' Tyrone Mings (Red Card)",
+            "45'+5' Johan Manzambi (Yellow Card)",
+            "45'+8' Trey Nyoni (Goal)",
+            "56' Ronald Araujo (Yellow Card)",
+            "62' Alexis Mac Allister (Goal)",
+            "71' Federico Chiesa (Goal)",
+            "71' Alexis Mac Allister (Yellow Card)",
+            "85' Taylor Harwood-Bellis (Yellow Card)",
+            "87' Lewis Koumas (Goal)",
+            "89' Florian Wirtz (Goal)"
           ],
           "live": false
         },
