@@ -166,6 +166,18 @@
         },
         {
           "league": "Premier Lig",
+          "home": "Fulham",
+          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/370.png",
+          "away": "Arsenal",
+          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/359.png",
+          "score": "0 - 0",
+          "detail": "CANLI 1'",
+          "venue": "Craven Cottage",
+          "events": [],
+          "live": true
+        },
+        {
+          "league": "Premier Lig",
           "home": "Man Utd",
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/360.png",
           "away": "Sunderland",
@@ -178,27 +190,15 @@
         },
         {
           "league": "Premier Lig",
-          "home": "Fulham",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/370.png",
-          "away": "Arsenal",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/359.png",
-          "score": "VS",
-          "detail": "Scheduled",
-          "venue": "Craven Cottage",
-          "events": [],
-          "live": false
-        },
-        {
-          "league": "Premier Lig",
           "home": "Newcastle",
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/361.png",
           "away": "Nottm Forest",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/393.png",
-          "score": "VS",
-          "detail": "Scheduled",
+          "score": "0 - 0",
+          "detail": "CANLI 1'",
           "venue": "St. James' Park",
           "events": [],
-          "live": false
+          "live": true
         },
         {
           "league": "Premier Lig",
