@@ -1,5 +1,5 @@
 {
-  "updated_at": "30.12.2026 23:55",
+  "updated_at": "30.12.2026 23:56",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -164,7 +164,7 @@
           "away": "Bournemouth",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/349.png",
           "score": "0 - 0",
-          "detail": "CANLI 62'",
+          "detail": "CANLI 63'",
           "venue": "Selhurst Park",
           "events": [
             "5' James Hill (Yellow Card)",
@@ -181,7 +181,7 @@
           "away": "Arsenal",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/359.png",
           "score": "1 - 2",
-          "detail": "CANLI 67'",
+          "detail": "CANLI 68'",
           "venue": "Craven Cottage",
           "events": [
             "12' Calvin Bassey (Goal)",
@@ -216,7 +216,7 @@
           "away": "Nottm Forest",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/393.png",
           "score": "2 - 2",
-          "detail": "CANLI 66'",
+          "detail": "CANLI 67'",
           "venue": "St. James' Park",
           "events": [
             "10' Harvey Barnes (Goal)",
@@ -235,12 +235,11 @@
           "away": "Liverpool",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/364.png",
           "score": "2 - 0",
-          "detail": "CANLI 39'",
+          "detail": "CANLI 40'",
           "venue": "Villa Park",
           "events": [
             "21' Pau Torres (Goal)",
-            "26' John McGinn (Penalty - Scored)",
-            "38' Tyrone Mings (Yellow Card)"
+            "26' John McGinn (Penalty - Scored)"
           ],
           "live": true
         },
