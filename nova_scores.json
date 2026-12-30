@@ -1,5 +1,5 @@
 {
-  "updated_at": "31.12.2026 01:06",
+  "updated_at": "31.12.2026 01:07",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -147,7 +147,7 @@
           "away": "Liverpool",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/364.png",
           "score": "2 - 3",
-          "detail": "CANLI 86'",
+          "detail": "CANLI 87'",
           "venue": "Villa Park",
           "events": [
             "21' Pau Torres (Goal)",
@@ -160,27 +160,6 @@
             "71' Federico Chiesa (Goal - Volley)",
             "71' Alexis Mac Allister (Yellow Card)",
             "85' Taylor Harwood-Bellis (Yellow Card)"
-          ],
-          "live": true
-        },
-        {
-          "league": "Premier Lig",
-          "home": "Ipswich",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/373.png",
-          "away": "Chelsea",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/363.png",
-          "score": "0 - 4",
-          "detail": "CANLI 90'+5'",
-          "venue": "Portman Road",
-          "events": [
-            "31' Pep Chavarría (Yellow Card)",
-            "37' Moisés Caicedo (Goal - Header)",
-            "50' Moisés Caicedo (Goal)",
-            "53' Moisés Caicedo (Yellow Card)",
-            "78' Morgan Rogers (Goal)",
-            "82' Fatawu Issahaku (Yellow Card)",
-            "83' João Pedro (Goal - Header)",
-            "90' Marcelino Núñez (Yellow Card)"
           ],
           "live": true
         },
@@ -285,6 +264,27 @@
             "72' Nikola Milenkovic (Yellow Card)",
             "90'+3' Dan Burn (Red Card)",
             "90'+3' Joelinton (Yellow Card)"
+          ],
+          "live": false
+        },
+        {
+          "league": "Premier Lig",
+          "home": "Ipswich",
+          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/373.png",
+          "away": "Chelsea",
+          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/363.png",
+          "score": "0 - 4",
+          "detail": "FT",
+          "venue": "Portman Road",
+          "events": [
+            "31' Pep Chavarría (Yellow Card)",
+            "37' Moisés Caicedo (Goal - Header)",
+            "50' Moisés Caicedo (Goal)",
+            "53' Moisés Caicedo (Yellow Card)",
+            "78' Morgan Rogers (Goal)",
+            "82' Fatawu Issahaku (Yellow Card)",
+            "83' João Pedro (Goal - Header)",
+            "90' Marcelino Núñez (Yellow Card)"
           ],
           "live": false
         }
