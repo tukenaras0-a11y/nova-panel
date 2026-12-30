@@ -1,5 +1,5 @@
 {
-  "updated_at": "31.12.2026 00:49",
+  "updated_at": "31.12.2026 00:50",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -147,7 +147,7 @@
           "away": "Liverpool",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/364.png",
           "score": "2 - 2",
-          "detail": "CANLI 69'",
+          "detail": "CANLI 70'",
           "venue": "Villa Park",
           "events": [
             "21' Pau Torres (Goal)",
@@ -167,7 +167,7 @@
           "away": "Chelsea",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/363.png",
           "score": "0 - 2",
-          "detail": "CANLI 77'",
+          "detail": "CANLI 78'",
           "venue": "Portman Road",
           "events": [
             "31' Pep Chavarría (Yellow Card)",
