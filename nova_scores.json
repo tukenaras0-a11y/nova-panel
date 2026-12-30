@@ -1,5 +1,5 @@
 {
-  "updated_at": "30.12.2026 23:30",
+  "updated_at": "30.12.2026 23:31",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -231,7 +231,7 @@
           "away": "Liverpool",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/364.png",
           "score": "0 - 0",
-          "detail": "CANLI 14'",
+          "detail": "CANLI 15'",
           "venue": "Villa Park",
           "events": [],
           "live": true
