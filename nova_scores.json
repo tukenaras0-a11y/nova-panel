@@ -1,5 +1,5 @@
 {
-  "updated_at": "31.12.2026 00:05",
+  "updated_at": "31.12.2026 00:06",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -147,7 +147,7 @@
           "away": "Brentford",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/337.png",
           "score": "1 - 2",
-          "detail": "CANLI 75'",
+          "detail": "CANLI 76'",
           "venue": "Coventry Building Society Arena",
           "events": [
             "5' Jaidon Anthony (Goal)",
@@ -182,7 +182,7 @@
           "away": "Arsenal",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/359.png",
           "score": "1 - 2",
-          "detail": "CANLI 78'",
+          "detail": "CANLI 79'",
           "venue": "Craven Cottage",
           "events": [
             "12' Calvin Bassey (Goal)",
@@ -198,7 +198,7 @@
           "away": "Sunderland",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/366.png",
           "score": "2 - 0",
-          "detail": "CANLI 76'",
+          "detail": "CANLI 77'",
           "venue": "Old Trafford",
           "events": [
             "2' Marcus Rashford (Goal)",
@@ -239,7 +239,7 @@
           "away": "Liverpool",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/364.png",
           "score": "2 - 0",
-          "detail": "CANLI 45'+4'",
+          "detail": "CANLI 45'+5'",
           "venue": "Villa Park",
           "events": [
             "21' Pau Torres (Goal)",
