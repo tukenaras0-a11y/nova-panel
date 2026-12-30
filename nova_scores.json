@@ -1,5 +1,5 @@
 {
-  "updated_at": "31.12.2026 01:05",
+  "updated_at": "31.12.2026 01:06",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -147,7 +147,7 @@
           "away": "Liverpool",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/364.png",
           "score": "2 - 3",
-          "detail": "CANLI 85'",
+          "detail": "CANLI 86'",
           "venue": "Villa Park",
           "events": [
             "21' Pau Torres (Goal)",
@@ -158,7 +158,8 @@
             "56' Ronald Araujo (Yellow Card)",
             "62' Alexis Mac Allister (Goal)",
             "71' Federico Chiesa (Goal - Volley)",
-            "71' Alexis Mac Allister (Yellow Card)"
+            "71' Alexis Mac Allister (Yellow Card)",
+            "85' Taylor Harwood-Bellis (Yellow Card)"
           ],
           "live": true
         },
@@ -169,7 +170,7 @@
           "away": "Chelsea",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/363.png",
           "score": "0 - 4",
-          "detail": "CANLI 90'+3'",
+          "detail": "CANLI 90'+5'",
           "venue": "Portman Road",
           "events": [
             "31' Pep Chavarría (Yellow Card)",
