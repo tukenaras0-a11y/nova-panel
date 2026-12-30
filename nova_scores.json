@@ -1,5 +1,5 @@
 {
-  "updated_at": "31.12.2026 00:06",
+  "updated_at": "31.12.2026 00:07",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -147,14 +147,15 @@
           "away": "Brentford",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/337.png",
           "score": "1 - 2",
-          "detail": "CANLI 76'",
+          "detail": "CANLI 77'",
           "venue": "Coventry Building Society Arena",
           "events": [
             "5' Jaidon Anthony (Goal)",
             "10' Frank Onyeka (Yellow Card)",
             "27' Jack Rudoni (Goal)",
             "45' Igor Thiago (Penalty - Scored)",
-            "66' Frank Onyeka (Red Card)"
+            "66' Frank Onyeka (Red Card)",
+            "76' Stephen Mfuni (Yellow Card)"
           ],
           "live": true
         },
@@ -164,14 +165,15 @@
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/384.png",
           "away": "Bournemouth",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/349.png",
-          "score": "0 - 0",
-          "detail": "CANLI 72'",
+          "score": "0 - 1",
+          "detail": "CANLI 73'",
           "venue": "Selhurst Park",
           "events": [
             "5' James Hill (Yellow Card)",
             "13' Axel Disasi (Yellow Card)",
             "26' Daichi Kamada (Yellow Card)",
-            "45'+4' Ryan Christie (Yellow Card)"
+            "45'+4' Ryan Christie (Yellow Card)",
+            "72' David Brooks (Goal - Volley)"
           ],
           "live": true
         },
@@ -182,7 +184,7 @@
           "away": "Arsenal",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/359.png",
           "score": "1 - 2",
-          "detail": "CANLI 79'",
+          "detail": "CANLI 80'",
           "venue": "Craven Cottage",
           "events": [
             "12' Calvin Bassey (Goal)",
@@ -198,7 +200,7 @@
           "away": "Sunderland",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/366.png",
           "score": "2 - 0",
-          "detail": "CANLI 77'",
+          "detail": "CANLI 78'",
           "venue": "Old Trafford",
           "events": [
             "2' Marcus Rashford (Goal)",
@@ -219,7 +221,7 @@
           "away": "Nottm Forest",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/393.png",
           "score": "2 - 2",
-          "detail": "CANLI 77'",
+          "detail": "CANLI 78'",
           "venue": "St. James' Park",
           "events": [
             "10' Harvey Barnes (Goal)",
@@ -239,12 +241,13 @@
           "away": "Liverpool",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/364.png",
           "score": "2 - 0",
-          "detail": "CANLI 45'+5'",
+          "detail": "CANLI 45'+6'",
           "venue": "Villa Park",
           "events": [
             "21' Pau Torres (Goal)",
             "26' John McGinn (Penalty - Scored)",
-            "40' Tyrone Mings (Red Card)"
+            "40' Tyrone Mings (Red Card)",
+            "45'+5' Johan Manzambi (Yellow Card)"
           ],
           "live": true
         },
