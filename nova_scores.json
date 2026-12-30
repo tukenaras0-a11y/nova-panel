@@ -1,5 +1,5 @@
 {
-  "updated_at": "30.12.2026 08:08",
+  "updated_at": "30.12.2026 08:09",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -29,186 +29,110 @@
       "matches": [
         {
           "league": "Şampiyonlar Ligi",
-          "home": "Betis",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/244.png",
-          "away": "Como",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/2572.png",
-          "score": "0 - 0",
-          "detail": "FT",
-          "venue": "Estadio La Cartuja",
-          "events": [
-            "24' Aitor Ruibal (Yellow Card)",
-            "43' Nico Paz (Yellow Card)",
-            "55' Assane Diao (Yellow Card)",
-            "74' Ivan Smolcic (Yellow Card)",
-            "79' Abde Ezzalzouli (Yellow Card)",
-            "90'+3' Cucho Hernández (Yellow Card)",
-            "90'+7' Facundo Bernal (Yellow Card)"
-          ],
-          "live": false
-        },
-        {
-          "league": "Şampiyonlar Ligi",
-          "home": "S Bratislava",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/521.png",
-          "away": "Shakhtar",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/493.png",
-          "score": "0 - 3",
-          "detail": "FT",
-          "venue": "Národny Futbalovy Stadión",
-          "events": [
-            "4' Alisson Santana (Goal)",
-            "44' Alisson Santana (Yellow Card)",
-            "55' Marlon Gomes (Goal - Header)",
-            "59' Luca Meirelles (Goal)"
-          ],
-          "live": false
-        },
-        {
-          "league": "Şampiyonlar Ligi",
-          "home": "Arsenal",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/359.png",
-          "away": "Real Madrid",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/86.png",
-          "score": "2 - 4",
-          "detail": "FT",
-          "venue": "Emirates Stadium",
-          "events": [
-            "2' Kylian Mbappé (Goal)",
-            "4' Yan Diomande (Goal)",
-            "13' Martin Ødegaard (Goal)",
-            "19' Kylian Mbappé (Goal)",
-            "25' Myles Lewis-Skelly (Yellow Card)",
-            "38' Viktor Gyökeres (Goal - Header)",
-            "41' Aurélien Tchouaméni (Yellow Card)",
-            "45'+3' Jude Bellingham (Goal - Volley)",
-            "60' Bruno Guimarães (Yellow Card)",
-            "64' Martin Ødegaard (Yellow Card)",
-            "90'+1' Ibrahima Konaté (Yellow Card)"
-          ],
-          "live": false
-        },
-        {
-          "league": "Şampiyonlar Ligi",
-          "home": "Dortmund",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/124.png",
-          "away": "Inter Milan",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/110.png",
-          "score": "2 - 1",
-          "detail": "FT",
-          "venue": "Signal Iduna Park",
-          "events": [
-            "42' Manuel Akanji (Yellow Card)",
-            "44' Federico Dimarco (Goal)",
-            "45'+2' Joey Veerman (Yellow Card)",
-            "60' Josep Martínez (Yellow Card)",
-            "63' Nicolò Barella (Yellow Card)",
-            "63' Serhou Guirassy (Penalty - Scored)",
-            "90'+5' Maximilian Beier (Goal)"
-          ],
-          "live": false
-        },
-        {
-          "league": "Şampiyonlar Ligi",
-          "home": "LASK Linz",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/4411.png",
-          "away": "Fenerbahce",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/436.png",
-          "score": "2 - 2",
-          "detail": "FT",
-          "venue": "Raiffeisen Arena (Linz)",
-          "events": [
-            "26' Matteo Guendouzi (Goal)",
-            "32' Melayro Bogarde (Yellow Card)",
-            "37' Alemão (Yellow Card)",
-            "45' Yvan Dibango (Yellow Card)",
-            "58' Samuel Adeniran (Goal)",
-            "62'  (Yellow Card)",
-            "76' Mason Greenwood (Goal)",
-            "79' Matteo Guendouzi (Yellow Card)",
-            "83' Christoph Lang (Goal)",
-            "90' Archie Brown (Yellow Card)"
-          ],
-          "live": false
-        },
-        {
-          "league": "Şampiyonlar Ligi",
-          "home": "Lens",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/175.png",
-          "away": "Bodo/Glimt",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/2980.png",
-          "score": "4 - 0",
-          "detail": "FT",
-          "venue": "Stade Bollaert-Delelis",
-          "events": [
-            "20' Florian Thauvin (Goal)",
-            "34' Franjo Ivanovic (Goal - Header)",
-            "39' Odin Bjørtuft (Yellow Card)",
-            "61' Andrija Bulatovic (Goal)",
-            "68' Florian Thauvin (Goal)"
-          ],
-          "live": false
-        },
-        {
-          "league": "Şampiyonlar Ligi",
-          "home": "Liverpool",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/364.png",
-          "away": "FC Porto",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/437.png",
-          "score": "1 - 2",
-          "detail": "FT",
-          "venue": "Anfield",
-          "events": [
-            "16' Jérémy Jacquet (Yellow Card)",
-            "39' Pablo Rosario (Yellow Card)",
-            "60' Florian Wirtz (Goal)",
-            "64' Rio Ngumoha (Yellow Card)",
-            "73' Jakub Kiwior (Yellow Card)",
-            "78' Alberto Costa (Yellow Card)",
-            "80' Pepê (Goal)",
-            "89' Borja Sainz (Goal - Volley)",
-            "90' Borja Sainz (Yellow Card)",
-            "90' Alisson Becker (Yellow Card)"
-          ],
-          "live": false
-        },
-        {
-          "league": "Şampiyonlar Ligi",
-          "home": "PSV",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/148.png",
+          "home": "Bodo/Glimt",
+          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/2980.png",
           "away": "Atlético",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/1068.png",
-          "score": "1 - 1",
-          "detail": "FT",
-          "venue": "Philips Stadion",
-          "events": [
-            "19' Matej Kovár (Yellow Card)",
-            "20' Alejandro Grimaldo (Penalty - Scored)",
-            "38' Ruben Van Bommel (Yellow Card)",
-            "68' Pablo Barrios (Yellow Card)",
-            "71' Giuliano Simeone (Yellow Card)",
-            "85' Ricardo Pepi (Goal)",
-            "90'+4' Sergiño Dest (Yellow Card)"
-          ],
+          "score": "VS",
+          "detail": "Scheduled",
+          "venue": "Aspmyra Stadion",
+          "events": [],
+          "live": false
+        },
+        {
+          "league": "Şampiyonlar Ligi",
+          "home": "Galatasaray",
+          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/432.png",
+          "away": "Feyenoord",
+          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/142.png",
+          "score": "VS",
+          "detail": "Scheduled",
+          "venue": "RAMS Park",
+          "events": [],
+          "live": false
+        },
+        {
+          "league": "Şampiyonlar Ligi",
+          "home": "AEK Athens",
+          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/887.png",
+          "away": "AS Roma",
+          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/104.png",
+          "score": "VS",
+          "detail": "Scheduled",
+          "venue": "OPAP Arena",
+          "events": [],
+          "live": false
+        },
+        {
+          "league": "Şampiyonlar Ligi",
+          "home": "Aston Villa",
+          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/362.png",
+          "away": "Dortmund",
+          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/124.png",
+          "score": "VS",
+          "detail": "Scheduled",
+          "venue": "Villa Park",
+          "events": [],
+          "live": false
+        },
+        {
+          "league": "Şampiyonlar Ligi",
+          "home": "FC Porto",
+          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/437.png",
+          "away": "Slavia Prague",
+          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/494.png",
+          "score": "VS",
+          "detail": "Scheduled",
+          "venue": "Estádio do Dragão",
+          "events": [],
+          "live": false
+        },
+        {
+          "league": "Şampiyonlar Ligi",
+          "home": "Inter Milan",
+          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/110.png",
+          "away": "Liverpool",
+          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/364.png",
+          "score": "VS",
+          "detail": "Scheduled",
+          "venue": "San Siro",
+          "events": [],
+          "live": false
+        },
+        {
+          "league": "Şampiyonlar Ligi",
+          "home": "Lille",
+          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/166.png",
+          "away": "S Bratislava",
+          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/521.png",
+          "score": "VS",
+          "detail": "Scheduled",
+          "venue": "Decathlon Arena - Stade Pierre-Mauroy",
+          "events": [],
+          "live": false
+        },
+        {
+          "league": "Şampiyonlar Ligi",
+          "home": "Real Madrid",
+          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/86.png",
+          "away": "LASK Linz",
+          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/4411.png",
+          "score": "VS",
+          "detail": "Scheduled",
+          "venue": "Santiago Bernabéu",
+          "events": [],
           "live": false
         },
         {
           "league": "Şampiyonlar Ligi",
           "home": "Stuttgart",
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/134.png",
-          "away": "Lille",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/166.png",
-          "score": "0 - 1",
-          "detail": "FT",
+          "away": "Club Brugge",
+          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/570.png",
+          "score": "VS",
+          "detail": "Scheduled",
           "venue": "MHPArena",
-          "events": [
-            "3' Ayase Ueda (Goal)",
-            "41' Josha Vagnoman (Yellow Card)",
-            "44' Nikolas Nartey (Yellow Card)",
-            "72' Nathan Ngoy (Yellow Card)",
-            "73' Alexsandro (Yellow Card)",
-            "75' Romain Perraud (Yellow Card)"
-          ],
+          "events": [],
           "live": false
         }
       ]
@@ -400,64 +324,14 @@
       "matches": [
         {
           "league": "Bundesliga",
-          "home": "Freiburg",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/126.png",
-          "away": "Stuttgart",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/134.png",
-          "score": "2 - 1",
-          "detail": "FT",
-          "venue": "Europa-Park Stadion",
-          "events": [
-            "16' Yuito Suzuki (Goal)",
-            "36' Angelo Stiller (Yellow Card)",
-            "48' Maximilian Mittelstädt (Goal)",
-            "89' Angelo Stiller (Red Card)",
-            "90'+4' Keisuke Goto (Goal - Header)"
-          ],
-          "live": false
-        },
-        {
-          "league": "Bundesliga",
-          "home": "Union Berlin",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/598.png",
-          "away": "Hoffenheim",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/7911.png",
-          "score": "1 - 5",
-          "detail": "FT",
-          "venue": "Stadion An der Alten Försterei",
-          "events": [
-            "6' Adam Daghim (Goal)",
-            "14' Adam Hlozek (Goal)",
-            "43' Adam Daghim (Goal)",
-            "47' Bambasé Conté (Yellow Card)",
-            "52' Zeno Van Den Bosch (Yellow Card)",
-            "63' András Schäfer (Yellow Card)",
-            "64' Vladimír Coufal (Goal - Free-kick)",
-            "69' Christopher Trimmel (Yellow Card)",
-            "74' Koki Machida (Yellow Card)",
-            "79' Leopold Querfeld (Goal - Header)",
-            "90' Valentin Lässig (Goal)"
-          ],
-          "live": false
-        },
-        {
-          "league": "Bundesliga",
-          "home": "Schalke",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/133.png",
-          "away": "Gladbach",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/268.png",
-          "score": "2 - 1",
-          "detail": "FT",
-          "venue": "Veltins Arena",
-          "events": [
-            "17' Florian Neuhaus (Yellow Card)",
-            "30' Hwang Hee-Chan (Goal)",
-            "33' Adrian Gantenbein (Yellow Card)",
-            "50' Tim Kleindienst (Goal)",
-            "56' Zento Uno (Yellow Card)",
-            "90'+2' Mert Can Ayhan (Yellow Card)",
-            "90'+4' Mert Can Ayhan (Goal - Header)"
-          ],
+          "home": "Dortmund",
+          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/124.png",
+          "away": "Mainz",
+          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/2950.png",
+          "score": "VS",
+          "detail": "Scheduled",
+          "venue": "Signal Iduna Park",
+          "events": [],
           "live": false
         }
       ]
