@@ -1,5 +1,5 @@
 {
-  "updated_at": "30.12.2026 22:29",
+  "updated_at": "30.12.2026 22:31",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -146,11 +146,11 @@
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/388.png",
           "away": "Brentford",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/337.png",
-          "score": "VS",
-          "detail": "Scheduled",
+          "score": "0 - 0",
+          "detail": "CANLI 1'",
           "venue": "Coventry Building Society Arena",
           "events": [],
-          "live": false
+          "live": true
         },
         {
           "league": "Premier Lig",
@@ -158,11 +158,23 @@
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/384.png",
           "away": "Bournemouth",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/349.png",
-          "score": "VS",
-          "detail": "Scheduled",
+          "score": "0 - 0",
+          "detail": "CANLI 1'",
           "venue": "Selhurst Park",
           "events": [],
-          "live": false
+          "live": true
+        },
+        {
+          "league": "Premier Lig",
+          "home": "Man Utd",
+          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/360.png",
+          "away": "Sunderland",
+          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/366.png",
+          "score": "0 - 0",
+          "detail": "CANLI 1'",
+          "venue": "Old Trafford",
+          "events": [],
+          "live": true
         },
         {
           "league": "Premier Lig",
@@ -173,18 +185,6 @@
           "score": "VS",
           "detail": "Scheduled",
           "venue": "Craven Cottage",
-          "events": [],
-          "live": false
-        },
-        {
-          "league": "Premier Lig",
-          "home": "Man Utd",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/360.png",
-          "away": "Sunderland",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/366.png",
-          "score": "VS",
-          "detail": "Scheduled",
-          "venue": "Old Trafford",
           "events": [],
           "live": false
         },
