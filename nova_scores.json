@@ -1,5 +1,5 @@
 {
-  "updated_at": "31.12.2026 00:42",
+  "updated_at": "31.12.2026 00:43",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -146,8 +146,8 @@
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/362.png",
           "away": "Liverpool",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/364.png",
-          "score": "2 - 1",
-          "detail": "CANLI 62'",
+          "score": "2 - 2",
+          "detail": "CANLI 63'",
           "venue": "Villa Park",
           "events": [
             "21' Pau Torres (Goal)",
@@ -155,7 +155,8 @@
             "40' Tyrone Mings (Red Card)",
             "45'+5' Johan Manzambi (Yellow Card)",
             "45'+8' Trey Nyoni (Goal)",
-            "56' Ronald Araujo (Yellow Card)"
+            "56' Ronald Araujo (Yellow Card)",
+            "62' Alexis Mac Allister (Goal)"
           ],
           "live": true
         },
@@ -166,7 +167,7 @@
           "away": "Chelsea",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/363.png",
           "score": "0 - 2",
-          "detail": "CANLI 70'",
+          "detail": "CANLI 71'",
           "venue": "Portman Road",
           "events": [
             "31' Pep Chavarría (Yellow Card)",
