@@ -1,5 +1,5 @@
 {
-  "updated_at": "31.12.2026 00:29",
+  "updated_at": "31.12.2026 00:30",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -142,32 +142,12 @@
       "matches": [
         {
           "league": "Premier Lig",
-          "home": "C Palace",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/384.png",
-          "away": "Bournemouth",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/349.png",
-          "score": "0 - 2",
-          "detail": "CANLI 90'+6'",
-          "venue": "Selhurst Park",
-          "events": [
-            "5' James Hill (Yellow Card)",
-            "13' Axel Disasi (Yellow Card)",
-            "26' Daichi Kamada (Yellow Card)",
-            "45'+4' Ryan Christie (Yellow Card)",
-            "72' David Brooks (Goal)",
-            "90'+2' Justin Kluivert (Penalty - Scored)",
-            "90'+3' Dean Henderson (Yellow Card)"
-          ],
-          "live": true
-        },
-        {
-          "league": "Premier Lig",
           "home": "Aston Villa",
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/362.png",
           "away": "Liverpool",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/364.png",
           "score": "2 - 1",
-          "detail": "CANLI 49'",
+          "detail": "CANLI 51'",
           "venue": "Villa Park",
           "events": [
             "21' Pau Torres (Goal)",
@@ -185,7 +165,7 @@
           "away": "Chelsea",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/363.png",
           "score": "0 - 2",
-          "detail": "CANLI 57'",
+          "detail": "CANLI 58'",
           "venue": "Portman Road",
           "events": [
             "31' Pep Chavarría (Yellow Card)",
@@ -213,6 +193,27 @@
             "76' Stephen Mfuni (Yellow Card)",
             "83' Michael Kayode (Yellow Card)",
             "87' Fábio Carvalho (Goal)"
+          ],
+          "live": false
+        },
+        {
+          "league": "Premier Lig",
+          "home": "C Palace",
+          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/384.png",
+          "away": "Bournemouth",
+          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/349.png",
+          "score": "0 - 2",
+          "detail": "FT",
+          "venue": "Selhurst Park",
+          "events": [
+            "5' James Hill (Yellow Card)",
+            "13' Axel Disasi (Yellow Card)",
+            "26' Daichi Kamada (Yellow Card)",
+            "45'+4' Ryan Christie (Yellow Card)",
+            "72' David Brooks (Goal)",
+            "90'+2' Justin Kluivert (Penalty - Scored)",
+            "90'+3' Dean Henderson (Yellow Card)",
+            "90'+5' Chris Richards (Yellow Card)"
           ],
           "live": false
         },
