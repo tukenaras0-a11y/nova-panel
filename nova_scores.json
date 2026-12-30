@@ -1,5 +1,5 @@
 {
-  "updated_at": "31.12.2026 01:14",
+  "updated_at": "31.12.2026 01:15",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -147,7 +147,7 @@
           "away": "Liverpool",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/364.png",
           "score": "2 - 5",
-          "detail": "CANLI 90'+4'",
+          "detail": "CANLI 90'+5'",
           "venue": "Villa Park",
           "events": [
             "21' Pau Torres (Goal)",
