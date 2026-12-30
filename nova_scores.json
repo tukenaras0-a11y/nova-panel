@@ -1,5 +1,5 @@
 {
-  "updated_at": "30.12.2026 23:51",
+  "updated_at": "30.12.2026 23:52",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -147,7 +147,7 @@
           "away": "Brentford",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/337.png",
           "score": "1 - 2",
-          "detail": "CANLI 61'",
+          "detail": "CANLI 62'",
           "venue": "Coventry Building Society Arena",
           "events": [
             "5' Jaidon Anthony (Goal)",
@@ -164,7 +164,7 @@
           "away": "Bournemouth",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/349.png",
           "score": "0 - 0",
-          "detail": "CANLI 57'",
+          "detail": "CANLI 58'",
           "venue": "Selhurst Park",
           "events": [
             "5' James Hill (Yellow Card)",
@@ -181,7 +181,7 @@
           "away": "Arsenal",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/359.png",
           "score": "1 - 2",
-          "detail": "CANLI 63'",
+          "detail": "CANLI 64'",
           "venue": "Craven Cottage",
           "events": [
             "12' Calvin Bassey (Goal)",
@@ -197,7 +197,7 @@
           "away": "Sunderland",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/366.png",
           "score": "1 - 0",
-          "detail": "CANLI 62'",
+          "detail": "CANLI 63'",
           "venue": "Old Trafford",
           "events": [
             "2' Marcus Rashford (Goal)",
@@ -214,15 +214,16 @@
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/361.png",
           "away": "Nottm Forest",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/393.png",
-          "score": "2 - 1",
-          "detail": "CANLI 62'",
+          "score": "2 - 2",
+          "detail": "CANLI 63'",
           "venue": "St. James' Park",
           "events": [
             "10' Harvey Barnes (Goal)",
             "20' Harvey Barnes (Goal - Header)",
             "23' Liam Delap (Yellow Card)",
             "39' Malick Thiaw (Yellow Card)",
-            "49' Liam Delap (Goal)"
+            "49' Liam Delap (Goal)",
+            "62' Morgan Gibbs-White (Goal)"
           ],
           "live": true
         },
@@ -233,7 +234,7 @@
           "away": "Liverpool",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/364.png",
           "score": "2 - 0",
-          "detail": "CANLI 35'",
+          "detail": "CANLI 36'",
           "venue": "Villa Park",
           "events": [
             "21' Pau Torres (Goal)",
@@ -248,7 +249,7 @@
           "away": "Chelsea",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/363.png",
           "score": "0 - 0",
-          "detail": "CANLI 36'",
+          "detail": "CANLI 37'",
           "venue": "Portman Road",
           "events": [
             "31' Pep Chavarría (Yellow Card)"
