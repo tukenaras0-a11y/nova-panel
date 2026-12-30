@@ -1,5 +1,5 @@
 {
-  "updated_at": "31.12.2026 00:12",
+  "updated_at": "31.12.2026 00:13",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -147,7 +147,7 @@
           "away": "Brentford",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/337.png",
           "score": "1 - 2",
-          "detail": "CANLI 82'",
+          "detail": "CANLI 83'",
           "venue": "Coventry Building Society Arena",
           "events": [
             "5' Jaidon Anthony (Goal)",
@@ -166,7 +166,7 @@
           "away": "Bournemouth",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/349.png",
           "score": "0 - 1",
-          "detail": "CANLI 79'",
+          "detail": "CANLI 80'",
           "venue": "Selhurst Park",
           "events": [
             "5' James Hill (Yellow Card)",
@@ -184,7 +184,7 @@
           "away": "Arsenal",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/359.png",
           "score": "1 - 2",
-          "detail": "CANLI 85'",
+          "detail": "CANLI 86'",
           "venue": "Craven Cottage",
           "events": [
             "12' Calvin Bassey (Goal)",
@@ -201,7 +201,7 @@
           "away": "Sunderland",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/366.png",
           "score": "2 - 0",
-          "detail": "CANLI 83'",
+          "detail": "CANLI 84'",
           "venue": "Old Trafford",
           "events": [
             "2' Marcus Rashford (Goal)",
@@ -211,7 +211,8 @@
             "58' Andrey Santos (Yellow Card)",
             "64' Luke O'Nien (Yellow Card)",
             "67' Bruno Fernandes (Goal)",
-            "67' Amad Diallo (Yellow Card)"
+            "67' Amad Diallo (Yellow Card)",
+            "83' Patrick Dorgu (Yellow Card)"
           ],
           "live": true
         },
@@ -222,7 +223,7 @@
           "away": "Nottm Forest",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/393.png",
           "score": "2 - 2",
-          "detail": "CANLI 83'",
+          "detail": "CANLI 84'",
           "venue": "St. James' Park",
           "events": [
             "10' Harvey Barnes (Goal)",
