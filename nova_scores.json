@@ -1,5 +1,5 @@
 {
-  "updated_at": "30.12.2026 23:53",
+  "updated_at": "30.12.2026 23:54",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -147,7 +147,7 @@
           "away": "Brentford",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/337.png",
           "score": "1 - 2",
-          "detail": "CANLI 63'",
+          "detail": "CANLI 65'",
           "venue": "Coventry Building Society Arena",
           "events": [
             "5' Jaidon Anthony (Goal)",
@@ -164,7 +164,7 @@
           "away": "Bournemouth",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/349.png",
           "score": "0 - 0",
-          "detail": "CANLI 59'",
+          "detail": "CANLI 61'",
           "venue": "Selhurst Park",
           "events": [
             "5' James Hill (Yellow Card)",
@@ -181,7 +181,7 @@
           "away": "Arsenal",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/359.png",
           "score": "1 - 2",
-          "detail": "CANLI 65'",
+          "detail": "CANLI 66'",
           "venue": "Craven Cottage",
           "events": [
             "12' Calvin Bassey (Goal)",
@@ -197,14 +197,15 @@
           "away": "Sunderland",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/366.png",
           "score": "1 - 0",
-          "detail": "CANLI 64'",
+          "detail": "CANLI 66'",
           "venue": "Old Trafford",
           "events": [
             "2' Marcus Rashford (Goal)",
             "26' Bryan Mbeumo (Yellow Card)",
             "32' Jocelin Ta Bi (Yellow Card)",
             "34' Luke Shaw (Yellow Card)",
-            "58' Andrey Santos (Yellow Card)"
+            "58' Andrey Santos (Yellow Card)",
+            "64' Luke O'Nien (Yellow Card)"
           ],
           "live": true
         },
@@ -215,7 +216,7 @@
           "away": "Nottm Forest",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/393.png",
           "score": "2 - 2",
-          "detail": "CANLI 64'",
+          "detail": "CANLI 65'",
           "venue": "St. James' Park",
           "events": [
             "10' Harvey Barnes (Goal)",
@@ -234,7 +235,7 @@
           "away": "Liverpool",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/364.png",
           "score": "2 - 0",
-          "detail": "CANLI 37'",
+          "detail": "CANLI 38'",
           "venue": "Villa Park",
           "events": [
             "21' Pau Torres (Goal)",
@@ -249,10 +250,11 @@
           "away": "Chelsea",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/363.png",
           "score": "0 - 1",
-          "detail": "CANLI 38'",
+          "detail": "CANLI 39'",
           "venue": "Portman Road",
           "events": [
-            "31' Pep Chavarría (Yellow Card)"
+            "31' Pep Chavarría (Yellow Card)",
+            "37' Moisés Caicedo (Goal - Header)"
           ],
           "live": true
         }
