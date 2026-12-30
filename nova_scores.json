@@ -1,5 +1,5 @@
 {
-  "updated_at": "31.12.2026 00:20",
+  "updated_at": "31.12.2026 00:21",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -168,7 +168,7 @@
           "away": "Bournemouth",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/349.png",
           "score": "0 - 1",
-          "detail": "CANLI 87'",
+          "detail": "CANLI 88'",
           "venue": "Selhurst Park",
           "events": [
             "5' James Hill (Yellow Card)",
@@ -186,7 +186,7 @@
           "away": "Arsenal",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/359.png",
           "score": "1 - 2",
-          "detail": "CANLI 90'+3'",
+          "detail": "CANLI 90'+4'",
           "venue": "Craven Cottage",
           "events": [
             "12' Calvin Bassey (Goal)",
@@ -204,7 +204,7 @@
           "away": "Sunderland",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/366.png",
           "score": "2 - 0",
-          "detail": "CANLI 90'+1'",
+          "detail": "CANLI 90'+2'",
           "venue": "Old Trafford",
           "events": [
             "2' Marcus Rashford (Goal)",
@@ -226,7 +226,7 @@
           "away": "Nottm Forest",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/393.png",
           "score": "2 - 2",
-          "detail": "CANLI 90'+1'",
+          "detail": "CANLI 90'+2'",
           "venue": "St. James' Park",
           "events": [
             "10' Harvey Barnes (Goal)",
@@ -235,7 +235,8 @@
             "39' Malick Thiaw (Yellow Card)",
             "49' Liam Delap (Goal)",
             "62' Morgan Gibbs-White (Goal)",
-            "72' Nikola Milenkovic (Yellow Card)"
+            "72' Nikola Milenkovic (Yellow Card)",
+            "90'+1' Dan Burn (Yellow Card)"
           ],
           "live": true
         },
@@ -264,7 +265,7 @@
           "away": "Chelsea",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/363.png",
           "score": "0 - 1",
-          "detail": "CANLI 48'",
+          "detail": "CANLI 49'",
           "venue": "Portman Road",
           "events": [
             "31' Pep Chavarría (Yellow Card)",
