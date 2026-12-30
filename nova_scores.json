@@ -1,5 +1,5 @@
 {
-  "updated_at": "31.12.2026 00:55",
+  "updated_at": "31.12.2026 00:56",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -147,7 +147,7 @@
           "away": "Liverpool",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/364.png",
           "score": "2 - 3",
-          "detail": "CANLI 75'",
+          "detail": "CANLI 76'",
           "venue": "Villa Park",
           "events": [
             "21' Pau Torres (Goal)",
@@ -168,8 +168,8 @@
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/373.png",
           "away": "Chelsea",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/363.png",
-          "score": "0 - 3",
-          "detail": "CANLI 83'",
+          "score": "0 - 4",
+          "detail": "CANLI 84'",
           "venue": "Portman Road",
           "events": [
             "31' Pep Chavarría (Yellow Card)",
@@ -177,7 +177,8 @@
             "50' Moisés Caicedo (Goal)",
             "53' Moisés Caicedo (Yellow Card)",
             "78' Morgan Rogers (Goal)",
-            "82' Fatawu Issahaku (Yellow Card)"
+            "82' Fatawu Issahaku (Yellow Card)",
+            "83' João Pedro (Goal - Header)"
           ],
           "live": true
         },
