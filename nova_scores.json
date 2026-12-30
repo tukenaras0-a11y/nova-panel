@@ -1,5 +1,5 @@
 {
-  "updated_at": "31.12.2026 01:08",
+  "updated_at": "31.12.2026 01:09",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -146,8 +146,8 @@
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/362.png",
           "away": "Liverpool",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/364.png",
-          "score": "2 - 3",
-          "detail": "CANLI 88'",
+          "score": "2 - 4",
+          "detail": "CANLI 89'",
           "venue": "Villa Park",
           "events": [
             "21' Pau Torres (Goal)",
@@ -157,9 +157,10 @@
             "45'+8' Trey Nyoni (Goal)",
             "56' Ronald Araujo (Yellow Card)",
             "62' Alexis Mac Allister (Goal)",
-            "71' Federico Chiesa (Goal - Volley)",
+            "71' Federico Chiesa (Goal)",
             "71' Alexis Mac Allister (Yellow Card)",
-            "85' Taylor Harwood-Bellis (Yellow Card)"
+            "85' Taylor Harwood-Bellis (Yellow Card)",
+            "87' Lewis Koumas (Goal)"
           ],
           "live": true
         },
