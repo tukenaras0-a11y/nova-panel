@@ -1,5 +1,5 @@
 {
-  "updated_at": "31.12.2026 00:10",
+  "updated_at": "31.12.2026 00:11",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -166,7 +166,7 @@
           "away": "Bournemouth",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/349.png",
           "score": "0 - 1",
-          "detail": "CANLI 77'",
+          "detail": "CANLI 78'",
           "venue": "Selhurst Park",
           "events": [
             "5' James Hill (Yellow Card)",
@@ -184,7 +184,7 @@
           "away": "Arsenal",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/359.png",
           "score": "1 - 2",
-          "detail": "CANLI 83'",
+          "detail": "CANLI 84'",
           "venue": "Craven Cottage",
           "events": [
             "12' Calvin Bassey (Goal)",
