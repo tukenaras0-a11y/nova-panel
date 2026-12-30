@@ -1,5 +1,5 @@
 {
-  "updated_at": "31.12.2026 00:28",
+  "updated_at": "31.12.2026 00:29",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -147,7 +147,7 @@
           "away": "Bournemouth",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/349.png",
           "score": "0 - 2",
-          "detail": "CANLI 90'+5'",
+          "detail": "CANLI 90'+6'",
           "venue": "Selhurst Park",
           "events": [
             "5' James Hill (Yellow Card)",
@@ -167,7 +167,7 @@
           "away": "Liverpool",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/364.png",
           "score": "2 - 1",
-          "detail": "CANLI 48'",
+          "detail": "CANLI 49'",
           "venue": "Villa Park",
           "events": [
             "21' Pau Torres (Goal)",
@@ -185,7 +185,7 @@
           "away": "Chelsea",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/363.png",
           "score": "0 - 2",
-          "detail": "CANLI 56'",
+          "detail": "CANLI 57'",
           "venue": "Portman Road",
           "events": [
             "31' Pep Chavarría (Yellow Card)",
