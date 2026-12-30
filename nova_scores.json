@@ -1,5 +1,5 @@
 {
-  "updated_at": "30.12.2026 22:49",
+  "updated_at": "30.12.2026 22:50",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -147,7 +147,7 @@
           "away": "Brentford",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/337.png",
           "score": "0 - 1",
-          "detail": "CANLI 19'",
+          "detail": "CANLI 21'",
           "venue": "Coventry Building Society Arena",
           "events": [
             "5' Jaidon Anthony (Goal)",
@@ -162,7 +162,7 @@
           "away": "Bournemouth",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/349.png",
           "score": "0 - 0",
-          "detail": "CANLI 19'",
+          "detail": "CANLI 21'",
           "venue": "Selhurst Park",
           "events": [
             "5' James Hill (Yellow Card)",
@@ -176,11 +176,12 @@
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/370.png",
           "away": "Arsenal",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/359.png",
-          "score": "1 - 0",
-          "detail": "CANLI 19'",
+          "score": "1 - 1",
+          "detail": "CANLI 21'",
           "venue": "Craven Cottage",
           "events": [
-            "12' Calvin Bassey (Goal)"
+            "12' Calvin Bassey (Goal)",
+            "20' Piero Hincapié (Goal)"
           ],
           "live": true
         },
@@ -191,7 +192,7 @@
           "away": "Sunderland",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/366.png",
           "score": "1 - 0",
-          "detail": "CANLI 19'",
+          "detail": "CANLI 21'",
           "venue": "Old Trafford",
           "events": [
             "2' Marcus Rashford (Goal)"
@@ -205,7 +206,7 @@
           "away": "Nottm Forest",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/393.png",
           "score": "1 - 0",
-          "detail": "CANLI 19'",
+          "detail": "CANLI 20'",
           "venue": "St. James' Park",
           "events": [
             "10' Harvey Barnes (Goal - Volley)"
