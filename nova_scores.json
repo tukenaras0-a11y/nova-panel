@@ -1,5 +1,5 @@
 {
-  "updated_at": "30.12.2026 11:07",
+  "updated_at": "30.12.2026 11:08",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -142,61 +142,86 @@
       "matches": [
         {
           "league": "Premier Lig",
-          "home": "Hull",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/306.png",
-          "away": "Leeds",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/357.png",
-          "score": "0 - 5",
-          "detail": "FT",
-          "venue": "The MKM Stadium",
-          "events": [
-            "5' Dominic Calvert-Lewin (Penalty - Scored)",
-            "25' Sorba Thomas (Yellow Card)",
-            "37' James Justin (Goal)",
-            "40' Nico Elvedi (Goal - Header)",
-            "50' Semi Ajayi (Yellow Card)",
-            "73' Matt Crooks (Yellow Card)",
-            "80' Anton Stach (Goal)",
-            "87' Anton Stach (Goal)"
-          ],
+          "home": "Coventry",
+          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/388.png",
+          "away": "Brentford",
+          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/337.png",
+          "score": "VS",
+          "detail": "Scheduled",
+          "venue": "Coventry Building Society Arena",
+          "events": [],
           "live": false
         },
         {
           "league": "Premier Lig",
-          "home": "Spurs",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/367.png",
-          "away": "Brighton",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/331.png",
-          "score": "1 - 1",
-          "detail": "FT",
-          "venue": "Tottenham Hotspur Stadium",
-          "events": [
-            "4' Omar Marmoush (Goal)",
-            "21' Conor Gallagher (Yellow Card)",
-            "33' Charalambos Kostoulas (Goal - Volley)",
-            "38' Omar Marmoush (Yellow Card)",
-            "38' Ferdi Kadioglu (Yellow Card)",
-            "40' Charalambos Kostoulas (Yellow Card)",
-            "52' Diego Gómez (Yellow Card)",
-            "80' James Maddison (Yellow Card)",
-            "87' Pedro Porro (Yellow Card)",
-            "90'+2' Mats Wieffer (Yellow Card)"
-          ],
+          "home": "C Palace",
+          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/384.png",
+          "away": "Bournemouth",
+          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/349.png",
+          "score": "VS",
+          "detail": "Scheduled",
+          "venue": "Selhurst Park",
+          "events": [],
           "live": false
         },
         {
           "league": "Premier Lig",
-          "home": "Everton",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/368.png",
-          "away": "Man City",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/382.png",
-          "score": "0 - 0",
-          "detail": "FT",
-          "venue": "Hill Dickinson Stadium",
-          "events": [
-            "23' Jérémy Doku (Yellow Card)",
-            "84' Enzo Fernández (Yellow Card)"
-          ],
+          "home": "Fulham",
+          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/370.png",
+          "away": "Arsenal",
+          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/359.png",
+          "score": "VS",
+          "detail": "Scheduled",
+          "venue": "Craven Cottage",
+          "events": [],
+          "live": false
+        },
+        {
+          "league": "Premier Lig",
+          "home": "Man Utd",
+          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/360.png",
+          "away": "Sunderland",
+          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/366.png",
+          "score": "VS",
+          "detail": "Scheduled",
+          "venue": "Old Trafford",
+          "events": [],
+          "live": false
+        },
+        {
+          "league": "Premier Lig",
+          "home": "Newcastle",
+          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/361.png",
+          "away": "Nottm Forest",
+          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/393.png",
+          "score": "VS",
+          "detail": "Scheduled",
+          "venue": "St. James' Park",
+          "events": [],
+          "live": false
+        },
+        {
+          "league": "Premier Lig",
+          "home": "Aston Villa",
+          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/362.png",
+          "away": "Liverpool",
+          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/364.png",
+          "score": "VS",
+          "detail": "Scheduled",
+          "venue": "Villa Park",
+          "events": [],
+          "live": false
+        },
+        {
+          "league": "Premier Lig",
+          "home": "Ipswich",
+          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/373.png",
+          "away": "Chelsea",
+          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/363.png",
+          "score": "VS",
+          "detail": "Scheduled",
+          "venue": "Portman Road",
+          "events": [],
           "live": false
         }
       ]
