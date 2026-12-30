@@ -1,5 +1,5 @@
 {
-  "updated_at": "31.12.2026 00:13",
+  "updated_at": "31.12.2026 00:14",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -147,7 +147,7 @@
           "away": "Brentford",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/337.png",
           "score": "1 - 2",
-          "detail": "CANLI 83'",
+          "detail": "CANLI 84'",
           "venue": "Coventry Building Society Arena",
           "events": [
             "5' Jaidon Anthony (Goal)",
@@ -155,7 +155,8 @@
             "27' Jack Rudoni (Goal)",
             "45' Igor Thiago (Penalty - Scored)",
             "66' Frank Onyeka (Red Card)",
-            "76' Stephen Mfuni (Yellow Card)"
+            "76' Stephen Mfuni (Yellow Card)",
+            "83' Michael Kayode (Yellow Card)"
           ],
           "live": true
         },
@@ -166,7 +167,7 @@
           "away": "Bournemouth",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/349.png",
           "score": "0 - 1",
-          "detail": "CANLI 80'",
+          "detail": "CANLI 81'",
           "venue": "Selhurst Park",
           "events": [
             "5' James Hill (Yellow Card)",
@@ -184,13 +185,14 @@
           "away": "Arsenal",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/359.png",
           "score": "1 - 2",
-          "detail": "CANLI 86'",
+          "detail": "CANLI 87'",
           "venue": "Craven Cottage",
           "events": [
             "12' Calvin Bassey (Goal)",
             "20' Piero Hincapié (Goal)",
             "41' Christos Tzolis (Goal)",
-            "83' Antonee Robinson (Yellow Card)"
+            "83' Antonee Robinson (Yellow Card)",
+            "86' Jurriën Timber (Yellow Card)"
           ],
           "live": true
         },
@@ -201,7 +203,7 @@
           "away": "Sunderland",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/366.png",
           "score": "2 - 0",
-          "detail": "CANLI 84'",
+          "detail": "CANLI 85'",
           "venue": "Old Trafford",
           "events": [
             "2' Marcus Rashford (Goal)",
@@ -223,7 +225,7 @@
           "away": "Nottm Forest",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/393.png",
           "score": "2 - 2",
-          "detail": "CANLI 84'",
+          "detail": "CANLI 85'",
           "venue": "St. James' Park",
           "events": [
             "10' Harvey Barnes (Goal)",
