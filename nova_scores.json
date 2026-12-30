@@ -1,5 +1,5 @@
 {
-  "updated_at": "31.12.2026 00:26",
+  "updated_at": "31.12.2026 00:27",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -147,7 +147,7 @@
           "away": "Bournemouth",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/349.png",
           "score": "0 - 2",
-          "detail": "CANLI 90'+3'",
+          "detail": "CANLI 90'+4'",
           "venue": "Selhurst Park",
           "events": [
             "5' James Hill (Yellow Card)",
@@ -155,29 +155,8 @@
             "26' Daichi Kamada (Yellow Card)",
             "45'+4' Ryan Christie (Yellow Card)",
             "72' David Brooks (Goal)",
-            "90'+2' Justin Kluivert (Penalty - Scored)"
-          ],
-          "live": true
-        },
-        {
-          "league": "Premier Lig",
-          "home": "Newcastle",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/361.png",
-          "away": "Nottm Forest",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/393.png",
-          "score": "2 - 2",
-          "detail": "CANLI 90'+7'",
-          "venue": "St. James' Park",
-          "events": [
-            "10' Harvey Barnes (Goal)",
-            "20' Harvey Barnes (Goal - Header)",
-            "23' Liam Delap (Yellow Card)",
-            "39' Malick Thiaw (Yellow Card)",
-            "49' Liam Delap (Goal)",
-            "62' Morgan Gibbs-White (Goal)",
-            "72' Nikola Milenkovic (Yellow Card)",
-            "90'+3' Dan Burn (Red Card)",
-            "90'+3' Joelinton (Yellow Card)"
+            "90'+2' Justin Kluivert (Penalty - Scored)",
+            "90'+3' Dean Henderson (Yellow Card)"
           ],
           "live": true
         },
@@ -188,7 +167,7 @@
           "away": "Liverpool",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/364.png",
           "score": "2 - 1",
-          "detail": "CANLI 46'",
+          "detail": "CANLI 47'",
           "venue": "Villa Park",
           "events": [
             "21' Pau Torres (Goal)",
@@ -206,12 +185,13 @@
           "away": "Chelsea",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/363.png",
           "score": "0 - 2",
-          "detail": "CANLI 54'",
+          "detail": "CANLI 55'",
           "venue": "Portman Road",
           "events": [
             "31' Pep Chavarría (Yellow Card)",
             "37' Moisés Caicedo (Goal - Header)",
-            "50' Moisés Caicedo (Goal - Volley)"
+            "50' Moisés Caicedo (Goal - Volley)",
+            "53' Moisés Caicedo (Yellow Card)"
           ],
           "live": true
         },
@@ -273,6 +253,28 @@
             "67' Bruno Fernandes (Goal)",
             "67' Amad Diallo (Yellow Card)",
             "83' Patrick Dorgu (Yellow Card)"
+          ],
+          "live": false
+        },
+        {
+          "league": "Premier Lig",
+          "home": "Newcastle",
+          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/361.png",
+          "away": "Nottm Forest",
+          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/393.png",
+          "score": "2 - 2",
+          "detail": "FT",
+          "venue": "St. James' Park",
+          "events": [
+            "10' Harvey Barnes (Goal)",
+            "20' Harvey Barnes (Goal - Header)",
+            "23' Liam Delap (Yellow Card)",
+            "39' Malick Thiaw (Yellow Card)",
+            "49' Liam Delap (Goal)",
+            "62' Morgan Gibbs-White (Goal)",
+            "72' Nikola Milenkovic (Yellow Card)",
+            "90'+3' Dan Burn (Red Card)",
+            "90'+3' Joelinton (Yellow Card)"
           ],
           "live": false
         }
