@@ -1,5 +1,5 @@
 {
-  "updated_at": "01.01.2027 23:24",
+  "updated_at": "01.01.2027 23:25",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -146,8 +146,8 @@
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/357.png",
           "away": "Everton",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/368.png",
-          "score": "1 - 0",
-          "detail": "CANLI 23'",
+          "score": "2 - 0",
+          "detail": "CANLI 25'",
           "venue": "Elland Road",
           "events": [
             "9' Noah Okafor (Goal)"
