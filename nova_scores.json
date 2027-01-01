@@ -1,5 +1,5 @@
 {
-  "updated_at": "02.01.2027 00:07",
+  "updated_at": "02.01.2027 00:08",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -147,12 +147,13 @@
           "away": "Everton",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/368.png",
           "score": "3 - 0",
-          "detail": "CANLI 47'",
+          "detail": "CANLI 48'",
           "venue": "Elland Road",
           "events": [
             "9' Noah Okafor (Goal)",
             "24' Sean Longstaff (Goal)",
-            "45' Dominic Calvert-Lewin (Goal)"
+            "45' Dominic Calvert-Lewin (Goal)",
+            "46' Vitaliy Mykolenko (Yellow Card)"
           ],
           "live": true
         }
