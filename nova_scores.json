@@ -1,5 +1,5 @@
 {
-  "updated_at": "01.01.2027 23:01",
+  "updated_at": "01.01.2027 23:02",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -146,11 +146,11 @@
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/357.png",
           "away": "Everton",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/368.png",
-          "score": "VS",
-          "detail": "Scheduled",
+          "score": "0 - 0",
+          "detail": "CANLI 1'",
           "venue": "Elland Road",
           "events": [],
-          "live": false
+          "live": true
         }
       ]
     },
