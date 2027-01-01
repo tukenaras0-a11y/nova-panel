@@ -1,5 +1,5 @@
 {
-  "updated_at": "02.01.2027 00:51",
+  "updated_at": "02.01.2027 00:52",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -147,7 +147,7 @@
           "away": "Everton",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/368.png",
           "score": "3 - 1",
-          "detail": "CANLI 90'",
+          "detail": "CANLI 90'+1'",
           "venue": "Elland Road",
           "events": [
             "9' Noah Okafor (Goal)",
@@ -156,7 +156,8 @@
             "46' Vitaliy Mykolenko (Yellow Card)",
             "76' Jayden Bogle (Yellow Card)",
             "80' Charly Alcaraz (Goal - Volley)",
-            "89' Harrison Armstrong (Yellow Card)"
+            "88' Harrison Armstrong (Yellow Card)",
+            "90' James Garner (Yellow Card)"
           ],
           "live": true
         }
