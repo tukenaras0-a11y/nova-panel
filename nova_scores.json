@@ -1,5 +1,5 @@
 {
-  "updated_at": "02.01.2027 15:29",
+  "updated_at": "02.01.2027 15:30",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -146,11 +146,11 @@
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/331.png",
           "away": "Man Utd",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/360.png",
-          "score": "VS",
-          "detail": "Scheduled",
+          "score": "0 - 0",
+          "detail": "CANLI 1'",
           "venue": "American Express Stadium",
           "events": [],
-          "live": false
+          "live": true
         },
         {
           "league": "Premier Lig",
