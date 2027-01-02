@@ -1,5 +1,5 @@
 {
-  "updated_at": "02.01.2027 15:03",
+  "updated_at": "02.01.2027 15:04",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -289,11 +289,12 @@
           "away": "Genoa",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/3263.png",
           "score": "1 - 1",
-          "detail": "CANLI 32'",
+          "detail": "CANLI 33'",
           "venue": "Unipol Domus",
           "events": [
             "24' Djibril Sow (Goal)",
-            "28' Alessandro Sugamele (Goal)"
+            "28' Alessandro Sugamele (Goal)",
+            "32' Adam Obert (Yellow Card)"
           ],
           "live": true
         },
