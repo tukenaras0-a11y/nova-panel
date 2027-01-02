@@ -1,5 +1,5 @@
 {
-  "updated_at": "02.01.2027 05:09",
+  "updated_at": "02.01.2027 05:10",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -287,9 +287,9 @@
         {
           "league": "Bundesliga",
           "home": "Dortmund",
-          "homeLogo": "",
+          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/124.png",
           "away": "Mainz",
-          "awayLogo": "",
+          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/2950.png",
           "score": "VS",
           "detail": "Scheduled",
           "venue": "Signal Iduna Park",
