@@ -1,5 +1,5 @@
 {
-  "updated_at": "02.01.2027 09:09",
+  "updated_at": "02.01.2027 09:10",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -171,7 +171,7 @@
           "home": "Rayo",
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/101.png",
           "away": "Atlético",
-          "awayLogo": "",
+          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/1068.png",
           "score": "VS",
           "detail": "Scheduled",
           "venue": "Estadio de Vallecas",
