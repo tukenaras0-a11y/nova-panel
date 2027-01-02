@@ -1,5 +1,5 @@
 {
-  "updated_at": "02.01.2027 15:26",
+  "updated_at": "02.01.2027 15:27",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -268,7 +268,7 @@
         {
           "league": "La Liga",
           "home": "Espanyol",
-          "homeLogo": "",
+          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/88.png",
           "away": "Barcelona",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/83.png",
           "score": "VS",
