@@ -1,5 +1,5 @@
 {
-  "updated_at": "02.01.2027 06:44",
+  "updated_at": "02.01.2027 06:45",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -183,7 +183,7 @@
           "home": "Levante",
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/1538.png",
           "away": "Valencia",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/94.png",
+          "awayLogo": "",
           "score": "VS",
           "detail": "Scheduled",
           "venue": "Estadi Ciutat de València",
