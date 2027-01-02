@@ -1,5 +1,5 @@
 {
-  "updated_at": "02.01.2027 12:09",
+  "updated_at": "02.01.2027 12:10",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -90,7 +90,7 @@
         {
           "league": "Şampiyonlar Ligi",
           "home": "Inter Milan",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/110.png",
+          "homeLogo": "",
           "away": "Liverpool",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/364.png",
           "score": "VS",
