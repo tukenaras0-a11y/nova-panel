@@ -1,5 +1,5 @@
 {
-  "updated_at": "02.01.2027 13:28",
+  "updated_at": "02.01.2027 13:29",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -191,7 +191,7 @@
         {
           "league": "Premier Lig",
           "home": "Nottm Forest",
-          "homeLogo": "",
+          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/393.png",
           "away": "Fulham",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/370.png",
           "score": "VS",
