@@ -1,5 +1,5 @@
 {
-  "updated_at": "02.01.2027 11:05",
+  "updated_at": "02.01.2027 11:06",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -142,23 +142,86 @@
       "matches": [
         {
           "league": "Premier Lig",
-          "home": "Leeds",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/357.png",
-          "away": "Everton",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/368.png",
-          "score": "3 - 1",
-          "detail": "FT",
-          "venue": "Elland Road",
-          "events": [
-            "9' Noah Okafor (Goal)",
-            "24' Sean Longstaff (Goal)",
-            "45' Dominic Calvert-Lewin (Goal)",
-            "46' Vitaliy Mykolenko (Yellow Card)",
-            "76' Jayden Bogle (Yellow Card)",
-            "80' Charly Alcaraz (Goal - Volley)",
-            "88' Harrison Armstrong (Yellow Card)",
-            "90' James Garner (Yellow Card)"
-          ],
+          "home": "Brighton",
+          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/331.png",
+          "away": "Man Utd",
+          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/360.png",
+          "score": "VS",
+          "detail": "Scheduled",
+          "venue": "American Express Stadium",
+          "events": [],
+          "live": false
+        },
+        {
+          "league": "Premier Lig",
+          "home": "Arsenal",
+          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/359.png",
+          "away": "Ipswich",
+          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/373.png",
+          "score": "VS",
+          "detail": "Scheduled",
+          "venue": "Emirates Stadium",
+          "events": [],
+          "live": false
+        },
+        {
+          "league": "Premier Lig",
+          "home": "Brentford",
+          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/337.png",
+          "away": "C Palace",
+          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/384.png",
+          "score": "VS",
+          "detail": "Scheduled",
+          "venue": "Gtech Community Stadium",
+          "events": [],
+          "live": false
+        },
+        {
+          "league": "Premier Lig",
+          "home": "Liverpool",
+          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/364.png",
+          "away": "Coventry",
+          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/388.png",
+          "score": "VS",
+          "detail": "Scheduled",
+          "venue": "Anfield",
+          "events": [],
+          "live": false
+        },
+        {
+          "league": "Premier Lig",
+          "home": "Nottm Forest",
+          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/393.png",
+          "away": "Fulham",
+          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/370.png",
+          "score": "VS",
+          "detail": "Scheduled",
+          "venue": "The City Ground",
+          "events": [],
+          "live": false
+        },
+        {
+          "league": "Premier Lig",
+          "home": "Sunderland",
+          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/366.png",
+          "away": "Hull",
+          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/306.png",
+          "score": "VS",
+          "detail": "Scheduled",
+          "venue": "Stadium of Light",
+          "events": [],
+          "live": false
+        },
+        {
+          "league": "Premier Lig",
+          "home": "Bournemouth",
+          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/349.png",
+          "away": "Aston Villa",
+          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/362.png",
+          "score": "VS",
+          "detail": "Scheduled",
+          "venue": "Vitality Stadium",
+          "events": [],
           "live": false
         }
       ]
