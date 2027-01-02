@@ -1,5 +1,5 @@
 {
-  "updated_at": "02.01.2027 05:42",
+  "updated_at": "02.01.2027 05:43",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -260,7 +260,7 @@
           "home": "AS Roma",
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/104.png",
           "away": "Frosinone",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/4057.png",
+          "awayLogo": "",
           "score": "VS",
           "detail": "Scheduled",
           "venue": "Olimpico",
