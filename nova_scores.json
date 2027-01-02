@@ -1,5 +1,5 @@
 {
-  "updated_at": "02.01.2027 06:23",
+  "updated_at": "02.01.2027 06:24",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -222,7 +222,7 @@
         {
           "league": "Serie A",
           "home": "Cagliari",
-          "homeLogo": "",
+          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/2925.png",
           "away": "Genoa",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/3263.png",
           "score": "VS",
