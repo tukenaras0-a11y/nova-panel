@@ -1,5 +1,5 @@
 {
-  "updated_at": "02.01.2027 05:26",
+  "updated_at": "02.01.2027 05:27",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -78,7 +78,7 @@
         {
           "league": "Şampiyonlar Ligi",
           "home": "FC Porto",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/437.png",
+          "homeLogo": "",
           "away": "Slavia Prague",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/494.png",
           "score": "VS",
