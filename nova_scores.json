@@ -1,5 +1,5 @@
 {
-  "updated_at": "02.01.2027 11:20",
+  "updated_at": "02.01.2027 11:21",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -205,7 +205,7 @@
           "home": "Sunderland",
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/366.png",
           "away": "Hull",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/306.png",
+          "awayLogo": "",
           "score": "VS",
           "detail": "Scheduled",
           "venue": "Stadium of Light",
