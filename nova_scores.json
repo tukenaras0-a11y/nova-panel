@@ -1,5 +1,5 @@
 {
-  "updated_at": "02.01.2027 12:01",
+  "updated_at": "02.01.2027 12:02",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -333,7 +333,7 @@
         {
           "league": "Serie A",
           "home": "Monza",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/4007.png",
+          "homeLogo": "",
           "away": "Milan",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/103.png",
           "score": "VS",
