@@ -1,5 +1,5 @@
 {
-  "updated_at": "02.01.2027 05:17",
+  "updated_at": "02.01.2027 05:18",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -114,7 +114,7 @@
         {
           "league": "Şampiyonlar Ligi",
           "home": "Real Madrid",
-          "homeLogo": "",
+          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/86.png",
           "away": "LASK Linz",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/4411.png",
           "score": "VS",
