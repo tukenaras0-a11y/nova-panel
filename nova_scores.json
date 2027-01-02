@@ -1,5 +1,5 @@
 {
-  "updated_at": "02.01.2027 05:15",
+  "updated_at": "02.01.2027 05:16",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -248,7 +248,7 @@
           "home": "Torino",
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/239.png",
           "away": "Venezia",
-          "awayLogo": "",
+          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/17530.png",
           "score": "VS",
           "detail": "Scheduled",
           "venue": "Stadio Olimpico Grande Torino",
