@@ -1,5 +1,5 @@
 {
-  "updated_at": "02.01.2027 10:39",
+  "updated_at": "02.01.2027 10:40",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -181,7 +181,7 @@
         {
           "league": "La Liga",
           "home": "Levante",
-          "homeLogo": "",
+          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/1538.png",
           "away": "Valencia",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/94.png",
           "score": "VS",
