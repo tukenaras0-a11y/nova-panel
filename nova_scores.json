@@ -1,5 +1,5 @@
 {
-  "updated_at": "02.01.2027 09:23",
+  "updated_at": "02.01.2027 09:24",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -54,7 +54,7 @@
         {
           "league": "Şampiyonlar Ligi",
           "home": "AEK Athens",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/887.png",
+          "homeLogo": "",
           "away": "AS Roma",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/104.png",
           "score": "VS",
