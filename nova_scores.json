@@ -1,5 +1,5 @@
 {
-  "updated_at": "02.01.2027 05:07",
+  "updated_at": "02.01.2027 05:08",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -246,7 +246,7 @@
         {
           "league": "Serie A",
           "home": "Torino",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/239.png",
+          "homeLogo": "",
           "away": "Venezia",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/17530.png",
           "score": "VS",
