@@ -1,5 +1,5 @@
 {
-  "updated_at": "02.01.2027 10:44",
+  "updated_at": "02.01.2027 10:45",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -9,7 +9,7 @@
           "home": "Trabzonspor",
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/997.png",
           "away": "Kocaelispor",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/995.png",
+          "awayLogo": "",
           "score": "0 - 1",
           "detail": "FT",
           "venue": "Papara Park",
