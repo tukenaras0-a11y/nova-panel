@@ -1,5 +1,5 @@
 {
-  "updated_at": "02.01.2027 09:24",
+  "updated_at": "02.01.2027 09:25",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -54,7 +54,7 @@
         {
           "league": "Şampiyonlar Ligi",
           "home": "AEK Athens",
-          "homeLogo": "",
+          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/887.png",
           "away": "AS Roma",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/104.png",
           "score": "VS",
@@ -236,7 +236,7 @@
           "home": "Fiorentina",
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/109.png",
           "away": "Lazio",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/112.png",
+          "awayLogo": "",
           "score": "VS",
           "detail": "Scheduled",
           "venue": "Stadio Artemio Franchi",
