@@ -1,5 +1,5 @@
 {
-  "updated_at": "02.01.2027 14:56",
+  "updated_at": "02.01.2027 14:57",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -7,7 +7,7 @@
         {
           "league": "Süper Lig",
           "home": "Trabzonspor",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/997.png",
+          "homeLogo": "",
           "away": "Kocaelispor",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/995.png",
           "score": "0 - 1",
@@ -289,7 +289,7 @@
           "away": "Genoa",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/3263.png",
           "score": "0 - 1",
-          "detail": "CANLI 25'",
+          "detail": "CANLI 26'",
           "venue": "Unipol Domus",
           "events": [
             "24' Djibril Sow (Goal)"
@@ -354,7 +354,7 @@
           "home": "Dortmund",
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/124.png",
           "away": "Mainz",
-          "awayLogo": "",
+          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/2950.png",
           "score": "VS",
           "detail": "Scheduled",
           "venue": "Signal Iduna Park",
