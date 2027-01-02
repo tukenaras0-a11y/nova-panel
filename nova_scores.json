@@ -1,5 +1,5 @@
 {
-  "updated_at": "02.01.2027 05:30",
+  "updated_at": "02.01.2027 05:31",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -139,7 +139,29 @@
     },
     {
       "name": "Premier Lig",
-      "matches": []
+      "matches": [
+        {
+          "league": "Premier Lig",
+          "home": "Leeds",
+          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/357.png",
+          "away": "Everton",
+          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/368.png",
+          "score": "3 - 1",
+          "detail": "FT",
+          "venue": "Elland Road",
+          "events": [
+            "9' Noah Okafor (Goal)",
+            "24' Sean Longstaff (Goal)",
+            "45' Dominic Calvert-Lewin (Goal)",
+            "46' Vitaliy Mykolenko (Yellow Card)",
+            "76' Jayden Bogle (Yellow Card)",
+            "80' Charly Alcaraz (Goal - Volley)",
+            "88' Harrison Armstrong (Yellow Card)",
+            "90' James Garner (Yellow Card)"
+          ],
+          "live": false
+        }
+      ]
     },
     {
       "name": "La Liga",
