@@ -1,5 +1,5 @@
 {
-  "updated_at": "02.01.2027 12:27",
+  "updated_at": "02.01.2027 12:28",
   "leagues": [
     {
       "name": "Süper Lig",
@@ -258,7 +258,7 @@
           "home": "Real Sociedad",
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/89.png",
           "away": "Osasuna",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/97.png",
+          "awayLogo": "",
           "score": "VS",
           "detail": "Scheduled",
           "venue": "Reale Arena",
